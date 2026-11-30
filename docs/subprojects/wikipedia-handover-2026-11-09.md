@@ -1,5 +1,7 @@
 # Wikipedia sub-project, first and second passes (8–9 November 2026)
 
+*Handover note of 9 November 2026 for the Wikipedia files, moved here from the repository root. Current description: `docs/subprojects/wikipedia-numbering.md` and the findings notes.*
+
 Files in this archive use the repository's paths; copy them into the working clone.
 
 - data/wikipedia/            fourteen tables, raw API pulls, README (data dictionary)
