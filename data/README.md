@@ -23,3 +23,7 @@ Since 28 November 2026, `works.csv` is the single source for print works: one ro
 Ids: a row keeps the id it had before the merge. Where two or three rows recorded the same edition, the legacy `work_id` (or the first strand id) is the row's `work_id`, and the others are listed in `alt_ids`. Findings notes written before 28 November cite strand ids and the old table paths; both resolve through `reconciliation/id_map.csv` and the archive.
 
 To read one strand as it used to look: `python3 scripts/export_frame.py --source strand_b/entries_de`.
+
+## Validation
+
+`datapackage.json` at the repository root describes the core, Strand D2 and reconciliation tables (types, vocabularies, keys). `python3 scripts/validate.py --report data/validation_report.md` checks them and fails on errors; warnings are known debts, listed in `validation_report.md`. A GitHub workflow (`.github/workflows/validate.yml`) runs the same check and confirms that `numberings.csv` is up to date. The derived analysis tables, `usage/`, the ledger and `wikipedia/` are not yet in the package.

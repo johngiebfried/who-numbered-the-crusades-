@@ -2,6 +2,14 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-11-30 — Opening the black box: browser code, schema and validation, a start page
+
+Branch `data-infrastructure`.
+
+1. **Browser code preserved.** `scripts/browser/archiveorg_d2.js` holds the JavaScript that produced the archive.org counts of 28 November (helpers, classifiers and queries verbatim from the session tab; drivers and exporters reconstructed). Run on the 5,628 hits still in the tab, the exporters reproduce the three `data/usage/archiveorg_d2_*.csv` tables byte for byte. The check found one labeling error: the eighth-crusade rows of `archiveorg_d2_referents_by_decade.csv` came from the plain query "eighth crusade", not "eighth crusade" AND Edward (corrected). It also showed that two Boolean queries had returned nothing. The hit-level rows are still only in the tab.
+2. **Schema.** `datapackage.json` (Frictionless Data Package) describes 13 tables: types, vocabularies, keys, foreign keys. `scripts/validate.py` checks them: 0 errors, 276 warnings (`data/validation_report.md`). The largest debts: 77 rows without `enumerates`, 64 without genre, 61 citation targets that are names rather than ids, 18 `stemma_parent` values in words. A GitHub workflow runs the check.
+3. **Start page.** `README.md` rewritten as the entry point (it still named Bouillet as the answer); `docs/QUERIES.md` gives tested DuckDB recipes; superseded briefs moved to `docs/archive/`.
+
 ## 2026-11-28 (evening) — Strand D2: English print 1800–1945
 
 `notes/findings/2026-11-strand-d2-english.md`. Branch `strand-d2-english`. Scripts `scripts/d2_lib.py`, `d2_block1_2026_11_28.py` … `d2_block6_2026_11_28.py`, `d2_block4_legacy_attrs_2026_11_28.py`, `d2_analyses.py`. Tables in `data/strand_d2/` and `data/usage/archiveorg_d2_*.csv`.
