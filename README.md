@@ -14,6 +14,7 @@ A digital humanities project on how the crusades acquired their numbers. It bega
 | How the evidence was gathered and graded | `docs/SEARCH_PROTOCOL.md`; for English 1800–1945 also `notes/strand-d2-protocol.md` |
 | Why the data look the way they do | `docs/DECISIONS.md` (newest first; many entries still provisional) |
 | How to query the data in SQL | `docs/QUERIES.md` |
+| Where the data model is going (proposal) | `docs/design/data-model-v2.md` |
 | How a table was built | `data/README.md`, `scripts/README.md`, `scripts/browser/README.md` |
 
 ## The data in one paragraph

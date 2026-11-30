@@ -2,6 +2,10 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-11-30 (afternoon) — Data model v2: design note
+
+Committed the `datapackage.json` generator (`scripts/make_datapackage.py`); CI now checks that the JSON matches it. Audited the numbering record for the redesign and wrote `docs/design/data-model-v2.md` (proposal, not yet converted). Findings: evidence is recorded per book, not per number (209 of 279 numbering rows have a quote, 71 have pages); only one multi-valued slot cell (Cantù 1842); five of the thirteen expeditions have no slot; the D2 numbering attributes duplicate the slots and contradict them in two rows. Chepmell (1857) prints Gibbon's seven with the nine in parentheses, and the slots hold only the seven. Myers, *General History* (1889): D2 has the fifth as Damietta, the slots have no fifth; needs a reread. Country is coded twice (`works.country`, `attributes.country_pub`); `access` and `how_verified` are identical in 157 rows. The browser tools were unavailable this session, so the 5,628 tab-4 hits are still not saved.
+
 ## 2026-11-30 — Opening the black box: browser code, schema and validation, a start page
 
 Branch `data-infrastructure`.
@@ -191,7 +195,9 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Avendaño (1846): contents of the fourth to sixth
 - [ ] How the eight reached English: translations of Bouillet, Cantù, Duruy; British school texts 1850–1900 (lead: Picot, *Historical Narrations in French*, 1846, reuses Bouillet's paragraph). D2: Greene 1851 (from Rendu), White and Beale 1858 (sources unknown)
 - [ ] D2 leftovers: case-insensitive headword pass on Johnson's 1876/1881, Chambers's 1888/1923, New International 1917, Americana 1904, Everyman's; the December 1917 "ninth crusade" newspaper cluster; Irish school books; EB 1938/1944 and Lamb (lending copies)
-- [ ] Decide whether the D2 attribute fields become `works.csv` columns (author)
+- [ ] Decide whether the D2 attribute fields become `works.csv` columns (author; now decision C in `docs/design/data-model-v2.md`)
+- [ ] Approve or amend data model v2 (`docs/design/data-model-v2.md`, decisions A–E), then convert
+- [ ] Reread Myers, *General History* (1889 text; 1906 or 1921 printing): is the Fifth identified?
 - [x] Charles Mills, *History of the Crusades* (1820): does he call his count nine anywhere? (28 November, D2: no; L1 8 and Tunis-Edward as the unnumbered last; the ninth is Russell's, 1831)
 - [ ] Hand-code the 22 rows in `data/numberings_unparsed.csv` (regenerated 28 November evening; several are totals only, four are D2 ninth-only rows)
 - [ ] Build `data/evidence.csv` from the review doc's quotations
