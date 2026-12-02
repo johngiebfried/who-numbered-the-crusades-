@@ -4,6 +4,10 @@ Each session script defines rows and calls these functions. All writes are idemp
 rows are upserted by key, appends skip rows already present. works.csv keeps its CRLF line
 endings (as written by reconcile_works.py); the hand-kept LF files stay LF. MIT License.
 """
+
+raise SystemExit("Retired by data model v2 (2 December 2026): this script writes the v1 layout (slot columns, "
+                 "stated_count, the D2 numbering attributes). The numbering record is now data/claims.csv; "
+                 "see docs/design/data-model-v2.md and scripts/README.md. Kept as the record of what it did.")
 import csv
 from pathlib import Path
 

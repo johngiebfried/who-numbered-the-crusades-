@@ -31,14 +31,12 @@ works_fields=[
  S('genre','Genre of the work',**{'x-warn':{'required':True,**enum(GENRES)}}),
  S('census_frame','Closed frame(s) the row belongs to; blank = found outside any frame',**LIST,**{'x-itemEnum':FRAMES}),
  S('enumerates','yes = numbers the crusades; partial = one or two ordinals in passing; no = names or narrates only',constraints=enum(['yes','partial','no']),**{'x-warn':{'required':True}}),
- S('stated_count','Total the text states, apart from slots; "8 (sections)" when only implied by numbered headings',constraints={'pattern':r'^\d+( \(.+\))?$'}),
- S('stated_phrase','The words that state the total'),
- S('numbering_shorthand','Display text generated from the slot columns (legacy rows keep free text). Not the record'),
+ S('numbering_shorthand','Display text (legacy rows keep free text). Not the record: see claims.csv'),
 ]
 for e,lab in [('H6',"Henry VI's crusade, 1195-97"),('C','1202-04, Constantinople'),('D','1217-21, Andrew II and Damietta'),('F','Frederick II, 1228-29'),('B',"Barons' crusade, 1239-41"),('L1','Louis IX, 1248-54'),('L2','Louis IX, Tunis, 1270'),('E','Edward, 1271-72')]:
-    works_fields.append(S(e,f'Ordinal this edition gives {lab}. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by ";" when the source splits the expedition',constraints={'pattern':SLOT_PAT}))
+    works_fields.append(S(e,f'Ordinal this edition gives {lab} in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by ";" when the source splits the expedition',constraints={'pattern':SLOT_PAT}))
 works_fields+=[
- S('highest_ordinal','Highest ordinal in the slots',**{'x-warn':{'pattern':r'^\d+$'}}),
+ S('highest_ordinal','Highest ordinal the book uses for any expedition, the First to Third included (hand-coded; checked against claims.csv)',**{'x-warn':{'pattern':r'^\d+$'}}),
  S('organized_by','How the source arranges its count (free text)'),
  S('scheme_family','Scheme code; see docs/CODEBOOK.md',constraints=enum(FAMILIES)),
  S('signature_match','modern / near_modern / no against the frozen signature',**{'x-warn':enum(['modern','near_modern','no'])}),
@@ -47,12 +45,12 @@ works_fields+=[
  S('parent_evidence','documented (shared wording) or inferred, with the evidence'),
  S('quote','Original language, under 50 words'),
  S('how_verified','Edition and place the numbers were read',constraints={'required':True}),
- S('access','How it was read'),
  S('url','Where it was read',**{'x-warn':{'pattern':r'^https?://'}}),
  S('verification_level','Strength of the reading',constraints={'required':True,**enum(VERIF)}),
- S('title_page_checked','yes / no / by OCR / half-title, optionally with a note in parentheses',**{'x-warn':{'pattern':r'^(yes|no|by OCR|half-title)\b'}}),
+ S('title_page_checked','yes = page image viewed; yes_ocr = read in the text layer; partly = imprint or title only; no',constraints=enum(['yes','yes_ocr','partly','no']),**{'x-warn':{'required':True}}),
+ S('title_page_note','What was seen, or where the imprint and date come from instead'),
  S('research_pass','Which pass added or last touched the row',**LIST,**{'x-itemEnum':PASSES}),
- S('country','Country of publication, ISO-style code',**{'x-warn':enum(['GB','US','CA','IE'])}),
+ S('pub_country','Country of the imprint read (England, Scotland, ...; Britain when the imprint does not say which)',constraints=enum(['England','Scotland','Ireland','Wales','Britain','US','Canada'])),
  S('channel','Channel of transmission into English (Strand D)'),
  S('notes','Free text. Merged rows prefix each source note with its table, e.g. [works]'),
  S('checked_on','Date of the last read',constraints={'pattern':DATE}),
@@ -66,15 +64,40 @@ def res(name,path,desc,fields,pk=None,fks=(),extra=None):
     return r
 
 R=[]
-R.append(res('works','data/works.csv','Master table: one row per edition, translation or catalog read. The slot columns H6..E are the record.',works_fields,'work_id'))
+R.append(res('works','data/works.csv','Master table: one row per edition, translation or catalog read. The numbering record is claims.csv; the slot columns H6..E are derived from it.',works_fields,'work_id'))
+COUNTS=r'^(main|alt\d*|reported|aside)$'
+R.append(res('claims','data/claims.csv','THE NUMBERING RECORD (data model v2, 2 December 2026): one row per assertion a work makes about the numbering of the crusades, with its own evidence.',[
+ S('claim_id','Stable id, never reused',constraints={'required':True,'unique':True,'pattern':r'^c\d{5}$'}),
+ S('work_id','',constraints={'required':True}),
+ S('count','main = the work\'s own count; alt, alt2 = a parallel count printed in the same work; reported = a count the work attributes to others; aside = an ordinal used once, outside the work\'s count',constraints={'required':True,'pattern':COUNTS}),
+ S('expedition_id','Blank for totals and for referents outside expeditions.csv (then referent_text)'),
+ S('claim_type','ordinal = the expedition is the Nth; unnumbered = named in a numbered sequence without a number; included = told inside another expedition (shared_with) without a number of its own; absent = the account was read and the expedition is not there; unread = the entry for this ordinal exists but was not read; total = the work says there were N crusades',constraints={'required':True,**enum(['ordinal','unnumbered','included','absent','unread','total'])}),
+ S('ordinal','',type='integer'),
+ S('label','last = the work calls it the last crusade',constraints=enum(['last'])),
+ S('shared_with','Expeditions counted under the same ordinal in the same count; for included claims, the container',**LIST,**{'x-itemEnum':EXP}),
+ S('referent_text','What the ordinal refers to when it is not one of the thirteen expeditions, or is not identified'),
+ S('phrase','The wording as printed (short; post-1930 works a few words only)'),
+ S('locator','Page, section, entry or contents line'),
+ S('evidence_scope','claim = phrase and locator support this row; work = inherited from the book-level evidence in works.csv at the v2 conversion',constraints={'required':True,**enum(['claim','work'])}),
+ S('verification_level','',constraints={'required':True,**enum(VERIF)}),
+ S('checked_on','',constraints={'pattern':DATE}),
+ S('coder','Who coded the claim; blank = not recorded (v1)'),
+ S('notes','')],'claim_id',[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id')]))
 R.append(res('expeditions','data/expeditions.csv','Lookup table of the expeditions that works number.',[
  S('expedition_id','Code used everywhere else',constraints={'required':True,'unique':True,**enum(EXP)}),
  S('label','Plain name'),S('start','First year',type='integer'),S('end','Last year',type='integer'),
  S('leader_or_target','For disambiguation'),S('modern_number','Number in the modern one-to-eight sequence, if any',type='integer'),S('notes','Known splits and alternative counts')],'expedition_id'))
-R.append(res('numberings','data/numberings.csv','DERIVED from the slot columns of works.csv by scripts/derive_numberings.py; do not edit. One row per work, expedition and ordinal.',[
+R.append(res('numberings','data/numberings.csv','DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. One row per ordinal claim of the main count that names an expedition.',[
  S('work_id','',constraints={'required':True}),S('expedition_id','',constraints={'required':True}),
  S('ordinal','',type='integer',constraints={'required':True}),S('shared_with','Other expeditions counted under the same ordinal',**LIST),
- S('source','',constraints=enum(['works.csv']))],None,[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id')],{'x-derived':'scripts/derive_numberings.py'}))
+ S('source','claim_id',constraints={'pattern':r'^c\d{5}$'})],None,[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id'),('source','claims','claim_id')],{'x-derived':'scripts/derive_from_claims.py'}))
+R.append(res('numbering_profile','data/numbering_profile.csv','DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. The Strand D2 numbering codes for every work with claims (rules in the script header).',[
+ S('work_id','',constraints={'required':True,'unique':True}),
+ S('fourth_identity','Blank = not read',constraints=enum(['H6','C','both','none','other'])),
+ S('fifth_identity','Blank = not read',constraints=enum(['C','D','D+F','F','none','other'])),
+ S('edward_status','Blank = no claim on E',constraints=enum(['absent','named_unnumbered','inside_last','ninth_with_tunis','ninth_alone','other_number','last_unnumbered'])),
+ S('ninth_referent','',constraints=enum(['tunis','tunis+edward','edward','other'])),
+ S('counts','Counts present',**LIST),S('highest_main_ordinal','',type='integer'),S('stated_total','',**LIST)],'work_id',[('work_id','works','work_id')],{'x-derived':'scripts/derive_from_claims.py'}))
 R.append(res('citations','data/citations.csv','Citation and copying edges between works.',[
  S('citing_work_id','',constraints={'required':True}),
  S('cited','work_id when resolved; otherwise an author or title in words (to be resolved)',**{'x-references':{'resource':'works','field':'work_id','severity':'warning'}}),
@@ -95,18 +118,15 @@ R.append(res('d2_frame','data/strand_d2/frame.csv','Strand D2 census frame: the 
  S('frame',''),S('country',''),S('genre',''),S('author',''),S('title',''),S('editions_targeted',''),
  S('existing_work_ids','',**LIST,**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
  S('status','',constraints=enum(d2frame_status)),S('notes','')],'frame_id'))
-R.append(res('d2_attributes','data/strand_d2/attributes.csv','Strand D2 fields for every English row of 1788-1945, one row per work (a 1:1 extension of works).',[
+R.append(res('d2_attributes','data/strand_d2/attributes.csv','Strand D2 fields for every English row of 1788-1945, one row per work (a 1:1 extension of works). The four numbering codes moved to numbering_profile.csv (derived) in v2.',[
  S('work_id','',constraints={'required':True,'unique':True}),
  S('frame_id','',**{'x-references':{'resource':'d2_frame','field':'frame_id','severity':'warning'}}),
- S('country_pub','',**{'x-warn':enum(['England','Scotland','Ireland','US','Canada'])}),S('author_origin',''),
- S('fourth_identity','Blank = not read',constraints=enum(['H6','C','both','none','other'])),
- S('fifth_identity','Blank = not read',**{'x-warn':enum(['C','D','D+F','F','none','other'])}),
- S('edward_status','Blank = not read',constraints=enum(['absent','named_unnumbered','inside_last','ninth_with_tunis','ninth_alone','other_number','last_unnumbered'])),
- S('ninth_referent','',constraints=enum(['tunis','tunis+edward','edward','other'])),
+ S('author_origin',''),
  S('gibbon_cited','',**LIST,**{'x-itemEnum':['none','footnote','bibliography','named_in_text','quoted','preface','unchecked']}),
  S('gibbon_edition',''),S('gibbon_numbers','Computed: all, some, none',constraints=enum(['all','some','none'])),
  S('sources_named','',**LIST),S('numbers_follow','<tradition>;<documented|inferred>',**{'x-warn':{'pattern':r'^(moreri|michaud_mills|gibbon|german|french_school|modern|own|unclear);(documented|inferred)$'}}),
  S('numbers_follow_basis','Evidence for numbers_follow, in words'),
+ S('read_scope','ninth_only = read only for the ninth (fourth and fifth then blank in numbering_profile.csv)',constraints=enum(['ninth_only'])),
  S('notes',''),S('checked_on','',constraints={'pattern':DATE})],'work_id',[('work_id','works','work_id')]))
 R.append(res('d2_census','data/strand_d2/census_archiveorg_titles.csv','archive.org items titled crusade(s)/crusaders 1800-1945, merged by work and condensed by hand.',[
  S('first_year','',type='integer'),S('last_year','',type='integer'),S('copies','',type='integer'),S('author',''),S('title',''),S('identifier',''),
@@ -126,7 +146,7 @@ R.append(res('strand_b_frame','data/strand_b/frame.csv','Strand B census frame (
  S('work_id','Frame id (F01 ...)',constraints={'required':True,'unique':True}),S('author',''),S('title',''),S('first_year','A year, or a year with a note',**{'x-warn':{'pattern':r'^\d{4}$'}}),S('editions_in_window',''),S('genre',''),S('publisher',''),S('source_of_listing',''),
  S('status','Free text; starts with a status word',**{'x-warn':{'pattern':r'^(not_reached|coded|coded_previously|coded_task\d)\b'}})],'work_id'))
 
-dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.5.0',
+dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.6.0',
  'description':'How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py',
  'licenses':[{'name':'CC-BY-4.0','path':'https://creativecommons.org/licenses/by/4.0/'}],
  'contributors':[{'title':'John Giebfried','role':'author'}],

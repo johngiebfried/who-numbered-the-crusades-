@@ -8,6 +8,8 @@ Checks every resource in datapackage.json:
              `x-itemEnum`, line endings and the UTF-8 encoding.
   warnings - the `x-warn` rules (what the data should meet but does not yet) and `x-references` with severity
              "warning".
+  claims   - row rules for data/claims.csv that one column cannot express (see check_claims), and the
+             consistency of works.enumerates and works.highest_ordinal with the claims.
 Exits 1 if there is any error, 0 otherwise. Standard library only. MIT License.
 """
 import argparse
@@ -59,6 +61,50 @@ def check_rules(rules, field, rows, sev, out, label):
         for v, n in c.items():
             if n > 1:
                 out.append((sev, f"{label}.{name}: not unique", f"{v!r} occurs {n} times"))
+
+
+def check_claims(tables, out):
+    """Row rules for claims.csv, and works fields that must agree with it."""
+    claims, works = tables.get("claims"), {w["work_id"]: w for w in tables.get("works", [])}
+    if claims is None:
+        return
+    seen = Counter()
+    for i, c in enumerate(claims, start=2):
+        t, lab = c["claim_type"], f"line {i} ({c['claim_id']})"
+        if t in ("ordinal", "total", "unread") and not c["ordinal"]:
+            out.append(("error", "claims: ordinal required for ordinal, total and unread claims", lab))
+        if t in ("unnumbered", "absent") and c["ordinal"]:
+            out.append(("error", "claims: no ordinal on unnumbered or absent claims", lab))
+        if t == "ordinal" and not (c["expedition_id"] or c["referent_text"]):
+            out.append(("error", "claims: an ordinal claim needs expedition_id or referent_text", lab))
+        if t in ("unnumbered", "absent", "included") and not c["expedition_id"]:
+            out.append(("error", "claims: unnumbered, absent and included claims need expedition_id", lab))
+        if t == "included" and not c["shared_with"]:
+            out.append(("error", "claims: an included claim names its container in shared_with", lab))
+        if t == "total" and c["expedition_id"]:
+            out.append(("error", "claims: a total claim has no expedition_id", lab))
+        if c["evidence_scope"] == "claim" and not (c["phrase"] or c["locator"]):
+            out.append(("error", "claims: evidence_scope claim needs a phrase or locator", lab))
+        seen[(c["work_id"], c["count"], c["expedition_id"], c["referent_text"], t, c["ordinal"])] += 1
+    for k, n in seen.items():
+        if n > 1:
+            out.append(("error", "claims: duplicate claim", f"{k} occurs {n} times"))
+    main, anyc = defaultdict(list), defaultdict(list)
+    for c in claims:
+        if c["claim_type"] == "ordinal":
+            anyc[c["work_id"]].append(int(c["ordinal"]))
+            if c["count"] == "main":
+                main[c["work_id"]].append(int(c["ordinal"]))
+    for wid, w in works.items():
+        n = main.get(wid, [])
+        # "the first crusade" alone is a name, not a count (Strand A coded such books enumerates = no)
+        if w["enumerates"] == "no" and any(o > 1 for o in n):
+            out.append(("warning", "works.enumerates: 'no' but the work has ordinal claims above the first", wid))
+        if w["enumerates"] in ("yes", "partial") and not anyc.get(wid):
+            out.append(("warning", "works.enumerates: yes/partial but no ordinal claim", wid))
+        h = w["highest_ordinal"]
+        if n and h.isdigit() and int(h) < max(n):
+            out.append(("warning", "works.highest_ordinal: below the highest ordinal claim", f"{wid}: {h} < {max(n)}"))
 
 
 def first(r):
@@ -125,6 +171,7 @@ def main():
                 for v in (values({"type": "list"}, cell) if is_list else ([cell] if cell else [])):
                     if v not in target:
                         out.append((sev, f"{label}.{fld}: does not resolve to {rres}.{rfld}", f"line {i}: {v!r}"))
+    check_claims(tables, out)
     # report
     errs = [o for o in out if o[0] == "error"]
     warns = [o for o in out if o[0] == "warning"]

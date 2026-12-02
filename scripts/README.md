@@ -1,23 +1,38 @@
 # Scripts
 
+Since data model v2 (2 December 2026) the numbering record is `data/claims.csv`. A session that adds or corrects numbering adds or edits rows there (new claims take the next free `claim_id`; ids are never reused), edits `data/works.csv` only for bibliographic and work-level fields, then runs, in order:
+
+```
+python3 scripts/derive_from_claims.py     # slot columns, numberings.csv, numbering_profile.csv
+python3 scripts/d2_analyses.py            # Strand D2 analysis tables
+python3 scripts/validate.py --report data/validation_report.md
+```
+
+Every search still goes in `data/search_log.csv`. CI runs the first and third and fails if a derived file is out of date or the data has an error.
+
 ## Current
 
 | Script | Does |
 |---|---|
-| `reconcile_works.py` | Builds `data/works.csv` from the frozen inputs in `data/archive/2026-11-28-pre-reconciliation/`, with the crosswalk and reports in `data/reconciliation/`. Rerunnable, but rerunning it **overwrites every edit made to `works.csv` since 28 November 2026**. Do not rerun once `works.csv` has been edited by hand |
-| `derive_numberings.py` | Writes `data/numberings.csv` and `data/numberings_unparsed.csv` from the slot columns of `works.csv`. Run after any edit to `works.csv` |
+| `derive_from_claims.py` | Writes the slot columns of `works.csv`, `numberings.csv` and `numbering_profile.csv` from `claims.csv`. The header states the rules for the profile codes |
+| `validate.py` | Checks every table in `datapackage.json`, the row rules for `claims.csv`, and the agreement of `works.enumerates` and `highest_ordinal` with the claims |
+| `make_datapackage.py` | Generates `datapackage.json`. Edit this, not the JSON |
+| `d2_analyses.py` | Writes the D2 analysis tables in `data/strand_d2/` (Fourth by decade, pivot and series; Gibbon; Edward timeline and firsts; conversation edges; national) |
 | `export_frame.py` | Prints a filtered view of `works.csv` (by census frame, source table or language) |
+| `browser/archiveorg_d2.js` | The archive.org full-text sweeps of 28 November, to paste into the browser console on archive.org (see `browser/README.md`) |
 | `build_ledger.py`, `ledger_code_corpus.py` | Build the ledger visualization tables (`data/ledger/`). The ledger is still hand-coded in `ledger_code_corpus.py`; `data/reconciliation/ledger_map.csv` maps its rows to `work_id` |
 | `build_wikipedia.py`, `build_wikipedia_chart.py` | Wikipedia sub-project |
-| `d2_lib.py` | Helpers for Strand D2 sessions: upsert rows into `works.csv` (CRLF, sorted, shorthand regenerated) and `strand_d2/attributes.csv`; append citations, reasons and search-log rows without duplicates; frame status updates |
-| `d2_block1_2026_11_28.py` … `d2_block6_2026_11_28.py`, `d2_block4_legacy_attrs_2026_11_28.py` | The D2 session's edits, block by block, already applied. They are the record, not a build: rerunning an earlier block alone would undo later corrections (block 3 corrects block 1's Stebbing and Mackay rows). If they must be replayed, run all six in order, then `derive_numberings.py` and `d2_analyses.py` |
-| `d2_analyses.py` | Writes the D2 analysis tables in `data/strand_d2/` (Fourth by decade, pivot and series; Gibbon; Edward timeline and firsts; conversation edges; national) |
 
-## Historical (do not rerun)
+## One-time conversions (do not rerun)
 
-These wrote to the per-strand tables that the reconciliation retired. The tables now live only in `data/archive/2026-11-28-pre-reconciliation/`, so the scripts fail if run. They are kept as the record of what each session changed.
+- `migrate_v2.py` (2 Dec): converted the v1 numbering record into `claims.csv`, from the v1 files frozen in `data/archive/2026-12-pre-v2/`. Deterministic, so rerunning it reproduces the conversion, but it would overwrite every claim added or corrected since. `data/archive/2026-12-pre-v2/unconverted.csv` lists what it left for review.
+- `reconcile_works.py` (28 Nov): merged the strand tables into `works.csv`. Guarded: exits if run.
 
-- `build_strand_a.py` (10 Nov): rebuilt strand A and the search log from scratch
-- `add_gaps_2026_11_23.py`, `add_window_2026_11_27.py`, `add_followup_2026_11_27.py`, `verify_german_snippets_2026_11_28.py`
+## Historical (guarded or failing; kept as the record)
 
-From 28 November 2026 a session that adds or corrects rows edits `data/works.csv` directly (or with a dated script that edits `works.csv`), then runs `derive_numberings.py`, and still logs every search in `data/search_log.csv`.
+These wrote the v1 layout (slot columns as the record, `stated_count`, the D2 numbering attributes) or the per-strand tables retired on 28 November. They exit with a message if run.
+
+- `d2_lib.py` and the session blocks `d2_block1_2026_11_28.py` … `d2_block6_2026_11_28.py`, `d2_block4_legacy_attrs_2026_11_28.py` (28 Nov, Strand D2)
+- `add_answer_books_2026_11_28.py` (28 Nov)
+- `build_strand_a.py` (10 Nov), `add_gaps_2026_11_23.py`, `add_window_2026_11_27.py`, `add_followup_2026_11_27.py`, `verify_german_snippets_2026_11_28.py`
+- `derive_numberings.py` (v1 deriver) was removed on 2 December; `derive_from_claims.py` replaces it.

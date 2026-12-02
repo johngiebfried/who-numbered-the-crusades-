@@ -15,7 +15,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1836,sd2-1836-wallen-round-church,church_national,England,ninth_with_tunis,tunis+edward,9,,9,,snippet
 1837,sa-1837-penny,reference,England,other_number,,7,6,6,frederick_fifth_seven_variant,full_text
 1837,sd2-1837-reeve-church-dublin,church_national,Ireland,absent,,,,,,full_text
-1841,sd-1841-mackay-delusions,other,England,other_number,other,10,9,10,other,full_text
+1841,sd-1841-mackay-delusions,other,England,inside_last,other,10,9,10,other,full_text
 1842,1842-george-proctor,popular,England,inside_last,,8,7,8,barons_sixth,full_text
 1842,sd2-1842-fredet-modern-history,school,US,inside_last,,8,7,8,moreri_eight,full_text
 1843,sd2-1843-worcester-elements,school,US,absent,,,,,,full_text
@@ -69,7 +69,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1885,1885-p-v-n-myers,school,US,inside_last,,8,7,8,,full_text
 1885,sd2-1885-fisher-outlines-universal,school,US,absent,,,6,7,frederick_fifth_seven,full_text
 1886,sd2-1886-stubbs-lectures,scholarly,England,named_unnumbered,,,,,,full_text
-1887,sd2-1887-cox-concise-england,school,England,ninth_with_tunis,edward,9,,,,full_text
+1887,sd2-1887-cox-concise-england,school,England,ninth_alone,edward,9,,,,full_text
 1887,sd2-1887-johonnot-ten-great-events,school,US,,tunis,,,9,,snippet
 1888,sd2-1888-ransome-short-history,school,England,named_unnumbered,,,,,none,full_text
 1890,sd2-1890-beazley-james-aragon,scholarly,England,absent,other,,,,,snippet

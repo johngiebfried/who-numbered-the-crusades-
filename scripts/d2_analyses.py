@@ -1,4 +1,4 @@
-"""Strand D2 analyses: derived tables from data/works.csv and data/strand_d2/attributes.csv.
+"""Strand D2 analyses: derived tables from data/works.csv, data/numbering_profile.csv and data/strand_d2/attributes.csv.
 
 Writes, in data/strand_d2/:
   fourth_by_decade.csv    fourth_identity by decade, frame and country of publication (D2 rows and the
@@ -35,6 +35,12 @@ def write(p, cols, rows):
 
 works = {w["work_id"]: w for w in read(ROOT / "works.csv")}
 attrs = {a["work_id"]: a for a in read(OUT / "attributes.csv")}
+# Since data model v2 the four numbering codes are derived from data/claims.csv (scripts/derive_from_claims.py).
+# They are merged into the D2 rows only, so that rows outside Strand D2 keep the fallbacks below.
+NUMCODES = ("fourth_identity", "fifth_identity", "edward_status", "ninth_referent")
+for p in read(ROOT / "numbering_profile.csv"):
+    if p["work_id"] in attrs:
+        attrs[p["work_id"]].update({k: p[k] for k in NUMCODES})
 cites = read(ROOT / "citations.csv")
 
 GENRE = {"d2_reference_en": "reference", "d2_school_en": "school", "d2_popular_en": "popular",
@@ -60,10 +66,8 @@ def year(w):
 
 
 def country(w, a):
-    c = (a or {}).get("country_pub", "")
-    if c:
-        return c
-    return {"GB": "England", "UK": "England", "US": "US", "CA": "Canada"}.get(w["country"], w["country"] or "unknown")
+    # Since data model v2: one field, works.pub_country (was attributes.country_pub, else works.country).
+    return w["pub_country"] or "unknown"
 
 
 def fourth(w, a):
