@@ -1,0 +1,74 @@
+child_work_id,parent_work_id,parent_agent_id,parent_text,basis,evidence
+sa-1689-moreri,,,none: earliest witness read,,
+sa-1701-furetiere,sa-1689-moreri,,,inferred,inferred: the total appears in Basnage's revision; Moréri already had eight sections
+sa-1702-moreri,sa-1689-moreri,,,documented,documented: same section text
+sa-de-1704-huebner,,,unknown,,
+sa-1708-furetiere,sa-1701-furetiere,,,documented,documented: same wording
+sa-1727-furetiere,sa-1701-furetiere,,,documented,documented: same wording
+sa-1728-chambers,,,"Trévoux list (edition before 1728, not read)",documented,"documented: translates the Trévoux sentence ('began tumultuarily, in 1213' = 'commença tumultuairement en 1213')"
+sa-1732-moreri,sa-1689-moreri,,,documented,documented: same section text
+sa-1740-trevoux,sa-1689-moreri,,,documented,documented: list dates match Moréri's section dates
+sa-1743-trevoux,sa-1740-trevoux,,,,
+sa-1752-trevoux,sa-1743-trevoux,,,,
+sa-1754-encyclopedie,,voltaire,stated in the article,,
+sa-1754-encyclopedie,,fleury-claude,stated in the article,,
+sa-1759-moreri,sa-1732-moreri,,,,
+sa-1771-eb1,sa-1728-chambers,,,documented,"documented: Chambers's sentence, cut after the first"
+sa-1771-trevoux,sa-1752-trevoux,,,,
+sa-1778-eb2,sa-1728-chambers,,frame,inferred,"inferred: same eight, new narrative"
+sa-1778-eb2,,,Hume-style narrative,inferred,"inferred: same eight, new narrative"
+sa-1797-eb3,sa-1778-eb2,,,documented,documented: same text
+sa-1808-rees,sa-1728-chambers,,opening,documented,documented for the opening (Chambers's colors and wording)
+sa-1808-rees,,,Gibbon-style narrative,documented,documented for the opening (Chambers's colors and wording)
+sa-1810-eb4,sa-1797-eb3,,,documented,documented: same sentences (site also labels 3rd-6th reprints of the 2nd)
+sa-1815-eb5,sa-1797-eb3,,,documented,documented: same sentences (site also labels 3rd-6th reprints of the 2nd)
+1816-saint-allais,sa-1754-encyclopedie,,text,documented,documented: copies the Encyclopédie's opening and its two-million figure
+1816-saint-allais,,,a dated list,documented,documented: copies the Encyclopédie's opening and its two-million figure
+sa-1823-eb6,sa-1797-eb3,,,documented,documented: same sentences (site also labels 3rd-6th reprints of the 2nd)
+sa-1824-courtin,,moreri-louis,Moréri family,inferred,"inferred: same eight, recast by pontificate"
+sb-1824-manuel-aspirans-bac,sb-1823-desmichels-tableau-chronologique,,,documented,"Same headings, dates and leaders in the same order: ""Chefs: le comte de Flandre, Baudouin IX; le comte de Mont-Ferrat, Boniface II; le doge de Venise, Dandolo, etc."" and ""Seconde de saint Louis"" for Tunis."
+sb-1825-schoell-litt-grecque-t8,sb-1771-koch-tableau,,,inferred,inferred (Schöll reviser of Koch)
+sb-1827-desmichels-precis,sb-1823-desmichels-tableau-chronologique,,,documented,same author
+sa-1830-americana,,,Brockhaus Conversations-Lexikon (Americana is built on it),inferred,"inferred: German six, as in Brockhaus 1837 (works.csv)"
+sb-1830-schoell-cours,sb-1839-koch-schoell-crichton,,1823 French text,inferred,inferred: same author (Schöll revised Koch 1823); same slots 4-7; wording not compared
+sb-1834-desmichels-precis-4e,sb-1823-desmichels-tableau-chronologique,,,documented,"same author; same ""sous le pontificat de"" formula"
+sb-1834-saigey-metrologie,sb-1771-koch-tableau,,,inferred,"inferred (same slots, Tunis unnumbered)"
+sa-1835-conversation,sa-1732-moreri,,,documented,documented by dates: 1245 and 1255 are Moréri's section dates
+sb-1835-desmichels-precis-bruxelles,sb-1834-desmichels-precis-4e,,,documented,Belgian reprint
+sb-1836-bouchitte-manuel,sb-1827-desmichels-precis,,,documented,documented: footnote 'Nous avons adopté la division des croisades indiquée dans le Précis d'histoire du moyen-âge de M. Desmichels' (edition not stated)
+sa-1837-penny,,,German model (unidentified),inferred,"inferred: German forms (Habenichts, Gottschalk, Hohenstauffen) and German-type count"
+sa-1838-furne,sa-1824-courtin,,,documented,documented: abridged Courtin text
+1842-marie-nicolas-bouillet,sa-1838-furne,,,documented,"documented: 'depuis 10[96/97] jusqu'en 1291 ... sous les auspices du saint-siège', 'spécialement', 'On compte communément/généralement huit croisades', pontificate frame"
+1842-marie-nicolas-bouillet,sa-1824-courtin,,,documented,"documented: 'depuis 10[96/97] jusqu'en 1291 ... sous les auspices du saint-siège', 'spécialement', 'On compte communément/généralement huit croisades', pontificate frame"
+sa-1842-eb7,sa-1797-eb3,,,inferred,inferred: same sentences as EB8 1854 (site marks EB8 a reprint of EB7)
+sa-1842-lebas,,,independent of Bouillet's text,documented,different wording and format
+sa-1844-haydn,,voltaire,cited,,
+sa-1847-bouillet,1842-marie-nicolas-bouillet,,,documented,documented: same text and page
+sa-1851-bouillet,1842-marie-nicolas-bouillet,,,documented,documented: same text and page
+sa-1853-bouillet-classique,1842-marie-nicolas-bouillet,,,documented,documented: same sentences
+sa-1854-eb8,sa-1797-eb3,,,documented,documented: same sentences
+sd2-1856-procter-philadelphia,1842-george-proctor,,,documented,documented: reprint
+pn-fr-1863-bouillet,1842-marie-nicolas-bouillet,,,documented,documented: same stated_phrase and pontificate frame; fifth now dated 1217 (1218 in 1842)
+sa-1863-dezobry,,,not Bouillet's wording,,
+sd2-1868-students-gibbon,1788-edward-gibbon,,,documented,documented: abridgment
+sa-1869-larousse,,,unknown,,
+sd2-1869-gibbon-crusades-extract,1788-edward-gibbon,,,documented,documented: reprint of the chapters
+sd2-1869-haydn-harper,sd2-1866-haydn-moxon,,,documented,documented: same entry
+sd2-1871-chambers-lippincott,sd-1868-chambers-enc,,,documented,documented: same article
+sd2-1872-collier-outlines-toronto,sd-1860-collier-great-events,,,inferred,inferred: same author and count
+sd2-1882-universal-self-instructor,sd2-1862-townsend-manual-dates,,,documented,"documented: shared error 'Edward, Prince of Wales'; 'Germans and Hungarians'; numbering shifted"
+sd2-1883-haydn-harper,sd2-1866-haydn-moxon,,,documented,"documented: same entry, revised"
+sd2-1883-swinton-canadian,1877-eb9-crusades,,,documented,"documented: 'It was an enterprise set on foot by the Knights of St. John' (EB9: 'an enterprise set on foot by the knights of St John'), ten consecutive words"
+sb-1886-michaud-poujoulat-abrege,,michaud-joseph-francois,Histoire des croisades,documented,documented: abridgment of Michaud by Poujoulat (preface)
+sd2-1887-cox-concise-england,1874-george-w-cox,,,documented,documented: same author
+sd2-1891-gays-circle,sd2-1882-universal-self-instructor,,,documented,documented: same entries and the same error ('prince of Wales')
+sd2-1892-atlas-chronology,sd2-1882-universal-self-instructor,,,documented,documented: same sequence and error
+sd2-1898-haydn-toronto,sd2-1883-haydn-harper,,,documented,documented: same entry
+sd2-1900-michaud-robson-ny,1852-michaud-trans-william-robson,,,documented,documented: reissue of the translation
+sd2-1904-historians-history-v8,1820-charles-mills,,,documented,"documented: narrative extracts reprint Mills ('the successes of the savage Khwarizmians, gave birth to the Eighth Crusade. Pope Innocent IV convoked'); the outline of the Fourth follows EB9 (Knights of St John 1193, Celestine III's hopes of Henry VI)"
+sd2-1904-historians-history-v8,1877-eb9-crusades,,,documented,"documented: narrative extracts reprint Mills ('the successes of the savage Khwarizmians, gave birth to the Eighth Crusade. Pope Innocent IV convoked'); the outline of the Fourth follows EB9 (Knights of St John 1193, Celestine III's hopes of Henry VI)"
+sd2-1921-colliers-new,sa-1830-americana,,,documented,"documented: 'The fourth crusade was conducted by the king of Hungary, Andrew II., in 1217' (Americana 1830, with 'by sea'), thirteen consecutive words"
+sd2-1923-nuttall-encyclopaedia,1907-nuttall-encyclopaedia,,,documented,documented: later printing
+sd2-1929-eb14-crusades,1911-ernest-barker,,,documented,documented: the EB11 article revised; its numbering footnote moved into the text
+sd2-1940-langer-encyclopedia,1883-carl-ploetz,,,documented,documented: Langer's work revised Ploetz's Epitome
+sd-1953-americana,sd-1924-americana,,,documented,documented: identical sentence

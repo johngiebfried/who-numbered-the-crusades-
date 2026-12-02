@@ -4,6 +4,10 @@ First session script under the reconciled model: edits data/works.csv directly, 
 data/citations.csv, data/reasons/reasons.csv and data/search_log.csv. Idempotent.
 Run scripts/derive_numberings.py afterwards. MIT License.
 """
+
+raise SystemExit("Retired by data model v2 (2 December 2026): this script writes the v1 layout (slot columns, "
+                 "stated_count, the D2 numbering attributes). The numbering record is now data/claims.csv; "
+                 "see docs/design/data-model-v2.md and scripts/README.md. Kept as the record of what it did.")
 import csv
 from pathlib import Path
 
