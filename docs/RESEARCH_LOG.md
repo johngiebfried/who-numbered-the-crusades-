@@ -2,6 +2,10 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-02 (afternoon) — Step 6 begun: claim-level evidence; step 5 not started
+
+Desmichels 1823 (Google Books text layer, pp. 63-66) and Koch 1771 (archive.org djvu text) pinned claim by claim in `scripts/pin_evidence_2026_12_02.py`; the Desmichels pages also add Henry VI absent, Thibaut unnumbered and Edward unnumbered after the "dernière", the negative half of the signature. Google Books metadata gives the author as Chrysanthe-Ovide Des Michels. Gallica not reached (Cloudflare check). The browser host disconnected before the other 32 bracket works and the Strand C sweep; 145 of 1,180 claims now carry their own evidence.
+
 ## 2026-12-02 — Data model v2 built; Myers reread
 
 `notes/findings/2026-12-data-model-v2.md`. Branch `data-model-v2` (PR #8). Scripts `scripts/migrate_v2.py`, `scripts/migrate_v2_agents.py`, `scripts/derive_from_claims.py`.
@@ -182,6 +186,8 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 ## Next
 
 - [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
+- [ ] Step 6, continue: pin the other 32 bracket works (list and method in the 2 December afternoon entry; archive.org via full djvu text, Google Books via the output=text view; Gallica when its bot check is gone)
+- [ ] Step 5, Strand C blind sweep 1750-1845 (archive.org, Google Books, MDZ; Gallica when reachable)
 - [ ] Rerun the D2 archive.org sweeps (`scripts/browser/archiveorg_d2.js`) and save the hit-level rows this time
 
 - [ ] Rename the repository to drop the trailing hyphen
