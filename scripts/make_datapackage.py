@@ -41,8 +41,6 @@ works_fields+=[
  S('scheme_family','Scheme code; see docs/CODEBOOK.md',constraints=enum(FAMILIES)),
  S('signature_match','modern / near_modern / no against the frozen signature',**{'x-warn':enum(['modern','near_modern','no'])}),
  S('differing_slots','Signature slots that differ'),
- S('stemma_parent','work_id of the entry this one was copied or abridged from (Strand A stemma). Older rows hold free text ("Moréri family", "unknown") or two ids; to be split into an id field and a note',**{'x-references':{'resource':'works','field':'work_id','severity':'warning'}}),
- S('parent_evidence','documented (shared wording) or inferred, with the evidence'),
  S('quote','Original language, under 50 words'),
  S('how_verified','Edition and place the numbers were read',constraints={'required':True}),
  S('url','Where it was read',**{'x-warn':{'pattern':r'^https?://'}}),
@@ -98,11 +96,31 @@ R.append(res('numbering_profile','data/numbering_profile.csv','DERIVED from clai
  S('edward_status','Blank = no claim on E',constraints=enum(['absent','named_unnumbered','inside_last','ninth_with_tunis','ninth_alone','other_number','last_unnumbered'])),
  S('ninth_referent','',constraints=enum(['tunis','tunis+edward','edward','other'])),
  S('counts','Counts present',**LIST),S('highest_main_ordinal','',type='integer'),S('stated_total','',**LIST)],'work_id',[('work_id','works','work_id')],{'x-derived':'scripts/derive_from_claims.py'}))
-R.append(res('citations','data/citations.csv','Citation and copying edges between works.',[
+RELS=['cites','names','quotes','bibliography','reading_list','follows','copies','abridges','reprints','revises','same_author','same_series','parallel']
+R.append(res('agents','data/agents.csv','People and organizations: authors, editors, translators, and authorities cited by name.',[
+ S('agent_id','Stable slug, surname first',constraints={'required':True,'unique':True,'pattern':r'^[a-z0-9][a-z0-9\-]*$'}),
+ S('name','Display name',constraints={'required':True}),S('kind','',constraints={'required':True,**enum(['person','organization'])}),
+ S('wikidata','Wikidata QID; blank where no confident match (matches and evidence in data/archive/2026-12-pre-v2/wikidata_matches.csv)',constraints={'unique':True,'pattern':r'^Q\d+$'}),
+ S('notes','')],'agent_id'))
+R.append(res('work_agents','data/work_agents.csv','Who made each work, in what role. Replaces parsing works.author, which is kept as transcribed.',[
+ S('work_id','',constraints={'required':True}),S('agent_id','',constraints={'required':True}),
+ S('role','',constraints={'required':True,**enum(['author','editor','translator','reviser','continuator','compiler'])}),
+ S('attribution','stated = on the title page or in the text; attributed = from a catalog, the earlier paper or inference',constraints={'required':True,**enum(['stated','attributed'])}),
+ S('seq','Order on the title page',type='integer',constraints={'required':True})],None,[('work_id','works','work_id'),('agent_id','agents','agent_id')]))
+R.append(res('citations','data/citations.csv','Citation and copying edges. Exactly one of cited_work_id and cited_agent_id: a work where the record says which edition, a person where it names only the author.',[
  S('citing_work_id','',constraints={'required':True}),
- S('cited','work_id when resolved; otherwise an author or title in words (to be resolved)',**{'x-references':{'resource':'works','field':'work_id','severity':'warning'}}),
- S('relation','Free text: cites, bibliography, copies, reprints, ...'),S('evidence','Quoted or described evidence'),
+ S('cited_work_id','',**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('cited_agent_id','',**{'x-references':{'resource':'agents','field':'agent_id','severity':'error'}}),
+ S('relation','Controlled: cites (formal citation), names (mentioned or assessed), quotes, bibliography, reading_list, follows (declares it follows or adopts), copies (shared wording, undeclared), abridges, reprints, revises, same_author, same_series, parallel (same count, copying not shown)',constraints={'required':True,**enum(RELS)}),
+ S('relation_note','The relation in the recorder\'s words (all v1 wording kept here)'),
+ S('evidence','Quoted or described evidence'),
  S('confidence','',constraints=enum(['documented','inferred','untested']))],None,[('citing_work_id','works','work_id')]))
+R.append(res('stemma','data/stemma.csv','Textual descent between reference entries and their copies (Strand A and later). One row per parent; a row with only parent_text records an unidentified or negative finding ("unknown", "independent of Bouillet\'s text").',[
+ S('child_work_id','',constraints={'required':True}),
+ S('parent_work_id','',**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('parent_agent_id','',**{'x-references':{'resource':'agents','field':'agent_id','severity':'error'}}),
+ S('parent_text','Part of the parent used ("frame", "opening"), or the finding when no parent is identified'),
+ S('basis','',constraints=enum(['documented','inferred'])),S('evidence','')],None,[('child_work_id','works','work_id')]))
 R.append(res('reasons','data/reasons/reasons.csv','Explicit statements of why a count is used, disowned, or where it came from.',[
  S('reason_id','',constraints={'required':True,'unique':True,'pattern':r'^r\d+$'}),S('year','',type='integer'),S('work',''),S('author',''),
  S('language',''),S('entry_id','work_id of the source when it has a row',**{'x-references':{'resource':'works','field':'work_id','severity':'warning'}}),
@@ -146,7 +164,7 @@ R.append(res('strand_b_frame','data/strand_b/frame.csv','Strand B census frame (
  S('work_id','Frame id (F01 ...)',constraints={'required':True,'unique':True}),S('author',''),S('title',''),S('first_year','A year, or a year with a note',**{'x-warn':{'pattern':r'^\d{4}$'}}),S('editions_in_window',''),S('genre',''),S('publisher',''),S('source_of_listing',''),
  S('status','Free text; starts with a status word',**{'x-warn':{'pattern':r'^(not_reached|coded|coded_previously|coded_task\d)\b'}})],'work_id'))
 
-dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.6.0',
+dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.7.0',
  'description':'How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py',
  'licenses':[{'name':'CC-BY-4.0','path':'https://creativecommons.org/licenses/by/4.0/'}],
  'contributors':[{'title':'John Giebfried','role':'author'}],

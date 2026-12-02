@@ -1,7 +1,7 @@
 {
  "name": "who-numbered-the-crusades",
  "title": "Who Numbered the Crusades? Print dataset",
- "version": "0.6.0",
+ "version": "0.7.0",
  "description": "How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py",
  "licenses": [
   {
@@ -341,21 +341,6 @@
       "name": "differing_slots",
       "type": "string",
       "description": "Signature slots that differ"
-     },
-     {
-      "name": "stemma_parent",
-      "type": "string",
-      "description": "work_id of the entry this one was copied or abridged from (Strand A stemma). Older rows hold free text (\"Moréri family\", \"unknown\") or two ids; to be split into an id field and a note",
-      "x-references": {
-       "resource": "works",
-       "field": "work_id",
-       "severity": "warning"
-      }
-     },
-     {
-      "name": "parent_evidence",
-      "type": "string",
-      "description": "documented (shared wording) or inferred, with the evidence"
      },
      {
       "name": "quote",
@@ -899,12 +884,149 @@
    "x-derived": "scripts/derive_from_claims.py"
   },
   {
+   "name": "agents",
+   "path": "data/agents.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "People and organizations: authors, editors, translators, and authorities cited by name.",
+   "schema": {
+    "fields": [
+     {
+      "name": "agent_id",
+      "type": "string",
+      "description": "Stable slug, surname first",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^[a-z0-9][a-z0-9\\-]*$"
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Display name",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "person",
+        "organization"
+       ]
+      }
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID; blank where no confident match (matches and evidence in data/archive/2026-12-pre-v2/wikidata_matches.csv)",
+      "constraints": {
+       "unique": true,
+       "pattern": "^Q\\d+$"
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "agent_id"
+   }
+  },
+  {
+   "name": "work_agents",
+   "path": "data/work_agents.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Who made each work, in what role. Replaces parsing works.author, which is kept as transcribed.",
+   "schema": {
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "agent_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "author",
+        "editor",
+        "translator",
+        "reviser",
+        "continuator",
+        "compiler"
+       ]
+      }
+     },
+     {
+      "name": "attribution",
+      "type": "string",
+      "description": "stated = on the title page or in the text; attributed = from a catalog, the earlier paper or inference",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "stated",
+        "attributed"
+       ]
+      }
+     },
+     {
+      "name": "seq",
+      "type": "integer",
+      "description": "Order on the title page",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     },
+     {
+      "fields": "agent_id",
+      "reference": {
+       "resource": "agents",
+       "fields": "agent_id"
+      }
+     }
+    ]
+   }
+  },
+  {
    "name": "citations",
    "path": "data/citations.csv",
    "profile": "tabular-data-resource",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Citation and copying edges between works.",
+   "description": "Citation and copying edges. Exactly one of cited_work_id and cited_agent_id: a work where the record says which edition, a person where it names only the author.",
    "schema": {
     "fields": [
      {
@@ -916,19 +1038,52 @@
       }
      },
      {
-      "name": "cited",
+      "name": "cited_work_id",
       "type": "string",
-      "description": "work_id when resolved; otherwise an author or title in words (to be resolved)",
+      "description": "",
       "x-references": {
        "resource": "works",
        "field": "work_id",
-       "severity": "warning"
+       "severity": "error"
+      }
+     },
+     {
+      "name": "cited_agent_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "agents",
+       "field": "agent_id",
+       "severity": "error"
       }
      },
      {
       "name": "relation",
       "type": "string",
-      "description": "Free text: cites, bibliography, copies, reprints, ..."
+      "description": "Controlled: cites (formal citation), names (mentioned or assessed), quotes, bibliography, reading_list, follows (declares it follows or adopts), copies (shared wording, undeclared), abridges, reprints, revises, same_author, same_series, parallel (same count, copying not shown)",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "cites",
+        "names",
+        "quotes",
+        "bibliography",
+        "reading_list",
+        "follows",
+        "copies",
+        "abridges",
+        "reprints",
+        "revises",
+        "same_author",
+        "same_series",
+        "parallel"
+       ]
+      }
+     },
+     {
+      "name": "relation_note",
+      "type": "string",
+      "description": "The relation in the recorder's words (all v1 wording kept here)"
      },
      {
       "name": "evidence",
@@ -951,6 +1106,76 @@
     "foreignKeys": [
      {
       "fields": "citing_work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "stemma",
+   "path": "data/stemma.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Textual descent between reference entries and their copies (Strand A and later). One row per parent; a row with only parent_text records an unidentified or negative finding (\"unknown\", \"independent of Bouillet's text\").",
+   "schema": {
+    "fields": [
+     {
+      "name": "child_work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "parent_work_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "parent_agent_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "agents",
+       "field": "agent_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "parent_text",
+      "type": "string",
+      "description": "Part of the parent used (\"frame\", \"opening\"), or the finding when no parent is identified"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "documented",
+        "inferred"
+       ]
+      }
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "child_work_id",
       "reference": {
        "resource": "works",
        "fields": "work_id"

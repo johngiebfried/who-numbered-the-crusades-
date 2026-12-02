@@ -1,0 +1,202 @@
+agent_id,qid,wd_label,wd_description,born,died,match
+adam-g-mercer,Q5592341,Graeme Mercer Adam,publisher (1839-1912),1839,1912,search_unique_dates_fit; reviewed
+adams-george-burton,Q5537481,George Burton Adams,American historian (1851–1925),1851,1925,search_unique_dates_fit; reviewed
+adams-william-henry-davenport,Q15206315,William Henry Davenport Adams,"writer, journalist (1828-1891)",1828,1891,search_unique_dates_fit; reviewed
+alvares-david-levi,Q3018330,David Lévi Alvarès,,1794,1870,search_unique_dates_fit; reviewed
+alzog-j-b,Q70107,Johann Baptist Alzog,German theologian and Catholic church historian (1808–1878),1808,1878,search_unique_dates_fit; reviewed
+anderson-john-j,Q109538942,John Jacob Anderson,American educator and author (1821-1906),1821,1906,search_unique_dates_fit; reviewed
+anderson-robert-gordon,Q15945552,Robert Gordon Anderson,author,1881,1950,search_unique_dates_fit; reviewed
+anquetil-louis-pierre,Q1871457,Louis-Pierre Anquetil,French historian,1723,1808,search_unique_dates_fit; reviewed
+ansart-felix,Q3092354,Félix Ansart,French writer,1796,1849,search_unique_dates_fit; reviewed
+archer-thomas-andrew,Q15947694,Thomas Andrew Archer,English author,1853,1905,search_unique_dates_fit; reviewed
+auge-claude,Q554524,Claude Augé,French lexicographer and publisher (1854–1924),1854,1924,search_unique_dates_fit; reviewed
+avendano-joaquin,Q23005861,Joaquín Avendaño,Spanish educationist (1812-1886),1812,1886,search_unique_dates_fit; reviewed
+bachelet-theodore,Q2430526,Théodore Bachelet,French musicologist and writer (1820–1879),1820,1879,search_unique_dates_fit; reviewed
+barker-ernest,Q5392730,Ernest Barker,British political scientist (1874-1960),1874,1960,search_unique_dates_fit; reviewed
+barre-louis,Q1871519,Louis Barré,French lexicographer,1799,1857,search_ambiguous; picked by occupation and dates
+basnage-de-beauval-henri,Q3130625,Henri Basnage de Beauval,Lawyer editorialist lexicographer controversist,1656,1710,search_unique_dates_fit; reviewed
+beale-dorothea,Q5298233,Dorothea Beale,English headmistress and suffragist (1831–1906),1831,1906,search_unique_dates_fit; reviewed
+beazley-c-raymond,Q3420667,Charles Raymond Beazley,British historian (1868–1955),1868,1955,search_unique_dates_fit; reviewed
+beck-christian-daniel,Q84978,Christian Daniel Beck,German historian and theologian,1757,1832,search_unique_dates_fit; reviewed
+becker-k-f,Q84523,Karl Friedrich Becker,German historian,1777,1806,search_ambiguous; picked by occupation and dates
+besant-walter,Q974852,Walter Besant,English novelist and historian (1836–1901),1836,1901,search_unique_dates_fit; reviewed
+bloss-celestia-angenette,Q104027116,Celestia Angenette Bloss,American writer,1812,1855,search_unique_dates_fit; reviewed
+bouillet-marie-nicolas,Q3292154,Marie-Nicolas Bouillet,"French lexicographer, professor and translator",1798,1864,search_unique_dates_fit; reviewed
+boyce-william-binnington,Q8005551,William Binnington Boyce,British missionary (1804-1889),1804,1889,search_unique_dates_fit; reviewed
+boyd-james-p,Q98971578,James Penny Boyd,,1836,1910,search_ambiguous; picked by occupation and dates
+bragagnolo-giovanni,Q97067875,Giovanni Bragagnolo,,1861,1923,search_unique_dates_fit; reviewed
+breasted-james-henry,Q365982,James Henry Breasted,"American archaeologist, Egyptologist and historian (1865–1935)",1865,1935,search_unique_dates_fit; reviewed
+brehier-louis,Q81497,Louis Bréhier,French historian (1868–1951),1868,1951,search_unique_dates_fit; reviewed
+brewster-david,Q168468,David Brewster,Scottish astronomer and mathematician (1781–1868),1781,1868,search_unique_dates_fit; reviewed
+brooke-z-n,Q8063980,Zachary Nugent Brooke,British medieval historian (1883–1946),1883,1946,search_unique_dates_fit; reviewed
+broughton-thomas,Q5579864,Thomas Broughton,English cleric and author,1704,1774,search_ambiguous; picked by occupation and dates
+brutel-de-la-riviere-jean-baptiste,Q6168873,Jean-Baptiste Brutel de la Rivière,French minister and writer (1669-1742),1669,1742,search_unique_dates_fit; reviewed
+buchon-j-a-c,Q323489,Jean Alexandre Buchon,French historian,1791,1849,search_unique_dates_fit; reviewed
+bullinger-heinrich,Q123839,,Swiss reformer (1504–1575),1504,1575,search_ambiguous; picked by occupation and dates
+caillot-antoine,Q2853756,Antoine Caillot,French writer,1759,1839,search_unique_dates_fit; reviewed
+cantu-cesare,Q138832,Cesare Cantù,Italian historian (1804-1895),1804,1895,search_unique_dates_fit; reviewed
+carion-johann,Q92506,Johann Carion,German astrologer and historical writer,1499,1537,search_unique_dates_fit; reviewed
+chambers-ephraim,Q369770,Ephraim Chambers,English writer and encyclopaedist,1680,1740,search_unique_dates_fit; reviewed
+chantrel-joseph,Q59527478,Joseph Chantrel,French historian (1818-1884),1818,1884,search_unique_dates_fit; reviewed
+colby-frank-moore,Q5488514,Frank Moore Colby,American historian,1865,1925,search_unique_dates_fit; reviewed
+collier-william-francis,Q123966824,William Francis Collier,Irish historian and novelist (1831-1904),1831,1904,search_unique_dates_fit; reviewed
+colquhoun-patrick-macchombaich-de,Q7146258,Patrick Colquhoun,British diplomat,1815,1891,search_unique_dates_fit; reviewed
+colvin-mary-noyes,Q106930273,Mary Noyes Colvin,writer,1850,1926,search_unique_dates_fit; reviewed
+conder-claude-reignier,Q2497586,Claude Reignier Conder,British Army officer (1848–1910),1848,1910,search_unique_dates_fit; reviewed
+cortada-juan,Q9015429,Juan Cortada,"Spanish historian, journalist and professor",1805,1868,search_ambiguous; picked by occupation and dates
+coulton-g-g,Q1998582,George Gordon Coulton,British historian (1858–1947),1858,1947,search_unique_dates_fit; reviewed
+cox-george-w,Q775618,George William Cox,British historian (1827–1902),1827,1902,search_unique_dates_fit; reviewed
+crichton-andrew,Q4756707,Andrew Crichton,British historian and biographer,1790,1855,search_ambiguous; picked by occupation and dates
+dana-charles-a,Q2958396,Charles Anderson Dana,American journalist and government official (1819–1897),1819,1897,search_unique_dates_fit; reviewed
+de-castro-fernando,Q5860454,Fernando de Castro y Pajares,,1814,1874,search_unique_dates_fit; reviewed
+desmond-humphrey-j,Q16884063,Humphrey Joseph Desmond,American lawyer (1858–1932),1858,1932,search_unique_dates_fit; reviewed
+dezobry-charles,Q1064108,Charles Dezobry,French writer and historian,1798,1871,search_unique_dates_fit; reviewed
+diderot-denis,Q448,Denis Diderot,French Enlightenment philosopher writer and encyclopædist (1713–1784),1713,1784,search_unique_dates_fit; reviewed
+du-fresnoy-nicolas-lenglet,Q1986633,Nicolas Lenglet du Fresnoy,French translator and writer (1674-1755),1674,1755,search_unique_dates_fit; reviewed
+duruy-victor,Q583868,Victor Duruy,French historian and statesman (1811-1894),1811,1894,search_unique_dates_fit; reviewed
+edgar-john-g,Q6235120,John George Edgar,English writer,1834,1864,search_unique_dates_fit; reviewed
+emerton-ephraim,Q5382264,Ephraim Emerton,"American educator, author, translator, and historian (1851–1935)",1851,1935,search_unique_dates_fit; reviewed
+fisher-george-park,Q5543193,George Park Fisher,American theologian and historian (1827–1909),1827,1909,search_unique_dates_fit; reviewed
+fleury-claude,Q929742,Claude Fleury,French historian,1640,1723,search_unique_dates_fit; reviewed
+fontanals-manuel-mila-i,Q2626280,Manuel Milà i Fontanals,Spanish academic (1818-1884),1818,1884,search_unique_dates_fit; reviewed
+freeman-edward-a,Q1292269,Edward Augustus Freeman,English historian (1823–1892),1823,1892,search_unique_dates_fit; reviewed
+fuller-thomas,Q1248758,Thomas Fuller,English churchman and historian (1608–1661),1608,1661,search_ambiguous; picked by occupation and dates
+furetiere-antoine,Q586211,Antoine Furetière,French writer and scholar (1619-1688),1619,1688,search_unique_dates_fit; reviewed
+gibbon-edward,Q161841,Edward Gibbon,English historian and politician (1737–1794),1737,1794,search_ambiguous; picked by occupation and dates
+gilman-arthur,Q16037689,Arthur Gilman,United States writer and educator,1837,1909,search_ambiguous; picked by occupation and dates
+gilman-daniel-coit,Q129598,Daniel Coit Gilman,American educator and academic (1831–1908),1831,1908,search_unique_dates_fit; reviewed
+goodrich-samuel-g,Q719978,Samuel Griswold Goodrich,American author (1793-1860),1793,1860,search_unique_dates_fit; reviewed
+green-john-richard,Q1152944,John Richard Green,British historian (1837-1883),1837,1883,search_unique_dates_fit; reviewed
+greene-george-washington,Q1508536,George Washington Greene,American historian (1811–1883),1811,1883,search_unique_dates_fit; reviewed
+guizot-francois,Q157324,François Guizot,"French historian, orator and statesman (1787–1874)",1787,1874,search_unique_dates_fit; reviewed
+hallam-henry,Q1234977,Henry Hallam,English historian (1777-1859),1777,1859,search_unique_dates_fit; reviewed
+harbottle-thomas-benfield,Q18533763,Thomas Harbottle,British merchant (1857-1904),1857,1904,search_unique_dates_fit; reviewed
+hardwick-charles,Q5078767,Charles Hardwick,British historian,1821,1859,search_ambiguous; picked by occupation and dates
+haydn-joseph,Q15986144,Joseph Haydn,English compiler of dictionaries,1788,1856,search_unique_dates_fit; reviewed
+hazlitt-w-carew,Q5794619,William Carew Hazlitt,British lawyer and bibliographer (1834–1913),1834,1913,search_ambiguous; picked by occupation and dates
+heeren-arnold-hermann-ludwig,Q24139,Arnold Hermann Ludwig Heeren,German historian (1760-1842),1760,1842,search_unique_dates_fit; reviewed
+henry-c-s,Q5019307,Caleb Sprague Henry,American clergyman and writer (1804–1884),1804,1884,search_ambiguous; picked by occupation and dates
+herder-j-g,Q155547,Johann Gottfried Herder,"German philosopher, theologian, poet (1744–1803)",1744,1803,search_unique_dates_fit; reviewed
+horne-charles-f,Q5077777,Charles Francis Horne,American historian,1870,1942,search_unique_dates_fit; reviewed
+howells-w-d,Q526709,William Dean Howells,"American author, critic, and playwright (1837–1920)",1837,1920,search_unique_dates_fit; reviewed
+hubner-johann,Q89840,Johann Hübner,German academic,1668,1731,search_ambiguous; picked by occupation and dates
+hugo-abel,Q318448,Abel Hugo,Writer (one of Victor Hugo's brothers),1798,1855,search_unique_dates_fit; reviewed
+huillard-breholles-alphonse,Q2651085,Alphonse Huillard-Bréholles,French historian (1817–1871),1817,1871,search_unique_dates_fit; reviewed
+hume-david,Q37160,David Hume,"Scottish philosopher, economist, and historian",1711,1776,search_ambiguous; picked by occupation and dates
+jackson-peter,Q4160117,Peter Jackson,British historian,1948,,search_ambiguous; picked by occupation and dates
+james-g-p-r,Q1508054,George Payne Rainsford James,English novelist and historical writer (1799–1860),1799,1860,search_unique_dates_fit; reviewed
+johnson-rossiter,Q7369859,Rossiter Johnson,American writer and editor (1840–1931),1840,1931,search_unique_dates_fit; reviewed
+johonnot-james,Q6136938,James Johonnot,American historian (1823–1888),1823,1888,search_unique_dates_fit; reviewed
+kedar-b-z,Q12404659,Benjamin Z. Kedar,Israeli historian,1938,,search_unique_dates_fit; reviewed
+keightley-thomas,Q3525280,Thomas Keightley,Irish writer on mythology and folklore (1789-1872),1789,1872,search_ambiguous; picked by occupation and dates
+kingsford-charles-lethbridge,Q5080216,Charles Lethbridge Kingsford,British historian and writer,1862,1926,search_unique_dates_fit; reviewed
+koch-christophe-guillaume,Q834149,Christoph Wilhelm von Koch,French politician and diplomat (1737-1813),1737,1813,search_unique_dates_fit; reviewed
+krey-august-c,Q28872940,August C. Krey,german-born American historian (1887-1961),1887,1961,search_unique_dates_fit; reviewed
+kugler-bernhard,Q96462,Bernhard von Kugler,German historian and university lecturer (1837-1898),1837,1898,search_unique_dates_fit; reviewed
+kurtz-j-h,Q4248940,Johann Heinrich Kurtz,German theologian (1809-1890),1809,1890,search_unique_dates_fit; reviewed
+lamb-harold,Q3270225,Harold Lamb,American historian and novelist (1892–1962),1892,1962,search_ambiguous; picked by occupation and dates
+lane-poole-stanley,Q1363160,Stanley Lane-Poole,British orientalist and archaeologist (1854–1931),1854,1931,search_unique_dates_fit; reviewed
+langer-william-l,Q4020067,William L. Langer,American historian,1896,1977,search_unique_dates_fit; reviewed
+langlois-ch-v,Q2606667,Charles-Victor Langlois,French historian and archivist (1863–1929),1863,1929,search_ambiguous; picked by occupation and dates
+larousse-pierre,Q313709,Pierre Larousse,"French grammarian, lexicographer and encyclopaedist",1817,1875,search_unique_dates_fit; reviewed
+latourette-kenneth-scott,Q933708,Kenneth Scott Latourette,American historian (1884–1968),1884,1968,search_unique_dates_fit; reviewed
+le-bas-philippe,Q325144,Philippe Le Bas,French archaeologist,1794,1860,search_unique_dates_fit; reviewed
+lenfant-jacques,Q6120679,Jacques Lenfant,French protestant,1661,1728,search_unique_dates_fit; reviewed
+lieber-francis,Q77906,Francis Lieber,"German-American jurist, gymnast and political philosopher",1798,1872,search_unique_dates_fit; reviewed
+lingard-john,Q5959147,John Lingard,English historian,1771,1851,search_ambiguous; picked by occupation and dates
+loriquet-jean-nicolas,Q5928792,Jean Nicolas Loriquet,"A. M. D. G., 1767-1845",1767,1845,search_unique_dates_fit; reviewed
+ludlow-j-m,Q105631896,James Meeker Ludlow,,1841,1932,search_unique_dates_fit; reviewed
+mackay-charles,Q725382,Charles Mackay,British writer (1814-1889),1814,1889,search_ambiguous; picked by occupation and dates
+maimbourg-louis,Q3262590,Louis Maimbourg,French historian (1610-1686),1610,1686,search_unique_dates_fit; reviewed
+mangnall-richmal,Q7330718,Richmal Mangnall,"English schoolmistress, schoolbook writer",1769,1820,search_unique_dates_fit; reviewed
+mellado-francisco-de-paula,Q5484161,Francisco de Paula Mellado,"Spanish journalist, writer and geographer",1810,1876,search_unique_dates_fit; reviewed
+michaud-joseph-francois,Q1041329,Joseph-François Michaud,French academic (1767-1839),1767,1839,search_unique_dates_fit; reviewed
+mills-charles,Q587899,Charles Mills,English historian (1788–1826),1788,1826,search_ambiguous; picked by occupation and dates
+milman-henry-hart,Q4269655,Henry Hart Milman,English historian and churchman (1791–1868),1791,1868,search_unique_dates_fit; reviewed
+mombert-j-i,Q78270131,,German-born American Episcopal clergyman and author (1829-1913),1829,1913,search_unique_dates_fit; reviewed
+moreri-louis,Q1871889,Louis Moréri,French priest and scholar,1643,1680,search_unique_dates_fit; reviewed
+munro-dana-c,Q5214691,Dana Carleton Munro,United States historian (1866-1933),1866,1933,search_unique_dates_fit; reviewed
+murdock-james,Q47541908,James Murdock,American biblical scholar (1776–1856),1776,1856,search_ambiguous; picked by occupation and dates
+myers-philip-van-ness,Q18910898,Philip Van Ness Myers,American academic and historian,1846,1937,search_unique_dates_fit; reviewed
+neander-august,Q67183,August Neander,German theologian and church historian (1789-1850),1789,1850,search_ambiguous; picked by occupation and dates
+newhall-richard-a,Q99522673,Richard A. Newhall,American English professor,1888,,search_unique_dates_fit; reviewed
+newman-albert-henry,Q15627164,Albert Henry Newman,American historian,1852,1933,search_unique_dates_fit; reviewed
+newman-john-henry,Q44490,John Henry Newman,English cleric and cardinal (1801–1890),1801,1890,search_unique_dates_fit; reviewed
+nuttall-p-austin,Q26997543,P. Austin Nuttall,English editor and classicist,1830,1869,search_unique_dates_fit; reviewed
+oman-charles,Q29031,Charles Oman,British military historian (1860-1946),1860,1946,search_unique_dates_fit; reviewed
+paetow-louis-john,Q59628522,Louis John Paetow,American medievalist (1880-1928),1880,1928,search_unique_dates_fit; reviewed
+palmer-e-h,Q712901,Edward Henry Palmer,British orientalist (1840-1882),1840,1882,search_unique_dates_fit; reviewed
+parry-oswald-hutton,Q7108152,Oswald Parry,Anglican bishop (1868–1936),1868,1936,search_unique_dates_fit; reviewed
+pasquier-etienne,Q290040,Étienne Pasquier,French lawyer (1529-1615),1529,1615,search_unique_dates_fit; reviewed
+pears-edwin,Q3048804,Edwin Pears,British historian (1835–1919),1835,1919,search_ambiguous; picked by occupation and dates
+peck-harry-thurston,Q5672840,Harry Thurston Peck,"American classical scholar, author, editor, and critic (1856-1914)",1856,1914,search_unique_dates_fit; reviewed
+perry-george-gresley,Q15976308,George Gresley Perry,English churchman and academic,1820,1897,search_unique_dates_fit; reviewed
+ploetz-carl,Q1527732,Karl Ploetz,German writer (1819-1881),1819,1881,search_unique_dates_fit; reviewed
+poujoulat-jean-joseph-francois,Q3166477,Jean Joseph François Poujoulat,French historian and journalist (1808–1880),1808,1880,search_unique_dates_fit; reviewed
+previte-orton-charles-w,Q19038730,Charles William Previté-Orton,British medieval historian and Cambridge Professor of Medieval History,1877,1947,search_unique_dates_fit; reviewed
+putter-j-s,Q215666,Johann Stephan Pütter,German jurist,1725,1807,search_unique_dates_fit; reviewed
+putz-wilhelm,Q1771592,Wilhelm Pütz,German author (1806-1877),1806,1877,search_unique_dates_fit; reviewed
+ransome-cyril,Q52155443,Cyril Ransome,(1851-1897),1851,1897,search_unique_dates_fit; reviewed
+rees-abraham,Q922838,Abraham Rees,Welsh encyclopedist and botanist (1743–1825),1743,1825,search_unique_dates_fit; reviewed
+reeve-joseph,Q18783819,Joseph Reeve,English Jesuit and biblical scholar,1733,1820,search_unique_dates_fit; reviewed
+reid-james-seaton,Q6142908,James Seaton Reid,Irish church historian; (1798-1851),1798,1851,search_unique_dates_fit; reviewed
+rendu-ambroise,Q2842404,Ambroise Rendu,French writer,1778,1860,search_ambiguous; picked by occupation and dates
+riant-paul,Q53674,Paul Riant,French medievalist (1836–1888),1836,1888,search_unique_dates_fit; reviewed
+ripley-george,Q179169,George Ripley,American social reformer and Unitarian minister,1802,1880,search_ambiguous; picked by occupation and dates
+robinson-james-harvey,Q1680536,James Harvey Robinson,American historian (1863–1936),1863,1936,search_unique_dates_fit; reviewed
+rohrbacher-rene-francois,Q3426218,René François Rohrbacher,French ecclesiastical historian (1789-1856),1789,1856,search_unique_dates_fit; reviewed
+rohricht-reinhold,Q75565,Reinhold Röhricht,German historian (1842–1905),1842,1905,search_unique_dates_fit; reviewed
+saigey-jacques-frederic,Q15726265,Jacques Frédéric Saigey,French mathematician and physicist,1797,1871,search_unique_dates_fit; reviewed
+schaefer-arnold,Q103575,Arnold Schaefer,German historian (1819–1883),1819,1883,search_unique_dates_fit; reviewed
+schaff-david-s,Q5239542,David Schley Schaff,American clergyman and football player (1852-1941),1852,1941,search_unique_dates_fit; reviewed
+schaff-philip,Q115922,Philip Schaff,"Swiss-born, American theologian and ecclesiastical historian",1819,1893,search_ambiguous; picked by occupation and dates
+schoell-maximilian-samson-friedrich,Q2370338,Frédéric Schoell,"French historian, philologist, librarian and diplomat",1766,1833,search_unique_dates_fit; reviewed
+scott-giles-c-w,Q8001986,Wilfrid Scott-Giles,English genealogist (1893–1982),1893,1982,search_unique_dates_fit; reviewed
+setton-kenneth-m,Q6390682,Kenneth Setton,American medieval historian (1914–1995),1914,1995,search_unique_dates_fit; reviewed
+skinner-hubert-m,Q110941336,Hubert Marshall Skinner,American writer (1855–1916),1855,1916,search_unique_dates_fit; reviewed
+smith-george-adam,Q5536061,George Adam Smith,Scottish theologian (1856-1942),1856,1942,search_unique_dates_fit; reviewed
+smith-william,Q559411,William Smith,English lexicographer (1813–1893),1813,1893,search_ambiguous; picked by occupation and dates
+stebbing-henry,Q15994765,Henry Stebbing,"English cleric and man of letters, died 1883",1799,1883,search_ambiguous; picked by occupation and dates
+steele-j-d,Q6213383,,American educator,1836,1886,search_unique_dates_fit; reviewed
+stein-c-g-d,Q108038,Christian Gottfried Daniel Stein,German geographer,1771,1830,search_unique_dates_fit; reviewed
+stein-evaleen,Q52155728,,"American poet, author, limner (1863-1923)",1863,1923,search_unique_dates_fit; reviewed
+stevenson-w-b,Q52150476,William Barron Stevenson,Scottish professor; (1869-1954),1869,1954,search_unique_dates_fit; reviewed
+streit-friedrich-wilhelm,Q55894021,Christoph Friedrich Wilhelm Streit,(1772-1839),1772,1839,search_ambiguous; picked by occupation and dates
+stubbs-william,Q443648,William Stubbs,British historian and Anglican bishop (1825–1901),1825,1901,search_ambiguous; picked by occupation and dates
+swinton-william,Q47494414,William Swinton,"American war correspondent, journalist, and writer",1833,1892,search_ambiguous; picked by occupation and dates
+tanner-j-r,Q15990312,Joseph Robson Tanner,British historian,1860,1931,search_unique_dates_fit; reviewed
+taylor-w-c,Q8007086,William Cooke Taylor,Irish writer (1800–1849),1800,1849,search_unique_dates_fit; reviewed
+thatcher-oliver-j,Q21073323,Oliver J. Thatcher,American medieval historian,1857,1937,search_unique_dates_fit; reviewed
+thompson-edith,Q18875670,Edith Thompson,British historian and lexicographer,1848,1929,search_unique_dates_fit; reviewed
+toropov-brandon,Q138980939,,,1961,,search_unique_dates_fit; reviewed
+tout-thomas-frederick,Q7789814,Thomas Tout,British historian (1855-1929),1855,1929,search_unique_dates_fit; reviewed
+townsend-george-henry,Q16065709,George Henry Townsend,English writer,1787,1869,search_unique_dates_fit; reviewed
+trognon-a,Q40460245,Auguste Trognon,French historian and translator,1795,1873,search_unique_dates_fit; reviewed
+turner-sharon,Q3481531,Sharon Turner,English historian (1768–1847),1768,1847,search_unique_dates_fit; reviewed
+tytler-alexander-fraser,Q2833114,Alexander Fraser Tytler,"Scottish advocate, judge, writer and historian; (1747-1813)",1747,1813,search_unique_dates_fit; reviewed
+van-loon-hendrik-willem,Q959097,Hendrik Willem van Loon,"Dutch-American historian, journalist, illustrator",1882,1944,search_ambiguous; picked by occupation and dates
+velly-paul-francois,Q1707673,Paul François Velly,French abbot and historian (1709-1759),1709,1759,search_unique_dates_fit; reviewed
+vertot-rene-aubert-de,Q1529470,René-Aubert Vertot,French historian (1655-1735),1655,1735,search_unique_dates_fit; reviewed
+villers-charles,Q876867,Charles de Villers,"French military officer, philosopher, and writer",1765,1815,search_ambiguous; picked by occupation and dates
+vincent-benjamin,Q86706540,Benjamin Vincent,librarian at the Royal Institution,1818,1899,search_ambiguous; picked by occupation and dates
+vitalis-orderic,Q356298,Orderic Vitalis,English monk and historian (1075 – c. 1142),1075,1142,search_unique_dates_fit; reviewed
+viton-de-saint-allais-nicolas,Q3340860,Nicolas Viton de Saint-Allais,French genealogist (1773-1842),1773,1842,search_unique_dates_fit; reviewed
+voltaire,Q9068,Voltaire,"French writer, historian and philosopher (1694–1778)",1694,1778,search_unique_dates_fit; reviewed
+von-collin-matthaus,Q89355,Matthäus Casimir von Collin,"Austrian poet, dramatist and playwright",1779,1824,search_ambiguous; picked by occupation and dates
+von-mosheim-johann-lorenz,Q65260,Johann Lorenz von Mosheim,German church historian,1693,1755,search_unique_dates_fit; reviewed
+von-raumer-friedrich,Q70855,Friedrich von Raumer,German historian (1781-1873),1781,1873,search_unique_dates_fit; reviewed
+walker-williston,Q8022153,Williston Walker,American historian,1860,1922,search_unique_dates_fit; reviewed
+wallen-william,Q19975372,William Wallen,British architect,1807,1888,search_ambiguous; picked by occupation and dates
+weber-georg,Q86773,Georg Weber,German historian (1808-1888),1808,1888,search_unique_dates_fit; reviewed
+webster-hutton,Q47494402,Hutton Webster,(1875-1955),1875,1955,search_unique_dates_fit; reviewed
+wells-h-g,Q42511,H. G. Wells,English writer (1866–1946),1866,1946,search_ambiguous; picked by occupation and dates
+west-willis-mason,Q111025616,Willis Mason West,history book writer,1857,1931,search_unique_dates_fit; reviewed
+white-james,Q18917324,James White,Scottish writer (1803-1862),1803,1862,search_ambiguous; picked by occupation and dates
+wilken-friedrich,Q110207,Friedrich Wilken,"German historian, professor and librarian",1777,1840,search_ambiguous; picked by occupation and dates
+willard-emma,Q175615,Emma Willard,"American educator and women's rights activist, 1787-1870",1787,1870,search_unique_dates_fit; reviewed
+williams-henry-smith,Q5728457,Henry Smith Williams,"American medical doctor, lawyer, encyclopedist, and author (1863–1943)",1863,1943,search_unique_dates_fit; reviewed
+willson-marcius,Q52154799,Marcius Willson,American educator,1813,1905,search_unique_dates_fit; reviewed
+worcester-joseph-emerson,Q6282899,Joseph Emerson Worcester,American lexicographer (1784-1865),1784,1865,search_unique_dates_fit; reviewed
+wright-john-kirtland,Q6243229,John Kirtland Wright,American geographer,1891,1969,search_unique_dates_fit; reviewed
+yarker-john,Q329113,John Yarker,English occultist (1833–1913),1833,1913,search_unique_dates_fit; reviewed
+yonge-charlotte-m,Q433098,Charlotte Mary Yonge,"English writer, editor (1823–1901)",1823,1901,search_unique_dates_fit; reviewed

@@ -1,15 +1,14 @@
 # Validation report
 
-`python3 scripts/validate.py` against `datapackage.json` (15 resources). **0 errors, 347 warnings.** Errors fail the check; warnings are known debts.
+`python3 scripts/validate.py` against `datapackage.json` (18 resources). **0 errors, 268 warnings.** Errors fail the check; warnings are known debts.
 
 ## Errors (0)
 
 None.
 
 
-## Warnings (347)
+## Warnings (268)
 
-- **citations.cited: does not resolve to works.work_id**: 61. line 2: 'Michaud'; line 3: 'Gibbon'; line 4: 'Mills'; line 5: 'Michaud' …
 - **reasons.expeditions_affected: not in vocabulary**: 13. line 4 (r03): 'H6 dropped'; line 4 (r03): 'D and F split'; line 4 (r03): 'Tunis not numbered'; line 5 (r04): 'D named but unnumbered' …
 - **strand_b_frame.first_year: pattern ^\d{4}$**: 14. line 4 (F03): 'before 1832'; line 6 (F05): 'unknown (in window, recalled)'; line 12 (F11): '1836 (this rev.)'; line 13 (F12): '1827 (recalled)' …
 - **works.enumerates: 'no' but the work has ordinal claims above the first**: 1. sa-1859-newamerican
@@ -19,6 +18,5 @@ None.
 - **works.genre: required**: 64. line 6 (sr-1674-moreri-1st) is blank; line 8 (sr-1686-maimbourg-croisades-2) is blank; line 16 (sr-1724-lenfant-concile-pise) is blank; line 24 (sr-1755-velly-histoire-france) is blank …
 - **works.highest_ordinal: pattern ^\d+$**: 3. line 13 (sa-de-1704-huebner): '1 (first and last only)'; line 25 (sa-de-1756-broughton-lexicon): '7+'; line 296 (sd-1909-collegiate-home-study): '7+'
 - **works.signature_match: not in vocabulary**: 6. line 178 (sd-1860-collier-great-events): 'yes'; line 292 (1907-david-s-schaff): 'partial'; line 311 (sd-1918-walker-hcc): 'partial'; line 333 (sd-1953-americana): 'yes' …
-- **works.stemma_parent: does not resolve to works.work_id**: 18. line 9: 'root (earliest witness read)'; line 13: 'unknown'; line 18: 'Trévoux list (edition before 1728, not read)'; line 23: 'Voltaire and Fleury (stated in the article)' …
 - **works.title_page_checked: required**: 75. line 2 (1140-orderic-vitalis) is blank; line 3 (1550-carion-bullinger) is blank; line 4 (1590-etienne-pasquier) is blank; line 5 (1639-thomas-fuller) is blank …
 - **works.year_sort: required**: 1. line 348 (ss-fr-nd-dezobry-magdeleine) is blank

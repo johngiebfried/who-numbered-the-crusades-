@@ -107,6 +107,16 @@ def check_claims(tables, out):
             out.append(("warning", "works.highest_ordinal: below the highest ordinal claim", f"{wid}: {h} < {max(n)}"))
 
 
+def check_links(tables, out):
+    """citations: exactly one target; stemma: some parent information."""
+    for i, c in enumerate(tables.get("citations", []), start=2):
+        if bool(c["cited_work_id"]) == bool(c["cited_agent_id"]):
+            out.append(("error", "citations: exactly one of cited_work_id and cited_agent_id", f"line {i}"))
+    for i, s in enumerate(tables.get("stemma", []), start=2):
+        if not (s["parent_work_id"] or s["parent_agent_id"] or s["parent_text"]):
+            out.append(("error", "stemma: a row needs a parent id or parent_text", f"line {i}"))
+
+
 def first(r):
     return next(iter(r.values()), "")
 
@@ -172,6 +182,7 @@ def main():
                     if v not in target:
                         out.append((sev, f"{label}.{fld}: does not resolve to {rres}.{rfld}", f"line {i}: {v!r}"))
     check_claims(tables, out)
+    check_links(tables, out)
     # report
     errs = [o for o in out if o[0] == "error"]
     warns = [o for o in out if o[0] == "warning"]

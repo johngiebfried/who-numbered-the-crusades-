@@ -136,11 +136,12 @@ write(OUT / "edward_firsts.csv", list(firsts[0].keys()), firsts)
 
 # 4. Conversation edges among English rows
 SL = ["H6", "C", "D", "F", "B", "L1", "L2", "E"]
-REFSLOTS = {"Gibbon": {"C": "4", "D": "5", "L1": "6", "L2": "7"},
-            "Michaud": {"H6": "4", "C": "5", "D": "6", "L1": "7", "L2": "8"},
-            "Mills": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8"},
-            "Cox": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8", "L2": "9"},
-            "Proctor": {"C": "4", "D": "5", "F": "5", "B": "6", "L1": "7", "L2": "8"}}
+# Reference counts of the authorities cited by name (keyed by agents.csv id since data model v2)
+REFSLOTS = {"gibbon-edward": {"C": "4", "D": "5", "L1": "6", "L2": "7"},
+            "michaud-joseph-francois": {"H6": "4", "C": "5", "D": "6", "L1": "7", "L2": "8"},
+            "mills-charles": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8"},
+            "cox-george-w": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8", "L2": "9"},
+            "proctor-george": {"C": "4", "D": "5", "F": "5", "B": "6", "L1": "7", "L2": "8"}}
 
 
 def slots(wid_or_name):
@@ -159,7 +160,8 @@ for e in cites:
     if not w or w["language"] != "English":
         continue
     mine = slots(e["citing_work_id"])
-    theirs = slots(e["cited"])
+    cited = e["cited_work_id"] or e["cited_agent_id"]
+    theirs = slots(cited)
     shared = [s for s in mine if s in theirs]
     if not shared:
         verdict = "no shared slot" if theirs else ""
@@ -170,8 +172,8 @@ for e in cites:
     else:
         verdict = "disagrees"
     edges.append(dict(citing=e["citing_work_id"], citing_year=w["year_sort"],
-                      citing_follows=(a or {}).get("numbers_follow", "").split(";")[0], cited=e["cited"],
-                      relation=e["relation"], confidence=e["confidence"], shared_slots=" ".join(shared),
+                      citing_follows=(a or {}).get("numbers_follow", "").split(";")[0], cited=cited,
+                      relation=e["relation"], relation_note=e["relation_note"], confidence=e["confidence"], shared_slots=" ".join(shared),
                       numbers_vs_cited=verdict))
 edges.sort(key=lambda r: (r["citing_year"], r["citing"]))
 write(OUT / "conversation_edges.csv", list(edges[0].keys()), edges)
