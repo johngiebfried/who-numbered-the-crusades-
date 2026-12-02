@@ -1,7 +1,7 @@
 work_id,agent_id,role,attribution,seq
 1140-orderic-vitalis,vitalis-orderic,author,stated,1
 1550-carion-bullinger,carion-johann,author,stated,1
-1550-carion-bullinger,bullinger-heinrich,author,stated,2
+1550-carion-bullinger,bullinger,author,stated,2
 1590-etienne-pasquier,pasquier-etienne,author,stated,1
 1639-thomas-fuller,fuller-thomas,author,stated,1
 sr-1674-moreri-1st,moreri-louis,author,stated,1
@@ -51,10 +51,10 @@ sb-1818-caillot-tableau-croisades,caillot-antoine,author,stated,1
 sb-de-1818-collin-jahrbuecher,von-collin-matthaus,editor,stated,1
 sd2-1818-hallam-middle-ages,hallam-henry,author,stated,1
 1820-charles-mills,mills-charles,author,stated,1
-sb-1820-desmichels-trognon-tableau-sommaire,desmichels-charles-ozanne,author,attributed,1
+sb-1820-desmichels-trognon-tableau-sommaire,desmichels-c-o,author,attributed,1
 sb-1820-desmichels-trognon-tableau-sommaire,trognon-a,author,attributed,2
 1823-friedrich-von-raumer,von-raumer-friedrich,author,stated,1
-sb-1823-desmichels-tableau-chronologique,desmichels-charles-ozanne,author,stated,1
+sb-1823-desmichels-tableau-chronologique,desmichels-c-o,author,stated,1
 sb-1823-loriquet-tableau-chronologique,loriquet-jean-nicolas,author,stated,1
 sa-1824-courtin,courtin-e-m-p-m-a,editor,stated,1
 sb-1825-schoell-litt-grecque-t8,schoell-maximilian-samson-friedrich,author,stated,1
@@ -63,7 +63,7 @@ sb-1826-hubert-tableau-questions-bac,hubert-l,editor,stated,2
 sb-1826-michaud-histoire-4e-ed,michaud-joseph-francois,author,stated,1
 sb-1826-ponelle-nouveau-manuel,ponelle-edme,author,stated,1
 1827-joseph-francois-michaud,michaud-joseph-francois,author,stated,1
-sb-1827-desmichels-precis,desmichels-charles-ozanne,author,stated,1
+sb-1827-desmichels-precis,desmichels-c-o,author,stated,1
 sb-de-1828-cammerer-grundriss,cammerer-a-a-c,author,stated,1
 sb-1829-delavigne-manuel,delavigne-a-c,author,stated,1
 sb-1829-ponelle-manuel,ponelle-edme,author,attributed,1
@@ -78,14 +78,14 @@ sd-1831-russell-palestine,russell-michael,author,stated,1
 sd2-1831-americana-chron-table,lieber-francis,editor,stated,1
 sb-de-1833-stuve-leitfaden,stuve-c-g-a,author,stated,1
 1834-emile-lefranc,lefranc-emile,author,stated,1
-sb-1834-desmichels-precis-4e,desmichels-charles-ozanne,author,stated,1
+sb-1834-desmichels-precis-4e,desmichels-c-o,author,stated,1
 sb-1834-saigey-metrologie,saigey-jacques-frederic,author,stated,1
 sb-de-1834-fiedler-tafeln,fiedler-franz,author,stated,1
 sd2-1834-keightley-crusaders,keightley-thomas,author,stated,1
 1835-david-levi-alvares,alvares-david-levi,author,stated,1
 pn-fr-1835-academie-6,academie-francaise,author,stated,1
 sb-1835-delavigne-manuel,delavigne-a-c,author,stated,1
-sb-1835-desmichels-precis-bruxelles,desmichels-charles-ozanne,author,stated,1
+sb-1835-desmichels-precis-bruxelles,desmichels-c-o,author,stated,1
 sd-1835-willard-universal,willard-emma,author,stated,1
 sb-1836-bouchitte-manuel,bouchitte,author,stated,1
 sb-1836-bouchitte-manuel,charma,author,stated,2
@@ -109,7 +109,7 @@ sb-1841-buchon-chroniques-etrangeres,buchon-j-a-c,editor,stated,1
 sb-1841-buchon-chroniques-etrangeres,buchon-j-a-c,translator,stated,2
 sb-1841-buchon-recherches,buchon-j-a-c,author,stated,1
 sb-1841-rendu-ansart-cours-en-t2-2e,ansart-felix,author,stated,1
-sb-1841-rendu-ansart-cours-en-t2-2e,rendu-ambroise,author,stated,2
+sb-1841-rendu-ansart-cours-en-t2-2e,rendu-ambroise-fils,author,stated,2
 sd-1841-mackay-delusions,mackay-charles,author,stated,1
 1842-cesare-cantu,cantu-cesare,author,stated,1
 1842-george-proctor,proctor-george,author,stated,1
@@ -122,7 +122,7 @@ sb-1842-ruelle-huillard-moyen-age-t2,huillard-breholles-alphonse,author,stated,2
 sb-de-1842-stein-atlas-universal,stein-c-g-d,author,stated,1
 sb-de-1842-stein-atlas-universal,wagner-k-th,compiler,stated,2
 sb-de-1842-streit-atlas,stein-c-g-d,author,stated,1
-sb-de-1842-streit-atlas,streit-friedrich-wilhelm,compiler,stated,2
+sb-de-1842-streit-atlas,streit,compiler,stated,2
 sb-de-1842-streit-atlas,wagner-k-th,compiler,stated,3
 sd2-1842-fredet-modern-history,fredet-peter,author,stated,1
 sd2-1843-worcester-elements,worcester-joseph-emerson,author,stated,1

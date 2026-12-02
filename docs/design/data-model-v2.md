@@ -1,6 +1,6 @@
 # Data model v2: design note
 
-Status: **proposal, 30 November 2026.** Nothing has been converted. Approve, amend or reject the decisions in section 6; the conversion runs after PRs #2–#7 are merged.
+Status: **built, 2 December 2026** (proposal of 30 November; decisions A–E taken as recommended, by the author's leave). Section 8 records where the build departs from the proposal. Findings of the conversion: `notes/findings/2026-12-data-model-v2.md`.
 
 ## 1. What is wrong with v1
 
@@ -89,3 +89,19 @@ Cost: claims and the derivations take about one session. Agents, citations and t
 
 - Myers, *General History* (1889): D2 says the fifth is Damietta; the slots have no fifth. Reread the 1906 or 1921 printing.
 - Chepmell (1857): the parenthetical nine-count is not in the slots. Fixed by the conversion under decision A.
+
+## 8. As built (2 December 2026)
+
+Where the build differs from sections 2–6, and why.
+
+- **`highest_ordinal` stays hand-coded.** It records the highest number a book uses for any expedition, the First to Third included, which the slots never held; for 24 rows it was the only numbering information. Where it is 1, 2 or 3 and the row had no slots, the conversion made a claim on E1, E2 or E3. `validate.py` warns when it is below the highest claim.
+- **Two claim types and a count were added.** `unread` (an entry for this ordinal exists but was not read; Nuttall 1923's fifth and sixth) keeps "not read" distinct from "none". `count = aside` holds an ordinal used once, outside the book's count (Howells 1896), so a slip cannot overwrite a count. `alt2` was needed once (Adams 1883 has two alternatives of different origin).
+- **`label = last`** carries "huitième et dernière", "the Ninth and last", and Edward's unnumbered "last crusade".
+- **`stated_phrase` became claim evidence.** In 37 rows it was the phrase marking the top of the count; it is now the `phrase` of that claim. Only true totals became `total` claims; "8 (sections)" was a reading of the headings and survives as a note on the highest claim.
+- **`enumerates` stays hand-coded**, checked against the claims, because "no" (read, numbers nothing) cannot be derived from an absence of claims.
+- **`read_scope`** (D2 attributes) marks the ten books read only for the ninth, whose fourth and fifth are therefore blank rather than "none".
+- **No VIAF column** (decision E1). 196 of 271 agents have a Wikidata QID; evidence in `data/archive/2026-12-pre-v2/wikidata_matches.csv`.
+- **`coder` is blank for every v1 claim**: v1 did not record it. Claims made by hand in the conversion from v1 notes carry the v1 date; the Myers claims carry `Claude` and 2 December 2026.
+- **Stemma negative findings are rows**, with only `parent_text` ("unknown", "independent of Bouillet's text"), so that "looked and found none" is kept apart from "not looked".
+- **Citations keep the v1 wording** in `relation_note` beside the controlled `relation`.
+- **The conversion ran before PRs #2–#7 were merged**, on top of the stack, at the author's instruction to start.

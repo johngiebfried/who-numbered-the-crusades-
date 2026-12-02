@@ -53,7 +53,7 @@ See `docs/CODEBOOK.md`. Five tables:
 
 - `expeditions.csv`: the controlled list of expeditions (First through Edward, plus Henry VI, the Children's Crusade and Las Navas).
 - `works.csv`: one row per work or edition, with language, country tradition, genre, a shorthand of its numbering, and how it was verified.
-- `numberings.csv`: one row per work and expedition: the ordinal given, or named, unnumbered, merged. Derived from the shorthand by `scripts/derive_numberings.py`, overridden by hand-coded rows.
+- `numberings.csv`: one row per work and expedition: the ordinal given, or named, unnumbered, merged. Derived from the shorthand by `scripts/derive_numberings.py`, overridden by hand-coded rows. [Superseded 2 December 2026 by data model v2: the record is `data/claims.csv`; see `docs/CODEBOOK.md`.]
 - `evidence.csv` (to build): the quotation, page, URL and verification level behind each numbering.
 - `citations.csv`: who cites whom, marked documented, inferred or untested.
 

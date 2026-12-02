@@ -99,7 +99,7 @@ CANON = [
     ("Jean-Joseph-François Poujoulat", "person", ["J.-J.-F. Poujoulat", "Poujoulat"]),
     ("Marie-Nicolas Bouillet", "person", ["Bouillet"]),
     ("Louis Moréri", "person", ["Moréri"]),
-    ("Charles-Ozanne Desmichels", "person", ["C.-O. Desmichels", "Desmichels"]),
+    ("C.-O. Desmichels", "person", ["Desmichels"]),
     ("Philip Van Ness Myers", "person", ["P. V. N. Myers", "Myers"]),
     ("George Proctor", "person", ["George Procter", "Proctor", "Procter"]),
     ("Charles Mills", "person", ["Mills"]),
@@ -134,7 +134,7 @@ CANON = [
     ("Claude Fleury", "person", ["Fleury"]),
     ("Georg Weber", "person", []),
     ("Victor Duruy", "person", []),
-    ("Ambroise Rendu", "person", ["Ambroise Rendu fils"]),
+    ("Ambroise Rendu fils", "person", []),
     ("Académie française", "organization", []),
     ("Deutsche Nationalbibliothek", "organization", []),
     ("Library of Congress", "organization", []),
@@ -148,7 +148,7 @@ CANON = [
     ("Furne (société de gens de lettres)", "organization", []),
     ("Larousse", "organization", []),
 ]
-ORG_IDS = {"Henri Basnage de Beauval": "basnage-de-beauval-henri", "René Aubert de Vertot": "vertot-rene-aubert-de",
+ORG_IDS = {"Ambroise Rendu fils": "rendu-ambroise-fils", "Henri Basnage de Beauval": "basnage-de-beauval-henri", "René Aubert de Vertot": "vertot-rene-aubert-de",
            "Jean-Baptiste Brutel de la Rivière": "brutel-de-la-riviere-jean-baptiste",
            "Nicolas Viton de Saint-Allais": "viton-de-saint-allais-nicolas",
            "Patrick MacChombaich de Colquhoun": "colquhoun-patrick-macchombaich-de",
@@ -171,11 +171,11 @@ OVR = {
     "C. G. D. Stein (atlas); tables by K. Th. Wagner per the 1847 and 1854 title pages": [
         ("C. G. D. Stein", A, "stated"), ("K. Th. Wagner", "compiler", "stated")],
     "C. G. D. Stein (atlas; maps by Streit and others); tables by K. Th. Wagner per the 1847 and 1854 title pages": [
-        ("C. G. D. Stein", A, "stated"), ("Friedrich Wilhelm Streit", "compiler", "stated"), ("K. Th. Wagner", "compiler", "stated")],
+        ("C. G. D. Stein", A, "stated"), ("Streit", "compiler", "stated"), ("K. Th. Wagner", "compiler", "stated")],
     "C.-O. Desmichels and A. Trognon (BnF attribution); issued under the Commission d'instruction publique": [
         ("C.-O. Desmichels", A, "attributed"), ("A. Trognon", A, "attributed")],
     "C.-O. Desmichels, professeur d'histoire au collège royal de Henri IV": [("C.-O. Desmichels", A, "stated")],
-    "Carion; Bullinger": [("Johann Carion", A, "stated"), ("Heinrich Bullinger", A, "stated")],
+    "Carion; Bullinger": [("Johann Carion", A, "stated"), ("Bullinger", A, "stated")],
     "Christophe-Guillaume Koch; continued by M. S. F. Schöll; tr. Andrew Crichton": [
         ("Christophe-Guillaume Koch", A, "stated"), ("M. S. F. Schöll", "continuator", "stated"), ("Andrew Crichton", T, "stated")],
     "Claude Augé (Larousse)": [("Claude Augé", E, "stated")],

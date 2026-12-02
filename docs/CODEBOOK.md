@@ -2,7 +2,20 @@
 
 The machine-readable form of this codebook is `datapackage.json` (Frictionless Data Package: types, allowed values, keys, foreign keys); `python3 scripts/validate.py` checks the data against it. Where the two disagree, fix the schema and this file together.
 
-Version 0.5, 28 November 2026 (evening): `nine_B7` added; the Strand D2 tables (`data/strand_d2/`) and their attribute fields described; reason kinds listed, with `attribution` and `explanation`; country code `CA`. Version 0.4, 28 November 2026: the strand tables merged into `works.csv`, which is now the single source (section "works.csv" rewritten); slot cells may hold two ordinals; `other` and `barons_sixth_variant` listed. Version 0.3, 27 November 2026: `german_seven` renamed `frederick_fifth_seven`, `gibbon_seven` added. Version 0.2 of 10 November (fields for the search protocol); version 0.1 of 8 November, with the Wikipedia section added the same day.
+Version 0.6, 2 December 2026: **data model v2** (design: `docs/design/data-model-v2.md`). `claims.csv` is the numbering record; the slot columns, `numberings.csv` and `numbering_profile.csv` are derived from it. New tables `agents.csv`, `work_agents.csv`, `stemma.csv`; `citations.csv` links to works or agents. `works.csv` loses `stated_count`, `stated_phrase`, `access`, `country`, `stemma_parent`, `parent_evidence`, gains `pub_country` and `title_page_note`; `title_page_checked` becomes a code. The D2 numbering codes move out of `strand_d2/attributes.csv`. Version 0.5, 28 November 2026 (evening): `nine_B7` added; the Strand D2 tables (`data/strand_d2/`) and their attribute fields described; reason kinds listed, with `attribution` and `explanation`; country code `CA`. Version 0.4, 28 November 2026: the strand tables merged into `works.csv`, which is now the single source (section "works.csv" rewritten); slot cells may hold two ordinals; `other` and `barons_sixth_variant` listed. Version 0.3, 27 November 2026: `german_seven` renamed `frederick_fifth_seven`, `gibbon_seven` added. Version 0.2 of 10 November (fields for the search protocol); version 0.1 of 8 November, with the Wikipedia section added the same day.
+
+## The tables and how they connect
+
+```
+expeditions ──< claims >── works ──< work_agents >── agents
+                              │                         │
+                              ├──< citations >──────────┤   (cited_work_id or cited_agent_id)
+                              ├──< stemma >─────────────┘   (parent_work_id or parent_agent_id)
+                              ├── strand_d2/attributes (1:1)
+                              └── numbering_profile, numberings, slot columns   (derived from claims)
+```
+
+A work is an edition read. A claim is one thing that edition says about the numbering. Everything else describes works (who made them, what they cite, what they copy) or is derived from claims. In graph terms works and agents are nodes and claims, citations, stemma links and authorship are edges.
 
 ## expeditions.csv
 
@@ -38,25 +51,26 @@ The master table since 28 November 2026: one row per edition, translation or cat
 | `tradition` | Country or school of transmission (France, Germany, Britain, US, Germany (in English), Wikipedia, ...) |
 | `genre` | Universal history, School, Reference, Popular history, Scholarship, Church history, Chronology, Syllabus, Catalog, ... |
 | `census_frame` | Frame(s) the row belongs to (below); `;`-separated; blank for rows found outside any frame |
-| `enumerates`, `stated_count`, `stated_phrase` | As in "Fields added 10 November 2026" below |
-| `numbering_shorthand` | Display text in the key notation below, generated from the slot columns for every row read under the protocol; legacy rows keep their original free text |
-| `H6`, `C`, `D`, `F`, `B`, `L1`, `L2`, `E` | The ordinal the source gives each expedition. **These columns are the record**; `numberings.csv` is derived from them. Blank = no number recorded. Two expeditions with the same ordinal were counted as one. A cell holds two ordinals separated by `;` when the source splits the expedition (Cantù 1842, `D` = `5;6`: Andrew II's 1217 expedition fifth, Damietta sixth) |
-| `highest_ordinal` | Highest ordinal anywhere in the slots |
-| `organized_by`, `scheme_family`, `signature_match`, `differing_slots` | As below |
-| `stemma_parent`, `parent_evidence` | Strand A stemma; ids resolve through `alt_ids` |
-| `quote` | Original language, under 50 words |
-| `how_verified` | Edition and place the numbers were read |
-| `access`, `url` | How and where it was read |
+| `enumerates` | As in "Fields added 10 November 2026" below. Hand-coded; `validate.py` warns where it disagrees with the claims |
+| `numbering_shorthand` | Display text in the key notation below; legacy rows keep their original free text. Not the record |
+| `H6`, `C`, `D`, `F`, `B`, `L1`, `L2`, `E` | **Derived** from the ordinal claims of the `main` count by `scripts/derive_from_claims.py`; never edit them. Blank = no ordinal claim in the main count (the expedition may be unnumbered, absent, numbered only in another count, or not read: `claims.csv` says which). A cell holds two ordinals separated by `;` when the source gives one expedition two numbers in the same count (Cantù 1842, `D` = `5;6`) |
+| `highest_ordinal` | Highest ordinal the work uses for any expedition, the First to Third included. Hand-coded; `validate.py` warns where it is below the highest claim |
+| `organized_by`, `scheme_family`, `signature_match`, `differing_slots` | As below. `scheme_family` is a judgment about the whole count and stays hand-coded |
+| `quote` | Original language, under 50 words. Book-level; claims carry their own `phrase` |
+| `how_verified` | Edition, access route and place the numbers were read (v1 `access` merged here) |
+| `url` | Where it was read |
 | `verification_level` | `full_text`, `contents`, `snippet`, `paper_table`, `secondary`, `unverified` |
-| `title_page_checked` | `yes`, `by OCR`, `half-title`, `no`, ... |
-| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, panel) |
-| `country`, `channel` | Strand D: country of publication; channel of transmission into English |
+| `title_page_checked` | `yes` (page image viewed), `yes_ocr` (read in the text layer), `partly` (imprint or title only), `no` |
+| `title_page_note` | What was seen, or where imprint and date come from instead |
+| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, strand_d2, panel) |
+| `pub_country` | Country of the imprint read: England, Scotland, Ireland, Wales, US, Canada; `Britain` when the imprint does not say which. Replaces `country` (ISO-style) and `strand_d2/attributes.country_pub` |
+| `channel` | Strand D: channel of transmission into English |
 | `notes` | Free text. Merged rows prefix each source's note with its table, e.g. `[works]` |
 | `checked_on` | Date of the last read |
 
 **Merged rows.** Eleven editions were recorded in more than one table (Bouillet 1842 in three). The slot vector comes from the best-verified source. On a tie the strand row wins, but a value the other source had and the winner left blank is kept, because a blank in a strand row can mean "not recorded". Every disagreement is in `data/reconciliation/conflicts.csv`.
 
-**Ledger.** `data/ledger/ledger_print.csv` is still hand-coded in `scripts/ledger_code_corpus.py`, with a richer cell vocabulary (`n` named, `x` excluded, `(7)` aside). `data/reconciliation/ledger_map.csv` maps each of its 78 rows to a `work_id` and lists slot disagreements. Generating the ledger from `works.csv` waits on the planned `status` values below.
+**Ledger.** `data/ledger/ledger_print.csv` is still hand-coded in `scripts/ledger_code_corpus.py`, with a richer cell vocabulary (`n` named, `x` excluded, `(7)` aside). `data/reconciliation/ledger_map.csv` maps each of its 78 rows to a `work_id` and lists slot disagreements. Its vocabulary now has counterparts in `claims.csv` (`unnumbered`, `absent`, count `aside`), so it can be generated from the claims; not yet done.
 
 ### Shorthand notation
 
@@ -64,27 +78,53 @@ Expedition code followed by the ordinal: `C 4, D 5, F 6, L1 7, L2 8`. A plus sig
 
 An ordinal in parentheses is an alternative count the same source gives: German Wikipedia's navbox is `F 5 (6), L1 6 (7), L2 7 (8)`.
 
-## numberings.csv
+## claims.csv (the numbering record)
 
-Derived by `scripts/derive_numberings.py` from the slot columns of `works.csv` (since 28 November 2026; before that, from the shorthand). One row per work, expedition and ordinal.
+One row per assertion a work makes about the numbering of the crusades. Since 2 December 2026 this is the record; converted from v1 by `scripts/migrate_v2.py`. Add or correct claims here, then run `scripts/derive_from_claims.py`. New claims take the next free `claim_id`; ids are never reused.
 
 | Field | Meaning |
 |---|---|
-| `work_id` | From works.csv |
-| `expedition_id` | From expeditions.csv |
-| `ordinal` | Number given |
-| `shared_with` | Other expeditions counted under the same number |
-| `source` | `works.csv` (the slot columns). The old values `derived` and `manual` are in the archived copy |
+| `claim_id` | `c00001` … Stable |
+| `work_id` | The work (edition read) |
+| `count` | `main` = the work's own count. `alt`, `alt2` = a parallel count printed in the same work (Chepmell 1857's nine in parentheses beside Gibbon's seven; Adams 1883's narrative against its tables). `reported` = a count the work attributes to others ("sometimes called the Ninth"). `aside` = an ordinal used once, outside the work's count (Howells 1896's "Ninth Crusade" for 1202–04) |
+| `expedition_id` | One of the thirteen in `expeditions.csv`. Blank for `total` claims and for referents outside the list (then `referent_text`) |
+| `claim_type` | `ordinal` (this expedition is the Nth); `unnumbered` (named in a numbered sequence, no number); `included` (told inside another expedition, named in `shared_with`, with no number of its own); `absent` (the account was read and the expedition is not there); `unread` (the entry for this ordinal exists but was not read: a known gap); `total` (the work says there were N crusades) |
+| `ordinal` | Integer. Required for `ordinal`, `total` and `unread` |
+| `label` | `last` when the work calls it the last crusade ("huitième et dernière", "the Ninth and last") |
+| `shared_with` | Expeditions counted under the same ordinal in the same count, `;`-separated; for `included` claims, the container |
+| `referent_text` | What the ordinal refers to when it is not one of the thirteen ("crusade projected at the Second Council of Lyons (1274)", "crusade of 1101") or is not identified ("one of 'the last four expeditions' (after 1212), not identified") |
+| `phrase` | The wording as printed. Short; post-1930 works a few words only |
+| `locator` | Page, section, entry or contents line |
+| `evidence_scope` | `claim` = `phrase`/`locator` support this row. `work` = the row inherited the book-level evidence (`works.quote`, `pages`) at the v2 conversion; the gap is counted, not hidden |
+| `verification_level` | As in works.csv, for this claim |
+| `checked_on`, `coder` | Date; who coded it (blank = not recorded, all v1 rows) |
+| `notes` | Free text; `v1 …` notes record what the conversion did |
 
-Planned additions: `status` values `named` and `unnumbered` for expeditions a work discusses without a number, and `explicitly_excluded` (as Lévi Alvarès excludes Frederick II, or Pierer the 1202–04 expedition). The Wikipedia pass suggests a fourth, `aside`, for a number given only in passing ("sometimes counted as the Ninth") or in brackets; pending the author's decision.
+Rules checked by `validate.py`: an `ordinal` claim needs `expedition_id` or `referent_text`; `unnumbered`, `absent` and `included` claims need `expedition_id`; a `total` has none; no duplicates.
 
-## evidence.csv (to build)
+## numberings.csv and numbering_profile.csv (derived)
 
-`work_id`, `expedition_id` (optional), `quote` (original language, under 50 words), `translation`, `page`, `url`, `edition_checked`, `verification_level`, `checked_by`, `checked_on`.
+Both written by `scripts/derive_from_claims.py`; never edit them.
+
+`numberings.csv`: one row per ordinal claim of the `main` count that names an expedition, all thirteen expeditions (v1 had only the eight slots). `work_id`, `expedition_id`, `ordinal`, `shared_with` (`;`-separated), `source` (the `claim_id`).
+
+`numbering_profile.csv`: one row per work with claims. `fourth_identity`, `fifth_identity`, `edward_status`, `ninth_referent` with the values of the D2 protocol (rules 2 and 3, listed under Strand D2 below), computed by the rules in the script header; `counts` (which counts the work has), `highest_main_ordinal`, `stated_total`. Blank fourth or fifth = not read (the work was read only for the ninth, or an `unread` claim covers that ordinal); blank Edward = no claim on E.
+
+## agents.csv and work_agents.csv
+
+`agents.csv`: one row per person or organization. `agent_id` (slug, surname first), `name`, `kind` (`person`, `organization`), `wikidata` (QID, blank where no confident match; the matches and their evidence are in `data/archive/2026-12-pre-v2/wikidata_matches.csv`), `notes`.
+
+`work_agents.csv`: `work_id`, `agent_id`, `role` (`author`, `editor`, `translator`, `reviser`, `continuator`, `compiler`), `attribution` (`stated` on the title page or in the text; `attributed` from a catalog, the earlier paper or inference), `seq` (order on the title page). `works.author` stays as transcribed.
 
 ## citations.csv
 
-`citing_work_id`, `cited` (work_id or author name), `relation`, `evidence`, `confidence` (`documented`, `inferred`, `untested`).
+`citing_work_id`; exactly one of `cited_work_id` (when the record says which edition) and `cited_agent_id` (when it names only the author); `relation`; `relation_note` (the recorder's wording; all v1 wording is kept here); `evidence`; `confidence` (`documented`, `inferred`, `untested`).
+
+`relation`: `cites` (formal citation, footnote, entry), `names` (mentioned, praised, assessed), `quotes`, `bibliography`, `reading_list`, `follows` (declares it follows or adopts: "chiefly based on", "nous avons adopté la division"), `copies` (shared wording or errors, undeclared), `abridges`, `reprints`, `revises`, `same_author`, `same_series`, `parallel` (same count, copying not shown).
+
+## stemma.csv
+
+Textual descent between reference entries and their copies. `child_work_id`; `parent_work_id` or `parent_agent_id` or, when no parent is identified, only `parent_text` ("unknown", "none: earliest witness read", "independent of Bouillet's text"); `parent_text` also names the part used ("frame", "opening"); `basis` (`documented`, `inferred`); `evidence`. A work with two parents has two rows.
 
 ## Wikipedia tables (data/wikipedia/)
 
@@ -108,7 +148,7 @@ Added to `works.csv` and used in every new table. Existing rows get them as they
 | Field | Meaning |
 |---|---|
 | `enumerates` | `yes` (numbers the crusades), `no` (names or narrates only), `partial` (one or two ordinals in passing) |
-| `stated_count` | The total the text states ("on compte huit", "seven times"), recorded apart from slot assignments. Blank if none. "8 (sections)" when the total is only implied by numbered headings |
+| `stated_count`, `stated_phrase` | Moved to `claims.csv` on 2 December 2026: a stated total is a `total` claim; the phrase that marks the top of a count is the `phrase` of that claim |
 | `census_frame` | The closed frame the row belongs to: `strand_a_fr_en`, `strand_a_de`, `roots_1675_1771`, `strand_b_fr_1800_1842`, `strand_b_de_1780_1860`, `strand_c_sweep`, `strand_d_en`, `panel_1770_1930`, `school_series`. Blank if found outside any frame |
 | `scheme_family` | One of the codes below |
 | `signature_match` | `modern`, `near_modern` (three or four of the five signature slots right) or `no` |
@@ -156,7 +196,7 @@ A row that stops short of the full scheme takes a family code only when its numb
 
 ## Strand D2 tables (data/strand_d2/)
 
-English print 1800–1945. Protocol: `notes/strand-d2-protocol.md` (with its amendments). The new fields live here, not in `works.csv`, until the author decides otherwise.
+English print 1800–1945. Protocol: `notes/strand-d2-protocol.md` (with its amendments). The D2 fields stay in their own 1:1 table rather than in `works.csv` (decided 2 December 2026: they are blank for half the corpus). Since v2 the four numbering codes are derived (`numbering_profile.csv`) and the country is `works.pub_country`.
 
 `frame.csv`: the census frame. `frame_id` (R reference, S school, P popular, H scholarly, C church and national), `frame`, `country`, `genre`, `author`, `title`, `editions_targeted`, `existing_work_ids`, `status` (`to_read`, `read`, `partial`, `not_reached`, `merged`), `notes` (`added_during_reading` for targets found while reading).
 
@@ -165,12 +205,12 @@ English print 1800–1945. Protocol: `notes/strand-d2-protocol.md` (with its ame
 | Field | Values |
 |---|---|
 | `frame_id` | The frame target the row answers; blank if found outside the frame |
-| `country_pub` | England, Scotland, Ireland, US, Canada (place of the imprint read) |
 | `author_origin` | The author's country, where known |
-| `fourth_identity` | `H6`, `C`, `both`, `none`, `other`; blank if not read (protocol rule 2) |
-| `fifth_identity` | `C`, `D`, `D+F`, `F`, `none`, `other`; blank if not read |
-| `edward_status` | `absent`, `named_unnumbered`, `inside_last`, `ninth_with_tunis`, `ninth_alone`, `other_number`, `last_unnumbered`; blank if not read (protocol rule 3) |
-| `ninth_referent` | `tunis`, `tunis+edward`, `edward`, `other` (say what in `notes`), blank |
+| `read_scope` | `ninth_only` = read only for the ninth; blank otherwise |
+| (derived) `fourth_identity` | In `numbering_profile.csv`. `H6`, `C`, `both`, `none`, `other`; blank if not read (protocol rule 2) |
+| (derived) `fifth_identity` | `C`, `D`, `D+F`, `F`, `none`, `other` (including a fifth that is not identified); blank if not read |
+| (derived) `edward_status` | `absent`, `named_unnumbered`, `inside_last`, `ninth_with_tunis`, `ninth_alone`, `other_number`, `last_unnumbered`; blank if no claim on E (protocol rule 3) |
+| (derived) `ninth_referent` | `tunis`, `tunis+edward`, `edward`, `other` (the claims say what), blank |
 | `gibbon_cited` | `none`, `footnote`, `bibliography`, `named_in_text`, `quoted`, `preface`, combinations joined by `;`, `unchecked` (protocol rule 5) |
 | `gibbon_edition` | The edition cited, or `unspecified` |
 | `gibbon_numbers` | Computed: `all`, `some` or `none` of the row's C, D, L1, L2 slots agree with Gibbon's (C 4, D 5, L1 6, L2 7); blank if the row has none of them |
@@ -182,7 +222,6 @@ Derived tables, written by `scripts/d2_analyses.py` (do not edit): `fourth_by_de
 
 Hand-built records: `census_archiveorg_titles.csv` (archive.org items titled crusade(s)/crusaders, 1800–1945, merged by work: `first_year`, `last_year`, `copies`, `author`, `title`, `identifier`, `kind`, `status`, `work_id`) and `ninth_crusade_hits_by_work.csv` (every "ninth crusade" item to 1945 grouped by work: `referent` = `L2+E`, `L2`, `L1`, `E`, `B`, `G10` (Gregory X's projected crusade), `post-1272`, `other`, `list`, `metaphor`, `modern`, `mixed`, `unclear`; `basis` = `context` (read around the phrase) or `classifier`).
 
-`country`: `CA` (Canada) added 28 November 2026 beside `GB`, `US`, `IE` and the others.
 
 ## reasons/reasons.csv: kind
 

@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-02 — Data model v2 (decisions A–E taken as recommended; the author left them to Claude's judgment)
+
+- **The numbering record is `claims.csv`** (one row per assertion, with its own evidence). The slot columns, `numberings.csv` and `numbering_profile.csv` are derived and checked in CI. Reason: per-claim evidence, parallel counts, all thirteen expeditions, and "unnumbered", "absent" and "not read" as data instead of blanks. Supersedes "the slot columns are the record" (28 November) and the planned `status` values and `evidence.csv`.
+- **A. Parallel counts as a `count` label** (`main`, `alt`, `alt2`, `reported`, `aside`), not a separate table. Converts to a table losslessly if parallel counts become an argument.
+- **B. The four D2 numbering codes are derived** from claims by stated rules. Four hand values that broke the protocol's own definitions changed (Mackay, Cox 1887, Townsend, Myers; findings note section 5).
+- **C. The remaining D2 attributes stay in their own 1:1 table**, not as `works.csv` columns: blank for half the corpus. Answers the question pending since 28 November.
+- **D. `unnumbered` claims only where a book names an expedition inside a numbered sequence**, not for every mention.
+- **E. Wikidata QIDs only** (no VIAF column). A match is kept only for a human whose lifespan fits the works, after review by name and description; doubtful matches stay blank.
+- **Name forms.** An agent's name is the fullest form attested in the record or confirmed by its Wikidata item; initials are not expanded by guess ("C.-O. Desmichels", "Bullinger", "Streit").
+- **Lossless conversion.** Every v1 value survives, in a controlled field or a note (`relation_note`, `title_page_note`, `v1 …` claim notes); v1 files frozen in `data/archive/2026-12-pre-v2/`; what could not be converted is listed in `unconverted.csv`.
+- **v1 writer scripts are guarded** and exit with a message; `derive_numberings.py` is removed.
+
 ## 2026-11-30 — Schema and validation (provisional, for the author to confirm)
 
 - **`datapackage.json` is the machine-readable codebook.** `docs/CODEBOOK.md` stays the prose version; a change to one is made in both.

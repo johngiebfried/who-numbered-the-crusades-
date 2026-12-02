@@ -135,7 +135,7 @@ The documented lines (copying of eight or more words, shared errors, or explicit
 
 *Modern eight.* Greene (US, 1851), White (Edinburgh, 1858) and Beale (London, 1858) are the earliest English-language witnesses found; then Taylor's 1858 table, Gilman 1874 (Henry VI and 1202 under one fourth), Myers 1885, the Christian Brothers' compendium (Quebec 1875, French school line), Mombert 1894, Ludlow 1896, the Catholic Encyclopedia 1908, Barker 1911, Wells 1920, Nuttall 1923, EB14 1929, Langer 1940.
 
-*Numbering only to the Fifth.* Oman (1898; read in the 1924 text), Myers's *General History* (1889; read 1906 and 1921), Previté-Orton (1916; and 1937), Paetow (1917, after Röhricht), CMH vol. 5 (1926). A British and American academic practice of the 1890s–1920s: number to the Fifth, then name by leader ("the Crusade of St. Louis").
+*Numbering only to the Fifth.* Oman (1898; read in the 1924 text), Previté-Orton (1916; and 1937), Paetow (1917, after Röhricht), CMH vol. 5 (1926). A British and American academic practice of the 1890s–1920s: number to the Fifth, then name by leader ("the Crusade of St. Louis"). [Corrected 2 December 2026: Myers's *General History* (1889; read in the 1906 revised edition and the 1921 printing) was listed here. Reread, it counts eight, "as historians usually enumerate" them (r42), identifies the first four, and lumps "the Fifth, Sixth, Seventh, and Eighth" together as the "Minor Crusades" without saying which is which. A near relative of the practice, not an instance.]
 
 Echoes without copying: Barker's 1911 footnote follows Procter's (r29, r31); Willson (1854) follows G. P. R. James and changes his fifth to the fourth.
 
@@ -161,7 +161,7 @@ The edge table: 81 edges among English rows; the citing work agrees with the cit
 
 *Mombert.* Not first: the modern eight is in Greene (1851), White and Beale (1858).
 
-*Stevenson as the first to number only five.* Fails: Stevenson quote-marks numbers through the eighth (r32). Numbering only to the Fifth is attested before him in Oman (1898) and Myers (1889), and after him in Previté-Orton, Paetow and the CMH.
+*Stevenson as the first to number only five.* Fails: Stevenson quote-marks numbers through the eighth (r32). Numbering only to the Fifth is attested before him in Oman (1898), and after him in Previté-Orton, Paetow and the CMH; Myers (1889) identifies only to the Fourth but still counts eight (corrected 2 December 2026).
 
 *Barker as canonizer.* Confirmed in the narrow sense: EB11 fixed the modern eight in the Britannica and ended its Henry VI fourth. Not in the wide sense: the modern eight was sixty years old in English, and American reference works kept other counts into the 1920s.
 
