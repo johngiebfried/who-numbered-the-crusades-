@@ -42,7 +42,7 @@ Full-text items (archive.org year; up to 200 classified per decade; Gibbon's own
 | 1930s | 1,644 | 135 | 1 | 6 | 58 | 0.05 |
 | 1940s | 1,680 | 162 | 0 | 4 | 31 | 0.02 |
 
-The coded rows (`data/strand_d2/fourth_pivot.csv`) tell the same story with a heavier H6 tail, because the frame deliberately includes the reference series. Among decided rows the H6 share is 0.33–0.56 from the 1830s to the 1860s, 0.25–0.33 from the 1870s to the 1890s, 0.50 in the 1900s (Robson's Michaud reprinted 1900, Cox 1901, Great Events 1904, the Historians' History 1904, Skinner's *Collegiate Course for Home Study* 1909), 0.25 in the 1910s (Haydn 1910, Parker 1915) and zero from the 1920s.
+The coded rows (`data/strand_d2/fourth_pivot.csv`) tell the same story with a heavier H6 tail, because the frame deliberately includes the reference series. Among decided rows the H6 share is 0.43–0.56 from the 1830s to the 1860s (0.33–0.56 before Russell's whole count was read on 2 December 2026), 0.25–0.33 from the 1870s to the 1890s, 0.50 in the 1900s (Robson's Michaud reprinted 1900, Cox 1901, Great Events 1904, the Historians' History 1904, Skinner's *Collegiate Course for Home Study* 1909), 0.25 in the 1910s (Haydn 1910, Parker 1915) and zero from the 1920s.
 
 ### 3.2 Switch dates by series
 

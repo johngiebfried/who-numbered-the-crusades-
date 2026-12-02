@@ -9,7 +9,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1830,sd2-1830-james-chivalry,popular,England,named_unnumbered,,,,,,full_text
 1830,sd2-1830-keightley-outlines,school,England,named_unnumbered,,,,,,full_text
 1830,sd2-1830-turner-middle-ages,church_national,England,named_unnumbered,,,,7,,full_text
-1831,sd-1831-russell-palestine,other,Scotland,ninth_with_tunis,tunis+edward,9,,9,,snippet
+1831,sd-1831-russell-palestine,other,Scotland,ninth_with_tunis,tunis+edward,9,8,9,nine_H6,full_text
 1831,sd2-1831-americana-chron-table,reference,US,absent,other,,,,other,full_text
 1834,sd2-1834-keightley-crusaders,popular,England,absent,,,,,none,full_text
 1836,sd2-1836-wallen-round-church,church_national,England,ninth_with_tunis,tunis+edward,9,,9,,snippet
@@ -32,6 +32,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1856,sd2-1856-procter-philadelphia,popular,US,inside_last,,8,7,8,barons_sixth,full_text
 1857,sd2-1857-chepmell-short-course,school,England,named_unnumbered,tunis,,6,7,gibbon_seven,full_text
 1857,sd2-1857-masonic-knights-east-west,popular,England,ninth_alone,edward,9,,,,snippet
+1858,sd-1858-beale-student-textbook,school,England,inside_last,,,7,8,modern_eight,full_text
 1858,sd2-1858-taylor-students-manual,school,England,,other,,7,8,modern_eight,full_text
 1858,sd2-1858-white-eighteen-centuries,school,Scotland,absent,,,7,8,modern_eight,full_text
 1859,sd2-1859-students-hume,school,England,named_unnumbered,,,,,none,full_text
