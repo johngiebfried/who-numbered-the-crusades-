@@ -51,4 +51,4 @@ Still not pinned: Barker, Gibbon, Saint-Allais and Chambers (no text layer), the
 
 ## 5. Data
 
-There are 12 new works (`census_frame` = `strand_c_sweep`, `research_pass` = `strand_c`), 77 new claims, 11 agents and two citations to Gibbon (Krause `follows`, Beck 1802 `cites`). Beck 1790 is corrected, and 4 search-log rows record the sweep. Validation: 0 errors, 268 warnings.
+There are 12 new works (`census_frame` = `strand_c_sweep`, `research_pass` = `strand_c`), 79 new claims, 11 agents and two citations to Gibbon (Krause `follows`, Beck 1802 `cites`). Beck 1790 is corrected, and 5 search-log rows record the sweep and the Gregory check. Validation: 0 errors, 268 warnings.

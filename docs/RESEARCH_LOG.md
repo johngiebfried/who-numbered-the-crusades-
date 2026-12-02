@@ -2,6 +2,10 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-02 (close of phase) — State of the research
+
+`notes/state-of-research-2026-12-02.md`: end of the first phase; the answer, findings by grade, what could still change it, next directions, and an annex on the data structures and improvements. Strand C hit lists saved to `data/strand_c/` (626 query-item rows from archive.org and MDZ).
+
 ## 2026-12-02 (evening) — Strand C sweep done; step 6 largely done
 
 `notes/findings/2026-12-strand-c-and-evidence.md`. Scripts `scripts/pin_evidence_2026_12_02.py`, `scripts/add_strand_c_2026_12_02.py`.
