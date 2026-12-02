@@ -23,6 +23,13 @@ Every search still goes in `data/search_log.csv`. CI runs the first and third an
 | `build_ledger.py`, `ledger_code_corpus.py` | Build the ledger visualization tables (`data/ledger/`). The ledger is still hand-coded in `ledger_code_corpus.py`; `data/reconciliation/ledger_map.csv` maps its rows to `work_id` |
 | `build_wikipedia.py`, `build_wikipedia_chart.py` | Wikipedia sub-project |
 
+## Dated session scripts (v2; rerunnable, skip what is already applied)
+
+- `pin_evidence_2026_12_02.py` (2 Dec, step 6): claim-level wording and locators for the bracket works; adds claims the texts show
+- `add_strand_c_2026_12_02.py` (2 Dec, step 5): works, claims, agents, reasons and citations from the Strand C sweep; Beck 1790 corrected
+
+Run `derive_from_claims.py`, `d2_analyses.py` and `validate.py` after either.
+
 ## One-time conversions (do not rerun)
 
 - `migrate_v2.py` (2 Dec): converted the v1 numbering record into `claims.csv`, from the v1 files frozen in `data/archive/2026-12-pre-v2/`. Deterministic, so rerunning it reproduces the conversion, but it would overwrite every claim added or corrected since. `data/archive/2026-12-pre-v2/unconverted.csv` lists what it left for review.

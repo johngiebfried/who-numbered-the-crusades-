@@ -29,7 +29,7 @@ sb-1771-koch-tableau,C,D,,,main,7,7
 sa-1778-eb2,H6,C,inside_last,,main,8,8
 1788-edward-gibbon,C,D,,,main,7,7
 sb-de-1790-abriss-kirchengeschichte,other,C,,,main,5,
-sb-de-1790-beck-entwurf,H6,C,,,main,5,
+sb-de-1790-beck-entwurf,H6,C,,other,main,9,
 sb-de-1791-gibbon-de,C,D,,,main,7,
 sb-de-1792-herder-ideen,none,D,,,main,5,
 sb-de-1795-puetter-grundriss,other,C,,,main,5,
@@ -337,3 +337,15 @@ sd-2002-toropov-popes,none,none,ninth_alone,edward,main,9,
 2026-english-wikipedia,C,D,ninth_alone,edward,main;reported,8,
 2026-german-wikipedia,C,D+F,,,main,7,
 2026-library-of-congress,none,none,,,main,7,
+sc-1774-eon-loisirs,H6,C,,,main,6,
+sc-1780-mosheim-schlegel-tafeln,H6,none,,,main,8,
+sc-1790-sartori-abriss,H6,C,,,main,8,
+sc-1790-gregory-christian-church,C,F,,,main,6,
+sc-1792-cronologia-crociate,H6,C,,,main,8,8
+sc-1796-krause-begebenheiten,C,D,,,main,7,
+sc-1812-dippoldt-skizzen,C,D,,,main,6,
+sc-1817-marchangy-gaule-poetique,none,none,,,main,8,8
+sc-1819-vater-tafeln,H6,D,,,main,6,
+sc-1820-giroud-beautes-croisades,H6,C,,,main,8,
+sc-1821-prezziner-storia-chiesa,C,D,named_unnumbered,,main,7,
+sc-1802-beck-anleitung,none,F,,,reported,,

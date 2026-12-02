@@ -1,7 +1,8 @@
 decade,genre,C,H6,both,none,other,unknown,rows,h6_share_of_decided
 1780s,all,1,0,0,0,0,0,1,0.00
 1780s,popular,1,0,0,0,0,0,1,0.00
-1790s,all,0,1,0,0,0,0,1,1.00
+1790s,all,1,1,0,0,0,0,2,0.50
+1790s,church_national,1,0,0,0,0,0,1,0.00
 1790s,reference,0,1,0,0,0,0,1,1.00
 1800s,all,1,1,0,0,0,0,2,0.50
 1800s,reference,0,1,0,0,0,0,1,1.00
