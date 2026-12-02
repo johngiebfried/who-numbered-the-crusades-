@@ -77,11 +77,11 @@ c00075,sa-1771-trevoux,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
 c00076,sa-1771-trevoux,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00077,sa-1771-trevoux,main,L2,ordinal,8,,,,,,work,full_text,2026-11-10,,
 c00078,sa-1771-trevoux,main,,total,8,,,,On compte huit Croisades pour la conquête de la Terre Sainte.,,claim,full_text,2026-11-10,,v1 stated_count
-c00079,sb-1771-koch-tableau,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
-c00080,sb-1771-koch-tableau,main,D,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00081,sb-1771-koch-tableau,main,F,ordinal,6,,,,,,work,full_text,2026-11-13,,
-c00082,sb-1771-koch-tableau,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
-c00083,sb-1771-koch-tableau,main,,total,7,,,,On en compte proprement sept,,claim,full_text,2026-11-13,,v1 stated_count
+c00079,sb-1771-koch-tableau,main,C,ordinal,4,,,,"La quatrième en 1202, par les François & les Vénitiens, fous la conduite de Boniface Marquis de Montferrat","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c00080,sb-1771-koch-tableau,main,D,ordinal,5,,,,"La cinquième en 1217, par André, Roi d'Hongrie","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c00081,sb-1771-koch-tableau,main,F,ordinal,6,,,,"La fixieme en 1228, par l'Empereur Frédéric II","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c00082,sb-1771-koch-tableau,main,L1,ordinal,7,,,,"La feptieme enfin, en 1248 par Louis IX","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c00083,sb-1771-koch-tableau,main,,total,7,,,,"On en compte proprement fept de ces expéditions, entreprifes en Orient","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,v1 stated_count
 c00084,sa-1778-eb2,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00085,sa-1778-eb2,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
 c00086,sa-1778-eb2,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
@@ -185,11 +185,11 @@ c00183,sa-1823-eb6,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
 c00184,sa-1823-eb6,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00185,sa-1823-eb6,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00186,sa-1823-eb6,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-13,,v1 stated_count
-c00187,sb-1823-desmichels-tableau-chronologique,main,C,ordinal,4,,,,,,work,full_text,2026-11-27,,
-c00188,sb-1823-desmichels-tableau-chronologique,main,D,ordinal,5,,,,,,work,full_text,2026-11-27,,
-c00189,sb-1823-desmichels-tableau-chronologique,main,F,ordinal,6,,,,,,work,full_text,2026-11-27,,
-c00190,sb-1823-desmichels-tableau-chronologique,main,L1,ordinal,7,,,,,,work,full_text,2026-11-27,,
-c00191,sb-1823-desmichels-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade,,claim,full_text,2026-11-27,,
+c00187,sb-1823-desmichels-tableau-chronologique,main,C,ordinal,4,,,,"Cuat ième croisade. [1202-1204]. - Chefs: Baudouin IX, de Flandre; Boniface II, de Montferrat","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,OCR 'Cuat ième' for 'Quatrième'
+c00188,sb-1823-desmichels-tableau-chronologique,main,D,ordinal,5,,,,"Cinquième croisade. [1217-1221]. - Chefs : André II, de Hongrie, et Jean de Brienne","pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
+c00189,sb-1823-desmichels-tableau-chronologique,main,F,ordinal,6,,,,Sixième croisade. [1228-1229]. - Chef: Frédéric II,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
+c00190,sb-1823-desmichels-tableau-chronologique,main,L1,ordinal,7,,,,Septième croisade. [1248-1254]. - Chefs Saint-Louis et les princes français,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
+c00191,sb-1823-desmichels-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade. [1270]. - C'est la seconde de Saint-Louis,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
 c00192,sb-1823-loriquet-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade,,claim,snippet,2026-11-23,,
 c00193,sa-1824-courtin,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00194,sa-1824-courtin,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
@@ -854,10 +854,10 @@ c00852,sd2-1887-johonnot-ten-great-events,main,L2,ordinal,9,,,,,,work,snippet,20
 c00853,sd2-1888-archer-crusade-richard,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00854,sd2-1888-ransome-short-history,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00855,sd2-1889-myers-general-history,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
-c00856,sd2-1889-myers-general-history,main,,ordinal,5,,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
-c00857,sd2-1889-myers-general-history,main,,ordinal,6,,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
-c00858,sd2-1889-myers-general-history,main,,ordinal,7,,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
-c00859,sd2-1889-myers-general-history,main,,ordinal,8,,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
+c00856,sd2-1889-myers-general-history,main,,ordinal,5,last,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
+c00857,sd2-1889-myers-general-history,main,,ordinal,6,last,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
+c00858,sd2-1889-myers-general-history,main,,ordinal,7,last,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
+c00859,sd2-1889-myers-general-history,main,,ordinal,8,last,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
 c00860,sd2-1889-myers-general-history,main,,total,8,,,,Historians usually enumerate eight of these expeditions as worthy of special narration,§570 (1906 revised edition),claim,full_text,2026-12-02,Claude,"the first four 'Principal', the last four 'Minor' Crusades"
 c00861,sd2-1890-beazley-james-aragon,main,E,absent,,,,,,,work,snippet,2026-11-28,,v1 strand_d2 edward_status=absent
 c00862,sd2-1890-beazley-james-aragon,main,,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),"to preach a ninth crusade up and down his land, at the Council of Lyons",,claim,snippet,2026-11-28,,
@@ -1173,3 +1173,9 @@ c01171,2026-german-wikipedia,main,L1,ordinal,6,,,,,,work,full_text,,,
 c01172,2026-german-wikipedia,main,L2,ordinal,7,,,,,,work,full_text,,,
 c01173,2026-library-of-congress,main,F,ordinal,6,,,,,,work,full_text,,,
 c01174,2026-library-of-congress,main,L1,ordinal,7,,,,,,work,full_text,,,
+c01175,sb-1823-desmichels-tableau-chronologique,main,E2,ordinal,2,,,,Seconde croisade. [1147-1149] - Chefs : Conrad III et Louis-le-Jeune,"p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,
+c01176,sb-1823-desmichels-tableau-chronologique,main,E3,ordinal,3,,,,"Troisième croisade. [1189-1193]. - Chefs : Frédéric Barberousse, Philippe-Auguste et Richard-Cœur-de-Lion","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,
+c01177,sb-1823-desmichels-tableau-chronologique,main,H6,absent,,,,,"1193-1200. Mort de Saladin … Malek-Adhel (Saphadin), son frère, s'empare de Damas, 1196, et de l'Égypte, 1200","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,the 1193-1200 paragraph does not mention Henry VI's expedition; the next heading is the fourth
+c01178,sb-1823-desmichels-tableau-chronologique,main,B,unnumbered,,,,,L'arrivée de Thibaut de Champagne n'est d'aucun secours aux chrétiens,"pp. 64-66 (Google Books PA66-IA1, text view), paragraph 1230-1245",claim,full_text,2026-12-02,Claude,
+c01179,sb-1823-desmichels-tableau-chronologique,main,E,unnumbered,,,,,1270-1291. Le prince Édouard d'Angleterre se rend en Syrie et obtient une trêve de Bibars,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,"after the 'dernière', unnumbered"
+c01180,sb-1771-koch-tableau,main,E3,ordinal,3,,,,"La troifieme en 1189, par l'Empereur Frédéric I, dit Barberouffe, Philippe Augufte, Roi de France, & Richard cœur de Lion","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
