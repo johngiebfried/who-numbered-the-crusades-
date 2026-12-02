@@ -8,7 +8,7 @@ Newest first. Findings in detail go in `notes/findings/`.
 
 1. **No modern eight before Desmichels** in two full-text corpora, archive.org and MDZ, searched for every signature string in five languages, 1750–1822 (about 400 pre-1823 items triaged, 24 read). Gallica and the Google Books API not reached.
 2. **Koch's slots 4–6 before 1823**, never with Tunis eighth: Krause 1796 (both Louis crusades "seventh"), Dippoldt 1812, Vater 1819, Prezziner 1821.
-3. **Corrections and new early witnesses:** Beck 1790 runs to a ninth (B 8, Louis IX 9), the earliest ninth in the record; Gregory 1790 (London) has C 4, F 5, L1 6, thirty years before the Paris programme; Moréri variants in Schlegel's Mosheim 1780, Sartori 1790, the Naples *Cronologia* 1792, Giroud 1820; d'Éon 1774 numbers the Children's Crusade sixth. Reasons r43 (Beck 1802), r44 (*Cronologia*).
+3. **Corrections and new early witnesses:** Beck 1790 runs to a ninth (B 8, Louis IX 9), the earliest ninth in the record; Gregory 1790 (London) heads C 4, F 5, L1 6, but his text omits Damietta and leaves Tunis unnumbered, so it is a six by omission, not an early Paris seven (coded `other`); Moréri variants in Schlegel's Mosheim 1780, Sartori 1790, the Naples *Cronologia* 1792, Giroud 1820; d'Éon 1774 numbers the Children's Crusade sixth. Reasons r43 (Beck 1802), r44 (*Cronologia*).
 4. **Step 6:** 325 of 1,275 claims carry their own wording and locator. Russell 1831 has the full Henry VI nine.
 5. **Not borrowed:** no lending copy.
 
@@ -198,7 +198,8 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
 - [ ] Step 6, remainder: Barker, Gibbon, Saint-Allais, Chambers (no text layer), the *Complément* (MDZ), the Gallica items (Furetière 1701, the 1820 programme, the 1834 *Précis*); Caillot H6; Courtin C 5, D 6, B 6, L1
 - [x] Step 5, Strand C blind sweep 1750-1822 in archive.org and MDZ (2 December)
-- [ ] Strand C in Gallica when its bot check is gone; Gregory 1790 chapter text (is Tunis seventh?); d'Éon 1774 after the sixth
+- [ ] Strand C in Gallica when its bot check is gone; d'Éon 1774 after the sixth
+- [x] Gregory 1790 chapter text: is Tunis seventh? (2 December: no; Tunis unnumbered, Damietta absent; recoded `other`)
 - [ ] Rerun the D2 archive.org sweeps (`scripts/browser/archiveorg_d2.js`) and save the hit-level rows this time
 
 - [ ] Rename the repository to drop the trailing hyphen

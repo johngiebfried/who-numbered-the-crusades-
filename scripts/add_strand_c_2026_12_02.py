@@ -162,6 +162,8 @@ CL = [
     ("sc-1790-gregory-christian-church", "main", "C", "ordinal", "4", "Fourth Crusade—Conquest of Constantinople by the Crusaders", "vol. 2, ch. I (13th century), argument (archive.org djvu text)", {}),
     ("sc-1790-gregory-christian-church", "main", "F", "ordinal", "5", "Fifth Crusade under Frederic II.", "vol. 2, ch. I, argument", {}),
     ("sc-1790-gregory-christian-church", "main", "L1", "ordinal", "6", "Sixth Crusade under Lewis IX. of France", "vol. 2, ch. I, argument", {}),
+    ("sc-1790-gregory-christian-church", "main", "D", "absent", "", "Rome still continued to animate the languishing zeal of the European princes ... a new expedition undertaken; which was to be commanded by the Emperor Frederic II.", "vol. 2, ch. I, text after the 1202-04 section (archive.org djvu text)", {"notes": "Damietta and Andrew II not mentioned between the Fourth and Frederick II's expedition"}),
+    ("sc-1790-gregory-christian-church", "main", "L2", "unnumbered", "", "He therefore resolved upon a new expedition ... Lewis was the last of the European princes who embarked in the holy war", "vol. 2, ch. I, text (archive.org djvu text)", {}),
 
     ("sc-1792-cronologia-crociate", "main", "E1", "ordinal", "1", "Dell'origine, e del progresso della prima Crociata", "§ I (archive.org djvu text)", {}),
     ("sc-1792-cronologia-crociate", "main", "E2", "ordinal", "2", "lo costituì Commissario di quella seconda crociata", "§ II", {}),
@@ -304,6 +306,12 @@ for w in works:  # Beck 1790 read in full
                  notes=w["notes"] + " | [2026-12-02] Read in full (MDZ bsb10582876): the count runs on to a ninth, D 6, F 7, B 8, "
                        "L1 9 with Tunis under it; formerly coded moreri_eight from the first two slots. A nine with the Barons' "
                        "Crusade eighth; no code fits ('other'). Beck's Anleitung (1802) reports Frederick's crusade as fifth or sixth (r43).")
+for w in works:  # Gregory 1790: chapter text read the same day
+    if w["work_id"] == "sc-1790-gregory-christian-church" and w["scheme_family"] == "frederick_fifth_seven":
+        w.update(scheme_family="other", enumerates="yes", numbering_shorthand="C 4, F 5, L1 6",
+                 differing_slots="D,F,L1,L2", pages="ch. I (13th century): argument and text",
+                 how_verified="archive.org djvu text (browser); chapter argument and text",
+                 notes="Chapter argument: 'Fourth Crusade—Conquest of Constantinople by the Crusaders—Fifth Crusade under Frederic II.—Sixth Crusade under Lewis IX.' Same in the 1795 edition. The text, read the same day, numbers nothing: it never mentions Damietta or Andrew II, calls Frederick's crusade 'a new expedition' and Louis IX's of 1270 'a new expedition', and ends 'Lewis was the last of the European princes who embarked in the holy war'. The six is the narrative's sequence counted in the argument, not a seven with Frederick fifth: Damietta is absent, not merged or set aside, and Tunis has no number. Coded other (first coded frederick_fifth_seven by the C 4 + F 5 rule from the argument alone). Gibbon is cited for the 1204 revolution; the argument's wording not found in any other pre-1823 archive.org item.")
 write(DATA / "works.csv", wcols, works)
 
 ccols, claims = read(DATA / "claims.csv")
