@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-05 (late) — Strand E closed; schema rework scoped
+
+- **Strand E closed with option B** (the author's choice): gap-fill and page images, then close. The items still open are listed for the author in `notes/findings/2026-12-05-strand-e-close.md` §3.
+- **One work row per edition when the numbers differ.** Hübner 1697 (four) and 1698 (five) are separate rows; so are the Dublin index and the text of Gibbon.
+- **Maclaine's Mosheim (1765) is coded as a translation**, with its tables as the edition's own evidence; it is not evidence for Mosheim's Latin.
+- **No split of the schema at 1900** (the author raised it; rejected on the evidence of the odd-cases list). The period can be a filter or a validation rule.
+- **Schema rework order** (the author's decision): option 1, a claim-qualifier table, in a separate conversation; option 2, a referents layer, before Strand F coding; option 3, a witness layer, recorded as a future expansion. Scope: `notes/schema-rework-scope.md`. Startup prompt: `notes/startup-prompt-schema-rework-option-1.md`.
+
 ## 2026-12-05 (evening) — Strand E, Session 1 coding calls (Claude's, for the author to confirm)
 
 - **Sweep finds go in `census_frame = strand_e_sweep`** and are excluded from the frame rates, as the amendment says; a sweep find that is also a frame target (Fleury's discourse, EC04; Hénault, ET08) takes the frame instead.

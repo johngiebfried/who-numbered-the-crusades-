@@ -314,3 +314,6 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 ### 2026-12-05 (late): Gibbon's reading list, first pass
 Coded Le Beau 1776–81 (H6 as "ordinairement la quatrième", C fifth), the Dublin 1788 Gibbon index, and negative rows for Vertot, de Guignes, Hume, Robertson, Mailly. Reasons r45–r48. Frame statuses updated. 407 works, 1486 claims, 0 errors. Mosheim, Schröckh, Fleury HE t. XIII–XV, Hübner 1697 still not reached.
+
+### 2026-12-05 (late): Strand E closed (option B)
+Gap-fill: Hübner 1697 first edition (MDZ) counts four Haupt-Expeditiones, the 1698 edition five; Maclaine's Mosheim (1765) tables have C 4, D 5 and a second fifth for Louis IX; Schröckh XXV (1797) numbers to three; Fleury HE t. XIII–XVI negative; Gibbon's index entries are the same in the London quarto 1788 and octavo 1790. Page images confirmed for Macquer, Millot, Buddeus (1709 already has H6 4 and C 5), Desing (Num. 152; third dated 1160), Schoonebeek (6th and 7th on p. 166), Grand théâtre (t. III p. 321). Closing note, schema-oddities 15 revised and 17–18 added, schema rework scoped (options 1–2; witness layer as future expansion), startup prompt for option 1. 412 works, 1507 claims, 0 errors.
