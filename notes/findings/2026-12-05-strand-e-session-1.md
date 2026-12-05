@@ -35,7 +35,7 @@ Design (protocol amendment): ordinals 4–8 with every count noun and its OCR sp
 
 125 items in all, listed with a status in `data/strand_e/sweep_hits.csv`: 36 belong to coded rows (15 new or reread works), 20 are reprints or derivatives of a coded scheme (Moréri editions 1718–40, Collier, the *Universal Dictionary*, the *Dictionarium sacrum*, the Basel German Moréri of 1743), 29 are misdated nineteenth-century volumes, 36 use an ordinal for something else (Drake's voyages, Seleucid campaigns, imperial expeditions to Italy, Lenfant's crusades against the Hussites), 3 were not resolved.
 
-**German.** "vierte" to "achte" with Kreuzzug, Creutzzug, Kreutzzug, Creuzzug and Kreuzfahrt return nothing for 1600–1750. The only German hits are the Basel Moréri's "die vierte Creutzfahrt an. 1195" (1743). German ordinals before 1750 attach to Zug (Hübner 1702), Croisaden (1708) and Creutzfahrt, never to Kreuzzug.
+**German.** "vierte" to "achte" with Kreuzzug, Creutzzug, Kreutzzug, Creuzzug and Kreuzfahrt return nothing for 1600–1750. *Correction (Session 2, same evening):* the query set lacked the hyphenated *Creutz-Zug* and the plural *Croisaden*. With them, German ordinals appear in Buddeus's *Lexicon* (1709, *Creutzfahrt*), Hübner's *Lexicon* (1708, *Croisaden*), a Hübner-method church-history catechism (1733, *Creutz-Zug*, Moréri's eight) and Desing's *Auxilia historica* (1747, *Creutz-Zug*, Hübner's five). See `notes/findings/2026-12-05-strand-e-session-2.md`.
 
 **Latin.** The ordinal + *expeditio* hits are mostly other wars; the crusade hits are Miraeus, Besold and Calà. *Cruciata* with an ordinal does not occur; *Cruciatas expeditiones* is Miraeus's phrase.
 
@@ -43,7 +43,7 @@ Design (protocol amendment): ordinals 4–8 with every count noun and its OCR sp
 
 **H3 (origin by division) is sunk in its strong form.** The two oldest numbered series are a list inside a calendar entry (Miraeus 1622) and a column in a chronological table (Fuller 1639); neither follows a division of a narrative. Maimbourg's numbers partly track his books; Moréri's units are article headings.
 
-**H4 (count noun first) holds.** Miraeus numbers *expeditiones* that he has just said are called *Cruciatae*; Fuller numbers voyages; German ordinals attach to Zug and Creutzfahrt before Kreuzzug. No ordinal is attached to a collective.
+**H4 (count noun first) holds.** Miraeus numbers *expeditiones* that he has just said are called *Cruciatae*; Fuller numbers voyages. In German the ordinals attach to *Zug* (Hübner 1702), *Croisaden* (1708), *Creutzfahrt* (1709) and *Creutz-Zug* (1733) in the same decades; the claim made here first, that no ordinal took *Kreuzzug* before 1750, was wrong (Session 2). No ordinal is attached to a collective.
 
 **H2 (locus) gets an early lean toward lookup.** The first numbers sit in a calendar entry with marginal numerals, a chronological table, book summaries and index, article headings, and margins (the *Gran teatro*). Corneille, Lenfant, Fleury, Hermant and Besold number in running text. To be measured once the canon is coded.
 

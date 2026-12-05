@@ -2,6 +2,16 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-05 (late evening) — Strand E, Session 2 begun: threads A–C, sweep extension
+
+`notes/findings/2026-12-05-strand-e-session-2.md`. Twenty new rows, three citations.
+
+1. **Thread A, the modern fourth:** Fleury 1716 → Hénault 1746 → Macquer 1751 ("Quatrième Croisade", 1202) → Millot (English 1771, French 1773: C 4, L1 5). On the page of his fourth Millot quotes Fleury's sixth discourse. Daniel's *Histoire de France* (1722, 1729) counts the "cinq grandes Croisades" France led (E1–E3, L1 4, L2 5); Hénault's six is that five plus 1202–04.
+2. **Thread B:** Moréri's eight in German by 1709 (Buddeus, *Creutzfahrt*) and in a Hübner-method catechism of 1733 (*Creutz-Zug*). This corrects Session 1: German ordinals with *Kreuzzug* exist before 1750.
+3. **Thread C:** Desing's *Auxilia historica* (1747) has Hübner's five (F 4, L1 5). "Crociata Capitale" in the *Gran teatro* is the Italian translator's word; the French *Grand théâtre* (1703) has plain "Croisade".
+4. **Sweep extension (es/nl/pt):** Schoonebeek 1697 counts to an eleventh (Las Navas sixth, Tunis eleventh). Smids 1711 splits the Third. Butler in Spanish (1791) makes Damietta sixth.
+5. **Negatives:** Voltaire 1752 and Mézeray's *Histoire de France* have no ordinals. Velly's "Cinquième Croisade" margin is not found in the 1758–61 copies (flagged).
+
 ## 2026-12-05 (afternoon and evening) — Strand E, Session 1: origin works and the blind sweep
 
 Branch `strand-e-eighteenth-century` (PR #9). Details: `notes/findings/2026-12-05-strand-e-session-1.md`.
@@ -247,7 +257,8 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [x] Strand E, Session 1 (origin first) and the blind sweep 1600–1750 (5 December: Miraeus 1622 the oldest series; eight stated 1694; modern fourth 1716; `notes/findings/2026-12-05-strand-e-session-1.md`)
 - [ ] Strand E: Besold 1636 and Miraeus 1638 on the page; the 1609 *Origines* on the page; Fuller's list of authors (did he know Miraeus?)
 - [ ] Strand E: catalog correction (VD17, VD18, ESTC, CCFr) before Session 3; second coding of the origin rows; usage counts by decade 1650–1800
-- [ ] Strand E, Session 2: the canon (frame `e_canon`)
+- [ ] Strand E, Session 2: the canon (frame `e_canon`) — begun 5 December (thread A works); Gibbon's reading list next
+- [ ] Strand E threads: page images for Millot, Macquer, Buddeus, Desing, Schoonebeek, the *Grand théâtre*; the German original of the *Grand théâtre*; Hübner 1697
 - [ ] Enter the Michaud rows of 4 December with page locators
 - [ ] Frame and Fill conjectures 1, 3 and 5 (reading): prefaces of Fiedler 1834, Beale 1858 and White 1858, and the 1858 Locals syllabi and papers; "eighth", "tenth" and "eleventh crusade" metaphor sweeps by decade; Bréhier 1907, Larousse, the *Grande encyclopédie*, German encyclopedias after 1880
 - [ ] Frame and Fill conjectures 2 and 4: the founding revisions of each Wikipedia edition (Russian against Brockhaus–Efron); how far Mayer, Hehl, Jaspert and the *LexMA* headings number
