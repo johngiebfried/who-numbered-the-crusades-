@@ -17,3 +17,4 @@ A running list for the schema redesign the author expects once early print is be
 | 11 | One work's series mixes theatres of war | Daniel 1729, t. III index: "Quatriéme [Croisade] contre les Albigeois" after three Levant crusades | Claim under `count = alt`, `expedition_id` blank, `referent_text` names the Albigensian crusade |
 | 12 | A count of a subset, stated as a total ("the five great crusades in which France had the larger part") | Daniel 1722 and 1729 | `claim_type = total` with a note; no field records the scope of the total |
 | 13 | A prior-known claim that cannot be found again | Velly "Cinquième Croisade. 1244" (Google Books snippet, edition and page unknown) | Claim kept, flagged unconfirmed in the work's notes |
+| 14 | Translation is not a citation relation | *Gran teatro storico* 1722 from the French 1703 | `relation = follows` with "translates" in the note |
