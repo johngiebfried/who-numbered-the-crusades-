@@ -2,6 +2,37 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-05 (late) — Strand E closed; schema rework scoped
+
+- **Strand E closed with option B** (the author's choice): gap-fill and page images, then close. The items still open are listed for the author in `notes/findings/2026-12-05-strand-e-close.md` §3.
+- **One work row per edition when the numbers differ.** Hübner 1697 (four) and 1698 (five) are separate rows; so are the Dublin index and the text of Gibbon.
+- **Maclaine's Mosheim (1765) is coded as a translation**, with its tables as the edition's own evidence; it is not evidence for Mosheim's Latin.
+- **No split of the schema at 1900** (the author raised it; rejected on the evidence of the odd-cases list). The period can be a filter or a validation rule.
+- **Schema rework order** (the author's decision): option 1, a claim-qualifier table, in a separate conversation; option 2, a referents layer, before Strand F coding; option 3, a witness layer, recorded as a future expansion. Scope: `notes/schema-rework-scope.md`. Startup prompt: `notes/startup-prompt-schema-rework-option-1.md`.
+
+## 2026-12-05 (evening) — Strand E, Session 1 coding calls (Claude's, for the author to confirm)
+
+- **Sweep finds go in `census_frame = strand_e_sweep`** and are excluded from the frame rates, as the amendment says; a sweep find that is also a frame target (Fleury's discourse, EC04; Hénault, ET08) takes the frame instead.
+- **Moréri derivatives found by the sweep are not coded as works** (Collier 1701, the *Universal Dictionary* 1703, the *Dictionarium sacrum* 1704 and 1723, Moréri 1718–40): they repeat a scheme already in the record and are listed in `sweep_hits.csv` for the usage counts.
+- **Uses with another referent** (Lenfant's crusades against the Hussites, Geddes's Ethiopian "fifth Croisade", de Coetlogon's Spanish "sixth Croisade") are logged in `sweep_hits.csv` as `other_referent`, not coded.
+- **Lenfant's sixth** is coded C 6 and D 6 (`shared_with` each other): his text runs Innocent III's crusade from Zara through Lateran IV and "continued under Honorius III, then under Gregory IX". Frederick II and the Barons are not named and stay uncoded.
+- **Rondet's index** keeps its `sr-1758` row and date; the archive.org copy's 1741 date is wrong (its title names the 36 volumes with Fabre's).
+- **A translation's ordinal stays with the translation** (Jurieu 1687, English; *L'uomo di un libro* 1718 and the *Gran teatro storico* 1722, Italian): it is not evidence for the original.
+- **A work found by following a citation** (Miraeus's *Fasti Belgici*, 1622, cited by Besold) goes in `strand_e_sweep` with the citation in its notes; the sweep did not find it directly.
+- **Besold's citation of Miraeus's ten** is coded as a `reported` total of 10, since it is a count he attributes to another author; his own numbered paragraphs are his `main` count.
+- **New tradition value `Southern Netherlands`** for Miraeus (Brussels, Antwerp), rather than forcing `Belgium/Netherlands (French-derived)`.
+
+## 2026-12-05 — Strand E (taken by the author on Claude's recommendations)
+
+- **New fields in companion tables** (`data/strand_e/claim_loci.csv`, `claim_attrs.csv`, `work_attrs.csv`, `divisions.csv`) for the life of the strand, not columns of `claims.csv` or `works.csv`. Reason: a claim can have several loci, which a column cannot hold cleanly.
+- **Decision D relaxed for Strand E rows.** An `unnumbered` claim is recorded for every post-Third expedition a Strand E work narrates, with its naming mode. Reason: without it "no number" and "named instead" cannot be told apart, and the share of narrating works that number has no denominator.
+- **Canon scope.** Crusade volumes plus the whole work's apparatus.
+- **Commits.** Analysis scripts first on `strand-e-eighteenth-century`; Michaud rows once reopened for locators.
+- **1801–1809.** Prize essays, Tytler 1801 and Pinnock 1800 as flagged closing witnesses; Millot's later editions to the next strand.
+- **Pre-1639 check** added (Herold 1549, Du Préau 1573, Bongars 1611).
+- **Frame size, option (b).** Tier 1 in full (76), a seeded random sample of 20 from tier 2, the other 55 listed as unread and excluded from every rate.
+- **Session 1 reordered** to the origin questions (division test, Moréri 1674–94, Hofmann, Pufendorf, English Moréri, pre-1639), since they could move the origin of the frame before the genre questions are read against it.
+
 ## 2026-12-02 — Data model v2 (decisions A–E taken as recommended; the author left them to Claude's judgment)
 
 - **The numbering record is `claims.csv`** (one row per assertion, with its own evidence). The slot columns, `numberings.csv` and `numbering_profile.csv` are derived and checked in CI. Reason: per-claim evidence, parallel counts, all thirteen expeditions, and "unnumbered", "absent" and "not read" as data instead of blanks. Supersedes "the slot columns are the record" (28 November) and the planned `status` values and `evidence.csv`.
