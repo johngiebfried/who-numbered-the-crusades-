@@ -207,7 +207,7 @@ c01424,summary,t. I sommaire,no,
 c01425,summary,t. I sommaire,no,
 c01426,narrative,t. I p. 184,no,
 c01426,margin,t. I p. 184: 'Quatrieme croisade inutile',no,
-c01426,summary,t. I sommaire,no,
+c01426,summary,"t. I sommaire p. xj, leaf 36",yes,"https://iiif.archive.org/iiif/lmensdelhistoir00xavigoog$36/full/900,/0/default.jpg"
 c01427,summary,t. I sommaire,no,
 c01428,narrative,t. I,no,
 c01429,summary,t. I sommaire,no,
@@ -218,9 +218,9 @@ c01434,narrative,p. 166,no,
 c01435,narrative,p. 167,no,
 c01436,narrative,p. 167,no,
 c01437,narrative,p. 167,no,
-c01438,narrative,p. 168,no,
-c01439,narrative,p. 168,no,
-c01440,narrative,p. 168,no,
+c01438,narrative,"p. 166, leaf 216",yes,"https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$216/full/1400,/0/default.jpg"
+c01439,narrative,"p. 166, leaf 216",yes,"https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$216/full/1400,/0/default.jpg"
+c01440,narrative,"p. 168, leaf 218",yes,"https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$218/full/1400,/0/default.jpg"
 c01441,narrative,p. 169,no,
 c01442,narrative,p. 170,no,
 c01443,table,chronological register,no,
@@ -229,7 +229,7 @@ c01445,table,chronological register,no,
 c01446,narrative,life of St Francis,no,
 c01447,narrative,s.v.,no,
 c01448,narrative,s.v.,no,
-c01449,narrative,p. 767,no,
+c01449,narrative,p. 767,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"
 c01450,narrative,s.v.,no,
 c01451,narrative,XII. Seculum,no,
 c01452,narrative,XII. Seculum,no,
@@ -237,11 +237,11 @@ c01453,narrative,p. 458,no,
 c01454,narrative,q. XXII,no,
 c01455,narrative,XIII. Seculum,no,
 c01456,narrative,XIII. Seculum,no,
-c01457,narrative,Num. 182,no,
-c01458,narrative,Num. 182,no,
-c01459,narrative,Num. 182,no,
-c01460,narrative,Num. 182,no,
-c01461,narrative,"t. II, 1202",no,
+c01457,narrative,"p. 508, Num. 152",yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"
+c01458,narrative,"p. 508, Num. 152",yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"
+c01459,narrative,"p. 508, Num. 152",yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"
+c01460,narrative,"p. 509, Num. 152",yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00511/full/,1600/0/default.jpg"
+c01461,narrative,"t. II p. 2 (1202), leaf 14",yes,https://iiif.archive.org/iiif/abregchronologi00macqgoog$14/full/max/0/default.jpg
 c01462,narrative,t. II,no,
 c01463,narrative,"t. III, 1202",no,
 c01464,narrative,t. III,no,
@@ -270,3 +270,26 @@ c01484,narrative,vol. I,no,
 c01485,narrative,vol. I,no,
 c01486,narrative,vol. I,no,
 c01487,narrative,t. I,no,
+c01488,narrative,p. 597,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00659/full/,1600/0/default.jpg"
+c01489,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
+c01490,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
+c01491,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
+c01492,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
+c01493,narrative,p. 597,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00659/full/,1600/0/default.jpg"
+c01494,narrative,p. 601,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032498_00715/full/,1600/0/default.jpg"
+c01495,narrative,p. 601,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032498_00715/full/,1600/0/default.jpg"
+c01496,narrative,p. 601,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032498_00715/full/,1600/0/default.jpg"
+c01497,narrative,p. 600,no,
+c01498,narrative,vol. I,no,
+c01499,narrative,vol. I,no,
+c01499,margin,vol. I,no,
+c01500,table,vol. II p. 604 (leaf 613),yes,https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg
+c01501,table,vol. II p. 604 (leaf 613),yes,https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg
+c01502,table,vol. II p. 604 (leaf 613),yes,https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg
+c01503,running_head,pp. 61-67,no,
+c01504,running_head,p. 109,no,
+c01505,running_head,pp. 127-129,no,
+c01506,narrative,t. XIV,no,
+c01507,narrative,p. 767,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"
+c01508,narrative,p. 767,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"
+c01467,margin,"t. III p. 321, margin 'Quatriéme Croisade' at Richard and Philip, leaf 882",yes,"https://iiif.archive.org/iiif/gri_33125008523843$882/pct:0,58,40,14/full/0/default.jpg"

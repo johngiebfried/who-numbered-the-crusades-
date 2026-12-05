@@ -934,6 +934,100 @@ REASONS = [
          phrase="Strictius haec omnia contraxit Aubertus Miraeus ... qui decem Cruciatas expeditiones recenset", verification="full_text", source="archive.org bub_gb__FE225h4GS0C, p. 95 (image)", notes="the earliest attribution of a crusade count to its source"),
 ]
 
+# Option B gap-fill (5 Dec, morning of 6th local): Hübner 1697/1698, Maclaine's Mosheim 1765, Schröckh 1797, Fleury HE t. XIII-XVI
+HU7, HU8 = "se-1697-huebner-kurtze-fragen", "se-1698-huebner-kurtze-fragen"
+MAC, SCH, FHE = "se-1765-maclaine-mosheim", "se-1797-schroeckh-kg-25", "se-1707-fleury-he-13-16"
+MDZ = lambda b, n: f"https://api.digitale-sammlungen.de/iiif/image/v2/{b}_{n:05d}/full/,1600/0/default.jpg"
+I_ = lambda loc, p, url: [(loc, p, "yes", url)]
+TH = dict(signature_match="no", research_pass=SRC)
+WORKS += [
+    dict(work_id=HU7, label="Johann Hübner, Kurtze Fragen aus der Politischen Historia, Theil I (Leipzig: Göze, 1697), first edition", author="Johann Hübner",
+         work="Kurtze Fragen aus der Politischen Historia, den Lehrenden und Lernenden zur Erleichterung aufgesetzet, Theil I", edition="first edition", year_label="1697", year_sort="1697",
+         place_publisher="Leipzig: Göze", volume="1", pages="597-598 (Das V. Buch, III. Stück vom Käyserthum im Orient, Fragen XV-XVI)", language="German", tradition="Germany", genre="School",
+         enumerates="yes", numbering_shorthand="E1 1 (dated 1099), E2 2, E3 3, F 4 ('welchen hernach ... Ludovicus IX. weiter fortsetzte'); 'ihrer viere'", highest_ordinal="4",
+         how_verified="MDZ page images (IIIF), bsb10032494, canvases 659-660", url="https://www.digitale-sammlungen.de/en/view/bsb10032494?page=659",
+         title_page_checked="no", verification_level="full_text", census_frame="strand_e_thread", scheme_family="", **TH,
+         notes="The first edition, read in page images: 'wenn man die Haupt-Expeditiones rechnen will / so sind ihrer viere gewesen'; 'Der erste Zug geschahe Anno 1099' (sic) under Godfrey; 'Der andre Zug ... 1147' (Conrad III, Louis VII); 'Der dritte Zug ... 1189' (Barbarossa, Philip II, Richard I); 'Der vierdte Zug geschahe Anno 1230 zur Zeit Kaysers Friderici II. welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte'. Louis IX's crusade is a continuation of the fourth, not a fifth. The Gleditsch edition of 1698 (se-1698-huebner-kurtze-fragen) splits it off and counts five."),
+    dict(work_id=HU8, label="Johann Hübner, Kurtze Fragen aus der Politischen Historia, Theil I (Leipzig: Gleditsch, 1698)", author="Johann Hübner",
+         work="Kurtze Fragen aus der Politischen Historia, biß auff den Friedens-Schluß zu Ryswyck continuiret, Theil I", edition="Gleditsch edition", year_label="1698", year_sort="1698",
+         place_publisher="Leipzig: Gleditsch", volume="1", pages="600-601", language="German", tradition="Germany", genre="School",
+         enumerates="yes", numbering_shorthand="E3 3, F 4, L1 5; 'ihrer Fünffe'", highest_ordinal="5",
+         how_verified="MDZ page image (IIIF), bsb10032498, canvas 715; search API for canvas 714", url="https://www.digitale-sammlungen.de/en/view/bsb10032498?page=715",
+         title_page_checked="no", verification_level="full_text", census_frame="strand_e_thread", scheme_family="", **TH,
+         notes="One year after the first edition the count is five: 'so sind ihrer Fünffe gewesen' (canvas 714, search API text); p. 601 (image): 'Der vierdte Zug geschahe Anno 1230 zur Zeit Kaysers Friderici II. in welchem Jerusalem zwar wieder erobert / aber auch bald wieder verlohren ward. Der fünffte Zug geschahe Anno 1248 ... Die Haupt-Person war Ludovicus IX.' The 1702 copy already in the record (se-1702-huebner-kurtze-fragen) has the same text."),
+    dict(work_id=MAC, label="Mosheim, An Ecclesiastical History, trans. Archibald Maclaine (London 1765), vols. I-II", author="Johann Lorenz von Mosheim; trans. Archibald Maclaine",
+         work="An Ecclesiastical History, Antient and Modern ... translated from the original Latin ... with notes, and chronological tables", edition="first edition of Maclaine's translation, 2 vols 4to",
+         year_label="1765", year_sort="1765", place_publisher="London (imprint not read)", volume="1-2", pages="vol. I text, cent. XI-XIII; vol. II p. 604 (Chronological Tables, Cent. XIII)",
+         language="English", tradition="Britain", genre="Church history", enumerates="partial",
+         numbering_shorthand="text: E2 2, E3 3 ('third expedition'), 'the last'; tables: C 4, D 5, L1 5 (two fifths)", highest_ordinal="5",
+         how_verified="archive.org djvu text (browser) of ECCO copies, vols. 1-2; vol. II leaf 613 image viewed", url="https://archive.org/details/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2",
+         title_page_checked="yes_ocr", verification_level="full_text", census_frame="e_canon", scheme_family="", **TH,
+         notes="Translation: evidence for this edition only, not for Mosheim's Latin. Text (vol. I): 'this second crusade', 'A third crusade undertaken' (margin), 'The third expedition was undertaken, A. D. 1189', then 'The last expedition of this kind'. The Chronological Tables at the end of vol. II, Cent. XIII, column 'Remarkable Events' (p. 604, image): 'A Fourth Crusade is undertaken by the French and Venetians'; 'A Fifth Crusade, which is carried on by the confederate arms of Italy and Germany. Damietta taken'; 'The Fifth Crusade undertaken by Lewis IX, who retakes Damietta'. Two fifths, and no number for Frederick II. Whether the tables are Maclaine's or Mosheim's was not checked; the title page advertises them as part of this edition. The earliest English witness in the record for C 4 and D 5 (Gibbon's slots) before Gibbon."),
+    dict(work_id=SCH, label="J. M. Schröckh, Christliche Kirchengeschichte, Theil XXV (Leipzig 1797)", author="Johann Matthias Schröckh",
+         work="Christliche Kirchengeschichte, Fünf und zwanzigster Theil", year_label="1797", year_sort="1797", place_publisher="Leipzig: Schwickert", volume="25",
+         pages="running heads pp. 61-129", language="German", tradition="Germany", genre="Church history", enumerates="partial",
+         numbering_shorthand="E1 1, E2 2, E3 3 (running heads); Theile XXVI-XXIX unnumbered", highest_ordinal="3",
+         how_verified="archive.org djvu text (browser), 10027536bsb (Theil 25); 10027537bsb-10027540bsb (Theile 26-29) scanned", url="https://archive.org/details/10027536bsb",
+         title_page_checked="yes_ocr", verification_level="full_text", census_frame="e_canon", scheme_family="", **TH,
+         notes="Running heads: 'Erster Kreuzzug im Jahr 1096', 'Zweyter Kreuzzug im Jahr 1147', 'Dritter Kreuzzug im Jahr 1189'. The index gives Louis IX 'ein zweyter Kreuzzug' (his second; person-relative, not coded). Theile XXVI-XXIX, which cover Innocent III to the later thirteenth century, have no crusade ordinals: 'einem neuen Kreuzzuge', 'des ersten Kreuzzugs' only. A Protestant academic church history that stops numbering at three, like the high-register histories."),
+    dict(work_id=FHE, label="Claude Fleury, Histoire ecclésiastique, t. XIII-XVI (Paris 1707-1715)", author="Claude Fleury",
+         work="Histoire ecclésiastique, t. XIII (1053-1099), XIV (1099-1153), XV (1153-1197), XVI (1198-1230)", year_label="1707-1715", year_sort="1707",
+         place_publisher="Paris (imprint not read)", volume="13-16", language="French", tradition="France", genre="Church history", enumerates="no",
+         numbering_shorthand="only 'la première croisade' and 'le premier voyage'",
+         how_verified="archive.org djvu text (browser), bub_gb_bD0aM9iitukC, bub_gb_8XoRejssGDkC, bub_gb_GmLs57Rum2oC, bub_gb_9TSXecuIIMcC", url="https://archive.org/details/bub_gb_8XoRejssGDkC",
+         title_page_checked="yes_ocr", verification_level="full_text", census_frame="e_canon", scheme_family="", **TH,
+         notes="The narrative volumes of the first edition number nothing past the first: 'à la première croisade' (t. XIV), 'Pendant les premières croisades', 'auteur de la première croisade' (t. XV); the crusaders' journeys are 'voyages'. Fleury's fourth (1716) is in the discourse that prefaces t. XVIII-XX, not in the history (se-1716-fleury-discours-croisades)."),
+]
+ATTRS += [
+    dict(work_id=HU7, frame_id="", register="school", audience="pupils", confession="protestant", division_match="n/a", prior_known="no", notes="thread C"),
+    dict(work_id=HU8, frame_id="", register="school", audience="pupils", confession="protestant", division_match="n/a", prior_known="no", notes="thread C"),
+    dict(work_id=MAC, frame_id="EC20", register="erudite", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id=SCH, frame_id="EC22", register="erudite", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id=FHE, frame_id="EC03", register="erudite", audience="general", confession="catholic", division_match="n/a", prior_known="no"),
+]
+CL += [
+    (HU7, "main", "E1", "ordinal", "1", "Der erste Zug geschahe Anno 1099 zur Zeit Kaysers Henrici IV. als Godofredus von Bouillon die Armee commandirte", "p. 597", {"notes": "dated 1099 in print"}, I_("narrative", "p. 597", MDZ("bsb10032494", 659)), "Zug", "ordinal"),
+    (HU7, "main", "E2", "ordinal", "2", "Der andre Zug geschach Anno 1147. zur Zeit Kaysers Conradi III.", "p. 598", {}, I_("narrative", "p. 598", MDZ("bsb10032494", 660)), "Zug", "ordinal"),
+    (HU7, "main", "E3", "ordinal", "3", "Der dritte Zug geschach Anno 1189. zur Zeit Kaysers Friderici Barbarossae", "p. 598", {}, I_("narrative", "p. 598", MDZ("bsb10032494", 660)), "Zug", "ordinal"),
+    (HU7, "main", "F", "ordinal", "4", "Der vierdte Zug geschahe Anno 1230. zur Zeit Kaysers Friderici II. welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte", "p. 598",
+     {"shared_with": "L1", "notes": "Louis IX's crusade a continuation of the fourth"}, I_("narrative", "p. 598", MDZ("bsb10032494", 660)), "Zug", "ordinal"),
+    (HU7, "main", "L1", "ordinal", "4", "welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte", "p. 598", {"shared_with": "F"}, I_("narrative", "p. 598", MDZ("bsb10032494", 660)), "Zug", "ordinal"),
+    (HU7, "main", "", "total", "4", "wenn man die Haupt-Expeditiones rechnen will / so sind ihrer viere gewesen", "p. 597", {}, I_("narrative", "p. 597", MDZ("bsb10032494", 659)), "Expeditiones", "ordinal"),
+    (HU8, "main", "E3", "ordinal", "3", "Der dritte Zug geschach Anno 1189.", "p. 601", {}, I_("narrative", "p. 601", MDZ("bsb10032498", 715)), "Zug", "ordinal"),
+    (HU8, "main", "F", "ordinal", "4", "Der vierdte Zug geschahe Anno 1230. zur Zeit Kaysers Friderici II.", "p. 601", {}, I_("narrative", "p. 601", MDZ("bsb10032498", 715)), "Zug", "ordinal"),
+    (HU8, "main", "L1", "ordinal", "5", "Der fünffte Zug geschahe Anno 1248 ... Die Haupt-Person war Ludovicus IX.", "p. 601", {}, I_("narrative", "p. 601", MDZ("bsb10032498", 715)), "Zug", "ordinal"),
+    (HU8, "main", "", "total", "5", "wenn man die Haupt-Expeditiones rechnen will / so sind ihrer Fünffe gewesen", "p. 600 (canvas 714, search API text)", {}, N("p. 600"), "Expeditiones", "ordinal"),
+    (MAC, "main", "E2", "ordinal", "2", "Such was the unhappy issue of this second crusade", "vol. I, cent. XII", {}, N("vol. I"), "crusade", "ordinal"),
+    (MAC, "main", "E3", "ordinal", "3", "The third expedition was undertaken, A. D. 1189", "vol. I, cent. XII; margin 'A third crusade undertaken'", {}, [("narrative", "vol. I", "no", ""), ("margin", "vol. I", "no", "")], "expedition", "ordinal"),
+    (MAC, "main", "C", "ordinal", "4", "A Fourth Crusade is undertaken by the French and Venetians", "vol. II p. 604, Chronological Tables, Cent. XIII", {}, I_("table", "vol. II p. 604 (leaf 613)", "https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg"), "Crusade", "ordinal"),
+    (MAC, "main", "D", "ordinal", "5", "A Fifth Crusade, which is carried on by the confederate arms of Italy and Germany. Damietta taken", "vol. II p. 604", {}, I_("table", "vol. II p. 604 (leaf 613)", "https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg"), "Crusade", "ordinal"),
+    (MAC, "main", "L1", "ordinal", "5", "The Fifth Crusade undertaken by Lewis IX, who retakes Damietta", "vol. II p. 604", {"notes": "a second 'fifth' in the same column; Frederick II unnumbered"}, I_("table", "vol. II p. 604 (leaf 613)", "https://iiif.archive.org/iiif/bim_eighteenth-century_an-ecclesiastical-histor_mosheim-johann-lorenz_1765_2$613/full/max/0/default.jpg"), "Crusade", "ordinal"),
+    (SCH, "main", "E1", "ordinal", "1", "Erster Kreuzzug im Jahr 1096", "running heads pp. 61-67", {}, [("running_head", "pp. 61-67", "no", "")], "Kreuzzug", "ordinal+date"),
+    (SCH, "main", "E2", "ordinal", "2", "Zweyter Kreuzzug im Jahr 1147", "running head p. 109", {}, [("running_head", "p. 109", "no", "")], "Kreuzzug", "ordinal+date"),
+    (SCH, "main", "E3", "ordinal", "3", "Dritter Kreuzzug im Jahr 1189", "running heads pp. 127-129", {}, [("running_head", "pp. 127-129", "no", "")], "Kreuzzug", "ordinal+date"),
+    (FHE, "main", "E1", "ordinal", "1", "pour éviter l'inconvénient de ceux qui suivirent témérairement Pierre l'ermite à la première croisade", "t. XIV", {}, N("t. XIV"), "croisade", "ordinal"),
+    ("se-1709-buddeus-lexicon", "main", "H6", "ordinal", "4", "Die vierdte Creutzfahrt wurde an. 1195 angefangen vom Käyser Henrico VI nach Saladini tode", "s.v. CREUTZFAHRT, p. 767",
+     {}, I_("narrative", "p. 767", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"), "Creutzfahrt", "ordinal"),
+    ("se-1709-buddeus-lexicon", "main", "C", "ordinal", "5", "Die fünffte Creutzfahrt ließ an. 1198 der Pabst Innocentius III [predigen] ... an. 1202 ihre erste verrichtung, da sie den Venetianern Zara eroberten", "s.v. CREUTZFAHRT, p. 767",
+     {}, I_("narrative", "p. 767", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"), "Creutzfahrt", "ordinal"),
+]
+# image checks and corrected locators for rows coded earlier in Session 2 (claim_id, locus, page, url)
+LOCI_FIX = [
+    ("c01461", "narrative", "t. II p. 2 (1202), leaf 14", "https://iiif.archive.org/iiif/abregchronologi00macqgoog$14/full/max/0/default.jpg"),
+    ("c01426", "summary", "t. I sommaire p. xj, leaf 36", "https://iiif.archive.org/iiif/lmensdelhistoir00xavigoog$36/full/900,/0/default.jpg"),
+    ("c01449", "narrative", "p. 767", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11022154_00793/pct:50,55,50,45/full/0/default.jpg"),
+    ("c01457", "narrative", "p. 508, Num. 152", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"),
+    ("c01458", "narrative", "p. 508, Num. 152", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"),
+    ("c01459", "narrative", "p. 508, Num. 152", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00510/full/,1600/0/default.jpg"),
+    ("c01460", "narrative", "p. 509, Num. 152", "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11282144_00511/full/,1600/0/default.jpg"),
+    ("c01438", "narrative", "p. 166, leaf 216", "https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$216/full/1400,/0/default.jpg"),
+    ("c01439", "narrative", "p. 166, leaf 216", "https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$216/full/1400,/0/default.jpg"),
+    ("c01440", "narrative", "p. 168, leaf 218", "https://iiif.archive.org/iiif/ned-kbn-all-00001422-001$218/full/1400,/0/default.jpg"),
+    ("c01467", "margin", "t. III p. 321, margin 'Quatriéme Croisade' at Richard and Philip, leaf 882", "https://iiif.archive.org/iiif/gri_33125008523843$882/pct:0,58,40,14/full/0/default.jpg"),
+]
+CLAIM_FIX = {"c01438": dict(locator="p. 166"), "c01439": dict(locator="p. 166"), "c01440": dict(locator="p. 168"),
+             "c01457": dict(locator="p. 508, Num. 152"), "c01458": dict(locator="p. 508, Num. 152", notes="dated 1160 in print"), "c01459": dict(locator="p. 508, Num. 152"), "c01460": dict(locator="p. 509, Num. 152")}
+
 # Lenfant's three contents-only claims get their referents now
 PATCH = {
     "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",
@@ -1109,3 +1203,29 @@ if REASONS:
     with open(_p, "w", newline="", encoding="utf-8") as f:
         w = _csv.DictWriter(f, fieldnames=_cols, lineterminator="\n"); w.writeheader(); w.writerows(_rows)
     print("reasons", len(_rows))
+
+
+# image-check upserts for earlier rows (idempotent)
+try:
+    LOCI_FIX
+except NameError:
+    LOCI_FIX = []
+if LOCI_FIX:
+    lcols, loci_rows = read(SE / "claim_loci.csv")
+    for cid, locus, page, url in LOCI_FIX:
+        hit = [r for r in loci_rows if r["claim_id"] == cid and r["locus"] == locus]
+        if hit:
+            hit[0].update(page=page, image_checked="yes", image_url=url)
+        else:
+            loci_rows.append(dict(claim_id=cid, locus=locus, page=page, image_checked="yes", image_url=url))
+    write(SE / "claim_loci.csv", lcols, loci_rows)
+    ccols, claims = read(DATA / "claims.csv")
+    for c in claims:
+        if c["claim_id"] in CLAIM_FIX:
+            f = dict(CLAIM_FIX[c["claim_id"]])
+            n = f.pop("notes", None)
+            c.update(f)
+            if n and n not in c["notes"]:
+                c["notes"] = (c["notes"] + " | " if c["notes"] else "") + n
+    write(DATA / "claims.csv", ccols, claims)
+    print("loci fixes", len(LOCI_FIX))

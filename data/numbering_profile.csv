@@ -378,7 +378,7 @@ se-1697-schoonebeek-krygsorders,other,C,,other,main,11,
 se-1711-smids-schatkamer,other,none,,,main,4,
 se-1791-butler-vidas,none,none,,,main,6,
 se-1722-gran-teatro-storico,other,other,,,main,8,
-se-1709-buddeus-lexicon,none,none,,,main,8,
+se-1709-buddeus-lexicon,H6,C,,,main,8,
 se-1733-heinsius-kurtze-fragen,H6,none,,,main,8,8
 se-1747-desing-auxilia,other,other,,,main,5,
 se-1751-macquer-abrege-eccl,C,none,,,main,4,
@@ -391,3 +391,8 @@ se-1756-deguignes-huns,none,none,,,main,1,
 se-1762-hume-england,none,none,,,main,2,
 se-1769-robertson-view,none,none,,,main,1,
 se-1780-mailly-esprit,none,none,,,main,1,
+se-1697-huebner-kurtze-fragen,other,none,,,main,4,4
+se-1698-huebner-kurtze-fragen,other,other,,,main,5,5
+se-1765-maclaine-mosheim,C,other,,,main,5,
+se-1797-schroeckh-kg-25,none,none,,,main,3,
+se-1707-fleury-he-13-16,none,none,,,main,1,
