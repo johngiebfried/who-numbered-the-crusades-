@@ -12,7 +12,7 @@ sa-1702-moreri,H6,none,,,main,4,
 sa-de-1704-huebner,none,none,,,main,1,8
 sa-1708-furetiere,none,none,,,main,1,8
 1709-g-c-muller,none,none,,,main,,5
-sr-1724-lenfant-concile-pise,none,other,,,main,8,
+sr-1724-lenfant-concile-pise,other,other,,,main,8,
 sa-1727-furetiere,none,none,,,main,1,8
 sa-1728-chambers,H6,C,,,main,8,8
 sa-1732-moreri,H6,C,,,main,8,
@@ -21,7 +21,7 @@ sa-1743-trevoux,H6,C,,,main,8,8
 sa-1752-trevoux,H6,C,,,main,8,8
 sr-1755-velly-histoire-france,none,other,,,main,5,
 sa-de-1756-broughton-lexicon,H6,C,,,main,7,
-sr-1758-fleury-rondet-table,none,none,,,main,6,
+sr-1758-fleury-rondet-table,H6,C,,,main,7,
 sa-1759-moreri,none,none,,,main,8,
 sa-1771-eb1,none,none,,,main,1,8
 sa-1771-trevoux,H6,C,,,main,8,8
@@ -356,3 +356,11 @@ se-1682-pufendorf-einleitung,none,none,named_unnumbered,,main,,
 se-1695-pufendorf-english,none,none,,,main,1,
 se-1702-huebner-kurtze-fragen,other,other,,,main,5,5
 se-1708-huebner-lexicon,none,none,,,main,,8
+se-1694-corneille-arts,H6,C,,,main,8,8
+se-1716-fleury-discours-croisades,C,none,,,main,4,
+se-1746-henault-abrege,C,other,,,main,6,
+se-1699-hermant-conciles,H6,none,,,main,4,
+se-1706-echard-roman-history-4,other,none,,,main;reported,3,
+se-1742-broughton-dictionary,H6,none,,,main,8,8
+se-1687-jurieu-accomplishment,other,C,,,main,5,
+se-1744-torchet-marine,other,C,,,main,5,

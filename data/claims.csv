@@ -21,10 +21,10 @@ c00019,sa-de-1704-huebner,main,,total,8,,,,Man zehlet acht Croiſaden,,claim,ful
 c00020,sa-1708-furetiere,main,E1,ordinal,1,,,,,,work,snippet,2026-11-10,,from v1 highest_ordinal '1'
 c00021,sa-1708-furetiere,main,,total,8,,,,On compte huit Croisades.,,claim,snippet,2026-11-10,,v1 stated_count
 c00022,1709-g-c-muller,main,,total,5,,,,,,work,unverified,,,v1: Five
-c00023,sr-1724-lenfant-concile-pise,main,H6,ordinal,5,,,,,,work,snippet,2026-11-23,,
-c00024,sr-1724-lenfant-concile-pise,main,,ordinal,6,,,not identified (section in the contents),,p. 48 (contents),work,snippet,2026-11-23,,
-c00025,sr-1724-lenfant-concile-pise,main,,ordinal,7,,,not identified (section in the contents),,p. 48 (contents),work,snippet,2026-11-23,,
-c00026,sr-1724-lenfant-concile-pise,main,,ordinal,8,,,not identified (section in the contents),Huitieme Croisade,p. 48 (contents),claim,snippet,2026-11-23,,
+c00023,sr-1724-lenfant-concile-pise,main,H6,ordinal,5,,,,On rapporte à l'an 1195 une cinquième Croisade ordonnée par Celestin III. Les Chrétiens y reprirent Antioche,"Livre IV, § XVI[I], p. 65",claim,full_text,2026-12-05,Claude,
+c00024,sr-1724-lenfant-concile-pise,main,C,ordinal,6,,D,,Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième,"Livre IV, § XVII, pp. 65-66",claim,full_text,2026-12-05,Claude,"Innocent III's crusade from Zara and Constantinople through Lateran IV and its continuation under Honorius III and Gregory IX, one sixth"
+c00025,sr-1724-lenfant-concile-pise,main,L1,ordinal,7,,,,La Septième fut ordonnée par Innocent IV dans le Concile de Lyon tenu en 1245. Louis IX ... y alla,"Livre IV, § XVIII, p. 66",claim,full_text,2026-12-05,Claude,
+c00026,sr-1724-lenfant-concile-pise,main,L2,ordinal,8,last,,,La huitième Croisade se fit par ordre de Clement IV en 1268 ... Louis IX fit encore le voyage ... Il y mourut en 1270,"Livre IV, § XIX, p. 66",claim,full_text,2026-12-05,Claude,
 c00027,sa-1727-furetiere,main,E1,ordinal,1,,,,,,work,snippet,2026-11-10,,from v1 highest_ordinal '1'
 c00028,sa-1727-furetiere,main,,total,8,,,,On compte huit Croisades.,,claim,snippet,2026-11-10,,v1 stated_count
 c00029,sa-1728-chambers,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
@@ -65,7 +65,7 @@ c00063,sa-de-1756-broughton-lexicon,main,C,ordinal,5,,,,,,work,full_text,2026-11
 c00064,sa-de-1756-broughton-lexicon,main,D,ordinal,6,,F,,,,work,full_text,2026-11-27,,
 c00065,sa-de-1756-broughton-lexicon,main,F,ordinal,6,,D,,,,work,full_text,2026-11-27,,
 c00066,sa-de-1756-broughton-lexicon,main,L1,ordinal,7,,,,,,work,full_text,2026-11-27,,
-c00067,sr-1758-fleury-rondet-table,main,D,ordinal,6,,,,,,work,snippet,2026-11-23,,
+c00067,sr-1758-fleury-rondet-table,main,D,ordinal,6,,,,1217. Sixième croisade. 17. Alcaçar en Portugal prise sur les Maures par les croisés ... Prise de Damiette par les croisés,"chronological table, LXXVII.17",claim,full_text,2026-12-05,Claude,
 c00068,sa-1759-moreri,main,L2,ordinal,8,,,,,,work,snippet,2026-11-10,,
 c00069,sa-1771-eb1,main,E1,ordinal,1,,,,,,work,full_text,2026-11-09,,from v1 highest_ordinal '1'
 c00070,sa-1771-eb1,main,,total,8,,,,They reckon eight croisades for the conquest of the holy land,,claim,full_text,2026-11-09,,v1 stated_count
@@ -1323,3 +1323,42 @@ c01321,se-1702-huebner-kurtze-fragen,main,F,ordinal,4,,,,Der vierdte Zug geschah
 c01322,se-1702-huebner-kurtze-fragen,main,L1,ordinal,5,,,,"Der fünffte Zug geschahe Anno 1248. kurtz vor dem grossen Interregno in Deutschland. Die Haupt-Person war LUDOVICUS IX. oder SANCTUS, König in Franckreich",p. 601,claim,full_text,2026-12-05,Claude,
 c01323,se-1708-huebner-lexicon,main,,total,8,,,,"Man zehlet 8. Croisaden / deren die erste gegen das Ende des XI. Seculi geschehen, die letzte aber trug sich 1270 zu",art. Croisade,claim,full_text,2026-12-05,Claude,
 c01324,se-1708-huebner-lexicon,main,L2,unnumbered,,last,,,"die letzte aber trug sich 1270 zu, und praesidirte selbige Ludwig der Heilige",art. Croisade,claim,full_text,2026-12-05,Claude,
+c01325,se-1694-corneille-arts,main,,total,8,,,,"Il y a eu huit Croisades, dont la premiere se fit sur la fin du onzième siecle","t. I, s.v. CROISADE",claim,full_text,2026-12-05,Claude,
+c01326,se-1694-corneille-arts,main,H6,ordinal,4,,,,"La quatrième Croisade fut entreprise en 1195 après la mort de Saladin, par l'Empereur Henry VI","t. I, s.v. CROISADE",claim,full_text,2026-12-05,Claude,
+c01327,se-1694-corneille-arts,main,C,ordinal,5,,,,Le Pape Innocent III fit publier la cinquième Croisade en la mesme année,"t. I, s.v. CROISADE",claim,full_text,2026-12-05,Claude,
+c01328,se-1694-corneille-arts,main,L2,ordinal,8,,,,Le Roy Saint Loüis prit encore la Croix pour la huitième Croisade. Il s'embarqua à Aigues-morte au commencement de Juillet 1270,"t. I, s.v. CROISADE",claim,full_text,2026-12-05,Claude,
+c01329,se-1716-fleury-discours-croisades,main,E1,ordinal,1,,,,"Les armées s'étant assemblées & mises en marche à la premiere Croisade, l'execution ne répondit pas aux intentions",discourse 'Croisades',claim,full_text,2026-12-05,Claude,
+c01330,se-1716-fleury-discours-croisades,main,E2,ordinal,2,,,,La seconde Croisade conduite par le Roi Louis le Jeune avec Conrad,discourse 'Croisades',claim,full_text,2026-12-05,Claude,
+c01331,se-1716-fleury-discours-croisades,main,E3,ordinal,3,,,,cet exemple de la troisième croisade fut suivi dans toutes les autres,"discourse 'Croisades' (1747 Discours text, p. offset 468408)",claim,full_text,2026-12-05,Claude,read in the 1747 collected Discours; the Brussels OCR misses it
+c01332,se-1716-fleury-discours-croisades,main,C,ordinal,4,,,,"ce qui arriva cinquante ans après à la quatrième Croisade, ne justifia que trop leurs soupçons. Je parle de celle où les François entraînez par les Vénitiens",discourse 'Croisades',claim,full_text,2026-12-05,Claude,
+c01333,se-1746-henault-abrege,main,E1,ordinal,1,,,,"Premiere Croisade résoluë au Concile de Clermont, sous le Pontificat d'Urbain II",Philippe I,claim,full_text,2026-12-05,Claude,
+c01334,se-1746-henault-abrege,main,E2,ordinal,2,,,,à juger de cette seconde Croisade par la premiere,Louis VII,claim,full_text,2026-12-05,Claude,
+c01335,se-1746-henault-abrege,main,E3,ordinal,3,,,,Philippe & Richard s'embarquent aussi pour la troisième Croisade,Philippe II,claim,full_text,2026-12-05,Claude,
+c01336,se-1746-henault-abrege,main,C,ordinal,4,,,,"1204. 1205. Quatrième Croisade; Thibaud Comte de Champagne, Baudouin Comte de Flandre, Eudes Duc de Bourgogne, &c. y vont","Philippe II, 1204-05",claim,full_text,2026-12-05,Claude,
+c01337,se-1746-henault-abrege,main,L1,ordinal,5,,,,Cinquième Croisade. S. Louis part pour la Terre Sainte le 12 Juin 1248,"Louis IX, 1248",claim,full_text,2026-12-05,Claude,
+c01338,se-1746-henault-abrege,main,L2,ordinal,6,last,,,1269. 70. Sixième & derniere Croisade projettée dès l'an 1267,"Louis IX, 1269-70",claim,full_text,2026-12-05,Claude,
+c01339,se-1699-hermant-conciles,main,E1,ordinal,1,,,,"CHAPITRE XX. Urbain II seconde les desseins de Pierre L'hermite, & tient des Conciles. Premiere Croisade",ch. XX,claim,full_text,2026-12-05,Claude,
+c01340,se-1699-hermant-conciles,main,E2,ordinal,2,,,,CHAPITRE XXI. Seconde Croisade. Perte des armées Chrétiennes par la perfidie des Grecs,ch. XXI,claim,full_text,2026-12-05,Claude,
+c01341,se-1699-hermant-conciles,main,E3,ordinal,3,,,,"Chap. XXII. Troisième Croisade, dans laquelle les Chrétiens remportent de grands avantages",ch. XXII (Table),claim,full_text,2026-12-05,Claude,
+c01342,se-1699-hermant-conciles,main,H6,ordinal,4,,,,"La mort de Saladin qui arriva tôt après, encouragea derechef les Chrétiens à entreprendre une quatrième Croisade. Henry VI mit sur pied pour ce sujet trois grandes armées",ch. XXIII,claim,full_text,2026-12-05,Claude,
+c01343,se-1706-echard-roman-history-4,main,E1,ordinal,1,,,,The first Croisade which we are about to treat of was esteem'd invincible,vol. IV,claim,full_text,2026-12-05,Claude,
+c01344,se-1706-echard-roman-history-4,main,E2,ordinal,2,,,,his Treachery to Conrade in the second Croisade,vol. IV,claim,full_text,2026-12-05,Claude,
+c01345,se-1706-echard-roman-history-4,main,E3,ordinal,3,,,,The next Year was Famous for the Third Croisade; the Chief of which were Frederick Barbarossa,vol. IV,claim,full_text,2026-12-05,Claude,
+c01346,se-1706-echard-roman-history-4,reported,,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade,vol. IV,claim,full_text,2026-12-05,Claude,
+c01347,se-1742-broughton-dictionary,main,,total,8,,,,"There were eight of these Crusades, or holy wars. The first was in the year 1096","vol. I, s.v. Crusade",claim,full_text,2026-12-05,Claude,
+c01348,se-1742-broughton-dictionary,main,E2,ordinal,2,,,,"The second Crusade, in the year 1144, was headed by the Emperor Conrad III, and Lewis VII",s.v. Crusade,claim,full_text,2026-12-05,Claude,
+c01349,se-1742-broughton-dictionary,main,E3,ordinal,3,,,,"The third Crusade, in the year 1188, immediately followed the taking of Jerusalem by Saladin",s.v. Crusade,claim,full_text,2026-12-05,Claude,
+c01350,se-1742-broughton-dictionary,main,H6,ordinal,4,,,,"The fourth Crusade was undertaken, in the year 1195, by the Emperor Henry VIth, after Saladin's death",s.v. Crusade,claim,full_text,2026-12-05,Claude,
+c01351,se-1742-broughton-dictionary,main,L2,ordinal,8,,,,"The eighth Crusade, in 1270, was headed by the same prince",s.v. Crusade,claim,full_text,2026-12-05,Claude,
+c01352,se-1687-jurieu-accomplishment,main,C,ordinal,5,,,,Innocent III published the fifth Croisade at the end of the twelfth Century,part on the Waldensians and Albigensians,claim,full_text,2026-12-05,Claude,
+c01353,se-1744-torchet-marine,main,C,ordinal,5,,,,Les Vénitiens remirent à une occasion plus favorable l'humiliation de Zara: ils la trouverent dans la cinquième Croisade,t. I,claim,full_text,2026-12-05,Claude,
+c01354,sr-1758-fleury-rondet-table,main,E3,ordinal,3,,,,1189. Troisième croisade. 14. Prise d'Acre par les croisés,"chronological table of the Infidels, LXXIV.14",claim,full_text,2026-12-05,Claude,
+c01355,sr-1758-fleury-rondet-table,main,H6,ordinal,4,,,,1196. Quatrième croisade,"chronological table, LXXIV.57",claim,full_text,2026-12-05,Claude,
+c01356,sr-1758-fleury-rondet-table,main,C,ordinal,5,,,,1198. Cinquième croisade. XVI. LXXV.6,"chronological table, LXXV.6",claim,full_text,2026-12-05,Claude,
+c01357,sr-1758-fleury-rondet-table,main,B,ordinal,7,,,,Conquêtes de S. Ferdinand sur les Maures. 45. Septième croisade. 47. Cordoue reprise sur les Maures,"chronological table, LXXX.47 (between 1234 and 1236)",claim,full_text,2026-12-05,Claude,placed between entries dated 1234 and 1236: Gregory IX's call that became the Barons' Crusade; Frederick II (LXXIX.1) has no number
+c01358,sr-1758-fleury-rondet-table,main,E2,ordinal,2,,,,Seconde croisade. ... Le mauvais succès de la seconde croisade,"chronological table, LXIX.11",claim,full_text,2026-12-05,Claude,
+c01359,sr-1724-lenfant-concile-pise,main,E1,ordinal,1,,,,Cette premiere expedition fut fort heureuse. Jerusalem fut prise par la valeur de Godefroi de Bouillon,"Livre IV, §§ XII-XIV, pp. 63-64",claim,full_text,2026-12-05,Claude,
+c01360,sr-1724-lenfant-concile-pise,main,,ordinal,2,,,crusade of 1101,"La seconde, qui se fit en 1101 sous ce Pape, fut fatale aux Chrétiens","Livre IV, § XV, p. 64",claim,full_text,2026-12-05,Claude,
+c01361,sr-1724-lenfant-concile-pise,main,E2,ordinal,3,,,,La troisième en 1145 sous Eugène III fut aussi fort malheureuse. L'Empereur [Conrad] & Louïs VII Roi de France,"Livre IV, § XVI, p. 64",claim,full_text,2026-12-05,Claude,
+c01362,sr-1724-lenfant-concile-pise,main,E3,ordinal,4,,,,La quatrième fut entreprise sur la fin du XII. Siècle sous le Pape Lucius III contre Saladin,"Livre IV, § XVII, pp. 64-65",claim,full_text,2026-12-05,Claude,
+c01363,sr-1724-lenfant-concile-pise,main,D,ordinal,6,,C,,Cette Croisade fut continuée sous Honoré III Successeur d'Innocent ... C'est la Sixième,"Livre IV, § XVII, pp. 65-66",claim,full_text,2026-12-05,Claude,

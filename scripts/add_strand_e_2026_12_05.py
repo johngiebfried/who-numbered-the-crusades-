@@ -358,6 +358,168 @@ WORK_AGENTS = [("se-1676-maimbourg-croisades", "maimbourg-louis", "author"),
                ("se-1685-maimbourg-nalson", "nalson-john", "translator")]
 
 
+# ---------------------------------------------------------------- the blind sweep, 1600-1750: works read in context
+# Found by the ordinal sweep (scripts/browser/strand_e.js, E.sweep(1600, 1750); hits triaged in
+# data/strand_e/sweep_hits.csv). Read in the archive.org djvu text; no page images unless said.
+IA = "https://archive.org/details/"
+WORKS += [
+    dict(work_id="se-1694-corneille-arts", label="Thomas Corneille, Le dictionnaire des arts et des sciences, t. I (1694)",
+         author="Thomas Corneille", work="Le dictionnaire des arts et des sciences", year_label="1694", year_sort="1694",
+         place_publisher="Paris: veuve de Jean-Baptiste Coignard and Jean-Baptiste Coignard", volume="1 (A-L)", headword="CROISADE",
+         language="French", tradition="France", genre="Reference", census_frame="strand_e_sweep", enumerates="partial",
+         numbering_shorthand="total 8; H6 4, C 5, L2 8", scheme_family="moreri_eight", signature_match="no",
+         how_verified="archive.org djvu text of two copies (browser): gri_33125008462679 (t. I) and fre_b2062755 (microfiche); in-book search failed on this item, so no page or leaf",
+         url=IA + "gri_33125008462679", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="'LE DICTIONNAIRE DES ARTS ET DES SCIENCES Par M. D. C. de l'Académie Françoise. TOME PREMIER. A-L. A PARIS, Chez la Veuve de JEAN BAPTISTE COIGNARD ... MDCLXXXXIV'",
+         research_pass=SRC,
+         notes="The supplement to the Académie dictionary of 1694. 'CROISADE, s. f. Ligue sainte, dans laquelle on prend la marque de la Croix sur ses habits, pour aller faire la guerre aux Infidelles ou aux Heretiques. Acad. Fr. Il y a eu huit Croisades, dont la premiere se fit sur la fin du onzième siecle.' The definition is credited to the Académie; the history is Corneille's and follows Moréri's 1689 article: 'La quatrième Croisade fut entreprise en 1195 après la mort de Saladin, par l'Empereur Henry VI', 'Le Pape Innocent III fit publier la cinquième Croisade en la mesme année', 'Le Roy Saint Louis prit encore la Croix pour la huitième Croisade. Il s'embarqua à Aigues-morte au commencement de Juillet 1270'. The French statement of the total of eight, the same year as the English Moréri (se-1694-moreri-english); found by the blind sweep."),
+    dict(work_id="se-1716-fleury-discours-croisades", label="Claude Fleury, discourse on the crusades, in Histoire ecclésiastique, t. XVIII (Brussels 1716)",
+         author="Claude Fleury", work="Histoire ecclésiastique, tome XVIII, with the 'Discours sur l'histoire ecclésiastique' on the crusades at its head",
+         edition="Brussels reprint", year_label="1716 (Brussels copy; Paris first printing of this discourse not dated here)", year_sort="1716",
+         place_publisher="Brussels: Eugène Henry Fricx", volume="18", language="French", tradition="France", genre="History",
+         census_frame="e_canon", enumerates="partial", numbering_shorthand="E1 1, E2 2, E3 3, C 4", scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser): Brussels t. XVIII (bub_gb_2wb8zmkskKEC); the same discourse in Paris t. XVIII (Mariette, 1719 title page; histoireecclsias18fleu) and in the collected Discours (Paris 1747; bub_gb_AiyJp5f5WEsC)",
+         url=IA + "bub_gb_2wb8zmkskKEC", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="'HISTOIRE ECCLESIASTIQUE Par Mr. FLEURY ... TOME DIX-HUITIEME. A BRUXELLES, Chez Eugene Henry Fricx ... 1716'",
+         research_pass=SRC,
+         notes="The discourse headed 'CROISADES' numbers in passing: 'la premiere Croisade', 'la seconde Croisade conduite par le Roi Louis le Jeune avec Conrad', and 'ce qui arriva cinquante ans après à la quatrième Croisade, ne justifia que trop leurs soupçons. Je parle de celle où les François entraînez par les Vénitiens ...' (the 1747 Discours text; the clause on the Venetians is read there). The fourth is 1202-04, as in the modern count; 'la troisième croisade' appears for the Saladin tithe (1747 text). Fleury's sommaires do not number crusades globally: the Brussels t. XVIII sommaire has 'Seconde croisade de saint Louis' (person-relative). Gibbon cites Fleury's discourse. Not the same scheme as Rondet's index to Fleury (sr-1758-fleury-rondet-table), which follows Moréri. The date of the discourse's first Paris printing is still open (EC04)."),
+    dict(work_id="se-1746-henault-abrege", label="[Charles-Jean-François Hénault], Nouvel abrégé chronologique de l'histoire de France, 2nd ed. (1746)",
+         author="Charles-Jean-François Hénault (anonymous)", work="Nouvel abrégé chronologique de l'histoire de France", edition="seconde édition, revue, corrigée, augmentée",
+         year_label="1746 (2nd ed.; 1st ed. 1744 not read)", year_sort="1746", place_publisher="Paris: Prault père", language="French", tradition="France",
+         genre="Chronology", census_frame="e_chronology", enumerates="yes", numbering_shorthand="E1 1, E2 2, E3 3, C 4, L1 5, L2 6 ('sixième & dernière')",
+         highest_ordinal="6", organized_by="chronological table", scheme_family="other", signature_match="no", differing_slots="L1,L2",
+         how_verified="archive.org djvu text (browser) of the 1746 copy (bub_gb_eETLBETqgwAC); the 1749 edition (bub_gb_TTvwLeLqudsC) has the same numbers",
+         url=IA + "bub_gb_eETLBETqgwAC", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="'NOUVEL ABRÉGÉ CHRONOLOGIQUE DE L'HISTOIRE DE FRANCE ... SECONDE ÉDITION ... A PARIS, De l'Imprimerie de Prault pere ... M. DCC. XLVI'",
+         research_pass=SRC,
+         notes="A French six, by year entries under the kings: 'Premiere Croisade résolue au Concile de Clermont' (Philip I), 'cette seconde Croisade' (Louis VII), 'Philippe & Richard s'embarquent aussi pour la troisième Croisade', '1204. 1205. Quatrième Croisade; Thibaud Comte de Champagne, Baudouin Comte de Flandre ...' (1749: 'Boniface de Montferrat chef de l'entreprise'), 'Cinquième Croisade. S. Louis part pour la Terre Sainte le 12 Juin 1248', '1269. 70. Sixième & derniere Croisade projettée dès l'an 1267'. The French royal frame counts the crusades the kings of France went on or that French barons led: Henry VI, Damietta and Frederick II have no number. The German (1760) and Italian (1757) translations are in the frame (ET08), unread."),
+    dict(work_id="se-1699-hermant-conciles", label="Jean Hermant, Histoire des conciles (Rouen 1699)",
+         author="Jean Hermant", work="Histoire des conciles, où l'on verra en abregé ce qui s'est passé de plus considerable dans l'Eglise",
+         edition="nouvelle édition, augmentée", year_label="1699", year_sort="1699", place_publisher="Rouen: Jean-Baptiste Besongne",
+         language="French", tradition="France", genre="Church history", census_frame="strand_e_sweep", enumerates="partial",
+         numbering_shorthand="E1 1, E2 2, E3 3, H6 4", scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser), bub_gb_9dKvl_HuI7UC", url=IA + "bub_gb_9dKvl_HuI7UC", verification_level="full_text",
+         title_page_checked="yes_ocr", research_pass=SRC,
+         notes="Chapter titles in the history of the councils: 'CHAPITRE XX. Urbain II seconde les desseins de Pierre L'hermite, & tient des Conciles. Premiere Croisade'; 'CHAPITRE XXI. Seconde Croisade. Perte des armées Chrétiennes par la perfidie des Grecs'; 'Chap. XXII. Troisième Croisade, dans laquelle les Chrétiens remportent de grands avantages'; 'Chap. XXIII. Quatrième Croisade. Mort de Saladin', whose text reads 'La mort de Saladin qui arriva tôt après, encouragea derechef les Chrétiens à entreprendre une quatrième Croisade. Henry VI mit sur pied pour ce sujet trois grandes armées'. Then Lateran IV: the count stops. Henry VI fourth, the Moréri slot, in a Catholic history ten years after the 1689 article."),
+    dict(work_id="se-1706-echard-roman-history-4", label="The Roman History from the Restitution of the Western Empire by Charlemagne, vol. IV (London 1706; Echard series)",
+         author="Laurence Echard (series; authorship of this volume not checked)", work="The Roman History from the Restitution of the Western Empire by Charlemagne, to the Taking of Constantinople by the Turks",
+         year_label="1706", year_sort="1706", place_publisher="London (imprint not read)", volume="4", language="English", tradition="England",
+         genre="History", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="E1 1, E2 2, E3 3 (reported: Philip and Richard 4)",
+         scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser), ECCO copy bim_eighteenth-century_the-roman-history-from-t_echard-laurence_1706_4",
+         url=IA + "bim_eighteenth-century_the-roman-history-from-t_echard-laurence_1706_4", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="'The first Croisade which we are about to treat of was esteem'd invincible'; 'his Treachery to Conrade in the second Croisade'; 'The next Year was Famous for the Third Croisade; the Chief of which were Frederick Barbarossa ... Richard the First, King of England, and Phillip the Second, King of France; though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade.' The earliest statement found that counts disagree, in 1706: the 'some Writers' who split the third are Fuller's camp (1639). The index uses 'first Crusade'. A volume of a series begun by Echard; whether this volume is a translation was not checked."),
+    dict(work_id="se-1742-broughton-dictionary", label="Thomas Broughton, An Historical Dictionary of All Religions, vol. I (London 1742)",
+         author="Thomas Broughton", work="An Historical Dictionary of All Religions from the Creation of the World to this Present Time", year_label="1742", year_sort="1742",
+         place_publisher="London (imprint not read)", volume="1", headword="Crusade", language="English", tradition="England", genre="Reference",
+         census_frame="strand_e_sweep", enumerates="yes", numbering_shorthand="total 8; E1 1, E2 2, E3 3, H6 4, L2 8 (middle not read)", scheme_family="moreri_eight",
+         signature_match="no", how_verified="archive.org djvu text (browser), ECCO copy", url=IA + "bim_eighteenth-century_an-historical-dictionary_broughton-thomas_1742_1",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="'There were eight of these Crusades, or holy wars. The first was in the year 1096'; 'The second Crusade, in the year 1144, was headed by the Emperor Conrad III, and Lewis VII'; 'The third Crusade, in the year 1188'; 'The fourth Crusade was undertaken, in the year 1195, by the Emperor Henry VIth, after Saladin's death'; 'The eighth Crusade, in 1270, was headed by the same prince'. Moréri's eight with Moréri's dates (1144, 1188). The English original of the German translation already coded (sa-de-1756-broughton-lexicon: C 5, D+F 6, L1 7); the fifth to seventh were not reread here."),
+    dict(work_id="se-1687-jurieu-accomplishment", label="Pierre Jurieu, The Accomplishment of the Scripture Prophecies (London 1687, English translation)",
+         author="Pierre Jurieu", work="The Accomplishment of the Scripture Prophecies, or the Approaching Deliverance of the Church", edition="English translation",
+         year_label="1687 (translation of L'accomplissement des prophéties, 1686, not read)", year_sort="1687", place_publisher="London (imprint not read)",
+         language="English", tradition="England", genre="Other", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="C 5",
+         scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), EEBO copy",
+         url=IA + "bim_early-english-books-1641-1700_the-accomplishment-of-th_jurieu-pierre_1687", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="'Written in French by Mr. PETER JURIEU, one of the present Ministers of the French Church at Rotterdam'", research_pass=SRC,
+         notes="Translation: not evidence for the French original. In the argument on the persecution of the Waldensians and Albigensians: 'Innocent III published the fifth Croisade at the end of the twelfth Century, and at the same time gave sentence of death against the poor Albigenses'. Innocent III's crusade of 1198 as fifth, the slot of Moréri's 1689 article, two years before that article; the count behind it is not given. Jurieu's French text of 1686 is to be checked."),
+    dict(work_id="se-1744-torchet-marine", label="Jean-Baptiste Torchet de Boismêlé, Histoire générale de la marine, t. I (Paris 1744)",
+         author="Jean-Baptiste Torchet de Boismêlé", work="Histoire générale de la marine", year_label="1744", year_sort="1744",
+         place_publisher="Paris: Pierre Prault and Antoine Boudet", volume="1", language="French", tradition="France", genre="History",
+         census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="C 5", scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser), bub_gb_Uf1to0bsP5wC", url=IA + "bub_gb_Uf1to0bsP5wC", verification_level="full_text",
+         title_page_checked="yes_ocr", research_pass=SRC,
+         notes="'Les Vénitiens remirent à une occasion plus favorable l'humiliation de Zara: ils la trouvèrent dans la cinquième Croisade' (the 1202-04 expedition fifth, Moréri's slot); 'La marine eut peu de part aux premieres croisades'."),
+]
+ATTRS += [
+    dict(work_id="se-1694-corneille-arts", frame_id="", register="reference", audience="general", confession="catholic", division_match="n/a", narrates_post3="8", prior_known="no",
+         notes="Found by the sweep; not in the frame (the frame has Corneille's 1708 geographical dictionary, ERF04)"),
+    dict(work_id="se-1716-fleury-discours-croisades", frame_id="EC04", register="philosophical", audience="clergy;general", confession="catholic", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1746-henault-abrege", frame_id="ET08", register="chronology_table", audience="general", confession="catholic", division_match="n/a", narrates_post3="2", prior_known="no"),
+    dict(work_id="se-1699-hermant-conciles", frame_id="", register="erudite", audience="clergy", confession="catholic", division_match="some", prior_known="no",
+         notes="Chapters are councils and crusades; each numbered crusade has its own chapter up to the fourth"),
+    dict(work_id="se-1706-echard-roman-history-4", frame_id="", register="high_narrative", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1742-broughton-dictionary", frame_id="", register="reference", audience="general", confession="protestant", division_match="n/a", narrates_post3="8", prior_known="yes",
+         notes="Prior knowledge: the German translation of 1756"),
+    dict(work_id="se-1687-jurieu-accomplishment", frame_id="", register="church_manual", audience="general", confession="protestant", division_match="n/a", prior_known="no",
+         notes="Huguenot prophecy polemic; the register list has no 'polemic' value, church_manual is the nearest"),
+    dict(work_id="se-1744-torchet-marine", frame_id="", register="erudite", audience="general", confession="catholic", division_match="n/a", prior_known="no"),
+]
+N = lambda p: [("narrative", p, "no", "")]
+T = lambda p: [("toc", p, "no", "")]
+CL += [
+    ("se-1694-corneille-arts", "main", "", "total", "8", "Il y a eu huit Croisades, dont la premiere se fit sur la fin du onzième siecle", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisades", ""),
+    ("se-1694-corneille-arts", "main", "H6", "ordinal", "4", "La quatrième Croisade fut entreprise en 1195 après la mort de Saladin, par l'Empereur Henry VI", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
+    ("se-1694-corneille-arts", "main", "C", "ordinal", "5", "Le Pape Innocent III fit publier la cinquième Croisade en la mesme année", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
+    ("se-1694-corneille-arts", "main", "L2", "ordinal", "8", "Le Roy Saint Loüis prit encore la Croix pour la huitième Croisade. Il s'embarqua à Aigues-morte au commencement de Juillet 1270", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
+    ("se-1716-fleury-discours-croisades", "main", "E1", "ordinal", "1", "Les armées s'étant assemblées & mises en marche à la premiere Croisade, l'execution ne répondit pas aux intentions", "discourse 'Croisades'", {}, N("discourse"), "Croisade", "ordinal"),
+    ("se-1716-fleury-discours-croisades", "main", "E2", "ordinal", "2", "La seconde Croisade conduite par le Roi Louis le Jeune avec Conrad", "discourse 'Croisades'", {}, N("discourse"), "Croisade", "ordinal+name"),
+    ("se-1716-fleury-discours-croisades", "main", "E3", "ordinal", "3", "cet exemple de la troisième croisade fut suivi dans toutes les autres", "discourse 'Croisades' (1747 Discours text, p. offset 468408)", {"notes": "read in the 1747 collected Discours; the Brussels OCR misses it"}, N("discourse"), "croisade", "ordinal"),
+    ("se-1716-fleury-discours-croisades", "main", "C", "ordinal", "4", "ce qui arriva cinquante ans après à la quatrième Croisade, ne justifia que trop leurs soupçons. Je parle de celle où les François entraînez par les Vénitiens", "discourse 'Croisades'", {}, N("discourse"), "Croisade", "description"),
+    ("se-1746-henault-abrege", "main", "E1", "ordinal", "1", "Premiere Croisade résoluë au Concile de Clermont, sous le Pontificat d'Urbain II", "Philippe I", {}, N("reign of Philippe I"), "Croisade", "ordinal"),
+    ("se-1746-henault-abrege", "main", "E2", "ordinal", "2", "à juger de cette seconde Croisade par la premiere", "Louis VII", {}, N("reign of Louis VII"), "Croisade", "ordinal"),
+    ("se-1746-henault-abrege", "main", "E3", "ordinal", "3", "Philippe & Richard s'embarquent aussi pour la troisième Croisade", "Philippe II", {}, N("reign of Philippe II"), "Croisade", "ordinal+name"),
+    ("se-1746-henault-abrege", "main", "C", "ordinal", "4", "1204. 1205. Quatrième Croisade; Thibaud Comte de Champagne, Baudouin Comte de Flandre, Eudes Duc de Bourgogne, &c. y vont", "Philippe II, 1204-05", {}, N("reign of Philippe II"), "Croisade", "ordinal+name"),
+    ("se-1746-henault-abrege", "main", "L1", "ordinal", "5", "Cinquième Croisade. S. Louis part pour la Terre Sainte le 12 Juin 1248", "Louis IX, 1248", {}, N("reign of Louis IX"), "Croisade", "ordinal+name"),
+    ("se-1746-henault-abrege", "main", "L2", "ordinal", "6", "1269. 70. Sixième & derniere Croisade projettée dès l'an 1267", "Louis IX, 1269-70", {"label": "last"}, N("reign of Louis IX"), "Croisade", "ordinal"),
+    ("se-1699-hermant-conciles", "main", "E1", "ordinal", "1", "CHAPITRE XX. Urbain II seconde les desseins de Pierre L'hermite, & tient des Conciles. Premiere Croisade", "ch. XX", {}, [("book_title", "ch. XX", "no", ""), ("toc", "Table", "no", "")], "Croisade", "ordinal"),
+    ("se-1699-hermant-conciles", "main", "E2", "ordinal", "2", "CHAPITRE XXI. Seconde Croisade. Perte des armées Chrétiennes par la perfidie des Grecs", "ch. XXI", {}, [("book_title", "ch. XXI", "no", ""), ("toc", "Table", "no", "")], "Croisade", "ordinal"),
+    ("se-1699-hermant-conciles", "main", "E3", "ordinal", "3", "Chap. XXII. Troisième Croisade, dans laquelle les Chrétiens remportent de grands avantages", "ch. XXII (Table)", {}, T("Table"), "Croisade", "ordinal"),
+    ("se-1699-hermant-conciles", "main", "H6", "ordinal", "4", "La mort de Saladin qui arriva tôt après, encouragea derechef les Chrétiens à entreprendre une quatrième Croisade. Henry VI mit sur pied pour ce sujet trois grandes armées", "ch. XXIII", {}, [("narrative", "ch. XXIII", "no", ""), ("toc", "Table: 'Chap. XXIII. Quatrième Croisade. Mort de Saladin'", "no", "")], "Croisade", "ordinal+name"),
+    ("se-1706-echard-roman-history-4", "main", "E1", "ordinal", "1", "The first Croisade which we are about to treat of was esteem'd invincible", "vol. IV", {}, N("vol. IV"), "Croisade", "ordinal"),
+    ("se-1706-echard-roman-history-4", "main", "E2", "ordinal", "2", "his Treachery to Conrade in the second Croisade", "vol. IV", {}, N("vol. IV"), "Croisade", "ordinal+name"),
+    ("se-1706-echard-roman-history-4", "main", "E3", "ordinal", "3", "The next Year was Famous for the Third Croisade; the Chief of which were Frederick Barbarossa", "vol. IV", {}, N("vol. IV"), "Croisade", "ordinal+name"),
+    ("se-1706-echard-roman-history-4", "reported", "", "ordinal", "4", "though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade", "vol. IV",
+     {"referent_text": "Richard I and Philip II's expedition, 1190-92"}, N("vol. IV"), "Croisade", "ordinal+name"),
+    ("se-1742-broughton-dictionary", "main", "", "total", "8", "There were eight of these Crusades, or holy wars. The first was in the year 1096", "vol. I, s.v. Crusade", {}, N("s.v. Crusade"), "Crusades", ""),
+    ("se-1742-broughton-dictionary", "main", "E2", "ordinal", "2", "The second Crusade, in the year 1144, was headed by the Emperor Conrad III, and Lewis VII", "s.v. Crusade", {}, N("s.v. Crusade"), "Crusade", "ordinal+name"),
+    ("se-1742-broughton-dictionary", "main", "E3", "ordinal", "3", "The third Crusade, in the year 1188, immediately followed the taking of Jerusalem by Saladin", "s.v. Crusade", {}, N("s.v. Crusade"), "Crusade", "date"),
+    ("se-1742-broughton-dictionary", "main", "H6", "ordinal", "4", "The fourth Crusade was undertaken, in the year 1195, by the Emperor Henry VIth, after Saladin's death", "s.v. Crusade", {}, N("s.v. Crusade"), "Crusade", "ordinal+name"),
+    ("se-1742-broughton-dictionary", "main", "L2", "ordinal", "8", "The eighth Crusade, in 1270, was headed by the same prince", "s.v. Crusade", {}, N("s.v. Crusade"), "Crusade", "ordinal+name"),
+    ("se-1687-jurieu-accomplishment", "main", "C", "ordinal", "5", "Innocent III published the fifth Croisade at the end of the twelfth Century", "part on the Waldensians and Albigensians", {}, N("Albigensians"), "Croisade", "pope"),
+    ("se-1744-torchet-marine", "main", "C", "ordinal", "5", "Les Vénitiens remirent à une occasion plus favorable l'humiliation de Zara: ils la trouverent dans la cinquième Croisade", "t. I", {}, N("t. I"), "Croisade", "description"),
+    # Rondet's general table to Fleury and Fabre: full text
+    ("sr-1758-fleury-rondet-table", "main", "E3", "ordinal", "3", "1189. Troisième croisade. 14. Prise d'Acre par les croisés", "chronological table of the Infidels, LXXIV.14", {}, T("chronological table"), "croisade", "ordinal"),
+    ("sr-1758-fleury-rondet-table", "main", "H6", "ordinal", "4", "1196. Quatrième croisade", "chronological table, LXXIV.57", {}, T("chronological table"), "croisade", "date"),
+    ("sr-1758-fleury-rondet-table", "main", "C", "ordinal", "5", "1198. Cinquième croisade. XVI. LXXV.6", "chronological table, LXXV.6", {}, T("chronological table"), "croisade", "date"),
+    ("sr-1758-fleury-rondet-table", "main", "D", "ordinal", "6", "1217. Sixième croisade. 17. Alcaçar en Portugal prise sur les Maures par les croisés ... Prise de Damiette par les croisés", "chronological table, LXXVII.17", {}, T("chronological table"), "croisade", "date"),
+    ("sr-1758-fleury-rondet-table", "main", "B", "ordinal", "7", "Conquêtes de S. Ferdinand sur les Maures. 45. Septième croisade. 47. Cordoue reprise sur les Maures", "chronological table, LXXX.47 (between 1234 and 1236)",
+     {"notes": "placed between entries dated 1234 and 1236: Gregory IX's call that became the Barons' Crusade; Frederick II (LXXIX.1) has no number"}, T("chronological table"), "croisade", "date"),
+    ("sr-1758-fleury-rondet-table", "main", "E2", "ordinal", "2", "Seconde croisade. ... Le mauvais succès de la seconde croisade", "chronological table, LXIX.11", {}, T("chronological table"), "croisade", "ordinal"),
+]
+WORK_UPDATES.update({
+    "sr-1724-lenfant-concile-pise": dict(
+        place_publisher="Amsterdam: Pierre Humbert", volume="1", pages="Livre IV (1411), §§ XI-XIX, pp. 63-66 (archive.org leaves c. 526-530)",
+        genre="Church history", enumerates="yes", numbering_shorthand="E1 1, 1101 2, E2 3, E3 4, H6 5, C+D 6, L1 7, L2 8", scheme_family="other", signature_match="no",
+        how_verified="archive.org djvu text and in-book search (browser), histoireduconci00lenfgoog", url="https://archive.org/details/histoireduconci00lenfgoog",
+        verification_level="full_text", census_frame="roots_1675_1771;e_canon", checked_on=TODAY,
+        notes_add="[2026-12-05, Strand E] Read in full text. John XXIII's crusade against Ladislas (1411) prompts a digression on the origin and history of the crusades, with numbered sections in the book summary ('XII. Premiere Croisade ... XIX. Huitième Croisade') and marginal heads in the text. The eight: the first (Urban II); 'La seconde, qui se fit en 1101 sous ce Pape' (Paschal II, the crusade of 1101); 'La troisième en 1145 sous Eugène III' (Conrad, misread 'Othon' in the OCR, and Louis VII); 'La quatrième fut entreprise sur la fin du XII. Siècle sous le Pape Lucius III' (Frederick, Philip, Richard); 'On rapporte à l'an 1195 une cinquième Croisade ordonnée par Celestin III ... Pagi ne parle point de cette Croisade'; then Innocent III's crusade (Zara, Constantinople, Lateran 1215), 'continuée sous Honoré III ... puis sous Grégoire IX', split by the crusade for Baldwin II: 'C'est la Sixième'; 'La Septième fut ordonnée par Innocent IV dans le Concile de Lyon tenu en 1245' (Louis IX); 'La huitième Croisade se fit par ordre de Clement IV en 1268' (Louis IX, 1270). The count is by pope, after Bzovius, Pagi and Duchesne's Histoire des papes, all cited. A Huguenot eight that is neither Fuller's nor Moréri's: it keeps Fuller's 1101 and Moréri's 1195 and folds 1202-1229 into one."),
+    "sr-1758-fleury-rondet-table": dict(
+        work="Table générale des matières contenues dans les XXXVI volumes de l'Histoire ecclésiastique de M. Fleury & du P. Fabre", place_publisher="Paris: Saillant, Desaint and others (OCR)",
+        enumerates="yes", genre="Reference", highest_ordinal="7", numbering_shorthand="E2 2, E3 3, H6 4, C 5, D 6, B 7 (F, L1, L2 unnumbered)", scheme_family="other", signature_match="no",
+        how_verified="archive.org djvu text (browser), histoireecclesi08fabrgoog (archive.org date 1741 is wrong: the title names 36 volumes with Fabre's)",
+        url="https://archive.org/details/histoireecclesi08fabrgoog", verification_level="full_text", title_page_checked="yes_ocr", checked_on=TODAY,
+        notes_add="[2026-12-05, Strand E] Read in full text. The numbers are in the table's chronological list of the Christians' wars with the Infidels: 'Seconde croisade' (LXIX), '1189 Troisième croisade', '1196 Quatrième croisade' (Henry VI), '1198 Cinquième croisade', '1217 Sixième croisade' (with Damietta), 'Septième croisade' (LXXX.47, between 1234 and 1236). Frederick II's treaty and Louis IX's Damietta are listed unnumbered; Louis's 1270 is 'Seconde croisade de S. Louis' as in Fleury's own sommaires. Moréri's order up to the sixth, then the Barons' Crusade seventh. Fleury's own discourse makes 1202-04 the fourth (se-1716-fleury-discours-croisades); the index does not follow the text it indexes."),
+})
+# Lenfant's three contents-only claims get their referents now
+PATCH = {
+    "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",
+                   notes="Innocent III's crusade from Zara and Constantinople through Lateran IV and its continuation under Honorius III and Gregory IX, one sixth"),
+    "c00025": dict(expedition_id="L1", referent_text="", phrase="La Septième fut ordonnée par Innocent IV dans le Concile de Lyon tenu en 1245. Louis IX ... y alla", locator="Livre IV, § XVIII, p. 66"),
+    "c00026": dict(expedition_id="L2", referent_text="", phrase="La huitième Croisade se fit par ordre de Clement IV en 1268 ... Louis IX fit encore le voyage ... Il y mourut en 1270", locator="Livre IV, § XIX, p. 66", label="last"),
+}
+LEN = "sr-1724-lenfant-concile-pise"
+LP = lambda p: [("narrative", p, "no", ""), ("summary", "Livre IV sommaire", "no", ""), ("margin", p, "no", "")]
+CL += [
+    (LEN, "main", "E1", "ordinal", "1", "Cette premiere expedition fut fort heureuse. Jerusalem fut prise par la valeur de Godefroi de Bouillon", "Livre IV, §§ XII-XIV, pp. 63-64", {}, LP("pp. 63-64"), "Croisade", "description"),
+    (LEN, "main", "", "ordinal", "2", "La seconde, qui se fit en 1101 sous ce Pape, fut fatale aux Chrétiens", "Livre IV, § XV, p. 64", {"referent_text": "crusade of 1101"}, LP("p. 64"), "Croisade", "pope"),
+    (LEN, "main", "E2", "ordinal", "3", "La troisième en 1145 sous Eugène III fut aussi fort malheureuse. L'Empereur [Conrad] & Louïs VII Roi de France", "Livre IV, § XVI, p. 64", {}, LP("p. 64"), "Croisade", "pope"),
+    (LEN, "main", "E3", "ordinal", "4", "La quatrième fut entreprise sur la fin du XII. Siècle sous le Pape Lucius III contre Saladin", "Livre IV, § XVII, pp. 64-65", {}, LP("pp. 64-65"), "Croisade", "pope"),
+    (LEN, "main", "H6", "ordinal", "5", "On rapporte à l'an 1195 une cinquième Croisade ordonnée par Celestin III. Les Chrétiens y reprirent Antioche", "Livre IV, § XVI[I], p. 65", {}, LP("p. 65"), "Croisade", "pope"),
+    (LEN, "main", "D", "ordinal", "6", "Cette Croisade fut continuée sous Honoré III Successeur d'Innocent ... C'est la Sixième", "Livre IV, § XVII, pp. 65-66", {"shared_with": "C"}, LP("pp. 65-66"), "Croisade", "pope"),
+]
+
 CL += CL_B + CL_H
 ATTRS += ATTRS_B
 
@@ -379,6 +541,10 @@ W = {w["work_id"]: w for w in works}
 
 ccols, claims = read(DATA / "claims.csv")
 key = lambda c: (c["work_id"], c["count"], c["expedition_id"], c["claim_type"], c["ordinal"], c.get("referent_text", ""))
+existing = {key(c): c for c in claims}
+for c in claims:
+    if c["claim_id"] in PATCH and c["work_id"] == LEN and c["expedition_id"] == "":
+        c.update(PATCH[c["claim_id"]], evidence_scope="claim", verification_level="full_text", checked_on=TODAY, coder=CODER)
 existing = {key(c): c for c in claims}
 nxt = max(int(c["claim_id"][1:]) for c in claims) + 1
 ids = []
