@@ -403,7 +403,7 @@ WORKS += [
          notes="Chapter titles in the history of the councils: 'CHAPITRE XX. Urbain II seconde les desseins de Pierre L'hermite, & tient des Conciles. Premiere Croisade'; 'CHAPITRE XXI. Seconde Croisade. Perte des armées Chrétiennes par la perfidie des Grecs'; 'Chap. XXII. Troisième Croisade, dans laquelle les Chrétiens remportent de grands avantages'; 'Chap. XXIII. Quatrième Croisade. Mort de Saladin', whose text reads 'La mort de Saladin qui arriva tôt après, encouragea derechef les Chrétiens à entreprendre une quatrième Croisade. Henry VI mit sur pied pour ce sujet trois grandes armées'. Then Lateran IV: the count stops. Henry VI fourth, the Moréri slot, in a Catholic history ten years after the 1689 article."),
     dict(work_id="se-1706-echard-roman-history-4", label="The Roman History from the Restitution of the Western Empire by Charlemagne, vol. IV (London 1706; Echard series)",
          author="Laurence Echard (series; authorship of this volume not checked)", work="The Roman History from the Restitution of the Western Empire by Charlemagne, to the Taking of Constantinople by the Turks",
-         year_label="1706", year_sort="1706", place_publisher="London (imprint not read)", volume="4", language="English", tradition="England",
+         year_label="1706", year_sort="1706", place_publisher="London (imprint not read)", volume="4", language="English", tradition="Britain",
          genre="History", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="E1 1, E2 2, E3 3 (reported: Philip and Richard 4)",
          scheme_family="", signature_match="no",
          how_verified="archive.org djvu text (browser), ECCO copy bim_eighteenth-century_the-roman-history-from-t_echard-laurence_1706_4",
@@ -411,7 +411,7 @@ WORKS += [
          notes="'The first Croisade which we are about to treat of was esteem'd invincible'; 'his Treachery to Conrade in the second Croisade'; 'The next Year was Famous for the Third Croisade; the Chief of which were Frederick Barbarossa ... Richard the First, King of England, and Phillip the Second, King of France; though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade.' The earliest statement found that counts disagree, in 1706: the 'some Writers' who split the third are Fuller's camp (1639). The index uses 'first Crusade'. A volume of a series begun by Echard; whether this volume is a translation was not checked."),
     dict(work_id="se-1742-broughton-dictionary", label="Thomas Broughton, An Historical Dictionary of All Religions, vol. I (London 1742)",
          author="Thomas Broughton", work="An Historical Dictionary of All Religions from the Creation of the World to this Present Time", year_label="1742", year_sort="1742",
-         place_publisher="London (imprint not read)", volume="1", headword="Crusade", language="English", tradition="England", genre="Reference",
+         place_publisher="London (imprint not read)", volume="1", headword="Crusade", language="English", tradition="Britain", genre="Reference",
          census_frame="strand_e_sweep", enumerates="yes", numbering_shorthand="total 8; E1 1, E2 2, E3 3, H6 4, L2 8 (middle not read)", scheme_family="moreri_eight",
          signature_match="no", how_verified="archive.org djvu text (browser), ECCO copy", url=IA + "bim_eighteenth-century_an-historical-dictionary_broughton-thomas_1742_1",
          verification_level="full_text", title_page_checked="no", research_pass=SRC,
@@ -419,7 +419,7 @@ WORKS += [
     dict(work_id="se-1687-jurieu-accomplishment", label="Pierre Jurieu, The Accomplishment of the Scripture Prophecies (London 1687, English translation)",
          author="Pierre Jurieu", work="The Accomplishment of the Scripture Prophecies, or the Approaching Deliverance of the Church", edition="English translation",
          year_label="1687 (translation of L'accomplissement des prophéties, 1686, not read)", year_sort="1687", place_publisher="London (imprint not read)",
-         language="English", tradition="England", genre="Other", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="C 5",
+         language="English", tradition="Britain", genre="Other", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="C 5",
          scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), EEBO copy",
          url=IA + "bim_early-english-books-1641-1700_the-accomplishment-of-th_jurieu-pierre_1687", verification_level="full_text", title_page_checked="yes_ocr",
          title_page_note="'Written in French by Mr. PETER JURIEU, one of the present Ministers of the French Church at Rotterdam'", research_pass=SRC,
@@ -689,6 +689,85 @@ WORK_UPDATES.update({
         notes_add="[2026-12-05, Strand E] Not confirmed. At Louis IX's vow of 1244 the margin of t. IV reads 'Il demande la Croix, & guérit' (1760 Desaint & Saillant, histoiredefranc21rondgoog; 1761 nouvelle édition, histoiredefranc04vell, image of p. 337 viewed), with no 'Cinquième Croisade'. No global crusade ordinal in t. II-VI of the 1758-61 copies apart from 'la première croisade' for Louis IX's own first and 'la dernière croisade'. The Google Books snippet's edition and page are unidentified; claim c00061 stands unconfirmed until it is found."),
 })
 
+# Thread A continued: Millot; sweep extension (es/nl/pt): Schoonebeek, Smids, Butler
+MI73, MI71 = "se-1773-millot-elemens-france", "se-1771-millot-elements-france-en"
+SCH = "se-1697-schoonebeek-krygsorders"
+WORKS += [
+    dict(work_id=MI73, label="Claude-François-Xavier Millot, Élémens de l'histoire de France, nouvelle édition, t. I (Paris 1773)",
+         author="Claude-François-Xavier Millot", work="Élémens de l'histoire de France, depuis Clovis jusqu'à Louis XV", edition="nouvelle édition, considérablement augmentée",
+         year_label="1773 (first edition 1767-69 not read)", year_sort="1773", place_publisher="Paris: P. E. G. Durand neveu", volume="1", pages="sommaires; p. 184 (1204)",
+         language="French", tradition="France", genre="School", census_frame="e_school", enumerates="yes",
+         numbering_shorthand="E1 1, E2 2, E3 3, C 4 'inutile', L1 5; Tunis 'projet de croisade'", highest_ordinal="5", scheme_family="other", signature_match="no", differing_slots="L1",
+         how_verified="archive.org djvu text (browser), lmensdelhistoir00xavigoog; no image yet", url="https://archive.org/details/lmensdelhistoir00xavigoog",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="The chapter summaries at the head of t. I: 'seconde croisade, prêchée par S. Bernard', 'troisieme croisade', 'quatrieme croisade inutile', 'cinquieme croisade. S. Louis en Egypte'; Tunis is 'projet de croisade'. In the text, under 1204: 'Pendant cette guerre, une quatrieme croisade dépeupla encore la France. Foulques curé de Neuilli en fut le moteur' (margin 'Quatrieme croisade inutile'), directly after a quotation from 'le célebre Fleury ... (VI. Disc. sur l'Hist. Eccl.)'. Hénault's French slots (C 4, L1 5), with Fleury's discourse quoted on the same page: the first explicit link in the record between Fleury's fourth and a later count. Millot's English translator (1771) already has 'a fourth crusade'."),
+    dict(work_id=MI71, label="Millot, Elements of the History of France, translated, vol. I (London 1771)",
+         author="Claude-François-Xavier Millot", work="Elements of the History of France, translated from the Abbé Millot", edition="English translation, 3 vols",
+         year_label="1771 (translation of a French edition of 1767-70)", year_sort="1771", place_publisher="London: J. Dodsley and T. Cadell", volume="1",
+         language="English", tradition="Britain", genre="School", census_frame="strand_e_thread", enumerates="partial", numbering_shorthand="E1 1, E2 2, C 4",
+         scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), ECCO copy", url="https://archive.org/details/bim_eighteenth-century_elements-of-the-history-_millot-abb-claude-fra_1771_1",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="Translation: evidence for the English text only. 'No monarch engaged in this first crusade'; 'The fruits of the first crusade disappearing daily, a second was demanded'; after the quotation from Fleury's discourse, 'During this war, a fourth crusade again depopulated France, of which Foulques the priest of Neuilli was the mover'. Printed the same year as Koch's *Tableau*."),
+    dict(work_id=SCH, label="Adriaan Schoonebeek, Historie van alle ridderlyke en krygs-orders (Amsterdam 1697)",
+         author="Adriaan Schoonebeek", work="Historie van alle ridderlyke en krygs-orders", year_label="1697", year_sort="1697", place_publisher="Amsterdam: Adriaan Schoonebeek",
+         pages="chapter on the order 'van de Kruisvaart', pp. 166-170", language="Dutch", tradition="Netherlands", genre="History", census_frame="strand_e_sweep", enumerates="yes",
+         numbering_shorthand="E2 3, E3 4, C 5, Las Navas 6, D 7, B 8, L1 9, L2 11 (no tenth)", highest_ordinal="11", scheme_family="other", signature_match="no",
+         differing_slots="E2,E3,C,D,B,L1,L2", how_verified="archive.org djvu text (browser), ned-kbn-all-00001422-001 (KB Den Haag copy, Early European Books)",
+         url="https://archive.org/details/ned-kbn-all-00001422-001", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="A history of the military orders, with the crusades told inside one order's chapter. After the First Crusade, Paschal II obtains 'een nieuwe Kruisvaart' (1101, unnumbered); the council 'te Chartres in Vrankryk in 't jaar 1146, daar de derde kruisvaart beslooten' (Louis VII's crusade third, so 1101 is the second, as in Miraeus); 'tot een vierde tocht, die in 't jaar 1188'; Henry VI's fleet told without a number; 'Innocent III schreef de vyfde Kruisvaart uit, hier op togen Boudewyn, Grave van Vlaanderen'; the archbishop of Toledo asks the pope 'om een zesde Kruisvaart te bevorderen' (Las Navas, 1212); Lateran IV, 'daar de zevende Kruisvaart beslooten'; 'den Paus verkondigde de agtste Kruisvaart' with Thibaut of Navarre in 1239; after the loss of Jerusalem 'een negende Kruisvaart', which Lyon gives to Louis IX (1248); 'in 't jaar [1270] de elfde Kruisvaart' for Tunis. No tenth is named. The highest ordinal in the record before the nineteenth century, and the only count to number the Spanish crusade of 1212 inside the series. The French version (*Histoire des ordres militaires*, Amsterdam 1721) has the same 'cinquième Croisade' for 1202 (sweep_hits)."),
+    dict(work_id="se-1711-smids-schatkamer", label="Ludolph Smids, Schatkamer der Nederlandsse oudheden (Amsterdam 1711)",
+         author="Ludolph Smids", work="Schatkamer der Nederlandsse oudheden", year_label="1711", year_sort="1711", place_publisher="Amsterdam: Pieter de Coup",
+         language="Dutch", tradition="Netherlands", genre="Chronology", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="E2 2, E3 3 (Barbarossa), E3 4 (1190)",
+         scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), ludsmidsmdschatk00smid_0", url="https://archive.org/details/ludsmidsmdschatk00smid_0",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="A dictionary of Dutch antiquities with a chronological register: '1147, geschiede de tweede Kruisvaart, naar het Heilig Land'; '1187, ging de derde Kruisvaart aan, onder Barbarossa'; '1190, was de vierde Kruisvaart, naar het Heiligh Land'. Barbarossa's and the kings' expeditions counted apart, as in Fuller and Echard's 'some Writers'; the 1234 expedition against the Stedingers is 'de soo genoemde Kruisvaart'."),
+    dict(work_id="se-1791-butler-vidas", label="Alban Butler, Vidas de los Padres, Mártires y otros principales santos (Valladolid 1791; Spanish translation)",
+         author="Alban Butler", work="Vidas de los Padres, Mártires y otros principales santos", edition="Spanish translation", year_label="1791", year_sort="1791",
+         place_publisher="Valladolid: viuda e hijos de Santander", language="Spanish", tradition="Spain", genre="Church history", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="D 6",
+         scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), bub_gb_QpJkqo6dgOcC", url="https://archive.org/details/bub_gb_QpJkqo6dgOcC",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="Translation: evidence for the Spanish text only. In the life of St Francis (1219): 'El Exercito Christiano que havia emprendido la sexta Cruzada estaba entonces delante de Damiata en Egipto'. Damietta sixth, the Moréri slot. Butler's English (1756-59) not read."),
+]
+ATTRS += [
+    dict(work_id=MI73, frame_id="ES05", register="school", audience="college;general", confession="catholic", division_match="n/a", narrates_post3="4", prior_known="no",
+         notes="Preface: 'Livres élémentaires ... pour l'éducation de la jeunesse'"),
+    dict(work_id=MI71, frame_id="", register="school", audience="general", confession="catholic", division_match="n/a", prior_known="no"),
+    dict(work_id=SCH, frame_id="", register="erudite", audience="general", confession="protestant", division_match="n/a", narrates_post3="7", prior_known="no",
+         notes="Published in Amsterdam by a Dutch engraver; confession coded from place and publisher, to verify"),
+    dict(work_id="se-1711-smids-schatkamer", frame_id="", register="reference", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1791-butler-vidas", frame_id="", register="church_manual", audience="general", confession="catholic", division_match="n/a", prior_known="no"),
+]
+CL += [
+    (MI73, "main", "E2", "ordinal", "2", "seconde croisade, prêchée par S. Bernard", "t. I sommaire (Louis VII)", {}, [("summary", "t. I sommaire", "no", "")], "croisade", "ordinal+name"),
+    (MI73, "main", "E3", "ordinal", "3", "troisieme croisade; succès de la croisade", "t. I sommaire (Philippe II)", {}, [("summary", "t. I sommaire", "no", "")], "croisade", "ordinal"),
+    (MI73, "main", "C", "ordinal", "4", "Pendant cette guerre, une quatrieme croisade dépeupla encore la France. Foulques curé de Neuilli en fut le moteur", "t. I p. 184 (1204); sommaire 'quatrieme croisade inutile'",
+     {}, [("narrative", "t. I p. 184", "no", ""), ("margin", "t. I p. 184: 'Quatrieme croisade inutile'", "no", ""), ("summary", "t. I sommaire", "no", "")], "croisade", "description"),
+    (MI73, "main", "L1", "ordinal", "5", "cinquieme croisade. S. Louis en Egypte", "t. I sommaire (Louis IX)", {}, [("summary", "t. I sommaire", "no", "")], "croisade", "ordinal+name"),
+    (MI73, "main", "E1", "ordinal", "1", "Aucun roi n'étoit entré dans cette premiere croisade", "t. I (Philippe I)", {}, N("t. I"), "croisade", "ordinal"),
+    (MI73, "main", "L2", "unnumbered", "", "projet de croisade. Joinville condamne ce projet", "t. I sommaire (Louis IX)", {}, [("summary", "t. I sommaire", "no", "")], "croisade", "description"),
+    (MI71, "main", "E1", "ordinal", "1", "No monarch engaged in this first crusade", "vol. I", {}, N("vol. I"), "crusade", "ordinal"),
+    (MI71, "main", "E2", "ordinal", "2", "The fruits of the first crusade disappearing daily, a second was demanded", "vol. I", {}, N("vol. I"), "crusade", "ordinal"),
+    (MI71, "main", "C", "ordinal", "4", "During this war, a fourth crusade again depopulated France, of which Foulques the priest of Neuilli was the mover", "vol. I", {}, N("vol. I"), "crusade", "description"),
+    (SCH, "main", "E2", "ordinal", "3", "een algemeene kerkvergadering te Chartres in Vrankryk in 't jaar 1146 daar de derde kruisvaart beslooten", "p. 166", {}, N("p. 166"), "kruisvaart", "date"),
+    (SCH, "main", "E3", "ordinal", "4", "vermaande de kristenen weer zeer nadrukkelyk tot een vierde tocht, die in 't jaar 1188", "p. 167", {}, N("p. 167"), "tocht", "date"),
+    (SCH, "main", "H6", "unnumbered", "", "Aan Frederik volgde zyn zoon Henrik VI, die onder Coenraad, Bisschop van Hildesheim, een machtige vloot na Syrien zond", "p. 167", {}, N("p. 167"), "", "leader_name"),
+    (SCH, "main", "C", "ordinal", "5", "Ondertusschen schreef Innocent III de vyfde Kruisvaart uit, hier op togen Boudewyn, Grave van Vlaanderen", "p. 167", {}, N("p. 167"), "Kruisvaart", "pope"),
+    (SCH, "main", "", "ordinal", "6", "Roderik Ximenes, Aartsbisschop van Toledo, na den Paus te zenden om een zesde Kruisvaart te bevorderen", "p. 168", {"referent_text": "crusade of Las Navas de Tolosa (1212)"}, N("p. 168"), "Kruisvaart", "description"),
+    (SCH, "main", "D", "ordinal", "7", "een algemeene kerkvergadering te Lateraan beriep; daar de zevende Kruisvaart beslooten", "p. 168", {}, N("p. 168"), "Kruisvaart", "description"),
+    (SCH, "main", "B", "ordinal", "8", "den Paus verkondigde de agtste Kruisvaart ... Thibaut, Koning van Navarre wiert ... tot leitsman van dezen tocht gekoren", "p. 168", {}, N("p. 168"), "Kruisvaart", "ordinal+name"),
+    (SCH, "main", "L1", "ordinal", "9", "waar door den Paus zyn brieven en gezanten tot een negende Kruisvaart afzond ... Koning Louis de Heilige toe Leidsman verkoren", "p. 169", {}, N("p. 169"), "Kruisvaart", "pope"),
+    (SCH, "main", "L2", "ordinal", "11", "Dit gaf gelegentheid om in 't jaar [1270] de elfde Kruisvaart te ondernemen S. Louis Koning van Vrankryk", "p. 170", {"notes": "no tenth is named; the year is lost in the OCR"}, N("p. 170"), "Kruisvaart", "ordinal+name"),
+    ("se-1711-smids-schatkamer", "main", "E2", "ordinal", "2", "1147, geschiede de tweede Kruisvaart, naar het Heilig Land", "chronological register", {}, [("table", "chronological register", "no", "")], "Kruisvaart", "date"),
+    ("se-1711-smids-schatkamer", "main", "E3", "ordinal", "3", "1187, ging de derde Kruisvaart aan, onder Barbarossa", "chronological register", {}, [("table", "chronological register", "no", "")], "Kruisvaart", "ordinal+name"),
+    ("se-1711-smids-schatkamer", "main", "", "ordinal", "4", "1190, was de vierde Kruisvaart, naar het Heiligh Land", "chronological register", {"referent_text": "Richard I and Philip II's expedition, 1190-92"}, [("table", "chronological register", "no", "")], "Kruisvaart", "date"),
+    ("se-1791-butler-vidas", "main", "D", "ordinal", "6", "El Exercito Christiano que havia emprendido la sexta Cruzada estaba entonces delante de Damiata en Egipto", "life of St Francis", {}, N("life of St Francis"), "Cruzada", "place"),
+]
+CITES = [
+    dict(citing_work_id=MI73, cited_work_id="se-1716-fleury-discours-croisades", cited_agent_id="", relation="cites", relation_note="quotes Fleury's sixth discourse on the papacy as judge of princes, on the page where 1202-04 is called the fourth crusade", evidence="t. I p. 184: 'dit le célebre Fleury ... (VI. Disc. sur l'Hist. Eccl.)'", confidence="documented"),
+    dict(citing_work_id=MI71, cited_work_id="se-1716-fleury-discours-croisades", cited_agent_id="", relation="cites", relation_note="the same quotation in translation", evidence="vol. I: 'says the celebrated Fleury ... Disc. on the Ecclesiastical History'", confidence="documented"),
+    dict(citing_work_id="se-1636-besold-hierosolymitani", cited_work_id="se-1622-miraeus-fasti", cited_agent_id="", relation="follows", relation_note="copies Miraeus's ten and says so", evidence="§ 8, p. 95: 'Strictius haec omnia contraxit Aubertus Miraeus ... in Fastis Belgicis, p. 412 & seqq., qui decem Cruciatas expeditiones recenset'", confidence="documented"),
+]
+
 # Lenfant's three contents-only claims get their referents now
 PATCH = {
     "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",
@@ -826,3 +905,22 @@ for wid, aid, role in WORK_AGENTS:
 write(DATA / "work_agents.csv", wacols, was)
 
 print("works", len(works), "claims", len(claims), "loci", len(loci_rows), "attrs", len(attr_rows), "divisions", len(drows), "work_attrs", len(trows))
+
+
+# citations (idempotent): rows keyed by citing and cited work
+try:
+    CITES
+except NameError:
+    CITES = []
+if CITES:
+    import csv as _csv
+    _p = "data/citations.csv"
+    _rows = list(_csv.DictReader(open(_p, encoding="utf-8")))
+    _cols = list(_rows[0].keys())
+    _have = {(r["citing_work_id"], r["cited_work_id"], r["cited_agent_id"]) for r in _rows}
+    for c in CITES:
+        if (c["citing_work_id"], c["cited_work_id"], c["cited_agent_id"]) not in _have:
+            _rows.append({k: c.get(k, "") for k in _cols})
+    with open(_p, "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=_cols, lineterminator="\n"); w.writeheader(); w.writerows(_rows)
+    print("citations", len(_rows))
