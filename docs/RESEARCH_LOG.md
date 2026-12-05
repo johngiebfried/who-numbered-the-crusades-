@@ -244,7 +244,10 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 ## Next
 
-- [ ] Strand E, Session 1 (origin first): Fuller and Maimbourg division test; Moréri 1674–94 page images; Hofmann 1677; Pufendorf 1682; English Moréri 1694; Herold 1549, Du Préau 1573, Bongars 1611 (`notes/strand-e-protocol.md` section 8)
+- [x] Strand E, Session 1 (origin first) and the blind sweep 1600–1750 (5 December: Miraeus 1622 the oldest series; eight stated 1694; modern fourth 1716; `notes/findings/2026-12-05-strand-e-session-1.md`)
+- [ ] Strand E: Besold 1636 and Miraeus 1638 on the page; the 1609 *Origines* on the page; Fuller's list of authors (did he know Miraeus?)
+- [ ] Strand E: catalog correction (VD17, VD18, ESTC, CCFr) before Session 3; second coding of the origin rows; usage counts by decade 1650–1800
+- [ ] Strand E, Session 2: the canon (frame `e_canon`)
 - [ ] Enter the Michaud rows of 4 December with page locators
 - [ ] Frame and Fill conjectures 1, 3 and 5 (reading): prefaces of Fiedler 1834, Beale 1858 and White 1858, and the 1858 Locals syllabi and papers; "eighth", "tenth" and "eleventh crusade" metaphor sweeps by decade; Bréhier 1907, Larousse, the *Grande encyclopédie*, German encyclopedias after 1880
 - [ ] Frame and Fill conjectures 2 and 4: the founding revisions of each Wikipedia edition (Russian against Brockhaus–Efron); how far Mayer, Hehl, Jaspert and the *LexMA* headings number
