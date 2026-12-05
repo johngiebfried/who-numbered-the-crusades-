@@ -311,3 +311,6 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Wikipedia: decide the two coding questions (options in the findings note)
 - [ ] LCSH headings for the crusades, by hand
 - [ ] Add codes PEO, C1101, ALX, NIC, VAR to `expeditions.csv` if approved
+
+### 2026-12-05 (late): Gibbon's reading list, first pass
+Coded Le Beau 1776–81 (H6 as "ordinairement la quatrième", C fifth), the Dublin 1788 Gibbon index, and negative rows for Vertot, de Guignes, Hume, Robertson, Mailly. Reasons r45–r48. Frame statuses updated. 407 works, 1486 claims, 0 errors. Mosheim, Schröckh, Fleury HE t. XIII–XV, Hübner 1697 still not reached.

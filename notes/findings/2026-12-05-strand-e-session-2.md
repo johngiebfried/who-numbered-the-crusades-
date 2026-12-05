@@ -71,3 +71,11 @@ It is the highest ordinal in the record before the nineteenth century, and the o
 - **Page images:** Millot, Macquer, Buddeus, Desing, Schoonebeek and the French *Grand théâtre* are OCR only.
 - **First editions not on archive.org:** Hénault 1744, Millot 1767–69, Desing 1731.
 - **Thread C:** the German original of the *Grand théâtre*; Hübner's first edition (1697).
+
+## Gibbon's reading list (e_canon tier 1), first pass
+
+The high-register histories do not number past the second crusade. Vertot (1726) and Hume (1762) stop at "a second"; de Guignes (1756), Robertson (1769) and Mailly (1780, t. I–III) use only "the first". The exception is Le Beau, *Histoire du Bas-Empire* t. XX (Paris 1776), p. 273: Celestine III "avoit formé une nouvelle Croisade, que l'on compte ordinairement pour la quatrième", with Maimbourg in the margin, and the sommaire of Livre XCIII lists "Quatrième Croisade" (Henry VI) and "Cinquième Croisade" (Foulques of Neuilly, 1202). That is Moréri's slot scheme, stated as custom in 1776, in the sommaires as well as the text (reason r45). Gibbon's seven are attested in the General Index of the Dublin octavo (1788, vol. XII), s.v. Crusades, including a shared entry "Fourth and fifth crusades, 138" and "Recapitulation of the fourth crusade, 180". The London quarto index was not checked.
+
+Both results support H1 and H2: in the narrative histories the numbers live in the apparatus (sommaires, margins, indexes) rather than the prose.
+
+Not reached: Mosheim (Latin 1726/1755), Schröckh's crusade volumes, Fleury HE t. XIII–XV, Hübner 1697, the 1767 Millot, Mailly t. IV. Reasons r46–r48 (Echard's "reckon'd by some Writers", Daniel's scope note, Besold's attribution to Miraeus) were also added to `data/reasons/reasons.csv`.
