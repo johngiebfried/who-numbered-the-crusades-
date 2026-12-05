@@ -59,8 +59,46 @@ WORKS = [
          notes="Translation; not evidence for the French. The contents summaries carry the numbers: 'which concluded this first Crusade', 'till the time of the Second Crusade', 'The extreme Violence of King Richard ... which gives occasion to a fourth Crusade. P. 186', then 'PART III. BOOK I. The little disposition which was found in Europe to this fourth Crusade'. The end of Part II keeps the count: 'which gave occasion to a new Crusade, which was also followed by three others, as in the ensuing History may be seen.' 'Crusades' also means crusaders here ('the return of the Crusades', 'diverse new Crusades had come to joyn themselves'): the noun is not yet only a count noun for expeditions."),
 ]
 
+M94 = "bim_early-english-books-1641-1700_the-great-historical-ge_moreri-louis_1694"
+WORKS += [
+    dict(work_id="se-1683-moreri-3e", label="Moréri, Le grand dictionaire historique, 3rd ed., vol. 1 (1683)",
+         author="Louis Moréri", work="Le grand dictionaire historique, ou le mélange curieux de l'histoire sacrée et profane",
+         edition="Troisième édition, corrigée, & divisée en deux tomes", year_label="1683", year_sort="1683",
+         place_publisher="Lyon: Jean Girin & Barthélemy Rivière; Paris: Denis Thierry", volume="1", pages="1038",
+         headword="(CROISADE absent)", language="French", tradition="France", genre="Reference", census_frame="e_reference_gaps",
+         enumerates="no", organized_by="", scheme_family="none", signature_match="no",
+         how_verified="archive.org djvu text and in-book search (browser); p. 1038 viewed on the page image",
+         url="https://archive.org/details/bub_gb_IbA-AAAAcAAJ", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="Title page in the text layer: 'Troisième Edition, corrigée, & divisée en deux Tomes ... A Lyon, chez Jean Girin, & Barthélemy Rivière ... et se vend à Paris, chez Denis Thierry ... M.DC.LXXXIII'",
+         research_pass=SRC,
+         notes="No CROISADE article: on p. 1038 (leaf n1063, image viewed) CROESUS is followed directly by CROISSANT. Crusades appear only inside other entries. With the 1689 Supplement (sa-1689-moreri) this dates the numbered article between 1683 and 1689, after Moréri's death (1680). The 1681 copy on archive.org (bub_gb_Q9tPAAAAcAAJ) is the G-Z volume and the 1691 (Gallica mirror) and 1694 (bub_gb_Fs1MAAAAcAAJ) copies are other volumes; none reaches CROISADE."),
+    dict(work_id="se-1694-moreri-english", label="The Great Historical, Geographical and Poetical Dictionary (London, 1694)",
+         author="Louis Moréri; with collections by Edmund Bohun", work="The Great Historical, Geographical and Poetical Dictionary; being a curious miscellany of sacred and prophane history",
+         year_label="1694", year_sort="1694", place_publisher="London: Henry Rhodes, Luke Meredith, John Harris and Thomas Newborough",
+         pages="art. Croisade, leaves n385-n387", headword="Croisade", language="English", tradition="Britain", pub_country="England",
+         genre="Reference", census_frame="e_reference", enumerates="yes",
+         numbering_shorthand="E1 1, E2 2, E3 3, H6 4, C 5, D+F+B 6, L1 7, L2 8; 'Eight in all'", organized_by="run-in sequence in one entry",
+         scheme_family="moreri_eight", signature_match="no", differing_slots="fourth,fifth,sixth,seventh",
+         how_verified="archive.org djvu text (browser); the opening of the entry (total, first to third) viewed on the page images",
+         url=f"https://archive.org/details/{M94}", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="Imprint in the text layer: 'Printed for Henry Rhodes, near Bride-Lane ...; Luke Meredith ...; John Harris ...; and Thomas Newborough ..., MDCXCIV'; the title adds the 'Historical and Geographical Collections of Edmond Bohun, Esq.'",
+         research_pass=SRC,
+         notes="The earliest stated total of eight in the record: 'Croisade, a name given the Christian Expeditions against the Infidels for the Conquest of the Holy Land, because they who engaged themselves in the Undertaking, wore a Cross on their Cloths, and had one in their Standards. There were Eight in all; the first in 1096' (catchword 'Eight' at the foot of leaf n385, image viewed). The French source, the 1689 Supplement, opens without a total ('Voicy quelle fut l'occasion de la première Croisade'); the total appears to be the English compiler's. Seven years before Basnage's 'On compte 8. Croisades' (1701). The units run on in the text, not as headed sections: 'The Second in 1144', 'The Third in 1188', 'The Fourth was undertaken in 1195 by the Emperor Henry the VIth', 'The Fifth Croisade was published by Pope Innocent III's order in 1198', 'The Sixth took the Town of Damietta' (then Frederick II in 1228 and Richard of Cornwall's 'good English Croisade' of 1240 inside it), 'The Seventh was led by St. Lewis', 'the Eighth Croisade in 1270'. Elsewhere the dictionary uses 'Croisado' for crusaders and 'Croisade' for a papal crusade grant in Spain."),
+]
+
 # Updates to existing rows
 WORK_UPDATES = {
+    "sa-1689-moreri": dict(
+        label="Moréri, Supplement ou troisième volume du Grand dictionnaire historique (1689)",
+        work="Supplement ou troisième volume du grand dictionnaire historique, ou mélange curieux de l'histoire sacrée et profane",
+        edition="Supplément, tome III", year_label="1689", place_publisher="Paris: Denys Thierry", volume="3", pages="411-415 (leaves n424-n430)",
+        headword="CROISADE", title_page_checked="yes_ocr",
+        title_page_note="Title page in the text layer: 'SUPPLEMENT OU TROISIEME VOLUME DU GRAND DICTIONNAIRE HISTORIQUE ... TOME TROISIEME. A Paris, chez Denys Thierry ... M.DC.LXXXIX'",
+        census_frame="e_reference_gaps", checked_on=TODAY,
+        notes_add="[2026-12-05, Strand E] The copy read is the Supplement (tome III, Paris: Denys Thierry, 1689), not a regular edition. Its preface says it both adds to the articles of the first two volumes and supplies new subjects; CROISADE is one of the new ones. The 3rd edition (1683) has no CROISADE article (se-1683-moreri-3e), so the numbered article dates from 1683-1689, after Moréri's death. The article opens 'CROISADE: on a donné ce nom aux Expéditions que les Chrétiens ont entreprises contre les Infidèles ... Voicy quelle fut l'occasion de la première Croisade', with no total, and has centred section headings 'PREMIERE CROISADE' (p. 411, image viewed) to 'HUITIEME & DERNIERE CROISADE', the eighth opening with the Venetian-Genoese war of 1255. The Gallica OCR negative for the 1689 Supplément recorded under sr-1674-moreri-1st was an OCR failure."),
+    "sr-1674-moreri-1st": dict(checked_on=TODAY,
+        notes_add="[2026-12-05, Strand E] Correction: the 1689 Supplément does have the numbered CROISADE article (archive.org bub_gb_6qg-AAAAcAAJ, recorded as sa-1689-moreri); the Gallica OCR missed it. The 1683 third edition has no CROISADE article (page image viewed; se-1683-moreri-3e). The 1674 first edition remains unread on the page."),
+
     "1639-thomas-fuller": dict(
         author="Thomas Fuller", work="The Historie of the Holy Warre", year_label="1639", place_publisher="Cambridge: Thomas Buck for John Williams",
         pages="'A Chronologicall Table', leaves n309-n327; text leaf n283", organized_by="chronological table", enumerates="yes",
@@ -135,6 +173,43 @@ CL = [
      "contents summaries, end of Part II and Part III, Book I", {}, [("summary", "contents, Part II end; Part III, Book I", "no", "")], "Crusade", "ordinal"),
 ]
 
+M89 = "bub_gb_6qg-AAAAcAAJ"
+H = lambda leaf: ("book_title", f"leaf n{leaf}", "no", "")
+CL += [
+    # Moréri, Supplement 1689: section headings
+    ("sa-1689-moreri", "main", "E1", "ordinal", "1", "PREMIERE CROISADE. En 1080. pendant les divisions des Grecs", "art. CROISADE, p. 411 (leaf n424)", {},
+     [("book_title", "p. 411, leaf n424", "yes", IIIF.format(id=M89, leaf=424))], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "E2", "ordinal", "2", "SECONDE CROISADE. La seconde Croisade se fit en 1144. après la prise de la ville d'Edesse", "art. CROISADE (leaf n425)", {},
+     [H(425)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "E3", "ordinal", "3", "TROISIEME CROISADE. La troisième Croisade se fit en 1188. après la prise de Jerusalem par Saladin", "art. CROISADE (leaves n426-n427)", {},
+     [H(426)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "H6", "ordinal", "4", "", "", {}, [H(428)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "C", "ordinal", "5", "", "", {}, [H(428)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "D", "ordinal", "6", "", "", {}, [H(429)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "L1", "ordinal", "7", "SEPTIEME CROISADE. La nouvelle de cette défaite, & du danger où étoient les Chrétiens d'Acre ayant été portée au Pape, le firent resoudre à convoquer un Concile General", "art. CROISADE (leaf n430)", {},
+     [H(430)], "Croisade", "ordinal"),
+    ("sa-1689-moreri", "main", "L2", "ordinal", "8", "HUITIEME & DERNIERE CROISADE. L'an 1255. les Venitiens & les Genois qui étoient en Syrie se firent une cruelle guerre ... le dessein d'une nouvelle Croisade", "art. CROISADE (leaf n430)",
+     {"label": "last"}, [H(430)], "Croisade", "ordinal"),
+    # The Great Historical Dictionary, London 1694
+    ("se-1694-moreri-english", "main", "", "total", "8", "Croisade, a name given the Christian Expeditions against the Infidels ... There were Eight in all", "art. Croisade, leaves n385-n386", {},
+     [("narrative", "leaves n385-n386", "yes", IIIF.format(id=M94, leaf=385))], "Croisade", ""),
+    ("se-1694-moreri-english", "main", "E1", "ordinal", "1", "There were Eight in all; the first in 1096, at the solicitation of the Greek Emperor and the Patriarch of Jerusalem", "leaf n386", {},
+     [("narrative", "leaf n386", "yes", IIIF.format(id=M94, leaf=386))], "Croisade", "ordinal"),
+    ("se-1694-moreri-english", "main", "E2", "ordinal", "2", "The Second in 1144, after the taking of the Town of Edessa from the Christians, by Sanguin", "leaf n386", {},
+     [("narrative", "leaf n386", "yes", IIIF.format(id=M94, leaf=386))], "Croisade", "ordinal"),
+    ("se-1694-moreri-english", "main", "E3", "ordinal", "3", "The Third in 1188, after the taking of Jerusalem by Saladin Soldan of Egypt", "leaf n386", {},
+     [("narrative", "leaf n386", "yes", IIIF.format(id=M94, leaf=386))], "Croisade", "ordinal"),
+    ("se-1694-moreri-english", "main", "H6", "ordinal", "4", "The Fourth was undertaken in 1195 by the Emperor Henry the VIth", "leaf n386", {}, [("narrative", "leaf n386", "no", "")], "", "ordinal+name"),
+    ("se-1694-moreri-english", "main", "C", "ordinal", "5", "The Fifth Croisade was published by Pope Innocent III's order in 1198", "leaf n386", {}, [("narrative", "leaf n386", "no", "")], "Croisade", "ordinal+name"),
+    ("se-1694-moreri-english", "main", "D", "ordinal", "6", "The Sixth took the Town of Damietta, but were forc'd to surrender it again", "leaf n386", {}, [("narrative", "leaf n386", "no", "")], "", "ordinal"),
+    ("se-1694-moreri-english", "main", "F", "included", "", "The Emperor Frederick in 1228 went to the Holy Land, and the next year made a Peace with the Soldan for ten years", "leaves n386-n387",
+     {"shared_with": "D"}, [("narrative", "leaves n386-n387", "no", "")], "", "leader_name"),
+    ("se-1694-moreri-english", "main", "B", "included", "", "About 1240 Richard Count of Cornwall ... arriv'd in Palestina, with a good English Croisade", "leaf n387",
+     {"shared_with": "D"}, [("narrative", "leaf n387", "no", "")], "Croisade", "leader_name"),
+    ("se-1694-moreri-english", "main", "L1", "ordinal", "7", "The Seventh was led by St. Lewis, who appeared before Damietta after the Feasts of Whitsuntide 1249", "leaf n387", {}, [("narrative", "leaf n387", "no", "")], "", "ordinal+name"),
+    ("se-1694-moreri-english", "main", "L2", "ordinal", "8", "This same Prince put himself at the Head of the Eighth Croisade in 1270", "leaf n387", {}, [("narrative", "leaf n387", "no", "")], "Croisade", "ordinal+name"),
+]
+
 # ---------------------------------------------------------------- divisions (H3)
 DIV = [
     ("1639-thomas-fuller", 1, "Book I (pp. 1-42)", "leaf n22", "E1 (voyage 1, inside the book; the book opens on the background of the war)"),
@@ -149,10 +224,17 @@ DIV = [
     ("se-1676-maimbourg-croisades", 8, "Livre VIII (vol. 3): siege of Constantinople", "vol. 3", "C (unnumbered) told inside Livres VII-IX"),
     ("se-1676-maimbourg-croisades", 10, "Livre X (vol. 4): Damietta", "vol. 4", "D, F (unnumbered)"),
     ("se-1676-maimbourg-croisades", 12, "Livre XII (vol. 4): Louis IX after captivity, Tunis, Edward", "vol. 4", "L2, E (unnumbered)"),
+    ("sa-1689-moreri", 1, "art. CROISADE, eight centred section headings, PREMIERE to HUITIEME & DERNIERE CROISADE", "p. 411", "each numbered unit is a section; the sections are the units (division_match all by construction)"),
+    ("se-1694-moreri-english", 1, "art. Croisade, one run-in paragraph sequence ('The Second in 1144', 'The Third in 1188' ...)", "leaf n385", "no divisions: the English text runs the 1689 sections on as sentences"),
 ]
 
 # ---------------------------------------------------------------- work attributes (rows for works not yet in work_attrs)
 ATTRS = [
+    dict(work_id="se-1683-moreri-3e", frame_id="ER01", register="reference", audience="general", confession="catholic",
+         division_match="n/a", narrates_post3="0", prior_known="no", notes="No CROISADE article."),
+    dict(work_id="se-1694-moreri-english", frame_id="ERF02", register="reference", audience="general", confession="protestant",
+         division_match="n/a", loci_agree="", narrates_post3="8", prior_known="no",
+         notes="English Moréri, London 1694 (Anglican imprint); register coded from the title page in the text layer before the entry was read."),
     dict(work_id="1639-thomas-fuller", frame_id="EC01", register="high_narrative", audience="general", confession="protestant",
          division_match="none", loci_agree="yes", narrates_post3="8", prior_known="no",
          notes="Register coded from title page and format before reading. The numbers live in the chronological table; the narrative repeats two of them."),
@@ -196,7 +278,8 @@ for wid, count, exp, ctype, ordinal, phrase, loc, extras, loci, unit, mode in CL
     vl = W[wid]["verification_level"]
     if k in existing:
         c = existing[k]
-        c.update(phrase=phrase, locator=loc, evidence_scope="claim", checked_on=TODAY, coder=CODER, verification_level=vl)
+        if phrase:
+            c.update(phrase=phrase, locator=loc, evidence_scope="claim", checked_on=TODAY, coder=CODER, verification_level=vl)
         for f, v in extras.items():
             if f == "notes" and c["notes"] and v not in c["notes"]:
                 c["notes"] = c["notes"] + " | " + v
@@ -212,6 +295,14 @@ for wid, count, exp, ctype, ordinal, phrase, loc, extras, loci, unit, mode in CL
         nxt += 1
     ids.append((c["claim_id"], loci, unit, mode))
 write(DATA / "claims.csv", ccols, claims)
+hi = {}
+for c in claims:
+    if c["count"] == "main" and c["claim_type"] in ("ordinal", "total") and c["ordinal"].isdigit():
+        hi[c["work_id"]] = max(hi.get(c["work_id"], 0), int(c["ordinal"]))
+for w in works:
+    if w["research_pass"] == SRC and not w["highest_ordinal"] and w["work_id"] in hi:
+        w["highest_ordinal"] = str(hi[w["work_id"]])
+write(DATA / "works.csv", wcols, works)
 
 lcols, loci_rows = read(SE / "claim_loci.csv")
 lk = {(r["claim_id"], r["locus"]) for r in loci_rows}
@@ -240,6 +331,9 @@ tk = {r["work_id"] for r in trows}
 for a in ATTRS:
     if a["work_id"] not in tk:
         trows.append({c: a.get(c, "") for c in tcols})
+for r in trows:
+    if r["work_id"] == "sa-1689-moreri" and not r["division_match"]:
+        r.update(division_match="all", narrates_post3="8", frame_id="ER01")
 for r in trows:  # Maimbourg's existing rows inherit the division result
     if r["work_id"] in ("1675-louis-maimbourg", "sr-1686-maimbourg-croisades-2") and not r["division_match"]:
         r["division_match"] = "some"

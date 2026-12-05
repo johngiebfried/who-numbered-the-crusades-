@@ -1,7 +1,7 @@
 work_id,frame_id,register,audience,confession,division_match,loci_agree,narrates_post3,prior_known,notes
 1675-louis-maimbourg,EC02,high_narrative,court;general,catholic,some,,,yes,"Jesuit; dedicated to Louis XIV; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
 sr-1686-maimbourg-croisades-2,EC02,high_narrative,court;general,catholic,some,,,yes,"Jesuit; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
-sa-1689-moreri,,reference,general,catholic,,,,no,"Author a priest; imprint of the edition read not recorded; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1689-moreri,ER01,reference,general,catholic,all,,8,no,"Author a priest; imprint of the edition read not recorded; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
 sa-1690-furetiere,ER03,reference,general,none_stated,,,,no,"Catholic author, Protestant printer (Leers, The Hague); coded 2026-12-05 from title, imprint and author (catalog level), before reading"
 sa-1701-furetiere,,reference,general,protestant,,,,no,"Basnage de Beauval's revision (Huguenot), Leers; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
 sa-1702-moreri,,reference,general,catholic,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
@@ -41,3 +41,5 @@ sa-1797-eb3,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, i
 1639-thomas-fuller,EC01,high_narrative,general,protestant,none,yes,8,no,Register coded from title page and format before reading. The numbers live in the chronological table; the narrative repeats two of them.
 se-1676-maimbourg-croisades,EC02,high_narrative,court;general,catholic,some,yes,7,yes,The fourth begins at Livre VII and the second part; the first ends at the end of Livre III; the second crosses Livres III-IV. Prior knowledge: 'cette quatrième Croisade' (1686 Gallica row).
 se-1685-maimbourg-nalson,EC02,high_narrative,general,protestant,some,,,no,"Translation (Nalson, Church of England). Numbers only in the contents summaries read."
+se-1683-moreri-3e,ER01,reference,general,catholic,n/a,,0,no,No CROISADE article.
+se-1694-moreri-english,ERF02,reference,general,protestant,n/a,,8,no,"English Moréri, London 1694 (Anglican imprint); register coded from the title page in the text layer before the entry was read."

@@ -11,7 +11,7 @@ c00009,1639-thomas-fuller,main,L1,ordinal,12,,,,12. VOYAGE under S. Lewis King o
 c00010,1639-thomas-fuller,main,L2,ordinal,13,,E,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
 c00011,1675-louis-maimbourg,main,H6,ordinal,4,,,,,,work,contents,,,
 c00012,sr-1686-maimbourg-croisades-2,main,H6,ordinal,4,,,,,,work,snippet,2026-11-23,,
-c00013,sa-1689-moreri,main,L2,ordinal,8,last,,,Premiere Croisade ... Huitième & dernière Croisade,,claim,full_text,2026-11-10,,v1 stated_count: 8 (sections)
+c00013,sa-1689-moreri,main,L2,ordinal,8,last,,,HUITIEME & DERNIERE CROISADE. L'an 1255. les Venitiens & les Genois qui étoient en Syrie se firent une cruelle guerre ... le dessein d'une nouvelle Croisade,art. CROISADE (leaf n430),claim,full_text,2026-12-05,Claude,v1 stated_count: 8 (sections)
 c00014,sa-1690-furetiere,main,E1,ordinal,1,,,,,,work,full_text,2026-11-10,,from v1 highest_ordinal '1'
 c00015,sa-1701-furetiere,main,E1,ordinal,1,,,,,,work,full_text,2026-11-10,,from v1 highest_ordinal '1'
 c00016,sa-1701-furetiere,main,,total,8,,,,On compte 8. Croisades.,,claim,full_text,2026-11-10,,v1 stated_count
@@ -1295,3 +1295,18 @@ c01293,se-1676-maimbourg-croisades,main,E,unnumbered,,,,,"Le Prince Edouard d'An
 c01294,se-1685-maimbourg-nalson,main,E1,ordinal,1,,,,"the Victory of the Christians, which concluded this first Crusade","contents summaries, Part I",claim,full_text,2026-12-05,Claude,
 c01295,se-1685-maimbourg-nalson,main,E2,ordinal,2,,,,An Abridgement of the History of the Kingdom of Jerusalem till the time of the Second Crusade,"contents summaries, Part I",claim,full_text,2026-12-05,Claude,
 c01296,se-1685-maimbourg-nalson,main,H6,ordinal,4,,,,The extreme Violence of King Richard ... which gives occasion to a fourth Crusade. P. 186. | PART III. BOOK I. The little disposition which was found in Europe to this fourth Crusade,"contents summaries, end of Part II and Part III, Book I",claim,full_text,2026-12-05,Claude,
+c01297,sa-1689-moreri,main,E1,ordinal,1,,,,PREMIERE CROISADE. En 1080. pendant les divisions des Grecs,"art. CROISADE, p. 411 (leaf n424)",claim,full_text,2026-12-05,Claude,
+c01298,sa-1689-moreri,main,E2,ordinal,2,,,,SECONDE CROISADE. La seconde Croisade se fit en 1144. après la prise de la ville d'Edesse,art. CROISADE (leaf n425),claim,full_text,2026-12-05,Claude,
+c01299,sa-1689-moreri,main,E3,ordinal,3,,,,TROISIEME CROISADE. La troisième Croisade se fit en 1188. après la prise de Jerusalem par Saladin,art. CROISADE (leaves n426-n427),claim,full_text,2026-12-05,Claude,
+c01300,sa-1689-moreri,main,L1,ordinal,7,,,,"SEPTIEME CROISADE. La nouvelle de cette défaite, & du danger où étoient les Chrétiens d'Acre ayant été portée au Pape, le firent resoudre à convoquer un Concile General",art. CROISADE (leaf n430),claim,full_text,2026-12-05,Claude,
+c01301,se-1694-moreri-english,main,,total,8,,,,"Croisade, a name given the Christian Expeditions against the Infidels ... There were Eight in all","art. Croisade, leaves n385-n386",claim,full_text,2026-12-05,Claude,
+c01302,se-1694-moreri-english,main,E1,ordinal,1,,,,"There were Eight in all; the first in 1096, at the solicitation of the Greek Emperor and the Patriarch of Jerusalem",leaf n386,claim,full_text,2026-12-05,Claude,
+c01303,se-1694-moreri-english,main,E2,ordinal,2,,,,"The Second in 1144, after the taking of the Town of Edessa from the Christians, by Sanguin",leaf n386,claim,full_text,2026-12-05,Claude,
+c01304,se-1694-moreri-english,main,E3,ordinal,3,,,,"The Third in 1188, after the taking of Jerusalem by Saladin Soldan of Egypt",leaf n386,claim,full_text,2026-12-05,Claude,
+c01305,se-1694-moreri-english,main,H6,ordinal,4,,,,The Fourth was undertaken in 1195 by the Emperor Henry the VIth,leaf n386,claim,full_text,2026-12-05,Claude,
+c01306,se-1694-moreri-english,main,C,ordinal,5,,,,The Fifth Croisade was published by Pope Innocent III's order in 1198,leaf n386,claim,full_text,2026-12-05,Claude,
+c01307,se-1694-moreri-english,main,D,ordinal,6,,,,"The Sixth took the Town of Damietta, but were forc'd to surrender it again",leaf n386,claim,full_text,2026-12-05,Claude,
+c01308,se-1694-moreri-english,main,F,included,,,D,,"The Emperor Frederick in 1228 went to the Holy Land, and the next year made a Peace with the Soldan for ten years",leaves n386-n387,claim,full_text,2026-12-05,Claude,
+c01309,se-1694-moreri-english,main,B,included,,,D,,"About 1240 Richard Count of Cornwall ... arriv'd in Palestina, with a good English Croisade",leaf n387,claim,full_text,2026-12-05,Claude,
+c01310,se-1694-moreri-english,main,L1,ordinal,7,,,,"The Seventh was led by St. Lewis, who appeared before Damietta after the Feasts of Whitsuntide 1249",leaf n387,claim,full_text,2026-12-05,Claude,
+c01311,se-1694-moreri-english,main,L2,ordinal,8,,,,This same Prince put himself at the Head of the Eighth Croisade in 1270,leaf n387,claim,full_text,2026-12-05,Claude,
