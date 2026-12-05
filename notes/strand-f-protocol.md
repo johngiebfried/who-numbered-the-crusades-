@@ -1,6 +1,6 @@
 # Strand F protocol: before Miraeus, c. 1450–1675 (with a medieval check)
 
-Drafted 5 December 2026. **Not frozen.** It is frozen when the author approves it; after that, changes go in the amendments list at the end, dated. Strand E's protocol (`notes/strand-e-protocol.md`) applies wherever this one is silent.
+Drafted and frozen 5 December 2026, with the author's decisions in section 11. Changes from now on go in the amendments list at the end, dated. Strand E's protocol (`notes/strand-e-protocol.md`) applies wherever this one is silent.
 
 ## 1. Question
 
@@ -65,7 +65,7 @@ Catalog queries, logged in `data/search_log.csv` with hit counts:
 
 Catalogs that block scripted queries are logged as not reached. They go on the author's list for manual searching; no bot checks are passed.
 
-**Tiers.** Tier 1 contains every seed plus every catalog hit whose title or contents promise a list of crusades or a chapter on the holy war; it is read in full. Tier 2 is a seeded random sample of 20 per frame (`random.Random(20261206)`) from the remaining catalog hits. Tier 3 is listed and unread, as in Strand E.
+**Tiers.** Tier 1 contains every seed plus every catalog hit whose title or contents promise a list of crusades or a chapter on the holy war; it is read in full. Tier 2 is a seeded random sample of 10 per frame (`random.Random(20261206)`) from the remaining catalog hits. Tier 3 is listed and unread, as in Strand E.
 
 ## 5. Coding
 
@@ -141,15 +141,17 @@ The sweep runs before the frame is read, without a list of expected authors, lik
 5. **Session 4.** The medieval check, then sweep triage.
 6. **Session 5.** Analyses and the findings note.
 
-## 11. Decisions for the author before freezing
+## 11. Decisions of 5 December 2026 (author)
 
-1. **Window.** 1450–1675, with Strand E taking over from 1675; or stop at 1622 and leave 1622–75 to the citation chains only.
-2. **The medieval check.** Keep it as a closed frame of about 15 texts (recommended), widen it, or drop it.
-3. **Catalog work.** USTC, VD16 and EDIT16 may block scripted queries. Choose between:
-   - you run the catalog searches from a list of queries I prepare;
-   - I build the frame from seeds and what can be reached, with the gaps stated.
-4. **Tier 2 size.** 20 per frame (about 120 works), or 10 per frame.
-5. **New vocabulary.** The `relative` claim type; the registers `papal_history`, `propaganda`, `calendar` and `source_edition`; the naming mode `passagium`.
+1. **Window:** 1450–1675. Strand E takes over at 1675.
+2. **Medieval check:** a closed frame of about 15 texts (section 7).
+3. **Catalogs:** Claude builds the frame from the seeds and from every catalog that can be reached. Catalogs that block scripted queries go on a list of queries for the author, and the gaps are stated in the frame.
+4. **Tier 2:** 10 per frame.
+5. **Vocabulary approved:**
+   - the `relative` claim type;
+   - the registers `papal_history`, `propaganda`, `calendar` and `source_edition`;
+   - the naming mode `passagium`.
+6. **The schema is not redesigned yet.** The author expects early print to force a redesign of the project schema, but more cases come first. Until then, every case the schema handles badly goes into `notes/schema-oddities.md`, with the work, the problem and the workaround used.
 
 ## Amendments
 
