@@ -852,6 +852,88 @@ CITES += [
          evidence="title page: 'Scritta prima in lingua Tedesca, tradotta poi nella Franzese, ed ora nell'Italiana favella'; the margins match", confidence="documented"),
 ]
 
+# Gibbon's reading list (e_canon tier 1), first pass
+LB, GD = "se-1776-lebeau-bas-empire", "se-1788-gibbon-dublin-index"
+NEG = dict(scheme_family="", signature_match="no", verification_level="full_text", research_pass=SRC, census_frame="e_canon")
+WORKS += [
+    dict(work_id=LB, label="Charles Le Beau, Histoire du Bas-Empire, t. XIX-XXI (Paris 1776-81)", author="Charles Le Beau", work="Histoire du Bas-Empire, en commençant à Constantin le Grand",
+         year_label="1776 (t. XIX-XX); 1781 (t. XXI)", year_sort="1776", place_publisher="Paris: Saillant & Nyon, veuve Desaint", volume="19-21", pages="t. XX p. 273; t. XX sommaire of Livre XCIII; t. XXI p. 310",
+         language="French", tradition="France", genre="History", enumerates="partial", numbering_shorthand="E2 2, H6 4 ('que l'on compte ordinairement pour la quatrième'), C 5",
+         how_verified="archive.org djvu text (browser), histoiredubasemp191lebe, histoiredubasemp201lebe, histoiredubasemp211lebe (Getty copies)", url="https://archive.org/details/histoiredubasemp201lebe",
+         title_page_checked="yes_ocr", **{**NEG, "scheme_family": "", "signature_match": "partial"},
+         notes="The Byzantine history from Constantine, in sommaires and text. t. XIX sommaire: 'Seconde Croisade', 'Fin de la seconde Croisade'. t. XX sommaire of Livre XCIII: 'Quatrième Croisade' (art. VI, under Alexios III) and 'Cinquième Croisade. Foulques Curé de Neuilly prêche la Croisade' (art. XXXVIII). Text, p. 273: 'Le Pape Célestin III avoit formé une nouvelle Croisade, que l'on compte ordinairement pour la quatrième', with Maimbourg and William of Tyre's continuator in the margin. t. XXI (1781): Gautier de Brienne 'dont nous avons parlé au commencement de la cinquième croisade' (1202). Moréri's slots, stated as custom ('ordinairement'), in a high-register history; the numbers sit in the sommaires as well as the text. Reason r45."),
+    dict(work_id=GD, label="Edward Gibbon, Decline and Fall, vol. XII, general index (Dublin: Luke White, 1788)", author="Edward Gibbon", work="The History of the Decline and Fall of the Roman Empire",
+         edition="Dublin octavo edition, 12 vols", year_label="1788", year_sort="1788", place_publisher="Dublin: Luke White", volume="12", pages="General Index, s.v. Crusades",
+         language="English", tradition="Ireland", genre="History", enumerates="yes", numbering_shorthand="E2 2, E3 3, C+D 'Fourth and fifth', 6, 7 (index)", highest_ordinal="7",
+         how_verified="archive.org djvu text (browser), ECCO copy bim_eighteenth-century_the-history-of-the-decli_gibbon-edward_1788_6", url="https://archive.org/details/bim_eighteenth-century_the-history-of-the-decli_gibbon-edward_1788_6",
+         title_page_checked="yes_ocr", **{**NEG, "scheme_family": "gibbon_seven"},
+         notes="The index of the Dublin octavo, s.v. Crusades: 'The second crusade, 98 ... The third crusade, 127. Siege of Acre, 129. Fourth and fifth crusades, 138. Sixth crusade, 144. Seventh crusade, 148. Recapitulation of the fourth crusade, 180'; and s.v. Baldwin 'engages in the fourth crusade', s.v. Boniface 'is chosen general of the fourth crusade', s.v. Bernard 'promoting the second crusade'. The index locus for Gibbon's seven (chapter LIX in vol. XI). Whether the London quarto's index (1788) has the same entries was not checked."),
+    dict(work_id="se-1726-vertot-hospitaliers", label="René-Aubert de Vertot, Histoire des chevaliers hospitaliers de S. Jean de Jérusalem, t. I-II (Paris 1726)", author="René-Aubert de Vertot",
+         work="Histoire des chevaliers hospitaliers de S. Jean de Jérusalem", year_label="1726", year_sort="1726", place_publisher="Paris (imprint not read)", volume="1-2", language="French", tradition="France", genre="History",
+         enumerates="partial", numbering_shorthand="E1 1, E2 2; later crusades unnumbered ('trois Croisades particulières', 'les dernières Croisades')",
+         how_verified="archive.org djvu text (browser), histoiredescheva01vert, histoiredescheva02vert", url="https://archive.org/details/histoiredescheva01vert", title_page_checked="no", **NEG,
+         notes="No crusade numbered past the second: 'la premiere Croisade étoit sortie de France, & il venoit en solliciter une seconde'; 'trois Croisades particulières, qui précedoient les grandes armées'; 'les dernières Croisades'. The English translation (1728, 1757) is in the frame, unread."),
+    dict(work_id="se-1756-deguignes-huns", label="Joseph de Guignes, Histoire générale des Huns, t. II-IV (Paris 1756-58)", author="Joseph de Guignes",
+         work="Histoire générale des Huns, des Turcs, des Mogols et des autres Tartares occidentaux", year_label="1756", year_sort="1756", place_publisher="Paris: Desaint & Saillant", volume="2-4",
+         language="French", tradition="France", genre="History", enumerates="no", numbering_shorthand="no ordinal past 'la premiere Croisade'",
+         how_verified="archive.org djvu text (browser), histoiregnralede02guig, 03guig, 04guig", url="https://archive.org/details/histoiregnralede02guig", title_page_checked="no", **NEG,
+         notes="Tells the crusades from the Turkish side; names them by leader and date. Only 'la premiere Croisade'."),
+    dict(work_id="se-1762-hume-england", label="David Hume, The History of England, vols. I-II (London 1762)", author="David Hume", work="The History of England, from the Invasion of Julius Caesar to the Accession of Henry VII",
+         year_label="1762 (the medieval volumes first appeared 1761)", year_sort="1762", place_publisher="London: A. Millar", volume="1-2", language="English", tradition="Britain", genre="History",
+         enumerates="partial", numbering_shorthand="E1 1, E2 2; no number for Richard's crusade or later",
+         how_verified="archive.org djvu text (browser), ECCO 1762 vols. 1-2", url="https://archive.org/details/bim_eighteenth-century_the-history-of-england-_hume-david_1762_1", title_page_checked="no", **NEG,
+         notes="'the immense inundation of Christians in the first croisade'; 'A second croisade, under the Emperor Conrade, and Lewis VII. King of France'. Richard's crusade and Edward's are told without numbers."),
+    dict(work_id="se-1769-robertson-view", label="William Robertson, A View of the Progress of Society in Europe, in Charles V, vol. I (London 1769)", author="William Robertson",
+         work="The History of the Reign of the Emperor Charles V, vol. I: A View of the Progress of Society in Europe", year_label="1769", year_sort="1769", place_publisher="London: W. Strahan, T. Cadell", volume="1",
+         language="English", tradition="Britain", genre="History", enumerates="no", numbering_shorthand="'the first Crusade', 'the last Crusade'",
+         how_verified="archive.org djvu text (browser), ECCO 1769 vol. 1", url="https://archive.org/details/bim_eighteenth-century_the-history-of-the-reign_robertson-william_1769_1", title_page_checked="no", **NEG,
+         notes="The crusades treated as one movement: 'none of whom had engaged in the first Crusade'; 'before the conclusion of the last Crusade'. No series."),
+    dict(work_id="se-1780-mailly-esprit", label="Jean-Baptiste Mailly, L'esprit des croisades, t. I-III (Paris 1780)", author="Jean-Baptiste Mailly", work="L'esprit des croisades, ou histoire politique et militaire des guerres entreprises par les chrétiens contre les mahométans",
+         year_label="1780", year_sort="1780", place_publisher="Paris (imprint not read)", volume="1-3", language="French", tradition="France", genre="History", enumerates="no", numbering_shorthand="only 'la premiere Croisade' (t. I-III); t. IV not reached",
+         how_verified="archive.org djvu text (browser), bub_gb_Eb0WAAAAQAAJ, lespritdescrois01mailgoog, lespritdescrois00mailgoog", url="https://archive.org/details/lespritdescrois00mailgoog", title_page_checked="no", **NEG,
+         notes="Four volumes of which three are on archive.org; they reach the First Crusade and its background and number nothing beyond it. The German translation (1782) is listed in the sweep as 'Geschichte der Kreuzzüge'."),
+]
+ATTRS += [
+    dict(work_id=LB, frame_id="EC24", register="high_narrative", audience="scholars;general", confession="catholic", division_match="n/a", prior_known="no"),
+    dict(work_id=GD, frame_id="EC27", register="high_narrative", audience="general", confession="protestant", division_match="n/a", prior_known="yes", notes="Gibbon's seven already in the record from the text"),
+    dict(work_id="se-1726-vertot-hospitaliers", frame_id="EC09", register="high_narrative", audience="general", confession="catholic", division_match="n/a", narrates_post3="8", prior_known="no"),
+    dict(work_id="se-1756-deguignes-huns", frame_id="EC13", register="erudite", audience="scholars", confession="catholic", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1762-hume-england", frame_id="EC15", register="philosophical", audience="general", confession="none_stated", division_match="n/a", narrates_post3="2", prior_known="no"),
+    dict(work_id="se-1769-robertson-view", frame_id="EC16", register="philosophical", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1780-mailly-esprit", frame_id="EC17", register="high_narrative", audience="general", confession="catholic", division_match="n/a", narrates_post3="0", prior_known="no"),
+]
+GI_ = lambda: [("index", "vol. XII, General Index s.v. Crusades", "no", "")]
+CL += [
+    (LB, "main", "E2", "ordinal", "2", "Seconde Croisade ... Fin de la seconde Croisade", "t. XIX sommaire, Livre XC", {}, [("summary", "t. XIX sommaire", "no", "")], "Croisade", "ordinal"),
+    (LB, "main", "H6", "ordinal", "4", "Le Pape Célestin III avoit formé une nouvelle Croisade, que l'on compte ordinairement pour la quatrième", "t. XX p. 273; sommaire 'Quatrième Croisade', art. VI",
+     {}, [("narrative", "t. XX p. 273", "no", ""), ("summary", "t. XX sommaire, Livre XCIII", "no", "")], "Croisade", "pope"),
+    (LB, "main", "C", "ordinal", "5", "Cinquième Croisade. Foulques Curé de Neuilly prêche la Croisade", "t. XX sommaire, Livre XCIII art. XXXVIII; t. XXI p. 310",
+     {}, [("summary", "t. XX sommaire", "no", ""), ("narrative", "t. XXI p. 310: 'au commencement de la cinquième croisade'", "no", "")], "Croisade", "ordinal"),
+    (GD, "main", "E2", "ordinal", "2", "The second crusade, 98", "General Index", {}, GI_(), "crusade", "ordinal"),
+    (GD, "main", "E3", "ordinal", "3", "The third crusade, 127", "General Index", {}, GI_(), "crusade", "ordinal"),
+    (GD, "main", "C", "ordinal", "4", "Fourth and fifth crusades, 138 ... Recapitulation of the fourth crusade, 180", "General Index", {"shared_with": "D", "notes": "one index entry for the fourth and fifth; the recapitulation entry fixes the fourth on 1202-04"}, GI_(), "crusade", "ordinal"),
+    (GD, "main", "D", "ordinal", "5", "Fourth and fifth crusades, 138", "General Index", {"shared_with": "C"}, GI_(), "crusade", "ordinal"),
+    (GD, "main", "L1", "ordinal", "6", "Sixth crusade, 144", "General Index", {}, GI_(), "crusade", "ordinal"),
+    (GD, "main", "L2", "ordinal", "7", "Seventh crusade, 148", "General Index", {}, GI_(), "crusade", "ordinal"),
+    ("se-1726-vertot-hospitaliers", "main", "E1", "ordinal", "1", "la premiere Croisade étoit sortie de France", "t. I", {}, N("t. I"), "Croisade", "ordinal"),
+    ("se-1726-vertot-hospitaliers", "main", "E2", "ordinal", "2", "& il venoit en solliciter une seconde", "t. I", {}, N("t. I"), "", "ordinal"),
+    ("se-1756-deguignes-huns", "main", "E1", "ordinal", "1", "par le reste de la premiere Croisade", "t. II", {}, N("t. II"), "Croisade", "ordinal"),
+    ("se-1762-hume-england", "main", "E1", "ordinal", "1", "the immense inundation of Christians in the first croisade", "vol. I", {}, N("vol. I"), "croisade", "ordinal"),
+    ("se-1762-hume-england", "main", "E2", "ordinal", "2", "A second croisade, under the Emperor Conrade, and Lewis VII. King of France", "vol. I", {}, N("vol. I"), "croisade", "ordinal+name"),
+    ("se-1769-robertson-view", "main", "E1", "ordinal", "1", "none of whom had engaged in the first Crusade", "vol. I", {}, N("vol. I"), "Crusade", "ordinal"),
+    ("se-1780-mailly-esprit", "main", "E1", "ordinal", "1", "fameux dans l'Histoire de la premiere Croisade", "t. I", {}, N("t. I"), "Croisade", "ordinal"),
+]
+REASONS = [
+    dict(reason_id="r45", year="1776", work="Histoire du Bas-Empire, t. XX", author="Charles Le Beau", language="fr", entry_id=LB, kind="statement_of_custom", target="fourth", expeditions_affected="H6",
+         phrase="une nouvelle Croisade, que l'on compte ordinairement pour la quatrième", verification="full_text", source="archive.org histoiredubasemp201lebe, t. XX p. 273", notes="Maimbourg in the margin; Moréri's fourth stated as custom in 1776"),
+    dict(reason_id="r46", year="1706", work="The Roman History ... vol. IV", author="[Laurence Echard series]", language="en", entry_id="se-1706-echard-roman-history-4", kind="alternative_reckoning", target="third+fourth", expeditions_affected="E3",
+         phrase="the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade", verification="full_text", source="archive.org ECCO copy, vol. IV", notes="the earliest report of a disagreement between counts found"),
+    dict(reason_id="r47", year="1722", work="Histoire de France, t. III", author="Gabriel Daniel", language="fr", entry_id="se-1722-daniel-histoire-france", kind="inclusion_note", target="count", expeditions_affected="E1;E2;E3;L1;L2",
+         phrase="des cinq grandes Croisades, où la France eut toujours plus de part que les autres Nations", verification="full_text", source="archive.org 10894804bsb, t. III p. 373 (image)", notes="the scope of the count is stated: the crusades France led"),
+    dict(reason_id="r48", year="1636", work="Historiae urbis et regni Hierosolymitani", author="Christoph Besold", language="la", entry_id="se-1636-besold-hierosolymitani", kind="attribution", target="count", expeditions_affected="",
+         phrase="Strictius haec omnia contraxit Aubertus Miraeus ... qui decem Cruciatas expeditiones recenset", verification="full_text", source="archive.org bub_gb__FE225h4GS0C, p. 95 (image)", notes="the earliest attribution of a crusade count to its source"),
+]
+
 # Lenfant's three contents-only claims get their referents now
 PATCH = {
     "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",
@@ -1008,3 +1090,22 @@ if CITES:
     with open(_p, "w", newline="", encoding="utf-8") as f:
         w = _csv.DictWriter(f, fieldnames=_cols, lineterminator="\n"); w.writeheader(); w.writerows(_rows)
     print("citations", len(_rows))
+
+
+# reasons (idempotent by reason_id)
+try:
+    REASONS
+except NameError:
+    REASONS = []
+if REASONS:
+    import csv as _csv
+    _p = "data/reasons/reasons.csv"
+    _rows = list(_csv.DictReader(open(_p, encoding="utf-8")))
+    _cols = list(_rows[0].keys())
+    _have = {r["reason_id"] for r in _rows}
+    for r in REASONS:
+        if r["reason_id"] not in _have:
+            _rows.append({k: r.get(k, "") for k in _cols})
+    with open(_p, "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=_cols, lineterminator="\n"); w.writeheader(); w.writerows(_rows)
+    print("reasons", len(_rows))
