@@ -135,7 +135,43 @@ WORKS += [
          url="https://archive.org/details/GestaDeiPerFrancosSiveOrientaliuT1et2", verification_level="full_text", title_page_checked="no", research_pass=SRC,
          notes="Bongars's own apparatus numbers nothing; the title's unit is 'orientales expeditiones'. 'Prima expeditio' occurs only inside the medieval texts he edits (William of Tyre: 'dux Godefridus prima expeditione'; 'qui primam expeditionem secutus'; Guibert: 'expeditio prima'), the medieval habit of calling 1096-99 the first expedition. The preface's 'primam peregrinationem' is Peter the Hermit's earlier pilgrimage."),
 ]
-ATTRS_B = [
+HUB = "10032499bsb"
+WORKS += [
+    dict(work_id="se-1702-huebner-kurtze-fragen", label="Johann Hübner, Kurtze Fragen aus der Politischen Historia, Theil I (1702 copy)",
+         author="Johann Hübner", work="Kurtze Fragen aus der Politischen Historia, biß auf gegenwärtige Zeit continuiret, und mit einer nützlichen Einleitung vor die Anfänger auch vollständigem Register vermehret, Theil I",
+         year_label="1702 (archive.org copy of Theil I; first edition 1697)", year_sort="1702", place_publisher="(imprint not read)", volume="1",
+         pages="600-601 (Das V. Buch, III. Stück vom Käyserthum im Orient, Fragen XV-XVI)", language="German", tradition="Germany",
+         genre="School", census_frame="e_school", enumerates="yes", numbering_shorthand="E1 1, E2 2, E3 3, F 4, L1 5; 'ihrer Fünffe'",
+         organized_by="question and answer", scheme_family="other", signature_match="no", differing_slots="fourth,fifth,sixth,seventh,eighth",
+         how_verified="archive.org djvu text of the MDZ copy (browser); pp. 600-601 viewed on the page images",
+         url=f"https://archive.org/details/{HUB}", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="A school question book (Hübner was rector of the Merseburg gymnasium). Question XV, 'Was sind in solcher Zeit vor Züge nach dem Gelobten Lande gethan worden?', answers that hardly a year passed without new expeditions, 'Dennoch aber / wenn man die Haupt-Expeditiones rechnen will / so sind ihrer Fünffe gewesen': 1099 under Henry IV (Godfrey), 1147 under Conrad III with Louis VII, 1189 under Frederick Barbarossa with Philip II and Richard I, 'Der vierdte Zug geschahe Anno 1230. zur Zeit Käysers FRIDERICI II.', 'Der fünffte Zug geschahe Anno 1248 ... Die Haupt-Person war LUDOVICUS IX.' Each Zug is its own paragraph. A German five with Frederick II fourth and Louis IX fifth, the shape of the universal table in Stein's atlas of 1842 (sb-de-1842-stein-atlas-universal); a candidate for that table's source. Henry VI, 1202-04, Damietta, the Barons' Crusade, Tunis and Edward are not counted among the 'Haupt-Expeditiones'. The 1701 and 1715 archive.org copies are other Theile."),
+    dict(work_id="se-1708-huebner-lexicon", label="Johann Hübner (ed.), Reales Staats-, Zeitungs- und Conversations-Lexicon (1708)",
+         author="Johann Hübner (preface)", work="Reales Staats-, Zeitungs- und Conversations-Lexicon", year_label="1708", year_sort="1708",
+         place_publisher="Leipzig: Gleditsch (catalog; not read)", headword="Croisade", language="German", tradition="Germany", genre="Reference",
+         census_frame="e_reference", enumerates="partial", numbering_shorthand="total 8; first end of 11th century; last 1270 under Louis IX",
+         organized_by="", scheme_family="stated_only", signature_match="no",
+         how_verified="archive.org djvu text of MDZ copies (browser): 1708 (10541372bsb) and 1713 (11245539bsb), same text", url="https://archive.org/details/10541372bsb",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="'Croisade, ein Verbündniß, krafft dessen man in der Römisch-Catholischen Kirche das Zeichen des Creutzes auf seine Kleider gehefftet hat, mit dem Vorsatz, wider die Ungläubigen oder so genannten Ketzer zu Felde zu ziehen. Man zehlet 8. Croisaden, deren die erste gegen das Ende des XI. Seculi geschehen, die letzte aber trug sich 1270 zu, und praesidirte selbige Ludwig der Heilige, König [in Franckreich].' 'Creutz-Zug' and 'Creutzfahrten' are cross-referred to Croisade. Confirms at full text the 1704 row known only from Maier (sa-de-1704-huebner). Same author as the school book that counts five (se-1702-huebner-kurtze-fragen): the reference work repeats the French total, the school book has its own count."),
+]
+ATTRS_B_H = [
+    dict(work_id="se-1702-huebner-kurtze-fragen", frame_id="ES08", register="school", audience="college", confession="protestant", division_match="n/a",
+         narrates_post3="2", prior_known="no", notes="Question-and-answer book for gymnasium pupils"),
+    dict(work_id="se-1708-huebner-lexicon", frame_id="ERF07", register="reference", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+]
+HL = lambda leaf: [("narrative", f"p. 60{0 if leaf == 711 else 1}, leaf n{leaf} (answer to question XV)", "yes", f"https://iiif.archive.org/iiif/{HUB}${leaf}/full/full/0/default.jpg")]
+CL_H = [
+    ("se-1702-huebner-kurtze-fragen", "main", "", "total", "5", "Dennoch aber / wenn man die Haupt-Expeditiones rechnen will / so sind ihrer Fünffe gewesen", "p. 600, Frage XV", {}, HL(711), "Expeditiones", ""),
+    ("se-1702-huebner-kurtze-fragen", "main", "E1", "ordinal", "1", "Der erste Zug geschahe Anno 1099. zur Zeit Käysers HENRICI IV. als GODOFREDUS von BOUILLON die Armee commandirte", "p. 600", {}, HL(711), "Zug", "ordinal+name"),
+    ("se-1702-huebner-kurtze-fragen", "main", "E2", "ordinal", "2", "Der andre Zug geschahe Anno 1147. zur Zeit Käysers CONRADI III. welchem der König in Franckreich Ludovicus VII. auch mit beywohnte", "p. 600", {}, HL(711), "Zug", "ordinal+name"),
+    ("se-1702-huebner-kurtze-fragen", "main", "E3", "ordinal", "3", "Der dritte Zug geschah Anno 1189. zur Zeit Käysers FRIDERICI BARBAROSSAE", "p. 601", {}, HL(712), "Zug", "ordinal+name"),
+    ("se-1702-huebner-kurtze-fragen", "main", "F", "ordinal", "4", "Der vierdte Zug geschahe Anno 1230. zur Zeit Käysers FRIDERICI II. in welchem Jerusalem zwar wieder erobert / aber auch bald wieder verlohren ward", "p. 601", {}, HL(712), "Zug", "ordinal+name"),
+    ("se-1702-huebner-kurtze-fragen", "main", "L1", "ordinal", "5", "Der fünffte Zug geschahe Anno 1248. kurtz vor dem grossen Interregno in Deutschland. Die Haupt-Person war LUDOVICUS IX. oder SANCTUS, König in Franckreich", "p. 601", {}, HL(712), "Zug", "ordinal+name"),
+    ("se-1708-huebner-lexicon", "main", "", "total", "8", "Man zehlet 8. Croisaden / deren die erste gegen das Ende des XI. Seculi geschehen, die letzte aber trug sich 1270 zu", "art. Croisade", {}, [("narrative", "art. Croisade", "no", "")], "Croisaden", ""),
+    ("se-1708-huebner-lexicon", "main", "L2", "unnumbered", "", "die letzte aber trug sich 1270 zu, und praesidirte selbige Ludwig der Heilige", "art. Croisade", {"label": "last"}, [("narrative", "art. Croisade", "no", "")], "", "leader_name"),
+]
+ATTRS_B = ATTRS_B_H + [
     dict(work_id="se-1677-hofmann-lexicon", frame_id="ERF01", register="reference", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
     dict(work_id="se-1698-hofmann-lexicon", frame_id="ERF01", register="reference", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
     dict(work_id="se-1682-pufendorf-einleitung", frame_id="ES23", register="school", audience="court;general", confession="protestant", division_match="n/a", narrates_post3="5", prior_known="no",
@@ -322,7 +358,7 @@ WORK_AGENTS = [("se-1676-maimbourg-croisades", "maimbourg-louis", "author"),
                ("se-1685-maimbourg-nalson", "nalson-john", "translator")]
 
 
-CL += CL_B
+CL += CL_B + CL_H
 ATTRS += ATTRS_B
 
 # ================================================================ apply
