@@ -6,7 +6,7 @@ Paste this into a new conversation in the "Who Numbered the Crusades?" project.
 
 We're starting the schema rework for the crusade-numbering database. This conversation does **option 1 only**: a claim-qualifier table. Option 2 (referents) comes later, and option 3 (witnesses) is not scheduled. Don't build either of them here, but don't make choices that block them.
 
-**Repo.** `who-numbered-the-crusades-` (public; never commit the 2022 manuscript). Branch from `main` after PR #9 (Strand E) is merged, as `schema-qualifiers`.
+**Repo.** `who-numbered-the-crusades-` (public; never commit the 2022 manuscript). PRs #2–#9 are a stack that has not been merged into `main`; branch `schema-qualifiers` from the top of the stack (`strand-e-eighteenth-century`), unless the author has merged the stack by then, in which case branch from `main`.
 
 **Read first, in this order:**
 1. `notes/schema-rework-scope.md`, the plan. Its option 1 section is the spec to build from.
