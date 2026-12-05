@@ -14,11 +14,24 @@ Branch `strand-e-eighteenth-century`. `notes/strand-e-protocol.md` (frozen), `da
 
 ## 2026-12-04 (evening) — Michaud's editions
 
-`notes/findings/2026-12-04-michaud-editions.md` (project copy `claude/findings-2026-12-04-michaud-editions.md`; not yet in the repository). Michaud never took the modern eight; Henry VI is fourth in every edition, abridgment and translation to 1900. The 1849 Furne–Jouvet apparatus builds a third eight (Children's Crusade and Damietta 6, Frederick II and Thibaut 7, both Louis IX crusades and Edward 8) while its body text keeps the old Sixth.
+`claude/findings-2026-12-04-michaud-editions.md` (project only). 78 archive.org full texts (French 1812–1886, English 1852–1973, German 1831–32) searched through the built-in browser for every ordinal plus *croisade/crusade/Kreuzzug*; hits from the Fourth up read in context.
+
+1. **Michaud never took the modern eight.** Henry VI is the Fourth in every edition, abridgment and translation; no Ninth anywhere. His own count (1822 running heads and bibliography; abridged 1838–1886; Robson 1852–1900) is the Moréri type: Damietta, Frederick II and Thibaut in one Sixth, Louis IX seventh and eighth.
+2. **A third eight in 1849.** The Furne–Jouvet "nouvelle édition" rebuilt the fill in its summaries and index (Children's Crusade and Damietta 6, Frederick II and Thibaut 7, both Louis IX crusades and Edward 8) and kept Henry VI fourth, while the body text still calls the Sixth a thirty-year crusade.
+3. **Database:** recheck the 1811 Michaud row (Frederick seventh); new rows listed in the note.
 
 ## 2026-12-04 — Analysis phase begun: Frame and Fill
 
-`notes/findings/2026-12-04-frame-and-fill.md` (project copy `claude/findings-2026-12-04-frame-and-fill.md`; not yet in the repository), scripts now in `analysis/`. Eight is the most conserved element of the record (80 of 133 complete schemes); Henry VI is deleted, never demoted; the hinge is the Sixth in English and French, the Fifth in German; merges follow stories; the modern eight ranks 52nd of 255 as a compromise of pre-1823 print and spread by replication; stemma links agree 89 percent, citations 45; reference works number in 65 of 93 cases, scholarship in 2 of 23. Six conjectures with tests.
+`claude/findings-2026-12-04-frame-and-fill.md` (project only), the Markdown copy of the Claude doc [Frame and Fill](https://claude.ai/artifact/FLnr8DKD79Y8ahuJaCs2Rs), which holds the six charts. Scripts now in `analysis/` (committed 5 December); they read branch `data-model-v2` at 0b1e96c and change nothing.
+
+1. **Frame and fill.** Eight is the most conserved element in the record and its contents among the least: 19 of the 41 distinct complete configurations total eight and carry 80 of the 133 complete schemes; 37 of 46 stated totals say eight.
+2. **Switch and hinge.** Henry VI is Fourth in 72 of the 75 works that number him: deleted, never demoted. The Sixth is the least stable ordinal in English (6.6 effective meanings) and French; the German hinge is the Fifth.
+3. **Merges follow stories.** Damietta and Frederick II share a number in 41 of 108 schemes, the Barons' Crusade and Louis IX's first in none of 51, at the same seven-year gap.
+4. **"Simultaneous creation" fails as synthesis.** As a compromise among pre-1823 print the modern eight ranks 52nd of 255 merge-free numberings; simulated compilers produce it 3 to 11 percent of the time. It spread by replication in school and reference books.
+5. **Copying, not citation.** Stemma links agree on every shared slot 89 percent of the time, citations 45 percent.
+6. **Genre, nation, critique.** Reference works number in 65 of 93 cases, scholarship in 2 of 23. Edward is counted in 37 of 98 English numbering works (1788–1945), 1 of 35 French, none of 18 German. All 16 statements that explain, excuse or reject the numbering as a whole are in English.
+7. **Compensation is not a rule.** Significant counting works (p < 0.0001), not counting distinct configurations (p = 0.29): the frame survived because a few compensated schemes were copied.
+8. **Six conjectures** with tests and falsifiers in the findings note; tests added to Next.
 
 ## 2026-12-02 (close of phase) — State of the research
 
@@ -219,6 +232,10 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 - [ ] Strand E, Session 1 (origin first): Fuller and Maimbourg division test; Moréri 1674–94 page images; Hofmann 1677; Pufendorf 1682; English Moréri 1694; Herold 1549, Du Préau 1573, Bongars 1611 (`notes/strand-e-protocol.md` section 8)
 - [ ] Enter the Michaud rows of 4 December with page locators
+- [ ] Frame and Fill conjectures 1, 3 and 5 (reading): prefaces of Fiedler 1834, Beale 1858 and White 1858, and the 1858 Locals syllabi and papers; "eighth", "tenth" and "eleventh crusade" metaphor sweeps by decade; Bréhier 1907, Larousse, the *Grande encyclopédie*, German encyclopedias after 1880
+- [ ] Frame and Fill conjectures 2 and 4: the founding revisions of each Wikipedia edition (Russian against Brockhaus–Efron); how far Mayer, Hehl, Jaspert and the *LexMA* headings number
+- [ ] Frame and Fill conjecture 6: rerun the consensus score (`analysis/a1b_median_variants.py`) on the closed Strand B frame
+- [x] Commit the analysis scripts to `analysis/` (5 December)
 - [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
 - [ ] Step 6, remainder: Barker, Gibbon, Saint-Allais, Chambers (no text layer), the *Complément* (MDZ), the Gallica items (Furetière 1701, the 1820 programme, the 1834 *Précis*); Caillot H6; Courtin C 5, D 6, B 6, L1
 - [x] Step 5, Strand C blind sweep 1750-1822 in archive.org and MDZ (2 December)
