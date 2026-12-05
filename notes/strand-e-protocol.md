@@ -162,3 +162,9 @@ The long `claim_loci` table is the main reason to keep the companion form even i
   4. **Catalog correction** (before Session 3): VD17, VD18, ESTC and CCFr for the frame's genres, to correct the archive.org bias of the 5 December catalog pass.
   5. **Second coding** of any row that moves the origin of the frame before Moréri, before the claim enters the article.
   6. **Usage counts** of crusade ordinals by decade, 1650–1800, as for 1840 onward.
+- 2026-12-05 (evening, approved by the author). After Session 1, three targeted threads and a sweep extension run alongside Sessions 2–4. Works they add from outside the frame take `census_frame = strand_e_thread` and count in no frame rate.
+  1. **Thread A, the modern fourth 1716–1771.** Who besides Fleury (1716) and Hénault (1746) makes 1202–04 the fourth and leaves Henry VI unnumbered, and does that line reach Koch? Canon targets first (Fleury's *Histoire ecclésiastique*, Mézeray, Daniel, Velly, Voltaire); then Choisy, Millot and the Jesuit school histories.
+  2. **Thread B, Moréri's eight in other languages.** Buddeus (1709), the Basel *Lexicon* (1726 onward), Zedler, the Italian and Spanish Moréris, and Dutch reference works where reachable.
+  3. **Thread C, the German "Haupt" line.** Identify the German original of the *Gran teatro storico* (1722) and its French intermediary, and read their crusade chapters. Hübner's *Kurtze Fragen* in its first edition (1697) and later editions. The source of the Stein atlas table (1842).
+  4. **Sweep extension.** The Strand E sweep design in Spanish, Dutch and Portuguese for 1600–1800 (Strand C covered none of them fully).
+  Session 2 reads the canon in this order: the thread A works first, then the rest of Gibbon's reading list.
