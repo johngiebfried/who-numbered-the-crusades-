@@ -2,6 +2,24 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-05 — Strand E opened: protocol frozen, frames built, scripts committed
+
+Branch `strand-e-eighteenth-century`. `notes/strand-e-protocol.md` (frozen), `data/strand_e/frame.csv`, `analysis/`.
+
+1. **Protocol.** Six hypotheses on register, locus, origin by division, the count noun, the university compendia and same-author pairs, each with a stated result that would sink it. Register and audience are coded from the title page and preface before the crusade pages are read. Loci go in a long companion table (one claim can have several). Results known before the freeze (Velly's margin, Rondet's index, Koch's table, Gregory's chapter argument, Maimbourg's "quatrième Croisade") are flagged and reported with and without.
+2. **Frames.** 151 targets in six frames: canon 32, chronologies 21, schools and compendia 60, reference 32, reference gaps 3, pre-1639 check 3. Tier 1 (76) read in full; a seeded sample of 20 from tier 2; 55 listed and unread. A title-only archive.org catalog pass (12 searches) added the reference frame and 39 textbooks; nothing was read before the freeze. New targets that bear on the origin of the frame: Hofmann's *Lexicon universale* (1677), Pufendorf's *Einleitung* (1682), the English Moréri (1694), Buddeus (1709), the Basel *Lexicon* (1726–29), Zedler (1733).
+3. **Corrections to the startup prompt.** Fabre's continuation of Fleury begins after 1414 and covers no crusade of 1095–1291; Bossuet's *Discours* stops at Charlemagne. Hypothesis 4 is restated as an order-of-attestation test.
+4. **Analysis scripts** of 4 December committed to `analysis/`; rerun on 0b1e96c, the figures match the report.
+5. **Michaud rows** not yet entered: the 4 December note gives phrases without page locators; they go in when the items are reopened.
+
+## 2026-12-04 (evening) — Michaud's editions
+
+`notes/findings/2026-12-04-michaud-editions.md` (project copy `claude/findings-2026-12-04-michaud-editions.md`; not yet in the repository). Michaud never took the modern eight; Henry VI is fourth in every edition, abridgment and translation to 1900. The 1849 Furne–Jouvet apparatus builds a third eight (Children's Crusade and Damietta 6, Frederick II and Thibaut 7, both Louis IX crusades and Edward 8) while its body text keeps the old Sixth.
+
+## 2026-12-04 — Analysis phase begun: Frame and Fill
+
+`notes/findings/2026-12-04-frame-and-fill.md` (project copy `claude/findings-2026-12-04-frame-and-fill.md`; not yet in the repository), scripts now in `analysis/`. Eight is the most conserved element of the record (80 of 133 complete schemes); Henry VI is deleted, never demoted; the hinge is the Sixth in English and French, the Fifth in German; merges follow stories; the modern eight ranks 52nd of 255 as a compromise of pre-1823 print and spread by replication; stemma links agree 89 percent, citations 45; reference works number in 65 of 93 cases, scholarship in 2 of 23. Six conjectures with tests.
+
 ## 2026-12-02 (close of phase) — State of the research
 
 `notes/state-of-research-2026-12-02.md`: end of the first phase; the answer, findings by grade, what could still change it, next directions, and an annex on the data structures and improvements. Strand C hit lists saved to `data/strand_c/` (626 query-item rows from archive.org and MDZ).
@@ -199,6 +217,8 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 ## Next
 
+- [ ] Strand E, Session 1 (origin first): Fuller and Maimbourg division test; Moréri 1674–94 page images; Hofmann 1677; Pufendorf 1682; English Moréri 1694; Herold 1549, Du Préau 1573, Bongars 1611 (`notes/strand-e-protocol.md` section 8)
+- [ ] Enter the Michaud rows of 4 December with page locators
 - [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
 - [ ] Step 6, remainder: Barker, Gibbon, Saint-Allais, Chambers (no text layer), the *Complément* (MDZ), the Gallica items (Furetière 1701, the 1820 programme, the 1834 *Précis*); Caillot H6; Courtin C 5, D 6, B 6, L1
 - [x] Step 5, Strand C blind sweep 1750-1822 in archive.org and MDZ (2 December)

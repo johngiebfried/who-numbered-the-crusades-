@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-05 — Strand E (taken by the author on Claude's recommendations)
+
+- **New fields in companion tables** (`data/strand_e/claim_loci.csv`, `claim_attrs.csv`, `work_attrs.csv`, `divisions.csv`) for the life of the strand, not columns of `claims.csv` or `works.csv`. Reason: a claim can have several loci, which a column cannot hold cleanly.
+- **Decision D relaxed for Strand E rows.** An `unnumbered` claim is recorded for every post-Third expedition a Strand E work narrates, with its naming mode. Reason: without it "no number" and "named instead" cannot be told apart, and the share of narrating works that number has no denominator.
+- **Canon scope.** Crusade volumes plus the whole work's apparatus.
+- **Commits.** Analysis scripts first on `strand-e-eighteenth-century`; Michaud rows once reopened for locators.
+- **1801–1809.** Prize essays, Tytler 1801 and Pinnock 1800 as flagged closing witnesses; Millot's later editions to the next strand.
+- **Pre-1639 check** added (Herold 1549, Du Préau 1573, Bongars 1611).
+- **Frame size, option (b).** Tier 1 in full (76), a seeded random sample of 20 from tier 2, the other 55 listed as unread and excluded from every rate.
+- **Session 1 reordered** to the origin questions (division test, Moréri 1674–94, Hofmann, Pufendorf, English Moréri, pre-1639), since they could move the origin of the frame before the genre questions are read against it.
+
 ## 2026-12-02 — Data model v2 (decisions A–E taken as recommended; the author left them to Claude's judgment)
 
 - **The numbering record is `claims.csv`** (one row per assertion, with its own evidence). The slot columns, `numberings.csv` and `numbering_profile.csv` are derived and checked in CI. Reason: per-claim evidence, parallel counts, all thirteen expeditions, and "unnumbered", "absent" and "not read" as data instead of blanks. Supersedes "the slot columns are the record" (28 November) and the planned `status` values and `evidence.csv`.
