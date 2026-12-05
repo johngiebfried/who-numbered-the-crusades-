@@ -86,6 +86,76 @@ WORKS += [
          notes="The earliest stated total of eight in the record: 'Croisade, a name given the Christian Expeditions against the Infidels for the Conquest of the Holy Land, because they who engaged themselves in the Undertaking, wore a Cross on their Cloths, and had one in their Standards. There were Eight in all; the first in 1096' (catchword 'Eight' at the foot of leaf n385, image viewed). The French source, the 1689 Supplement, opens without a total ('Voicy quelle fut l'occasion de la première Croisade'); the total appears to be the English compiler's. Seven years before Basnage's 'On compte 8. Croisades' (1701). The units run on in the text, not as headed sections: 'The Second in 1144', 'The Third in 1188', 'The Fourth was undertaken in 1195 by the Emperor Henry the VIth', 'The Fifth Croisade was published by Pope Innocent III's order in 1198', 'The Sixth took the Town of Damietta' (then Frederick II in 1228 and Richard of Cornwall's 'good English Croisade' of 1240 inside it), 'The Seventh was led by St. Lewis', 'the Eighth Croisade in 1270'. Elsewhere the dictionary uses 'Croisado' for crusaders and 'Croisade' for a papal crusade grant in Spain."),
 ]
 
+NEG = "OCR search of the whole volume for ordinal + expeditio/cruciata/profectio/peregrinatio/passagium/bellum sacrum, long-s and u/v spellings; no page image viewed; a negative at OCR level only"
+WORKS += [
+    dict(work_id="se-1677-hofmann-lexicon", label="J. J. Hofmann, Lexicon universale (1677)", author="Johann Jacob Hofmann",
+         work="Lexicon universale historico-geographico-chronologico-poetico-philologicum", year_label="1677", year_sort="1677",
+         place_publisher="Basel", volume="1-2", language="Latin", tradition="Switzerland", genre="Reference", census_frame="e_reference",
+         enumerates="no", scheme_family="none", signature_match="no", how_verified="archive.org djvu text (browser): " + NEG,
+         url="https://archive.org/details/bub_gb_zSxfck1ntLYC", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="No CRUCIATA entry and no numbered crusade found in either volume (bub_gb_zSxfck1ntLYC, bub_gb_ZdbXNUqM1bMC). The 1698 edition adds a short CRUCIATA entry that defines the word only (se-1698-hofmann-lexicon)."),
+    dict(work_id="se-1698-hofmann-lexicon", label="J. J. Hofmann, Lexicon universale, editio absolutissima (1698)", author="Johann Jacob Hofmann",
+         work="Lexicon universale, historiam sacram et profanam omnis aevi ... editio absolutissima", year_label="1698", year_sort="1698",
+         place_publisher="Leiden", volume="1-4", headword="CRUCIATA", language="Latin", tradition="Switzerland", genre="Reference",
+         census_frame="e_reference", enumerates="no", scheme_family="none", signature_match="no",
+         how_verified="archive.org djvu text and in-book search (browser): " + NEG, url="https://archive.org/details/bub_gb_BagYszrYwvYC",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="CRUCIATA (vol. 1, leaf n1072, OCR): 'CRUCIATA, Gall. la Croisade, ex Romana consuetudine ...', used not only of the wars against Turks and Saracens but also of Montfort's war; a definition, no list and no numbers. Cross-references point to 'de Bello Sacro'. Place from the catalog records (Leiden: Hackius et al.), not checked."),
+    dict(work_id="se-1682-pufendorf-einleitung", label="Pufendorf, Einleitung zu der Historie der vornehmsten Reiche und Staaten (1682)",
+         author="Samuel Pufendorf", work="Einleitung zu der Historie der vornehmsten Reiche und Staaten, so itziger Zeit in Europa sich befinden",
+         year_label="1682", year_sort="1682", place_publisher="(imprint garbled in the text layer; not read)",
+         language="German", tradition="Germany", genre="School", census_frame="e_school", enumerates="no", scheme_family="none", signature_match="no",
+         how_verified="archive.org djvu text of the MDZ copy (browser), first edition", url="https://archive.org/details/11343463bsb",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="Numbers no crusade. The French chapter: 'Man fieng auch umb dieselbige Zeit an die Züge in das Heilige Land zu thun ... welche Raserey bey zweyhundert Jahr währete', with 'dieser Heil. Krieg' for the whole; each later expedition is 'einen Zug in das heilige Land' under its ruler (Conrad III, Frederick I, Henry VI, Frederick II in 1228, Louis IX at Damietta). 'Croisade' appears only for the crusade preached against Peter of Aragon and for Portuguese 'Crusaden' coins. Dedicated to Ernst Ludwig of Hesse (text layer); the most widely used history textbook of Protestant Europe."),
+    dict(work_id="se-1695-pufendorf-english", label="Pufendorf, An Introduction to the History of the Principal Kingdoms and States of Europe (1695)",
+         author="Samuel Pufendorf; English translation", work="An Introduction to the History of the Principal Kingdoms and States of Europe",
+         year_label="1695", year_sort="1695", place_publisher="London", language="English", tradition="Britain", pub_country="England",
+         genre="School", census_frame="e_school", enumerates="partial", signature_match="no",
+         how_verified="archive.org djvu text (browser), EEBO-derived scan",
+         url="https://archive.org/details/bim_early-english-books-1641-1700_an-introduction-to-the-h_pufendorf-samuel_1695",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="Translation; not evidence for the German. Adds one ordinal the German lacks: 'About the same time the first Expedition was undertaken into the Holy Land, which Extravagancy continued for near 200 Years after' (German: 'die Züge in das Heilige Land'). Otherwise 'an Expedition into the Holy Land' for each."),
+    dict(work_id="se-1549-herold-bello-sacro", label="B. J. Herold, De bello sacro continuatae historiae libri VI (1549)", author="Basilius Johannes Herold",
+         work="De bello sacro continuatae historiae libri VI (with William of Tyre)", year_label="1549", year_sort="1549", place_publisher="Basel",
+         language="Latin", tradition="Switzerland", genre="History", census_frame="e_pre1639", enumerates="no", scheme_family="none", signature_match="no",
+         how_verified="archive.org djvu text (browser): " + NEG, url="https://archive.org/details/bub_gb_UOzpfUQD59oC",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="Pre-1639 check for H3: no crusade ordinal in the continuation (six books)."),
+    dict(work_id="se-1584-reineck-chronicon", label="R. Reineck (ed.), Chronicon Hierosolymitanum (1584)", author="Reiner Reineck (ed.)",
+         work="Chronicon Hierosolymitanum, id est, de bello sacro historia, exposita libris XII", year_label="1584", year_sort="1584",
+         place_publisher="Helmstedt", language="Latin", tradition="Germany", genre="History", census_frame="e_pre1639", enumerates="no",
+         scheme_family="none", signature_match="no", how_verified="archive.org djvu text (browser): " + NEG,
+         url="https://archive.org/details/chroniconhierosolymitanumrein", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="Found in the pre-1639 search and added to the check: twelve books on the 'bellum sacrum', no crusade ordinal."),
+    dict(work_id="se-1611-bongars-gesta", label="J. Bongars (ed.), Gesta Dei per Francos (1611)", author="Jacques Bongars (ed.)",
+         work="Gesta Dei per Francos, sive orientalium expeditionum et regni Francorum Hierosolimitani historia", year_label="1611", year_sort="1611",
+         place_publisher="Hanau", volume="1-2", language="Latin", tradition="France", genre="History", census_frame="e_pre1639", enumerates="no",
+         scheme_family="none", signature_match="no", how_verified="archive.org djvu text (browser): " + NEG,
+         url="https://archive.org/details/GestaDeiPerFrancosSiveOrientaliuT1et2", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="Bongars's own apparatus numbers nothing; the title's unit is 'orientales expeditiones'. 'Prima expeditio' occurs only inside the medieval texts he edits (William of Tyre: 'dux Godefridus prima expeditione'; 'qui primam expeditionem secutus'; Guibert: 'expeditio prima'), the medieval habit of calling 1096-99 the first expedition. The preface's 'primam peregrinationem' is Peter the Hermit's earlier pilgrimage."),
+]
+ATTRS_B = [
+    dict(work_id="se-1677-hofmann-lexicon", frame_id="ERF01", register="reference", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1698-hofmann-lexicon", frame_id="ERF01", register="reference", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1682-pufendorf-einleitung", frame_id="ES23", register="school", audience="court;general", confession="protestant", division_match="n/a", narrates_post3="5", prior_known="no",
+         notes="Dedication to a prince; preface addresses young readers"),
+    dict(work_id="se-1695-pufendorf-english", frame_id="ES23", register="school", audience="general", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1549-herold-bello-sacro", frame_id="EP01", register="erudite", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
+    dict(work_id="se-1584-reineck-chronicon", frame_id="EP01", register="erudite", audience="scholars", confession="protestant", division_match="n/a", prior_known="no",
+         notes="Added during the pre-1639 search"),
+    dict(work_id="se-1611-bongars-gesta", frame_id="EP03", register="erudite", audience="scholars", confession="protestant", division_match="n/a", prior_known="no"),
+]
+PUF = "se-1682-pufendorf-einleitung"
+CL_B = [
+    (PUF, "main", "H6", "unnumbered", "", "Er starb Anno 1198. da er einen Zug nach dem heiligen Lande vorhatte / und bereits eine Armee voraus geschickt", "German chapter, Henry VI", {}, [("narrative", "Henry VI", "no", "")], "Zug", "leader_name"),
+    (PUF, "main", "F", "unnumbered", "", "Anno 1228. [zog er] in Palaestinam, und bekam Jerusalem wieder aus der Saracenen Hände", "German chapter, Frederick II", {}, [("narrative", "Frederick II", "no", "")], "", "date"),
+    (PUF, "main", "L1", "unnumbered", "", "Und da sich der König nach Damiata zuruck ziehen wolte / ward er unterwegens angegriffen ... und er selbst gefangen", "French chapter, Louis IX", {}, [("narrative", "Louis IX", "no", "")], "", "leader_name"),
+    (PUF, "main", "E", "unnumbered", "", "Ihm folgte sein Sohn Eduard / so damahls im Heiligen Lande war", "English chapter, Henry III", {}, [("narrative", "Henry III", "no", "")], "", "leader_name"),
+    ("se-1695-pufendorf-english", "main", "E1", "ordinal", "1", "About the same time the first Expedition was undertaken into the Holy Land, which Extravagancy continued for near 200 Years after",
+     "French chapter (OCR offset 415467)", {"notes": "translator's addition; the German has no ordinal"}, [("narrative", "French chapter", "no", "")], "Expedition", "ordinal"),
+]
+
 # Updates to existing rows
 WORK_UPDATES = {
     "sa-1689-moreri": dict(
@@ -251,6 +321,9 @@ WORK_AGENTS = [("se-1676-maimbourg-croisades", "maimbourg-louis", "author"),
                ("se-1685-maimbourg-nalson", "maimbourg-louis", "author"),
                ("se-1685-maimbourg-nalson", "nalson-john", "translator")]
 
+
+CL += CL_B
+ATTRS += ATTRS_B
 
 # ================================================================ apply
 wcols, works = read(DATA / "works.csv")

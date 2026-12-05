@@ -27,7 +27,7 @@ works_fields=[
  S('pages','Pages of the crusade passage'),
  S('headword','Dictionary headword, for reference works'),
  S('language','Language of the text read',constraints=enum(['English','French','German','Italian','Spanish','Latin','Latin/German','Greek','Dutch'])),
- S('tradition','Country or school of transmission',**{'x-warn':enum(['Britain','France','US','Germany','Italy','Spain','Canada','Ireland','Greece','Netherlands','Belgium/Netherlands (French-derived)','Britain/US','Germany (in English)','prehistory','Wikipedia','Israel'])}),
+ S('tradition','Country or school of transmission',**{'x-warn':enum(['Britain','France','US','Germany','Italy','Spain','Canada','Ireland','Greece','Netherlands','Belgium/Netherlands (French-derived)','Britain/US','Germany (in English)','prehistory','Wikipedia','Israel','Switzerland'])}),
  S('genre','Genre of the work',**{'x-warn':{'required':True,**enum(GENRES)}}),
  S('census_frame','Closed frame(s) the row belongs to; blank = found outside any frame',**LIST,**{'x-itemEnum':FRAMES}),
  S('enumerates','yes = numbers the crusades; partial = one or two ordinals in passing; no = names or narrates only',constraints=enum(['yes','partial','no']),**{'x-warn':{'required':True}}),
