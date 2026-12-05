@@ -2,13 +2,13 @@ claim_id,work_id,count,expedition_id,claim_type,ordinal,label,shared_with,refere
 c00001,1140-orderic-vitalis,main,,ordinal,3,,,Bohemond's expedition of 1107,,,work,secondary,,,"v1: Calls the 1107 expedition the ""third expedition"""
 c00002,1550-carion-bullinger,main,,total,12,,,,,,work,secondary,,,"v1: Twelve crusades, the Third counted as three"
 c00003,1590-etienne-pasquier,main,,total,6,,,,,,work,unverified,,,v1: Six
-c00004,1639-thomas-fuller,main,H6,ordinal,6,,,,,,work,full_text,,,
-c00005,1639-thomas-fuller,main,C,ordinal,7,,,,,,work,full_text,,,
-c00006,1639-thomas-fuller,main,D,ordinal,8,,,,,,work,full_text,,,
-c00007,1639-thomas-fuller,main,F,ordinal,9,,,,,,work,full_text,,,
-c00008,1639-thomas-fuller,main,B,ordinal,10,,,,,,work,full_text,,,
-c00009,1639-thomas-fuller,main,L1,ordinal,12,,,,,,work,full_text,,,
-c00010,1639-thomas-fuller,main,L2,ordinal,13,,,,,,work,full_text,,,
+c00004,1639-thomas-fuller,main,H6,ordinal,6,,,,6. VOYAGE under Henry Duke of Saxonie,"Chronologicall Table, leaf n319",claim,full_text,2026-12-05,Claude,
+c00005,1639-thomas-fuller,main,C,ordinal,7,,,,"7. VOYAGE under Baldwine Earl of Flanders, but by the Pope diverted against the Grecian usurping Emperour","Chronologicall Table, leaf n319",claim,full_text,2026-12-05,Claude,
+c00006,1639-thomas-fuller,main,D,ordinal,8,,,,8. VOYAGE under Andrew King of Hungarie,"Chronologicall Table, leaf n321",claim,full_text,2026-12-05,Claude,
+c00007,1639-thomas-fuller,main,F,ordinal,9,,,,"9. VOYAGE under Frederick, who crowned himself King of Jerusalem","Chronologicall Table, leaf n321",claim,full_text,2026-12-05,Claude,
+c00008,1639-thomas-fuller,main,B,ordinal,10,,,,10. VOYAGE under Theobald King of Navarre,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,"Fuller numbers the two halves of the Barons' Crusade separately: Theobald 10, Richard of Cornwall 11"
+c00009,1639-thomas-fuller,main,L1,ordinal,12,,,,12. VOYAGE under S. Lewis King of France,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,
+c00010,1639-thomas-fuller,main,L2,ordinal,13,,E,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
 c00011,1675-louis-maimbourg,main,H6,ordinal,4,,,,,,work,contents,,,
 c00012,sr-1686-maimbourg-croisades-2,main,H6,ordinal,4,,,,,,work,snippet,2026-11-23,,
 c00013,sa-1689-moreri,main,L2,ordinal,8,last,,,Premiere Croisade ... Huitième & dernière Croisade,,claim,full_text,2026-11-10,,v1 stated_count: 8 (sections)
@@ -1276,3 +1276,22 @@ c01274,sb-de-1790-beck-entwurf,main,L1,ordinal,9,,L2,,"Neunter Kreuzzug. Ludwig 
 c01275,sb-de-1790-beck-entwurf,main,L2,ordinal,9,,L1,,Sein Zug gegen Tunis 1270,"p. 21, under the ninth",claim,full_text,2026-12-02,Claude,
 c01276,sc-1790-gregory-christian-church,main,D,absent,,,,,Rome still continued to animate the languishing zeal of the European princes ... a new expedition undertaken; which was to be commanded by the Emperor Frederic II.,"vol. 2, ch. I, text after the 1202-04 section (archive.org djvu text)",claim,full_text,2026-12-02,Claude,Damietta and Andrew II not mentioned between the Fourth and Frederick II's expedition
 c01277,sc-1790-gregory-christian-church,main,L2,unnumbered,,,,,He therefore resolved upon a new expedition ... Lewis was the last of the European princes who embarked in the holy war,"vol. 2, ch. I, text (archive.org djvu text)",claim,full_text,2026-12-02,Claude,
+c01278,1639-thomas-fuller,main,E1,ordinal,1,,,,1. VOYAGE under Godfrey Duke of Bouillon. | In the first voyage went forth (as the most conscionable counters report) three hundred thousand,"Chronologicall Table, leaf n309; text leaf n283",claim,full_text,2026-12-05,Claude,
+c01279,1639-thomas-fuller,main,,ordinal,2,,,crusade of 1101,2. VOYAGE under severall Princes & Prelates,"Chronologicall Table, leaf n309",claim,full_text,2026-12-05,Claude,
+c01280,1639-thomas-fuller,main,E2,ordinal,3,,,,"3. VOYAGE under Conrade the Emperour, & Lewis King of France. | In the third voyage, Conrade the Emperour led forth no fewer then two hundred thousand foot","Chronologicall Table, leaf n313; text leaf n283",claim,full_text,2026-12-05,Claude,
+c01281,1639-thomas-fuller,main,E3,ordinal,4,,,,4. VOYAGE under Frederick surnamed Barbarossa,"Chronologicall Table, leaf n317",claim,full_text,2026-12-05,Claude,"Fuller splits the Third Crusade: Barbarossa 4, Richard and Philip 5"
+c01282,1639-thomas-fuller,main,E3,ordinal,5,,,,5. VOYAGE under Rich. of Engl. Philip of Fran.,"Chronologicall Table, leaf n317",claim,full_text,2026-12-05,Claude,
+c01283,1639-thomas-fuller,main,CH,unnumbered,,,,,An army of children going to the Holy warre wofully perish by the way,"Chronologicall Table, leaf n319",claim,full_text,2026-12-05,Claude,
+c01284,1639-thomas-fuller,main,B,ordinal,11,,,,11. VOYAGE under Richard Earl of Cornwall,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,
+c01285,1639-thomas-fuller,main,E,ordinal,13,,L2,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
+c01286,se-1676-maimbourg-croisades,main,E1,ordinal,1,,,,"la Victoire des Chrétiens, qui fut la fin de cette première Croisade | la fin de cette première Croisade","vol. 1 (bub_gb_CNb-dU5hXKYC), Sommaire des livres, Livre III; end of Livre III",claim,full_text,2026-12-05,Claude,
+c01287,se-1676-maimbourg-croisades,main,E2,ordinal,2,,,,"Vézelay en Bourgogne, & l'assemblée qui s'y tint pour la seconde Croisade, 2. t. | Concile de Chartres pour la seconde Croisade","vol. 4 (bub_gb_6fy2aWCtvRMC), Table des matières",claim,full_text,2026-12-05,Claude,
+c01288,se-1676-maimbourg-croisades,main,E3,ordinal,3,,,,"ce fameux Marquis Conrad, Prince de Tyr, qui aquit tant d'honneur par les belles choses qu'il fit durant la troisième Croisade","vol. 3 (bub_gb_GJ7SMdbBEQIC), Livre VII, p. 79 (1201)",claim,full_text,2026-12-05,Claude,An aside; the index of vol. 4 has 'la troisième Croisade' once more (OCR)
+c01289,se-1676-maimbourg-croisades,main,H6,ordinal,4,,,,"Le peu de disposition qu'il y avoit dans l'Europe pour cette quatrième Croisade. Le Pape prend resolution enfin de s'adresser à l'Empereur Henri Sixième. | voulut emploier ... sa propre vie, au service de Jesus-Christ, dans cette quatrième Croisade","vol. 3, Sommaire des livres, Livre VII (leaf n14); p. 10, 1196 (leaf n33)",claim,full_text,2026-12-05,Claude,
+c01290,se-1676-maimbourg-croisades,main,C,unnumbered,,,,,"L'Etat où se trouvoit la Ville de Constantinople, quand elle fut assiegée par les François, & par les Venitiens Croisez","vol. 3, Sommaire, Livre VIII",claim,full_text,2026-12-05,Claude,
+c01291,se-1676-maimbourg-croisades,main,D,unnumbered,,,,,L'Empereur Frideric envoye un secours très considerable à Damiéte,"vol. 4, Sommaire, Livre X",claim,full_text,2026-12-05,Claude,
+c01292,se-1676-maimbourg-croisades,main,L2,unnumbered,,,,,"La resolution qu'on prend d'attaquer Tunis, & pourquoy","vol. 4, Sommaire, Livre XII",claim,full_text,2026-12-05,Claude,
+c01293,se-1676-maimbourg-croisades,main,E,unnumbered,,,,,"Le Prince Edouard d'Angleterre s'en sauve par le vœu qu'il fait d'aller à la Terre Sainte; son voyage, ses emplois","vol. 4, Sommaire, Livre XII",claim,full_text,2026-12-05,Claude,
+c01294,se-1685-maimbourg-nalson,main,E1,ordinal,1,,,,"the Victory of the Christians, which concluded this first Crusade","contents summaries, Part I",claim,full_text,2026-12-05,Claude,
+c01295,se-1685-maimbourg-nalson,main,E2,ordinal,2,,,,An Abridgement of the History of the Kingdom of Jerusalem till the time of the Second Crusade,"contents summaries, Part I",claim,full_text,2026-12-05,Claude,
+c01296,se-1685-maimbourg-nalson,main,H6,ordinal,4,,,,The extreme Violence of King Richard ... which gives occasion to a fourth Crusade. P. 186. | PART III. BOOK I. The little disposition which was found in Europe to this fourth Crusade,"contents summaries, end of Part II and Part III, Book I",claim,full_text,2026-12-05,Claude,

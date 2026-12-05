@@ -1,1 +1,31 @@
 claim_id,locus,page,image_checked,image_url
+c01278,table,leaf n309,yes,"https://iiif.archive.org/iiif/fullerholywarre$309/full/,1400/0/default.jpg"
+c01278,narrative,leaf n283,no,
+c01279,table,leaf n309,yes,"https://iiif.archive.org/iiif/fullerholywarre$309/full/,1400/0/default.jpg"
+c01280,table,leaf n313,yes,"https://iiif.archive.org/iiif/fullerholywarre$313/full/,1400/0/default.jpg"
+c01280,narrative,leaf n283,no,
+c01281,table,leaf n317,yes,"https://iiif.archive.org/iiif/fullerholywarre$317/full/,1400/0/default.jpg"
+c01282,table,leaf n317,yes,"https://iiif.archive.org/iiif/fullerholywarre$317/full/,1400/0/default.jpg"
+c00004,table,leaf n319,yes,"https://iiif.archive.org/iiif/fullerholywarre$319/full/,1400/0/default.jpg"
+c00005,table,leaf n319,yes,"https://iiif.archive.org/iiif/fullerholywarre$319/full/,1400/0/default.jpg"
+c01283,table,leaf n319,yes,"https://iiif.archive.org/iiif/fullerholywarre$319/full/,1400/0/default.jpg"
+c00006,table,leaf n321,yes,"https://iiif.archive.org/iiif/fullerholywarre$321/full/,1400/0/default.jpg"
+c00007,table,leaf n321,yes,"https://iiif.archive.org/iiif/fullerholywarre$321/full/,1400/0/default.jpg"
+c00008,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/full/,1400/0/default.jpg"
+c01284,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/full/,1400/0/default.jpg"
+c00009,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/full/,1400/0/default.jpg"
+c00010,table,leaf n325,yes,"https://iiif.archive.org/iiif/fullerholywarre$325/full/,1400/0/default.jpg"
+c01285,table,leaf n325,yes,"https://iiif.archive.org/iiif/fullerholywarre$325/full/,1400/0/default.jpg"
+c01286,summary,"vol. 1, Sommaire, Livre III",no,
+c01286,narrative,"vol. 1, end of Livre III",no,
+c01287,index,"vol. 4, Table des matières (V, C)",no,
+c01288,narrative,"vol. 3, p. 79",no,
+c01289,summary,"vol. 3, Sommaire, Livre VII",yes,"https://iiif.archive.org/iiif/bub_gb_GJ7SMdbBEQIC$14/full/,1400/0/default.jpg"
+c01289,narrative,"vol. 3, p. 10",yes,"https://iiif.archive.org/iiif/bub_gb_GJ7SMdbBEQIC$33/full/,1400/0/default.jpg"
+c01290,summary,"vol. 3, Sommaire, Livre VIII",no,
+c01291,summary,"vol. 4, Sommaire, Livre X",no,
+c01292,summary,"vol. 4, Sommaire, Livre XII",no,
+c01293,summary,"vol. 4, Sommaire, Livre XII",no,
+c01294,summary,"contents, Part I",no,
+c01295,summary,"contents, Part I",no,
+c01296,summary,"contents, Part II end; Part III, Book I",no,

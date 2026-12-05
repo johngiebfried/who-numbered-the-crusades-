@@ -199,7 +199,14 @@
        "d2_school_en",
        "d2_popular_en",
        "d2_scholarly_en",
-       "d2_church_en"
+       "d2_church_en",
+       "e_canon",
+       "e_chronology",
+       "e_school",
+       "e_reference",
+       "e_reference_gaps",
+       "e_pre1639",
+       "strand_e_sweep"
       ]
      },
      {
@@ -417,7 +424,8 @@
        "strand_d",
        "strand_d2",
        "panel",
-       "strand_c"
+       "strand_c",
+       "strand_e"
       ]
      },
      {

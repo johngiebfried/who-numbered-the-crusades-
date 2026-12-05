@@ -5,7 +5,7 @@ work_id,expedition_id,ordinal,shared_with,source
 1639-thomas-fuller,F,9,,c00007
 1639-thomas-fuller,B,10,,c00008
 1639-thomas-fuller,L1,12,,c00009
-1639-thomas-fuller,L2,13,,c00010
+1639-thomas-fuller,L2,13,E,c00010
 1675-louis-maimbourg,H6,4,,c00011
 sr-1686-maimbourg-croisades-2,H6,4,,c00012
 sa-1689-moreri,L2,8,,c00013
@@ -1113,3 +1113,16 @@ sb-de-1790-beck-entwurf,F,7,,c01272
 sb-de-1790-beck-entwurf,B,8,,c01273
 sb-de-1790-beck-entwurf,L1,9,L2,c01274
 sb-de-1790-beck-entwurf,L2,9,L1,c01275
+1639-thomas-fuller,E1,1,,c01278
+1639-thomas-fuller,E2,3,,c01280
+1639-thomas-fuller,E3,4,,c01281
+1639-thomas-fuller,E3,5,,c01282
+1639-thomas-fuller,B,11,,c01284
+1639-thomas-fuller,E,13,L2,c01285
+se-1676-maimbourg-croisades,E1,1,,c01286
+se-1676-maimbourg-croisades,E2,2,,c01287
+se-1676-maimbourg-croisades,E3,3,,c01288
+se-1676-maimbourg-croisades,H6,4,,c01289
+se-1685-maimbourg-nalson,E1,1,,c01294
+se-1685-maimbourg-nalson,E2,2,,c01295
+se-1685-maimbourg-nalson,H6,4,,c01296

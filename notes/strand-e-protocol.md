@@ -78,7 +78,7 @@ Every locus is checked on the page image (`image_checked = yes`) for every claim
 ### 4.3 Unit term and naming mode
 
 - `unit_term`: the noun the ordinal or the name attaches to, in the text's own spelling and number ("Croisade", "Voyage", "passage", "Kreutzzug", "expeditio sacra"). Blank where the ordinal stands alone ("la sixième").
-- `naming_mode`: `ordinal`, `ordinal+name` ("la septième croisade, de saint Louis"), `leader_name` ("la croisade de saint Louis"), `place` ("l'expédition de Damiette"), `date`, `pope` ("sous Innocent III"). An `unnumbered` claim takes the mode by which the expedition is named instead.
+- `naming_mode`: `ordinal`, `ordinal+name` ("la septième croisade, de saint Louis"), `leader_name` ("la croisade de saint Louis"), `place` ("l'expédition de Damiette"), `date`, `pope` ("sous Innocent III"), `description` ("An army of children going to the Holy warre"; added 5 December 2026). An `unnumbered` claim takes the mode by which the expedition is named instead.
 
 ### 4.4 Work-level codes
 
@@ -119,7 +119,7 @@ Biographical dictionaries (Ladvocat, Chaudon, Feller) have no crusade headword. 
 |---|---|---|
 | `data/strand_e/claim_loci.csv` | `claim_id`, `locus` | `page`, `image_checked`, `image_url` |
 | `data/strand_e/claim_attrs.csv` | `claim_id` | `unit_term`, `naming_mode` |
-| `data/strand_e/work_attrs.csv` | `work_id` | `frame_id`, `register`, `audience`, `division_match`, `loci_agree`, `narrates_post3`, `prior_known`, `notes` |
+| `data/strand_e/work_attrs.csv` | `work_id` | `frame_id`, `register`, `audience`, `confession`, `division_match`, `loci_agree`, `narrates_post3`, `prior_known`, `notes` |
 | `data/strand_e/divisions.csv` | `work_id`, `seq` | `division_label` (as printed), `division_start` (page), `numbered_unit` (claim id or blank) |
 
 The long `claim_loci` table is the main reason to keep the companion form even if the other fields become columns: a claim can have several loci.
@@ -155,3 +155,10 @@ The long `claim_loci` table is the main reason to keep the companion form even i
 
 - 2026-12-05. `e_reference` (32 targets), 39 more `e_school` targets and a few chronologies added from a title-only archive.org catalog pass (12 searches in `data/search_log.csv`); reading tiers added. No text was read before the freeze.
 - 2026-12-05. `e_pre1639` added and the reading plan set (section 4.7); Session 1 reordered to the origin questions (section 8).
+- 2026-12-05 (later, approved by the author). Added to Sessions 1–2:
+  1. **Blind ordinal sweep, 1600–1750.** Every crusade ordinal from the fourth up, in French, English, German, Italian and Latin with period spellings, in archive.org full text. Every hit is triaged from its snippet and read in context where it names a crusade; hits are saved to `data/strand_e/sweep_hits.csv`. The sweep is a control on the frame: a numbered crusade in a work outside the frame enters the record with `census_frame = strand_e_sweep`.
+  2. **Koch's sources.** Koch's own references in the *Tableau* (1771), and the German compendia of 1740–70 in the frame, read for a C 4, D 5, F 6 sequence before 1771.
+  3. **Confession.** `work_attrs.csv` gains `confession` (`catholic`, `protestant`, `none_stated`, `unknown`), coded with register from the title page, imprint and author, before reading. Prediction carried from the search protocol (5.5): inside one language, Catholic books number earlier than Protestant ones. It sinks if the earliest numbering works in German and English are Protestant.
+  4. **Catalog correction** (before Session 3): VD17, VD18, ESTC and CCFr for the frame's genres, to correct the archive.org bias of the 5 December catalog pass.
+  5. **Second coding** of any row that moves the origin of the frame before Moréri, before the claim enters the article.
+  6. **Usage counts** of crusade ordinals by decade, 1650–1800, as for 1840 onward.

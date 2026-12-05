@@ -2,7 +2,7 @@ work_id,fourth_identity,fifth_identity,edward_status,ninth_referent,counts,highe
 1140-orderic-vitalis,none,none,,,main,3,
 1550-carion-bullinger,none,none,,,main,,12
 1590-etienne-pasquier,none,none,,,main,,6
-1639-thomas-fuller,other,none,,other,main,13,
+1639-thomas-fuller,other,other,inside_last,other,main,13,
 1675-louis-maimbourg,H6,none,,,main,4,
 sr-1686-maimbourg-croisades-2,H6,none,,,main,4,
 sa-1689-moreri,H6,C,,,main,8,
@@ -349,3 +349,5 @@ sc-1819-vater-tafeln,H6,D,,,main,6,
 sc-1820-giroud-beautes-croisades,H6,C,,,main,8,
 sc-1821-prezziner-storia-chiesa,C,D,named_unnumbered,,main,7,
 sc-1802-beck-anleitung,none,F,,,reported,,
+se-1676-maimbourg-croisades,H6,none,named_unnumbered,,main,4,
+se-1685-maimbourg-nalson,H6,none,,,main,4,
