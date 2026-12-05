@@ -49,3 +49,12 @@ E.sweep = (y0=1600, y1=1750) => bg('sweep', async () => {
 });
 // One row per query and item: lang, query, total for the query, identifier, archive.org year, title, first snippet.
 E.sweepCSV = () => { const esc = s => '"' + String(s ?? '').replace(/"/g, '""') + '"'; const rows = [['lang','query','query_total','identifier','ia_year','title','snippet'].join(',')]; for (const [q, v] of Object.entries(SWEEP)) { if (v.err) { rows.push([v.lg, esc(q), 'ERR', '', '', '', esc(v.err)].join(',')); continue; } if (!v.hits.length) rows.push([v.lg, esc(q), v.total, '', '', '', ''].join(',')); for (const h of v.hits) rows.push([v.lg, esc(q), v.total, h.id, h.year, esc(h.title), esc((h.hl||[])[0]||'')].join(',')); } return rows.join('\n'); };
+
+// In-book search (reconstructed from the tab where it was defined at runtime, 5 December 2026). Returns the
+// leaf ('page') of each match, which is the IIIF leaf number. The index is incomplete on some items
+// (Corneille 1694: matches stop after the early leaves); there the leaf was found by text offset instead.
+const inside = async (id, q) => { const m = await iaMeta(id); const srv = m.server || m.d1; const u = `https://${srv}/fulltext/inside.php?item_id=${id}&doc=${id}&path=${encodeURIComponent(m.dir)}&q=${encodeURIComponent(q)}`; const r = await fx(u, 60000); try { const j = JSON.parse(r.t); return (j.matches || []).map(x => ({page: (x.par && x.par[0] && x.par[0].page), text: x.text.replace(/\s+/g, ' ').slice(0, 160)})); } catch (e) { return {err: r.s + ' ' + r.t.slice(0, 200)}; } };
+
+// Triage table written to data/strand_e/sweep_hits.csv: one row per item, deduplicated across queries (built in the tab
+// as window.SWEEPOUT; statuses were assigned by hand after reading, in the workspace).
+E.items = () => { const items = {}; for (const [q, v] of Object.entries(SWEEP)) { if (!v.hits) continue; for (const h of v.hits) { const it = items[h.id] = items[h.id] || {id: h.id, year: h.year, title: (h.title || '').slice(0, 70), qs: [], hl: ''}; const qq = q.replace(/"/g, ''); if (!it.qs.includes(qq)) it.qs.push(qq); if (!it.hl && h.hl[0]) it.hl = h.hl[0].replace(/\{\{\{|\}\}\}/g, '').replace(/\s+/g, ' ').slice(0, 110); } } return Object.values(items); };
