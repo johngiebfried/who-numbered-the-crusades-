@@ -4,7 +4,7 @@ Branch `strand-e-eighteenth-century` (draft PR #9). Scripts: `scripts/add_strand
 
 ## 1. Headline
 
-**The oldest numbered series of the crusades is now Miraeus's ten (Brussels, 1622), not Fuller's table (1639).** Aubertus Miraeus, dean of Antwerp cathedral, put it into his *Fasti Belgici et Burgundici* under 15 July, the memorial of the taking of Jerusalem: "Sacras expeditiones, quas *Cruciatas* vocant ... PRIMA an. 1096 ... DECIMA an. 1268" (pp. 412–416; pages 412 and 415 viewed, with marginal numerals "I. Expeditio Cruciata" to "IX"). His ten are 1096, 1101, 1146, 1188, Henry VI (1195), Innocent III's crusade to Constantinople, Damietta (1217), Frederick II (1228), Louis IX (1245) and Tunis (1268). Each is tied to a pope and to the Belgian lords who went. The blind sweep found the list twice at second hand: in Besold's history of the kingdom of Jerusalem (Strasbourg, 1636), which copies it and cites it ("qui decem Cruciatas expeditiones recenset"), and in the second edition of Miraeus's own *Origines equestrium* (Cologne, 1638). Besold's citation led back to the *Fasti*. The first edition of the *Origines* (1609) has no crusade chapter in its text layer.
+**The oldest numbered series of the crusades is now Miraeus's ten (Brussels, 1622), not Fuller's table (1639).** Aubertus Miraeus, dean of Antwerp cathedral, put it into his *Fasti Belgici et Burgundici* under 15 July, the memorial of the taking of Jerusalem: "Sacras expeditiones, quas *Cruciatas* vocant ... PRIMA an. 1096 ... DECIMA an. 1268" (pp. 412–416, all five pages viewed, with marginal numerals "I. Expeditio Cruciata" to "X."). His ten are 1096, 1101, 1146, 1188, Henry VI (1195), Innocent III's crusade to Constantinople, Damietta (1217), Frederick II (1228), Louis IX (1245) and Tunis (1268). Each is tied to a pope and to the Belgian lords who went. The blind sweep found the list twice at second hand: in Besold's history of the kingdom of Jerusalem (Strasbourg, 1636), which copies it and cites it ("qui decem Cruciatas expeditiones recenset"), and in the second edition of Miraeus's own *Origines equestrium* (Cologne, 1638). Besold's citation led back to the *Fasti*. The first edition of the *Origines* (1609) has no crusade chapter in its text layer.
 
 Four other results change the record of the first century of numbering.
 
@@ -53,8 +53,8 @@ Design (protocol amendment): ordinals 4–8 with every count noun and its OCR sp
 
 ## 5. Open items
 
-- Page images still to view: Miraeus 1622 pp. 413–414 and 416; Besold; Miraeus 1638; the 1609 *Origines* on the page (its negative rests on OCR and its index).
+- Page images still to view: Besold; Miraeus 1638; the 1609 *Origines* on the page (its negative rests on OCR and its index).
 - Moréri 1674 (first edition), Jurieu's French text (1686) and Hénault's first edition (1744) are not on archive.org.
-- Whether Fuller knew Miraeus: check Fuller's citations and the 1639 catalogue of authors.
+- Whether Fuller knew Miraeus: his text layer names neither Miraeus nor Besold; his list of authors still to be checked on the page.
 - Moréri derivatives and reprints in `sweep_hits.csv` go into the usage counts, not the scheme census.
 - Catalog correction (VD17, VD18, ESTC, CCFr) before Session 3; second coding of the origin rows; Session 2 (the canon).

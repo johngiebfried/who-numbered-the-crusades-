@@ -137,26 +137,6 @@ c01371,narrative,c. p. 295,no,
 c01372,narrative,Parte IV,no,
 c01373,narrative,"Parte IV, cap. VIII",no,
 c01374,narrative,"Parte IV, cap. VIII",no,
-c01375,narrative,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
-c01375,margin,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
-c01376,narrative,"p. 413, leaf 444",no,
-c01376,margin,"p. 413, leaf 444",no,
-c01377,narrative,"p. 413, leaf 444",no,
-c01377,margin,"p. 413, leaf 444",no,
-c01378,narrative,"p. 414, leaf 445",no,
-c01378,margin,"p. 414, leaf 445",no,
-c01379,narrative,"p. 414, leaf 445",no,
-c01379,margin,"p. 414, leaf 445",no,
-c01380,narrative,"p. 414, leaf 445",no,
-c01380,margin,"p. 414, leaf 445",no,
-c01381,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01381,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01382,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01382,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01383,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01383,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
-c01384,narrative,"p. 416, leaf 447",no,
-c01384,margin,"p. 416, leaf 447",no,
 c01385,narrative,"lib. II, cap. XVII",no,
 c01386,narrative,"lib. II, cap. XVII",no,
 c01387,narrative,"lib. II, cap. XVII",no,
@@ -174,3 +154,23 @@ c01398,narrative,§ 5,no,
 c01399,narrative,§ 7,no,
 c01400,narrative,§ 7,no,
 c01401,narrative,§ 8,no,
+c01375,narrative,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
+c01375,margin,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
+c01376,narrative,"p. 413, leaf 444",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$444/full/,1000/0/default.jpg"
+c01376,margin,"p. 413, leaf 444",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$444/full/,1000/0/default.jpg"
+c01377,narrative,"p. 413, leaf 444",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$444/full/,1000/0/default.jpg"
+c01377,margin,"p. 413, leaf 444",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$444/full/,1000/0/default.jpg"
+c01378,narrative,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01378,margin,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01379,narrative,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01379,margin,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01380,narrative,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01380,margin,"p. 414, leaf 445",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$445/full/,1000/0/default.jpg"
+c01381,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01381,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01382,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01382,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01383,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01383,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01384,narrative,"p. 416, leaf 447",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$447/full/,1000/0/default.jpg"
+c01384,margin,"p. 416, leaf 447",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$447/full/,1000/0/default.jpg"
