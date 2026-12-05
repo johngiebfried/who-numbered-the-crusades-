@@ -18,3 +18,5 @@ A running list for the schema redesign the author expects once early print is be
 | 12 | A count of a subset, stated as a total ("the five great crusades in which France had the larger part") | Daniel 1722 and 1729 | `claim_type = total` with a note; no field records the scope of the total |
 | 13 | A prior-known claim that cannot be found again | Velly "Cinquième Croisade. 1244" (Google Books snippet, edition and page unknown) | Claim kept, flagged unconfirmed in the work's notes |
 | 14 | Translation is not a citation relation | *Gran teatro storico* 1722 from the French 1703 | `relation = follows` with "translates" in the note |
+| 15 | The numbers sit in one edition's apparatus, not in the work | Gibbon's seven in the General Index of the Dublin octavo (1788); Le Beau's in the sommaires | A separate work row for the edition with the index (`se-1788-gibbon-dublin-index`); `locus = index` or `summary` |
+| 16 | The author states a custom rather than his own count | Le Beau 1776: "que l'on compte ordinairement pour la quatrième" | Coded as his ordinal; the custom is kept in `reasons.csv` (r45) |
