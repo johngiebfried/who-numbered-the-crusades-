@@ -2,6 +2,20 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-05 (afternoon and evening) — Strand E, Session 1: origin works and the blind sweep
+
+Branch `strand-e-eighteenth-century` (PR #9). Details: `notes/findings/2026-12-05-strand-e-session-1.md`.
+
+1. **The oldest numbered series is Miraeus's ten (Brussels, 1622)**, in the *Fasti Belgici et Burgundici* under 15 July: "Sacras expeditiones, quas Cruciatas vocant ... PRIMA an. 1096 ... DECIMA an. 1268" (pages viewed). Found through Besold (1636), who copies and cites it, and Miraeus's *Origines equestrium* (2nd ed., 1638). Fuller's table (1639) is second; its first five are Miraeus's with the third split.
+2. **The total of eight is stated in 1694, in French and English** (Corneille's *Dictionnaire des arts et des sciences*; the English Moréri). Moréri's numbered article is new in the 1689 *Supplément*.
+3. **The modern fourth (1202–04) is attested in 1716** (Fleury's discourse), 1718 (an Italian compendium) and 1746 (Hénault's French six, C 4, L1 5, L2 6), long before Koch (1771). Rondet's index to Fleury (1758) follows Moréri instead.
+4. **Other counts.** Lenfant (1724) has an eight by pope; Hübner's school book counts five (1702), his Lexicon eight (1708); a Venetian *Gran teatro storico* (1722) counts "Crociate capitali" to an eighth. An English Roman history of 1706 reports that "some Writers" make Richard and Philip the fourth.
+5. **Hypotheses.** H3 (origin by division) is sunk in its strong form: the oldest series are a calendar list and a table column. H4 holds (no German ordinal with Kreuzzug before 1750). The confession prediction holds at the origin (Catholic Miraeus, then Besold, then Protestant Fuller).
+6. **Sweep.** 163 queries in five languages, 1600–1750: 125 items, all triaged (`data/strand_e/sweep_hits.csv`); 17 new or reread rows. Image checks for Lenfant, Hénault, Corneille, the *Gran teatro* and Miraeus.
+7. **Not reached or not found:** Moréri 1674, Jurieu's French text (1686), Hénault's first edition (1744); Gallica, HathiTrust and Google Books not used.
+
+Next: Miraeus's remaining pages and Besold on the page; whether Fuller knew Miraeus; catalog correction before Session 3; second coding of the origin rows; usage counts; Session 2 (the canon).
+
 ## 2026-12-05 — Strand E opened: protocol frozen, frames built, scripts committed
 
 Branch `strand-e-eighteenth-century`. `notes/strand-e-protocol.md` (frozen), `data/strand_e/frame.csv`, `analysis/`.

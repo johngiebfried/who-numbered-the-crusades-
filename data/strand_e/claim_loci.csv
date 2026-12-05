@@ -61,10 +61,7 @@ c01321,narrative,"p. 601, leaf n712 (answer to question XV)",yes,https://iiif.ar
 c01322,narrative,"p. 601, leaf n712 (answer to question XV)",yes,https://iiif.archive.org/iiif/10032499bsb$712/full/full/0/default.jpg
 c01323,narrative,art. Croisade,no,
 c01324,narrative,art. Croisade,no,
-c01325,narrative,s.v. CROISADE,no,
-c01326,narrative,s.v. CROISADE,no,
 c01327,narrative,s.v. CROISADE,no,
-c01328,narrative,s.v. CROISADE,no,
 c01329,narrative,discourse,no,
 c01330,narrative,discourse,no,
 c01331,narrative,discourse,no,
@@ -72,9 +69,7 @@ c01332,narrative,discourse,no,
 c01333,narrative,reign of Philippe I,no,
 c01334,narrative,reign of Louis VII,no,
 c01335,narrative,reign of Philippe II,no,
-c01336,narrative,reign of Philippe II,no,
 c01337,narrative,reign of Louis IX,no,
-c01338,narrative,reign of Louis IX,no,
 c01339,book_title,ch. XX,no,
 c01339,toc,Table,no,
 c01340,book_title,ch. XXI,no,
@@ -99,21 +94,83 @@ c01356,toc,chronological table,no,
 c00067,toc,chronological table,no,
 c01357,toc,chronological table,no,
 c01358,toc,chronological table,no,
-c01359,narrative,pp. 63-64,no,
-c01359,summary,Livre IV sommaire,no,
-c01359,margin,pp. 63-64,no,
-c01360,narrative,p. 64,no,
-c01360,summary,Livre IV sommaire,no,
-c01360,margin,p. 64,no,
-c01361,narrative,p. 64,no,
-c01361,summary,Livre IV sommaire,no,
-c01361,margin,p. 64,no,
-c01362,narrative,pp. 64-65,no,
-c01362,summary,Livre IV sommaire,no,
-c01362,margin,pp. 64-65,no,
-c00023,narrative,p. 65,no,
-c00023,summary,Livre IV sommaire,no,
-c00023,margin,p. 65,no,
-c01363,narrative,pp. 65-66,no,
-c01363,summary,Livre IV sommaire,no,
-c01363,margin,pp. 65-66,no,
+c01359,narrative,"t. II, pp. 63-64",no,
+c01359,summary,"t. II, Livre IV sommaire",no,
+c01359,margin,"t. II, pp. 63-64",no,
+c01360,narrative,"t. II, p. 64",no,
+c01360,summary,"t. II, Livre IV sommaire",no,
+c01360,margin,"t. II, p. 64",no,
+c01361,narrative,"t. II, p. 64",no,
+c01361,summary,"t. II, Livre IV sommaire",no,
+c01361,margin,"t. II, p. 64",no,
+c01362,narrative,"t. II, pp. 64-65",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$529/full/,1000/0/default.jpg"
+c01362,summary,"t. II, Livre IV sommaire",no,
+c01362,margin,"t. II, pp. 64-65",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$529/full/,1000/0/default.jpg"
+c00023,narrative,"t. II, p. 65",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$529/full/,1000/0/default.jpg"
+c00023,summary,"t. II, Livre IV sommaire",no,
+c00023,margin,"t. II, p. 65",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$529/full/,1000/0/default.jpg"
+c00024,narrative,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c00024,summary,"t. II, Livre IV sommaire",no,
+c00024,margin,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c00025,narrative,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c00025,summary,"t. II, Livre IV sommaire",no,
+c00025,margin,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c00026,narrative,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c00026,summary,"t. II, Livre IV sommaire",no,
+c00026,margin,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c01363,narrative,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c01363,summary,"t. II, Livre IV sommaire",no,
+c01363,margin,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
+c01336,narrative,"p. 115, leaf 128",yes,"https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$128/full/,1000/0/default.jpg"
+c01338,narrative,"p. 132, leaf 145",yes,"https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$145/full/,1000/0/default.jpg"
+c01325,narrative,"p. 285, leaf 296",yes,"https://iiif.archive.org/iiif/gri_33125008462679$296/full/,1400/0/default.jpg"
+c01326,narrative,"p. 285, leaf 296",yes,"https://iiif.archive.org/iiif/gri_33125008462679$296/full/,1400/0/default.jpg"
+c01328,narrative,s.v. CROISADE,no,
+c01364,narrative,cap. X,no,
+c01365,margin,p. 278,no,
+c01366,margin,"p. 280, leaf 291",yes,"https://iiif.archive.org/iiif/bub_gb_Xz3nPjpna8UC$291/full/,1000/0/default.jpg"
+c01367,margin,"p. 283, leaf 294",yes,"https://iiif.archive.org/iiif/bub_gb_Xz3nPjpna8UC$294/full/,1000/0/default.jpg"
+c01368,margin,"p. 285, leaf 296",yes,"https://iiif.archive.org/iiif/bub_gb_Xz3nPjpna8UC$296/full/,1000/0/default.jpg"
+c01369,margin,p. 286,no,
+c01370,margin,c. p. 292,no,
+c01371,narrative,c. p. 295,no,
+c01372,narrative,Parte IV,no,
+c01373,narrative,"Parte IV, cap. VIII",no,
+c01374,narrative,"Parte IV, cap. VIII",no,
+c01375,narrative,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
+c01375,margin,"p. 412, leaf 443",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$443/full/,1000/0/default.jpg"
+c01376,narrative,"p. 413, leaf 444",no,
+c01376,margin,"p. 413, leaf 444",no,
+c01377,narrative,"p. 413, leaf 444",no,
+c01377,margin,"p. 413, leaf 444",no,
+c01378,narrative,"p. 414, leaf 445",no,
+c01378,margin,"p. 414, leaf 445",no,
+c01379,narrative,"p. 414, leaf 445",no,
+c01379,margin,"p. 414, leaf 445",no,
+c01380,narrative,"p. 414, leaf 445",no,
+c01380,margin,"p. 414, leaf 445",no,
+c01381,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01381,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01382,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01382,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01383,narrative,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01383,margin,"p. 415, leaf 446",yes,"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC$446/full/,1000/0/default.jpg"
+c01384,narrative,"p. 416, leaf 447",no,
+c01384,margin,"p. 416, leaf 447",no,
+c01385,narrative,"lib. II, cap. XVII",no,
+c01386,narrative,"lib. II, cap. XVII",no,
+c01387,narrative,"lib. II, cap. XVII",no,
+c01388,narrative,"lib. II, cap. XVII",no,
+c01389,narrative,"lib. II, cap. XVII",no,
+c01390,narrative,"lib. II, cap. XVII",no,
+c01391,narrative,"lib. II, cap. XVII",no,
+c01392,narrative,"lib. II, cap. XVII",no,
+c01393,narrative,"lib. II, cap. XVII",no,
+c01394,narrative,"lib. II, cap. XVII",no,
+c01395,narrative,§ 3,no,
+c01396,narrative,§ 4,no,
+c01397,narrative,§ 5,no,
+c01398,narrative,§ 5,no,
+c01399,narrative,§ 7,no,
+c01400,narrative,§ 7,no,
+c01401,narrative,§ 8,no,

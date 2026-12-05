@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-05 (evening) — Strand E, Session 1 coding calls (Claude's, for the author to confirm)
+
+- **Sweep finds go in `census_frame = strand_e_sweep`** and are excluded from the frame rates, as the amendment says; a sweep find that is also a frame target (Fleury's discourse, EC04; Hénault, ET08) takes the frame instead.
+- **Moréri derivatives found by the sweep are not coded as works** (Collier 1701, the *Universal Dictionary* 1703, the *Dictionarium sacrum* 1704 and 1723, Moréri 1718–40): they repeat a scheme already in the record and are listed in `sweep_hits.csv` for the usage counts.
+- **Uses with another referent** (Lenfant's crusades against the Hussites, Geddes's Ethiopian "fifth Croisade", de Coetlogon's Spanish "sixth Croisade") are logged in `sweep_hits.csv` as `other_referent`, not coded.
+- **Lenfant's sixth** is coded C 6 and D 6 (`shared_with` each other): his text runs Innocent III's crusade from Zara through Lateran IV and "continued under Honorius III, then under Gregory IX". Frederick II and the Barons are not named and stay uncoded.
+- **Rondet's index** keeps its `sr-1758` row and date; the archive.org copy's 1741 date is wrong (its title names the 36 volumes with Fabre's).
+- **A translation's ordinal stays with the translation** (Jurieu 1687, English; *L'uomo di un libro* 1718 and the *Gran teatro storico* 1722, Italian): it is not evidence for the original.
+- **A work found by following a citation** (Miraeus's *Fasti Belgici*, 1622, cited by Besold) goes in `strand_e_sweep` with the citation in its notes; the sweep did not find it directly.
+- **Besold's citation of Miraeus's ten** is coded as a `reported` total of 10, since it is a count he attributes to another author; his own numbered paragraphs are his `main` count.
+- **New tradition value `Southern Netherlands`** for Miraeus (Brussels, Antwerp), rather than forcing `Belgium/Netherlands (French-derived)`.
+
 ## 2026-12-05 — Strand E (taken by the author on Claude's recommendations)
 
 - **New fields in companion tables** (`data/strand_e/claim_loci.csv`, `claim_attrs.csv`, `work_attrs.csv`, `divisions.csv`) for the life of the strand, not columns of `claims.csv` or `works.csv`. Reason: a claim can have several loci, which a column cannot hold cleanly.

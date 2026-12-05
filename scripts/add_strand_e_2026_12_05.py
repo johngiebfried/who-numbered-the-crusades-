@@ -365,10 +365,10 @@ IA = "https://archive.org/details/"
 WORKS += [
     dict(work_id="se-1694-corneille-arts", label="Thomas Corneille, Le dictionnaire des arts et des sciences, t. I (1694)",
          author="Thomas Corneille", work="Le dictionnaire des arts et des sciences", year_label="1694", year_sort="1694",
-         place_publisher="Paris: veuve de Jean-Baptiste Coignard and Jean-Baptiste Coignard", volume="1 (A-L)", headword="CROISADE",
+         place_publisher="Paris: veuve de Jean-Baptiste Coignard and Jean-Baptiste Coignard", volume="1 (A-L)", pages="285-286", headword="CROISADE",
          language="French", tradition="France", genre="Reference", census_frame="strand_e_sweep", enumerates="partial",
          numbering_shorthand="total 8; H6 4, C 5, L2 8", scheme_family="moreri_eight", signature_match="no",
-         how_verified="archive.org djvu text of two copies (browser): gri_33125008462679 (t. I) and fre_b2062755 (microfiche); in-book search failed on this item, so no page or leaf",
+         how_verified="archive.org djvu text of two copies (browser): gri_33125008462679 (t. I) and fre_b2062755 (microfiche); in-book search failed on this item; the article was found on the page images by text offset: p. 285 (leaf 296), image viewed for the opening and the fourth",
          url=IA + "gri_33125008462679", verification_level="full_text", title_page_checked="yes_ocr",
          title_page_note="'LE DICTIONNAIRE DES ARTS ET DES SCIENCES Par M. D. C. de l'Académie Françoise. TOME PREMIER. A-L. A PARIS, Chez la Veuve de JEAN BAPTISTE COIGNARD ... MDCLXXXXIV'",
          research_pass=SRC,
@@ -449,8 +449,8 @@ ATTRS += [
 N = lambda p: [("narrative", p, "no", "")]
 T = lambda p: [("toc", p, "no", "")]
 CL += [
-    ("se-1694-corneille-arts", "main", "", "total", "8", "Il y a eu huit Croisades, dont la premiere se fit sur la fin du onzième siecle", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisades", ""),
-    ("se-1694-corneille-arts", "main", "H6", "ordinal", "4", "La quatrième Croisade fut entreprise en 1195 après la mort de Saladin, par l'Empereur Henry VI", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
+    ("se-1694-corneille-arts", "main", "", "total", "8", "Il y a eu huit Croisades, dont la premiere se fit sur la fin du onzième siecle", "t. I, s.v. CROISADE, p. 285 (leaf 296)", {}, [("narrative", "p. 285, leaf 296", "yes", "https://iiif.archive.org/iiif/gri_33125008462679$296/full/,1400/0/default.jpg")], "Croisades", ""),
+    ("se-1694-corneille-arts", "main", "H6", "ordinal", "4", "La quatrième Croisade fut entreprise en 1195 après la mort de Saladin, par l'Empereur Henry VI", "t. I, s.v. CROISADE, p. 285 (leaf 296)", {}, [("narrative", "p. 285, leaf 296", "yes", "https://iiif.archive.org/iiif/gri_33125008462679$296/full/,1400/0/default.jpg")], "Croisade", "ordinal+name"),
     ("se-1694-corneille-arts", "main", "C", "ordinal", "5", "Le Pape Innocent III fit publier la cinquième Croisade en la mesme année", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
     ("se-1694-corneille-arts", "main", "L2", "ordinal", "8", "Le Roy Saint Loüis prit encore la Croix pour la huitième Croisade. Il s'embarqua à Aigues-morte au commencement de Juillet 1270", "t. I, s.v. CROISADE", {}, N("s.v. CROISADE"), "Croisade", "ordinal+name"),
     ("se-1716-fleury-discours-croisades", "main", "E1", "ordinal", "1", "Les armées s'étant assemblées & mises en marche à la premiere Croisade, l'execution ne répondit pas aux intentions", "discourse 'Croisades'", {}, N("discourse"), "Croisade", "ordinal"),
@@ -460,9 +460,9 @@ CL += [
     ("se-1746-henault-abrege", "main", "E1", "ordinal", "1", "Premiere Croisade résoluë au Concile de Clermont, sous le Pontificat d'Urbain II", "Philippe I", {}, N("reign of Philippe I"), "Croisade", "ordinal"),
     ("se-1746-henault-abrege", "main", "E2", "ordinal", "2", "à juger de cette seconde Croisade par la premiere", "Louis VII", {}, N("reign of Louis VII"), "Croisade", "ordinal"),
     ("se-1746-henault-abrege", "main", "E3", "ordinal", "3", "Philippe & Richard s'embarquent aussi pour la troisième Croisade", "Philippe II", {}, N("reign of Philippe II"), "Croisade", "ordinal+name"),
-    ("se-1746-henault-abrege", "main", "C", "ordinal", "4", "1204. 1205. Quatrième Croisade; Thibaud Comte de Champagne, Baudouin Comte de Flandre, Eudes Duc de Bourgogne, &c. y vont", "Philippe II, 1204-05", {}, N("reign of Philippe II"), "Croisade", "ordinal+name"),
+    ("se-1746-henault-abrege", "main", "C", "ordinal", "4", "1204. 1205. Quatrième Croisade; Thibaud Comte de Champagne, Baudouin Comte de Flandre, Eudes Duc de Bourgogne, &c. y vont", "Philippe II, 1204-05, p. 115 (leaf 128)", {}, [("narrative", "p. 115, leaf 128", "yes", "https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$128/full/,1000/0/default.jpg")], "Croisade", "ordinal+name"),
     ("se-1746-henault-abrege", "main", "L1", "ordinal", "5", "Cinquième Croisade. S. Louis part pour la Terre Sainte le 12 Juin 1248", "Louis IX, 1248", {}, N("reign of Louis IX"), "Croisade", "ordinal+name"),
-    ("se-1746-henault-abrege", "main", "L2", "ordinal", "6", "1269. 70. Sixième & derniere Croisade projettée dès l'an 1267", "Louis IX, 1269-70", {"label": "last"}, N("reign of Louis IX"), "Croisade", "ordinal"),
+    ("se-1746-henault-abrege", "main", "L2", "ordinal", "6", "1269. 70. Sixième & derniere Croisade projettée dès l'an 1267", "Louis IX, 1269-70, p. 132 (leaf 145)", {"label": "last"}, [("narrative", "p. 132, leaf 145", "yes", "https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$145/full/,1000/0/default.jpg")], "Croisade", "ordinal"),
     ("se-1699-hermant-conciles", "main", "E1", "ordinal", "1", "CHAPITRE XX. Urbain II seconde les desseins de Pierre L'hermite, & tient des Conciles. Premiere Croisade", "ch. XX", {}, [("book_title", "ch. XX", "no", ""), ("toc", "Table", "no", "")], "Croisade", "ordinal"),
     ("se-1699-hermant-conciles", "main", "E2", "ordinal", "2", "CHAPITRE XXI. Seconde Croisade. Perte des armées Chrétiennes par la perfidie des Grecs", "ch. XXI", {}, [("book_title", "ch. XXI", "no", ""), ("toc", "Table", "no", "")], "Croisade", "ordinal"),
     ("se-1699-hermant-conciles", "main", "E3", "ordinal", "3", "Chap. XXII. Troisième Croisade, dans laquelle les Chrétiens remportent de grands avantages", "ch. XXII (Table)", {}, T("Table"), "Croisade", "ordinal"),
@@ -490,7 +490,7 @@ CL += [
 ]
 WORK_UPDATES.update({
     "sr-1724-lenfant-concile-pise": dict(
-        place_publisher="Amsterdam: Pierre Humbert", volume="1", pages="Livre IV (1411), §§ XI-XIX, pp. 63-66 (archive.org leaves c. 526-530)",
+        place_publisher="Amsterdam: Pierre Humbert", volume="2 (bound after t. I in the archive.org item)", pages="t. II, Livre IV (1411), §§ XI-XIX, pp. 63-66 (archive.org leaves c. 527-530; pp. 65-66 = leaves 529-530, images viewed)",
         genre="Church history", enumerates="yes", numbering_shorthand="E1 1, 1101 2, E2 3, E3 4, H6 5, C+D 6, L1 7, L2 8", scheme_family="other", signature_match="no",
         how_verified="archive.org djvu text and in-book search (browser), histoireduconci00lenfgoog", url="https://archive.org/details/histoireduconci00lenfgoog",
         verification_level="full_text", census_frame="roots_1675_1771;e_canon", checked_on=TODAY,
@@ -502,6 +502,119 @@ WORK_UPDATES.update({
         url="https://archive.org/details/histoireecclesi08fabrgoog", verification_level="full_text", title_page_checked="yes_ocr", checked_on=TODAY,
         notes_add="[2026-12-05, Strand E] Read in full text. The numbers are in the table's chronological list of the Christians' wars with the Infidels: 'Seconde croisade' (LXIX), '1189 Troisième croisade', '1196 Quatrième croisade' (Henry VI), '1198 Cinquième croisade', '1217 Sixième croisade' (with Damietta), 'Septième croisade' (LXXX.47, between 1234 and 1236). Frederick II's treaty and Louis IX's Damietta are listed unnumbered; Louis's 1270 is 'Seconde croisade de S. Louis' as in Fleury's own sommaires. Moréri's order up to the sixth, then the Barons' Crusade seventh. Fleury's own discourse makes 1202-04 the fourth (se-1716-fleury-discours-croisades); the index does not follow the text it indexes."),
 })
+# Italian hits of the sweep
+GT = "se-1722-gran-teatro-storico"
+GI = lambda leaf, page: [("margin", f"p. {page}, leaf {leaf}", "yes", "https://iiif.archive.org/iiif/bub_gb_Xz3nPjpna8UC${}/full/,1000/0/default.jpg".format(leaf))]
+WORKS += [
+    dict(work_id=GT, label="Gran teatro storico, o sia Storia universale sacra e profana, t. III (Venice 1722; Italian from the French, from the German)",
+         author="anonymous (translated)", work="Gran teatro storico, o sia Storia universale sacra, e profana dalla creazione del mondo sino al principio del decimo ottavo secolo",
+         edition="Italian translation", year_label="1722 (t. III; Italian translation of a French translation of a German original, neither read)", year_sort="1722",
+         place_publisher="Venice: Giovambatista Albrizzi", volume="3", pages="Periodo IV, cap. X ('Della Storia de' Turchi, e Crociate'), pp. 278-296",
+         language="Italian", tradition="Italy", genre="Universal history (translation)", census_frame="strand_e_sweep", enumerates="yes",
+         numbering_shorthand="E1 1, E2 2, E3 3 (Barbarossa), E3 4 (Richard and Philip), H6 5, C 6, D 7, L1 8, L2 'l'ultima'", highest_ordinal="8",
+         organized_by="marginal heads", scheme_family="other", signature_match="no", differing_slots="H6,C,D,L1,L2",
+         how_verified="archive.org djvu text and page images (browser), bub_gb_Xz3nPjpna8UC; margins for the fourth, fifth and sixth viewed",
+         url=IA + "bub_gb_Xz3nPjpna8UC", verification_level="full_text", title_page_checked="yes_ocr",
+         title_page_note="'Scritta prima in lingua Tedesca, tradotta poi nella Franzese, ed ora nell'Italiana favella. TOMO TERZO ... IN VENEZIA MDCCXXII. Per Giovambatista Albrizzi'",
+         research_pass=SRC,
+         notes="Translation: evidence for this edition only. The numbers count 'Crociate capitali', principal crusades, in the margins: 'la seconda Capitale nel numero' (text), 'Terza Capitale Crociata' (1187-89, Barbarossa, p. 278), 'La quarta Crociata Capitale' beside Richard and Philip's voyage (p. 280, image), 'Quinta capital Crociata' beside Henry VI's expedition after Saladin's death (p. 283, image), 'Sesta Crociata capitale' beside 1202-04 (p. 285, image), 'Il Concilio Lateranese conchiude la settima Crociata' (p. 286; Damietta, with Frederick II told after it unnumbered), 'L'ottava Crociata Capitale sotto Lodovico Santo' (1248), and Tunis as 'l'ultima Crociata, che si registra fra le Storie'. The text itself closes Richard's part with 'questa terza Crociata Capitale', so margin and text disagree on the split. The 'capital' crusade is the Haupt-Zug of Hübner's 'Haupt-Expeditiones' (1702): a German ranking term surviving two translations. Fuller's split of the third, Moréri's Henry VI, then the Damietta seventh: no other row has this sequence. The first crusade's armies are numbered separately ('La quinta sotto Roberto Normanno', leaf 203)."),
+    dict(work_id="se-1718-uomo-di-un-libro", label="L'uomo di un libro, ovvero Libreria intiera (Venice 1718; Italian translation)",
+         author="Noël Eudes de L'Arche (catalog attribution, not checked)", work="L'uomo di un libro, ovvero Libreria intiera in un solo piccolo libro",
+         edition="Italian translation", year_label="1718", year_sort="1718", place_publisher="Venice: Giovanni Manfrè", language="Italian", tradition="Italy",
+         genre="Universal history (translation)", census_frame="strand_e_sweep", enumerates="partial", numbering_shorthand="E1 1, E3 3, C 4",
+         scheme_family="", signature_match="no", how_verified="archive.org djvu text (browser), bub_gb_kyU-Px76iV0C", url=IA + "bub_gb_kyU-Px76iV0C",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="A one-volume compendium of all knowledge. Part IV, ch. VIII: Urban II at Clermont 'fu risoluto di far la prima Crociata'; 'Per le premure di Clemente III s'intraprese una terza Crociata, dove Federico ... si annegò nel fiume Cidno'; 'Innocenzo III impegna a ripigliare una quarta Crociata, le di cui prime esecuzioni furono il ristabilimento di Alessio III[!] in Costantinopoli'. The 1202-04 expedition fourth, as in Fleury (1716) and Hénault (1746). Translation: the original and its date are to be identified."),
+]
+ATTRS += [
+    dict(work_id=GT, frame_id="", register="high_narrative", audience="general", confession="unknown", division_match="none", narrates_post3="7", prior_known="no",
+         notes="Translation of a translation; numbers only in the margins of one long chapter"),
+    dict(work_id="se-1718-uomo-di-un-libro", frame_id="", register="popular", audience="general", confession="catholic", division_match="n/a", prior_known="no"),
+]
+CL += [
+    (GT, "main", "E2", "ordinal", "2", "una nuova Crociata (che fu la seconda Capitale nel numero)", "cap. X", {}, N("cap. X"), "Crociata", "ordinal"),
+    (GT, "main", "E3", "ordinal", "3", "Terza Capitale Crociata", "p. 278 (margin)", {}, [("margin", "p. 278", "no", "")], "Crociata", "ordinal"),
+    (GT, "main", "", "ordinal", "4", "La quarta Crociata Capitale", "p. 280, margin beside Richard and Philip", {"referent_text": "Richard I and Philip II's expedition, 1190-92", "notes": "the text closes this part with 'questa terza Crociata Capitale'"}, GI(291, 280), "Crociata", "ordinal"),
+    (GT, "main", "H6", "ordinal", "5", "Quinta capital Crociata", "p. 283, margin beside Henry VI", {}, GI(294, 283), "Crociata", "ordinal"),
+    (GT, "main", "C", "ordinal", "6", "Sesta Crociata capitale", "p. 285, margin beside 1202", {}, GI(296, 285), "Crociata", "ordinal"),
+    (GT, "main", "D", "ordinal", "7", "Il Concilio Lateranese conchiude la settima Crociata", "p. 286 (margin)", {}, [("margin", "p. 286", "no", "")], "Crociata", "ordinal"),
+    (GT, "main", "L1", "ordinal", "8", "L'ottava Crociata Capitale sotto Lodovico Santo", "c. p. 292 (margin)", {}, [("margin", "c. p. 292", "no", "")], "Crociata", "ordinal+name"),
+    (GT, "main", "L2", "unnumbered", "", "Questa è l'ultima Crociata, che si registra fra le Storie", "c. p. 295", {"label": "last"}, N("c. p. 295"), "Crociata", "description"),
+    ("se-1718-uomo-di-un-libro", "main", "E1", "ordinal", "1", "fu risoluto di far la prima Crociata", "Parte IV", {}, N("Parte IV"), "Crociata", "ordinal"),
+    ("se-1718-uomo-di-un-libro", "main", "E3", "ordinal", "3", "Per le premure di Clemente III s'intraprese una terza Crociata, dove Federico ... si annegò nel fiume Cidno", "Parte IV, cap. VIII", {}, N("Parte IV, cap. VIII"), "Crociata", "pope"),
+    ("se-1718-uomo-di-un-libro", "main", "C", "ordinal", "4", "Innocenzo III impegna a ripigliare una quarta Crociata, le di cui prime esecuzioni furono il ristabilimento di Alessio III in Costantinopoli", "Parte IV, cap. VIII", {}, N("Parte IV, cap. VIII"), "Crociata", "pope"),
+]
+
+# Latin hits of the sweep: Miraeus's ten (1622) and its copies
+MF = "se-1622-miraeus-fasti"
+MFI = lambda leaf, page, img="yes": [("narrative", f"p. {page}, leaf {leaf}", img, f"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC${leaf}/full/,1000/0/default.jpg" if img == "yes" else ""),
+                                     ("margin", f"p. {page}, leaf {leaf}", img, f"https://iiif.archive.org/iiif/bub_gb_EzqohWBS38sC${leaf}/full/,1000/0/default.jpg" if img == "yes" else "")]
+WORKS += [
+    dict(work_id=MF, label="Aubertus Miraeus, Fasti Belgici et Burgundici (Brussels 1622)",
+         author="Aubertus Miraeus (Aubert Le Mire)", work="Fasti Belgici et Burgundici", year_label="1622", year_sort="1622",
+         place_publisher="Brussels: Joannes Pepermannus", pages="412-416 (leaves 443-447), under 15 July", language="Latin", tradition="Southern Netherlands",
+         genre="Church and national history", census_frame="strand_e_sweep", enumerates="yes",
+         numbering_shorthand="E1 1, 1101 2, E2 3, E3 4, H6 5, C 6, D 7, F 8, L1 9, L2 10", highest_ordinal="10", organized_by="calendar entry with marginal numerals",
+         scheme_family="other", signature_match="no", differing_slots="H6,C,D,F,L1,L2",
+         how_verified="archive.org djvu text and page images (browser), bub_gb_EzqohWBS38sC; pp. 412 and 415 viewed",
+         url=IA + "bub_gb_EzqohWBS38sC", verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="The oldest numbered series of the crusades in the record, seventeen years before Fuller. A calendar of Belgian and Burgundian saints and memorials; under 15 July, 'Memoria captae urbis Hierosolymitanae, per Godefridum Bullonium, & alios Principes nostrates', Miraeus lists the 'Sacras expeditiones, quas Cruciatas vocant, contra Saracenos & Haereticos': 'PRIMA an. 1096 contra Saracenos Urbano II Pontifice suscepta est' (margin 'I. Expeditio Cruciata', p. 412, image); 'SECUNDA expeditionem an. 1101 Insubres, Germani ac Galli susceperunt'; 'TERTIAM an. 1146 Eugenius Papa per S. Bernardum ... publicavit' (Conrad, Louis VII, Thierry of Flanders); 'QUARTA an. 1188 contra Saladinum' (Frederick, Philip of France, Leopold of Austria, Philip of Flanders; Richard is not named); 'QUINTA sub Coelestino Papa an. 1195 ductu Henrici Imperatoris'; 'SEXTA, sub Innocentio III Papa, Constantinopolim Latinis subdidit'; 'SEPTIMA sub Honorio III an. 1217 ductore Andrea Hungarorum Rege'; 'OCTAVA an. 1228 a Foederico II Imp. instituitur'; 'NONA sub Innocentio IV an. 1245 duce S. Ludovico Galliae Rege ... Damiata tunc expugnata' (pp. 415, image, margins VII, VIII, IX); 'DECIMA an. 1268 ab eodem Ludovico Rege suscepta ... Medio in cursu Tuneti moritur Ludovicus' (p. 416). Later expeditions under Nicholas IV to Pius II are 'publicatae, sed irrito fere conatu' and unnumbered; the Barons' Crusade and Edward are absent. Every expedition counted is tied to a pope and to Belgian participants. Copied, with citation, by Besold (1636: 'decem Cruciatas expeditiones recenset'), and reused by Miraeus in the second edition of his Origines equestrium (1638). Its first five are Lenfant's (1724) and Fuller's first four plus his split; whether either knew Miraeus is not shown."),
+    dict(work_id="se-1638-miraeus-origines", label="Aubertus Miraeus, Origines equestrium sive militarium ordinum, 2nd ed. (Cologne 1638)",
+         author="Aubertus Miraeus (Aubert Le Mire)", work="Origines equestrium sive militarium ordinum libri duo", edition="altera auctior et correctior",
+         year_label="1638 (2nd ed.; the 1609 first edition has no crusade chapter in its text layer)", year_sort="1638", place_publisher="Cologne: Joannes Kinckius",
+         pages="lib. II, cap. XVII", language="Latin", tradition="Southern Netherlands", genre="Church and national history", census_frame="strand_e_sweep", enumerates="yes",
+         numbering_shorthand="E1 1, 1101 2, E2 3, E3 4, H6 5, C 6, D 7, F 8, L1 9, L2 10", highest_ordinal="10", organized_by="chapter list",
+         scheme_family="other", signature_match="no", differing_slots="H6,C,D,F,L1,L2",
+         how_verified="archive.org djvu text (browser), bub_gb_AQKdre_NUTQC; the 1609 edition (ita-bnc-mag-00001167-001) checked in its text layer and index",
+         url=IA + "bub_gb_AQKdre_NUTQC", verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="Chapter XVII, 'Cruciatae expeditiones a Europaeis contra Saracenos institutae', repeats the ten of the Fasti Belgici (1622) almost word for word, without the Belgian marginal numerals: 'Prima ann. 1096', 'Secundam expeditionem anno 1101', 'Tertiam anno 1146', 'Quarta anno 1188', 'Quinta sub Coelestino Papa', 'Sexta expeditio, sub Innocentio III Papa, Constantinopolim Latinis subdidit', 'VII. SEPTIMA sub Honorio III', 'VIII. Octava anno 1228 a Frederico II', 'Nona sub Innocentio IV anno 1245', 'Decima anno 1268'. The first edition (Antwerp 1609) ends its index with the orders; no crusade chapter or ordinal was found in its text layer (OCR, not checked on the page)."),
+    dict(work_id="se-1636-besold-hierosolymitani", label="Christoph Besold, Historiae urbis et regni Hierosolymitani ... (Strasbourg 1636)",
+         author="Christoph Besold", work="Historiae urbis et regni Hierosolymitani, regum item Siculorum et Neapolitanorum", year_label="1636", year_sort="1636",
+         place_publisher="Strasbourg: Lazarus Zetzner's heirs", language="Latin", tradition="Germany", genre="History", census_frame="strand_e_sweep", enumerates="yes",
+         numbering_shorthand="E1 1, 1101 2, E2 3, E3 4, H6 5, C 6, D 7 (Miraeus's ten cited)", highest_ordinal="7", organized_by="numbered paragraphs",
+         scheme_family="other", signature_match="no", how_verified="archive.org djvu text (browser), bub_gb__FE225h4GS0C", url=IA + "bub_gb__FE225h4GS0C",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="A jurist's history of the kingdom of Jerusalem (Besold had converted to Catholicism in 1635). Numbered paragraphs on the expeditions: '3. Altera expeditio ad Annum Domini 1101 indicta, pene priori poterat numero aequari'; '4. Tertiam expeditionem indixit Eugenius III ... 1145'; '5. Quarta expeditio generalis suscepta fuit a Friderico I Imperatore, a Philippo Rege Galliarum, ab Henrico [sic] Rege Angliae'; 'Quinta expeditio indicta fuit a Coelestino III ad Annum Domini 1195'; '7. Sexta expeditio decreta fuit ab Innocentio III contra Graecos schismaticos. Septima ab eodem, pro recuperatione terrae sanctae, ex sententia magni Concilii Lateranensis' (Damietta). Then: 'Strictius haec omnia contraxit Aubertus Miraeus, Bruxellensis, in Fastis Belgicis, p. 412 & seqq., qui decem Cruciatas expeditiones recenset', with Miraeus's list copied. The index: 'Decem Cruciatae, ex Auberto Miraeo recensentur'. A declared borrowing: the earliest citation of a crusade count in the record."),
+]
+ATTRS += [
+    dict(work_id=MF, frame_id="", register="church_manual", audience="clergy;general", confession="catholic", division_match="n/a", narrates_post3="7", prior_known="no",
+         notes="A calendar of saints and memorials (Fasti); the list is one entry. Miraeus was dean of Antwerp cathedral and chaplain to the Archduchess Isabella"),
+    dict(work_id="se-1638-miraeus-origines", frame_id="", register="erudite", audience="scholars", confession="catholic", division_match="n/a", narrates_post3="7", prior_known="no"),
+    dict(work_id="se-1636-besold-hierosolymitani", frame_id="", register="erudite", audience="scholars", confession="catholic", division_match="n/a", prior_known="no",
+         notes="Besold converted from Lutheranism to Catholicism in 1635; coded by the confession at publication"),
+]
+MFP = [(1, "E1", "PRIMA an. 1096 contra Saracenos Urbano II Pontifice suscepta est, Petro Eremita incentore", 443, 412, "yes"),
+       (2, "", "SECUNDA expeditionem an. 1101 Insubres, Germani ac Galli susceperunt", 444, 413, "no"),
+       (3, "E2", "TERTIAM an. 1146 Eugenius Papa per S. Bernardum Clarae-Vallis Abbatem publicavit", 444, 413, "no"),
+       (4, "E3", "QUARTA an. 1188 contra Saladinum ... in qua primi fuere Fredericus Caesar, Philippus Galliae Rex", 445, 414, "no"),
+       (5, "H6", "QUINTA sub Coelestino Papa an. 1195 ductu Henrici Imperatoris", 445, 414, "no"),
+       (6, "C", "SEXTA, sub Innocentio III Papa, Constantinopolim Latinis subdidit", 445, 414, "no"),
+       (7, "D", "SEPTIMA sub Honorio III an. 1217 ductore Andrea Hungarorum Rege", 446, 415, "yes"),
+       (8, "F", "OCTAVA an. 1228 a Foederico II Imp. instituitur", 446, 415, "yes"),
+       (9, "L1", "NONA sub Innocentio IV an. 1245 duce S. Ludovico Galliae Rege ... Damiata tunc expugnata", 446, 415, "yes"),
+       (10, "L2", "DECIMA an. 1268 ab eodem Ludovico Rege suscepta ... Medio in cursu Tuneti moritur Ludovicus", 447, 416, "no")]
+for n, exp, ph, leaf, page, img in MFP:
+    CL.append((MF, "main", exp, "ordinal", str(n), ph, f"15 July, p. {page}", {"referent_text": "crusade of 1101"} if n == 2 else ({"label": "last"} if n == 10 else {}),
+               MFI(leaf, page, img), "Expeditio Cruciata", "pope" if exp in ("", "E2", "H6", "C", "D", "L1") else "ordinal+name"))
+MO = "se-1638-miraeus-origines"
+for n, exp, ph in [(1, "E1", "Prima ann. 1096 Urbano II Pontifice instituta est"), (2, "", "Secundam expeditionem anno 1101 Insubres, Germani ac Galli susceperunt"),
+                   (3, "E2", "Tertiam anno 1146 Eugenius Papa per S. Bernardum ... publicavit"), (4, "E3", "Quarta anno 1188 contra Saladinum"),
+                   (5, "H6", "Quinta sub Coelestino Papa, ductu Henrici Imperatoris"), (6, "C", "Sexta expeditio, sub Innocentio III Papa, Constantinopolim Latinis subdidit"),
+                   (7, "D", "VII. Septima sub Honorio III Pontifice, anno 1217, ductore Andrea Hungarorum Rege"), (8, "F", "VIII. Octava anno 1228 a Frederico II Imp. instituitur"),
+                   (9, "L1", "Nona sub Innocentio IV anno 1245 duce S. Ludovico Galliae Rege"), (10, "L2", "Decima anno 1268 ab eodem Ludovico Rege suscepta")]:
+    CL.append((MO, "main", exp, "ordinal", str(n), ph, "lib. II, cap. XVII", {"referent_text": "crusade of 1101"} if n == 2 else ({"label": "last"} if n == 10 else {}),
+               N("lib. II, cap. XVII"), "Expeditio", "pope"))
+BS = "se-1636-besold-hierosolymitani"
+CL += [
+    (BS, "main", "", "ordinal", "2", "Altera expeditio ad Annum Domini 1101 indicta, pene priori poterat numero aequari", "§ 3", {"referent_text": "crusade of 1101"}, N("§ 3"), "expeditio", "date"),
+    (BS, "main", "E2", "ordinal", "3", "Tertiam expeditionem indixit Eugenius III Anno ... 1145, atque eam Conradum Imperatorem & Ludovicum Galliarum Regem evocavit", "§ 4", {}, N("§ 4"), "expeditio", "pope"),
+    (BS, "main", "E3", "ordinal", "4", "Quarta expeditio generalis suscepta fuit a Friderico I Imperatore, a Philippo Rege Galliarum, ab Henrico Rege Angliae", "§ 5", {}, N("§ 5"), "expeditio", "ordinal+name"),
+    (BS, "main", "H6", "ordinal", "5", "Quinta expeditio indicta fuit a Coelestino III ad Annum Domini 1195", "§ 5", {}, N("§ 5"), "expeditio", "pope"),
+    (BS, "main", "C", "ordinal", "6", "Sexta expeditio decreta fuit ab Innocentio III contra Graecos schismaticos", "§ 7", {}, N("§ 7"), "expeditio", "pope"),
+    (BS, "main", "D", "ordinal", "7", "Septima ab eodem, pro recuperatione terrae sanctae, ex sententia magni Concilii Lateranensis", "§ 7", {}, N("§ 7"), "expeditio", "pope"),
+    (BS, "reported", "", "total", "10", "Strictius haec omnia contraxit Aubertus Miraeus, Bruxellensis, in Fastis Belgicis, p. 412 & seqq., qui decem Cruciatas expeditiones recenset", "§ 8", {}, N("§ 8"), "Cruciatas expeditiones", ""),
+]
+
 # Lenfant's three contents-only claims get their referents now
 PATCH = {
     "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",
@@ -510,13 +623,20 @@ PATCH = {
     "c00026": dict(expedition_id="L2", referent_text="", phrase="La huitième Croisade se fit par ordre de Clement IV en 1268 ... Louis IX fit encore le voyage ... Il y mourut en 1270", locator="Livre IV, § XIX, p. 66", label="last"),
 }
 LEN = "sr-1724-lenfant-concile-pise"
-LP = lambda p: [("narrative", p, "no", ""), ("summary", "Livre IV sommaire", "no", ""), ("margin", p, "no", "")]
+LENI = "https://iiif.archive.org/iiif/histoireduconci00lenfgoog${}/full/,1000/0/default.jpg"
+def LP(p):
+    leaf = 530 if p.endswith("66") else (529 if "65" in p else None)
+    img = ("yes", LENI.format(leaf)) if leaf else ("no", "")
+    return [("narrative", "t. II, " + p, *img), ("summary", "t. II, Livre IV sommaire", "no", ""), ("margin", "t. II, " + p, *img)]
 CL += [
     (LEN, "main", "E1", "ordinal", "1", "Cette premiere expedition fut fort heureuse. Jerusalem fut prise par la valeur de Godefroi de Bouillon", "Livre IV, §§ XII-XIV, pp. 63-64", {}, LP("pp. 63-64"), "Croisade", "description"),
     (LEN, "main", "", "ordinal", "2", "La seconde, qui se fit en 1101 sous ce Pape, fut fatale aux Chrétiens", "Livre IV, § XV, p. 64", {"referent_text": "crusade of 1101"}, LP("p. 64"), "Croisade", "pope"),
     (LEN, "main", "E2", "ordinal", "3", "La troisième en 1145 sous Eugène III fut aussi fort malheureuse. L'Empereur [Conrad] & Louïs VII Roi de France", "Livre IV, § XVI, p. 64", {}, LP("p. 64"), "Croisade", "pope"),
     (LEN, "main", "E3", "ordinal", "4", "La quatrième fut entreprise sur la fin du XII. Siècle sous le Pape Lucius III contre Saladin", "Livre IV, § XVII, pp. 64-65", {}, LP("pp. 64-65"), "Croisade", "pope"),
     (LEN, "main", "H6", "ordinal", "5", "On rapporte à l'an 1195 une cinquième Croisade ordonnée par Celestin III. Les Chrétiens y reprirent Antioche", "Livre IV, § XVI[I], p. 65", {}, LP("p. 65"), "Croisade", "pope"),
+    (LEN, "main", "C", "ordinal", "6", "", "", {}, LP("pp. 65-66"), "Croisade", "pope"),
+    (LEN, "main", "L1", "ordinal", "7", "", "", {}, LP("p. 66"), "Croisade", "pope"),
+    (LEN, "main", "L2", "ordinal", "8", "", "", {}, LP("p. 66"), "Croisade", "pope"),
     (LEN, "main", "D", "ordinal", "6", "Cette Croisade fut continuée sous Honoré III Successeur d'Innocent ... C'est la Sixième", "Livre IV, § XVII, pp. 65-66", {"shared_with": "C"}, LP("pp. 65-66"), "Croisade", "pope"),
 ]
 
