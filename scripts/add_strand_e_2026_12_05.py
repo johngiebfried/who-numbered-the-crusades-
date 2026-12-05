@@ -615,6 +615,80 @@ CL += [
     (BS, "reported", "", "total", "10", "Strictius haec omnia contraxit Aubertus Miraeus, Bruxellensis, in Fastis Belgicis, p. 412 & seqq., qui decem Cruciatas expeditiones recenset", "§ 8, p. 95 (leaf 114)", {}, [("narrative", "p. 95, leaf 114", "yes", "https://iiif.archive.org/iiif/bub_gb__FE225h4GS0C$114/full/,1000/0/default.jpg")], "Cruciatas expeditiones", ""),
 ]
 
+# ================================================================ Session 2 (evening of 5 Dec): thread A and the canon
+DI = lambda id_, leaf, w=1000: f"https://iiif.archive.org/iiif/{id_}${leaf}/full/,{w}/0/default.jpg"
+D22, D29 = "se-1722-daniel-histoire-france", "se-1729-daniel-histoire-france"
+WORKS += [
+    dict(work_id=D22, label="Gabriel Daniel, Histoire de France, nouvelle édition, t. II-III (Paris 1722)",
+         author="Gabriel Daniel", work="Histoire de France, depuis l'établissement de la monarchie françoise dans les Gaules", edition="nouvelle édition, revue, corrigée & augmentée par l'Auteur",
+         year_label="1722 (first edition 1713 not read)", year_sort="1722", place_publisher="Paris: Denys Mariette, Jean-Baptiste Delespine, Jean-Baptiste Coignard fils",
+         volume="2-3", pages="t. III p. 373 (leaf 402); t. II index", language="French", tradition="France", genre="History", census_frame="e_canon",
+         enumerates="yes", numbering_shorthand="total 5 'grandes Croisades' (French share): E1 1, E2 2, E3 3, L1 4, L2 5 'la dernière'", highest_ordinal="5",
+         scheme_family="other", signature_match="no", differing_slots="L1,L2",
+         how_verified="archive.org djvu text (browser), 10894803bsb (t. II) and 10894804bsb (t. III); t. III p. 373 viewed", url="https://archive.org/details/10894804bsb",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="On Philip III's return with Louis IX's body (1271): 'Ainsi des cinq grandes Croisades, où la France eut toujours plus de part que les autres Nations, il n'y en eut aucune qui ne fust très-funeste à ce Royaume ... La premiere fut la moins malheureuse; la seconde sous Loüis le Jeune, le fut beaucoup; la troisiéme fit peu d'honneur à Philippe Auguste; la quatriéme mit le Roy de France dans les fers, & la cinquiéme dans le tombeau: aussi fut-elle la derniere.' A French five, counting the crusades France led: 1202-04, Damietta and Frederick II are told without numbers. The t. II index has 'Premiere Croisade, 504', 'Seconde Croisade, 575'. Hénault's six (1746) is this five with 1202-04 inserted fourth. The Jesuit Daniel was Hénault's main narrative source for the period; the borrowing is not shown."),
+    dict(work_id=D29, label="Gabriel Daniel, Histoire de France, nouvelle édition, t. III-IV (Paris 1729)",
+         author="Gabriel Daniel", work="Histoire de France, depuis l'établissement de la monarchie françoise dans les Gaules", edition="nouvelle édition, revue, corrigée & augmentée par l'Auteur, enrichie de cartes",
+         year_label="1729", year_sort="1729", place_publisher="Paris: Denys Mariette, Jacques Rollin, Jean-Baptiste Delespine, Jean-Baptiste Coignard fils",
+         volume="3-4", pages="t. III Table (leaf 638); t. IV pp. 279-280", language="French", tradition="France", genre="History", census_frame="e_canon",
+         enumerates="yes", numbering_shorthand="text: E1 1, E2 2, E3 3, L1 4, L2 5; t. III index: E1 1, E2 2, E3 3, Albigensian crusade 4", highest_ordinal="5",
+         scheme_family="other", signature_match="no", how_verified="archive.org djvu text (browser), histoiredefrance03dani and histoiredefrance04dani; the t. III index page viewed",
+         url="https://archive.org/details/histoiredefrance03dani", verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="The text keeps the five of 1722 (t. IV). The new index of t. III (987-1232) numbers a different series: 'Croisades, ce qui y donna lieu, 153 & suiv. Premiere Croisade, 155. Seconde Croisade, 230 & suiv. Troisiéme pour la Terre-Sainte sous Philippe-Auguste, 418. Quatriéme contre les Albigeois, 510' (image). The indexer counted the French crusades of the volume, the crusade against the Albigensians among them; the 'pour la Terre-Sainte' qualifier on the third shows the series was not meant as a Levant count."),
+    dict(work_id="se-1676-mezeray-abrege", label="François Eudes de Mézeray, Abbregé chronologique ou extraict de l'histoire de France, t. II-III (Paris 1676)",
+         author="François Eudes de Mézeray", work="Abbregé chronologique ou extraict de l'histoire de France", year_label="1676 (first edition 1667-68 not read)", year_sort="1676",
+         place_publisher="Paris: Louis Billaine", volume="2-3", language="French", tradition="France", genre="History", census_frame="e_canon", enumerates="partial",
+         numbering_shorthand="E1 1, 1101 2 (narrative)", highest_ordinal="2", scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser), abbregchronolo02mz and abbregchronolo03mz; the Histoire de France (1646, 1651) scanned for ordinals: none", url="https://archive.org/details/abbregchronolo02mz",
+         verification_level="full_text", title_page_checked="yes_ocr", research_pass=SRC,
+         notes="Under Philip I: 'Il se fit donc une seconde croisade composée de plus de trois cent mille hommes François, Allemands & Italiens', the expedition of 1101, and of Eudes Herpin: 'ne fut pas de ce premier voyage ... il ne se croisa qu'au second qui se fit l'an 1101' (t. II pp. 503-506). The index: 'seconde Croisade, 505'. Louis VII's crusade is not numbered. In 1177 Louis VII and Henry II 'proposerent de faire une seconde Croisade' (t. III p. 105), Louis's own second: a person-relative ordinal, not coded. Mézeray's *Histoire de France* (1643-51) has no crusade ordinal in its text layer. The 1101 second is the slot of Miraeus (1622) and Fuller (1639); the image could not be matched to the page (the item's leaves and printed pages do not align), so the claims are OCR only."),
+    dict(work_id="se-1752-voltaire-croisades", label="Voltaire, Histoire des croisades, with Le Micromégas (1752)",
+         author="Voltaire", work="Le Micromégas de Mr. de Voltaire, avec une Histoire des croisades & un nouveau plan de l'histoire de l'esprit humain", year_label="1752", year_sort="1752",
+         place_publisher="London [i.e. Paris?] (imprint not checked)", language="French", tradition="France", genre="History", census_frame="e_canon", enumerates="no",
+         numbering_shorthand="no global ordinals: 'la premiere Croisade', 'la derniere Croisade' (1270)", scheme_family="", signature_match="no",
+         how_verified="archive.org djvu text (browser), ECCO copy bim_eighteenth-century_le-micromgas-de-mr-de-_voltaire_1752", url="https://archive.org/details/bim_eighteenth-century_le-micromgas-de-mr-de-_voltaire_1752",
+         verification_level="full_text", title_page_checked="no", research_pass=SRC,
+         notes="The essay first printed in the Mercure (1750-51). It numbers nothing past the first: 'depuis la premiere Croisade', 'quand Saint Louis entreprit la derniere Croisade', and Joinville 'ne voulut pas accompagner Louis à sa seconde Croisade' (person-relative). The Third is 'la Croisade de Philippe Auguste, & de Richard'. Expeditions are named by leader or place. The 1756 and 1769-70 *Essai sur les mœurs* crusade chapters not yet read."),
+]
+ATTRS += [
+    dict(work_id=D22, frame_id="EC07", register="high_narrative", audience="court;general", confession="catholic", division_match="n/a", narrates_post3="5", prior_known="no",
+         notes="Register and audience coded from the title page (dedication to the king) and the format before reading"),
+    dict(work_id=D29, frame_id="EC07", register="high_narrative", audience="court;general", confession="catholic", division_match="n/a", narrates_post3="5", prior_known="no"),
+    dict(work_id="se-1676-mezeray-abrege", frame_id="EC06", register="chronology_table", audience="general", confession="catholic", division_match="n/a", prior_known="no",
+         notes="The Abrégé is a chronological abridgment with year margins; the frame target was the Histoire de France, which numbers nothing"),
+    dict(work_id="se-1752-voltaire-croisades", frame_id="EC11", register="philosophical", audience="general", confession="none_stated", division_match="n/a", narrates_post3="5", prior_known="no"),
+]
+DP = lambda leaf, pg: [("narrative", f"t. III p. {pg}, leaf {leaf}", "yes", DI("10894804bsb", leaf))]
+CL += [
+    (D22, "main", "", "total", "5", "Ainsi des cinq grandes Croisades, où la France eut toujours plus de part que les autres Nations", "t. III p. 373", {"notes": "a count of the crusades France led, not a stated total of all crusades"}, DP(402, 373), "Croisades", ""),
+    (D22, "main", "E1", "ordinal", "1", "La premiere fut la moins malheureuse", "t. III p. 373; t. II index 'Premiere Croisade, 504'", {}, DP(402, 373) + [("index", "t. II Table", "no", "")], "Croisade", "ordinal"),
+    (D22, "main", "E2", "ordinal", "2", "la seconde sous Loüis le Jeune, le fut beaucoup", "t. III p. 373; t. II index 'Seconde Croisade, 575'; t. II sommaire 'Seconde Croisade pour le secours de la Terre-Sainte'", {}, DP(402, 373) + [("index", "t. II Table", "no", ""), ("summary", "t. II, Louis VII sommaire", "no", "")], "Croisade", "ordinal+name"),
+    (D22, "main", "E3", "ordinal", "3", "la troisiéme fit peu d'honneur à Philippe Auguste", "t. III p. 373", {}, DP(402, 373), "Croisade", "ordinal+name"),
+    (D22, "main", "L1", "ordinal", "4", "la quatriéme mit le Roy de France dans les fers", "t. III p. 373", {}, DP(402, 373), "Croisade", "description"),
+    (D22, "main", "L2", "ordinal", "5", "& la cinquiéme dans le tombeau: aussi fut-elle la derniere", "t. III p. 373", {"label": "last"}, DP(402, 373), "Croisade", "description"),
+    (D22, "main", "C", "unnumbered", "", "aprés la prise de Constantinople", "t. III (Philippe II)", {}, N("t. III"), "", "place"),
+    (D22, "main", "D", "unnumbered", "", "durant le Siege de Damiette ... les Croisez aprés la prise de Damiette", "t. III (Louis VIII / 1218-19)", {}, N("t. III"), "", "place"),
+    (D22, "main", "F", "unnumbered", "", "Aprés la conclusion de ce Traité, Frideric alla à Jerusalem suivi de son Armée", "t. III (1229)", {}, N("t. III"), "", "leader_name"),
+    (D29, "main", "E1", "ordinal", "1", "Premiere Croisade, 155", "t. III Table; t. IV pp. 279-280", {}, [("index", "t. III Table, leaf 638", "yes", DI("histoiredefrance03dani", 638, 1100)), ("narrative", "t. IV pp. 279-280", "no", "")], "Croisade", "ordinal"),
+    (D29, "main", "E2", "ordinal", "2", "Seconde Croisade, 230 & suiv.", "t. III Table; t. IV pp. 279-280", {}, [("index", "t. III Table, leaf 638", "yes", DI("histoiredefrance03dani", 638, 1100)), ("narrative", "t. IV pp. 279-280", "no", "")], "Croisade", "ordinal"),
+    (D29, "main", "E3", "ordinal", "3", "Troisiéme pour la Terre-Sainte sous Philippe-Auguste, 418", "t. III Table; t. IV pp. 279-280", {}, [("index", "t. III Table, leaf 638", "yes", DI("histoiredefrance03dani", 638, 1100)), ("narrative", "t. IV pp. 279-280", "no", "")], "Croisade", "ordinal+name"),
+    (D29, "alt", "", "ordinal", "4", "Quatriéme contre les Albigeois, 510", "t. III Table", {"referent_text": "crusade against the Albigensians (1209-29)"}, [("index", "t. III Table, leaf 638", "yes", DI("histoiredefrance03dani", 638, 1100))], "Croisade", "description"),
+    (D29, "main", "L1", "ordinal", "4", "la quatriéme mit le Roi de France dans les fers", "t. IV pp. 279-280", {}, N("t. IV pp. 279-280"), "Croisade", "description"),
+    (D29, "main", "L2", "ordinal", "5", "& la cinquiéme dans le tombeau: aussi fut-elle la derniere", "t. IV pp. 279-280", {"label": "last"}, N("t. IV pp. 279-280"), "Croisade", "description"),
+    (D29, "main", "", "total", "5", "Ainsi des cinq grandes Croisades, où la France eut toujours plus de part que les autres Nations", "t. IV pp. 279-280", {}, N("t. IV pp. 279-280"), "Croisades", ""),
+    ("se-1676-mezeray-abrege", "main", "E1", "ordinal", "1", "jusqu'au temps de la premiere Croisade", "t. II (Philippe I)", {}, N("t. II"), "Croisade", "ordinal"),
+    ("se-1676-mezeray-abrege", "main", "", "ordinal", "2", "Il se fit donc une seconde croisade composée de plus de trois cent mille hommes François, Allemands & Italiens", "t. II pp. 505-506; index 'seconde Croisade, 505'", {"referent_text": "crusade of 1101"}, N("t. II pp. 505-506") + [("index", "t. II Table", "no", "")], "croisade", "ordinal"),
+    ("se-1752-voltaire-croisades", "main", "E1", "ordinal", "1", "depuis la premiere Croisade", "Histoire des croisades", {}, N("Histoire des croisades"), "Croisade", "ordinal"),
+    ("se-1752-voltaire-croisades", "main", "C", "unnumbered", "", "dans cette prise de Constantinople", "Histoire des croisades", {}, N("Histoire des croisades"), "", "place"),
+    ("se-1752-voltaire-croisades", "main", "L1", "unnumbered", "", "Il prepara pendant quatre années cette expedition; enfin laissant à sa mere le gouvernement du Royaume, il part avec sa femme", "Histoire des croisades", {}, N("Histoire des croisades"), "", "leader_name"),
+    ("se-1752-voltaire-croisades", "main", "L2", "unnumbered", "", "quand Saint Louis entreprit la derniere Croisade", "Histoire des croisades", {"label": "last"}, N("Histoire des croisades"), "Croisade", "leader_name"),
+]
+WORK_UPDATES.update({
+    "sr-1755-velly-histoire-france": dict(
+        notes_add="[2026-12-05, Strand E] Not confirmed. At Louis IX's vow of 1244 the margin of t. IV reads 'Il demande la Croix, & guérit' (1760 Desaint & Saillant, histoiredefranc21rondgoog; 1761 nouvelle édition, histoiredefranc04vell, image of p. 337 viewed), with no 'Cinquième Croisade'. No global crusade ordinal in t. II-VI of the 1758-61 copies apart from 'la première croisade' for Louis IX's own first and 'la dernière croisade'. The Google Books snippet's edition and page are unidentified; claim c00061 stands unconfirmed until it is found."),
+})
+
 # Lenfant's three contents-only claims get their referents now
 PATCH = {
     "c00024": dict(expedition_id="C", referent_text="", shared_with="D", phrase="Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième", locator="Livre IV, § XVII, pp. 65-66",

@@ -208,7 +208,8 @@
        "e_reference",
        "e_reference_gaps",
        "e_pre1639",
-       "strand_e_sweep"
+       "strand_e_sweep",
+       "strand_e_thread"
       ]
      },
      {

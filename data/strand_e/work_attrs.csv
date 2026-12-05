@@ -65,3 +65,7 @@ se-1718-uomo-di-un-libro,,popular,general,catholic,n/a,,,no,
 se-1622-miraeus-fasti,,church_manual,clergy;general,catholic,n/a,,7,no,A calendar of saints and memorials (Fasti); the list is one entry. Miraeus was dean of Antwerp cathedral and chaplain to the Archduchess Isabella
 se-1638-miraeus-origines,,erudite,scholars,catholic,n/a,,7,no,
 se-1636-besold-hierosolymitani,,erudite,scholars,catholic,n/a,,,no,Besold converted from Lutheranism to Catholicism in 1635; coded by the confession at publication
+se-1722-daniel-histoire-france,EC07,high_narrative,court;general,catholic,n/a,,5,no,Register and audience coded from the title page (dedication to the king) and the format before reading
+se-1729-daniel-histoire-france,EC07,high_narrative,court;general,catholic,n/a,,5,no,
+se-1676-mezeray-abrege,EC06,chronology_table,general,catholic,n/a,,,no,"The Abrégé is a chronological abridgment with year margins; the frame target was the Histoire de France, which numbers nothing"
+se-1752-voltaire-croisades,EC11,philosophical,general,none_stated,n/a,,5,no,
