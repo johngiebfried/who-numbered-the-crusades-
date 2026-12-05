@@ -53,7 +53,7 @@ Design (protocol amendment): ordinals 4–8 with every count noun and its OCR sp
 
 ## 5. Open items
 
-- Page images still to view: Besold; Miraeus 1638; the 1609 *Origines* on the page (its negative rests on OCR and its index).
+- Page images still to view: Besold §§ 3–7 (his citation of Miraeus, p. 95, is viewed); Miraeus 1638; the 1609 *Origines* on the page (its negative rests on OCR and its index).
 - Moréri 1674 (first edition), Jurieu's French text (1686) and Hénault's first edition (1744) are not on archive.org.
 - Whether Fuller knew Miraeus: his text layer names neither Miraeus nor Besold; his list of authors still to be checked on the page.
 - Moréri derivatives and reprints in `sweep_hits.csv` go into the usage counts, not the scheme census.
