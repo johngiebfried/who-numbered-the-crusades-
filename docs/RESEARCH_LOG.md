@@ -2,6 +2,16 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-08 — Strand F, Session 0 (frame and sweep) and Session 1 (first part): Miraeus is not first
+
+`notes/findings/2026-12-08-strand-f-session-0-1.md`. Branch `strand-f-early-print-s0`. Thirteen new rows, 31 claims, 7 chain edges.
+
+1. **Frame:** 259 rows (seeds, 12 start nodes, a 16-text medieval check, screened ISTC/USTC/VD17/BnF hits); tiers seeded 20261206. VD16, EDIT16, ESTC, CCFr and EEBO-TCP at Michigan were not reached by script (author's list).
+2. **Sweep:** EarlyPrint (EEBO-TCP keyed text) and the DTA first, archive.org OCR as control; 169 items in `data/strand_f/sweep_hits.csv`.
+3. **F1 holds.** Lemaire de Belges numbers three *passages vniuersels* (1511; read 1533, images). Crespin numbers four expeditions keyed to popes, 1101 second (Geneva 1556; read 1581, image). Favyn has the 1202–04 expedition as the fourth French voyage (Paris 1620, images). Pasquier counts six French voyages, 1202–04 fourth (read 1633, image; first edition of the chapter unknown).
+4. **Miraeus's chain, first hop:** Gretser's *De Cruce* (1605) already has "altera haec expeditio Cruciata" for 1101. Platina (1481; 1562 with Panvinio) numbers nothing at OCR level.
+5. **Two families:** a papal-expedition count with 1101 second (Crespin → Gretser → Miraeus) and a French-voyage count with 1202–04 fourth (Pasquier, Favyn → Daniel, Hénault), both with Lemaire's universal passages behind them.
+
 ## 2026-12-05 (late evening) — Strand E, Session 2 begun: threads A–C, sweep extension
 
 `notes/findings/2026-12-05-strand-e-session-2.md`. Twenty new rows, three citations.

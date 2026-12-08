@@ -2,6 +2,19 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-08 — Strand F, Sessions 0–1 (Claude's calls, for the author to confirm)
+
+- **Branch from `strand-e-eighteenth-century`:** `main` holds only PR #1, so the stack #2–#9 is unmerged.
+- **Vocabulary in `make_datapackage.py`:** the Strand F frames, `strand_f_citation`, `strand_f_sweep`, pass `strand_f`, claim type `relative` (with `validate.py` rules), and the Strand F companion tables as validated resources, with the registers (`papal_history`, `propaganda`, `calendar`, `source_edition`) and naming mode `passagium`. The Strand E companion tables are left unregistered (their values include `pupils` and `ordinal+date`, outside the protocol's lists).
+- **Frame columns:** Strand E's columns plus `ranks` (Amendment 1.3) and `catalog_ref`. Start nodes get frame value `start_node` (FN rows).
+- **Catalog screen:** catalog hits enter the frame only after two title screens (browser and builder). Editions of one text are grouped in one row with the range in the title. Raw counts per query are in the search log; unscreened records are not kept.
+- **Seeds added beyond the protocol's examples** (marked "Seed (added)"): Raynaldus, Spondanus, Stella, Illescas, Reusner, Knolles, Curione, Sansovino, Giovio, d'Outreman, Pantaleon, Eber, Beuther, Pasquier, Mézeray, Petavius, Calvisius, Franck, Dupleix.
+- **Unverified prior claims made seeds:** `1550-carion-bullinger` (twelve) and `1590-etienne-pasquier` (six) were already in `works.csv` but not in the protocol's prior-known list. Both went into tier 1, and Pasquier was read in Session 1.
+- **Sweep leads read in Session 1, ahead of Session 4's triage:** Lemaire, Crespin, Favyn, Pasquier and Curione number before 1622, so they are start nodes by protocol 6. Their originals were put on page images before the papal histories were finished.
+- **Translations keep their own rows** (Lemaire 1539, Crespin 1602, Favyn 1623, Mayerne 1612) with `[W:translates=...]` in the notes. They are not evidence for the originals.
+- **"altera expeditio" is coded as ordinal 2** only where the text sets it against a first (Curione "priore", Gretser "prima"). OCR "nonam" (Münster 1550) is not coded: it is probably "nouam".
+- **Crespin's report of Lemaire's count** is a `reported` claim (E2 2, "ce dit Iean le Maire"), beside his own `main` count.
+
 ## 2026-12-05 (late) — Strand E closed; schema rework scoped
 
 - **Strand E closed with option B** (the author's choice): gap-fill and page images, then close. The items still open are listed for the author in `notes/findings/2026-12-05-strand-e-close.md` §3.
