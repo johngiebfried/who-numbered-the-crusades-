@@ -155,4 +155,27 @@ The sweep runs before the frame is read, without a list of expected authors, lik
 
 ## Amendments
 
-(none yet)
+**1. 8 December 2026: what Strand E's close adds (before Session 0).**
+
+1. **More known results.** These are added to section 2 and flagged `prior_known`:
+   - Hübner, *Kurtze Fragen aus der Politischen Historia*, Theil I, first edition (Leipzig: Göze, 1697), pp. 597–598: four "Haupt-Expeditiones". The fourth is Frederick II's, "welchen hernach ... Ludovicus IX. weiter fortsetzte". The Gleditsch edition of 1698 counts five.
+   - Schoonebeek, *Historie van alle ridderlyke en krygs-orders* (Amsterdam 1697) has the 1101 expedition before Louis VII's "derde kruisvaart" (Miraeus's start) and counts to an eleventh, with Las Navas sixth.
+   - Mézeray's *Abrégé* (1676) calls 1101 "une seconde croisade".
+   - Daniel's "cinq grandes Croisades, où la France eut toujours plus de part" (1722 and 1729 editions read) is a count of a subset.
+   - The Italian *Gran teatro storico* (1722) adds "capitale" to the margins of the French *Grand théâtre historique* (Leiden 1703), which translates a German original that has not been identified.
+2. **More start nodes (section 6).** Hübner 1697 and Schoonebeek 1697 are added. Both number three or more crusades and are older than 1700. Schoonebeek is in the Miraeus family by the 1101 signature. Hübner's sources are unknown, and his "Haupt-" ranking is the lead.
+3. **Rank words as a lead for F4 and F6.** Three counts from 1636–1697 rank their series: Besold's "quarta expeditio generalis", Hübner's "Haupt-Expeditiones" (counted against the lesser fleets "fast kein Jahr"), and later the Italian "crociate capitali". The late medieval distinction between *passagium generale* and *passagium particulare* is a possible ancestor. Each frame records whether a work ranks expeditions, and the sweep (section 8) adds a family of rank words: *generalis*, *general-*, *Haupt-*, *principal*, *capital*, *grand*, *magn-* within 30 characters of a unit noun. This is a lead, not a new hypothesis. F4 and F6 stand as written.
+4. **Edition changes.** Hübner's count changed between 1697 and 1698. Where a frame work had more than one edition before 1675, read the first and the last edition before 1675 at the crusade passage, as a minimum. Each edition with different numbers gets its own work row (schema-oddities 17).
+5. **Access, as learned in Strand E.**
+   - The MDZ (Bavarian State Library) can be reached by script. Its holdings cover much of VD16 and VD17.
+     - IIIF manifests: `https://api.digitale-sammlungen.de/iiif/presentation/v2/bsbNNNNNNNN/manifest`. The metadata gives the date and extent.
+     - Search inside a volume: `https://api.digitale-sammlungen.de/iiif/services/search/v1/bsbNNNNNNNN?q=...`. It returns canvas numbers and context.
+     - Page images: `https://api.digitale-sammlungen.de/iiif/image/v2/bsbNNNNNNNN_NNNNN/full/,1600/0/default.jpg`.
+     - The site search (`www.digitale-sammlungen.de/en/search?query=...`) works in the browser pane after a few seconds' load.
+     - Many MDZ volumes are mirrored on archive.org as `NNNNNNNNbsb`.
+   - archive.org IIIF refuses requests above 100% scale. Use `/full/max/`, a width no larger than the original, or a `pct:` crop. Its in-volume full-text index (`inside`) is incomplete on many items. Find the leaf by text offset (position ÷ text length × image count), then check the images on either side.
+   - For OCR of long s and Fraktur, write regexes with `.` in place of s/ſ/f and of accented vowels (`.ech.te`, `Cinqui.me`), and collapse whitespace before matching.
+   - Gallica, HathiTrust and Google Books are behind bot checks. Log them as not reached and put the query on the author's list.
+   - The browser helpers are in `scripts/browser/strand_e.js` and `strand_e_session2.js` (`adv`, `fts`, `iaMeta`, `iaText`, `inside`, `scan`, `bg`). Long jobs go through `bg()`, because a call over about 45 seconds times out.
+6. **Schema sequencing.** The schema rework is scoped in `notes/schema-rework-scope.md`: option 1 is claim qualifiers, option 2 is referents. Session 0 codes no claims and can run on the current schema. If the reworked schema is not on the branch when Session 1 starts, code under the current schema with a rerunnable session script, as in Strand E. Write every qualifier, author-defined grouping and edition link into the claim notes in a fixed form (`[Q:rank=Haupt]`, `[R:comprises=F+L1]`, `[W:revises=<work_id>]`) so that the migration can parse them. Add each new kind of problem to `notes/schema-oddities.md`.
+7. **Branch.** Pull requests #2–#9 form a stack that has not been merged into `main`. The `strand-f-early-print` branch predates the close of Strand E and is superseded. Branch `strand-f-early-print-s0` from `strand-e-eighteenth-century`, or from `main` if the stack has been merged by then.
