@@ -1,0 +1,5 @@
+archive.org full-text search (fts backend), year field 1450-1675, 100 hits per query, run 8 December 2026 from scripts/browser/strand_f.js (Fq, FsweepPar; 6 parallel workers).
+Families: ordinal 333 queries (93 with hits, 1,728 hits; 2 timed out: "quinta profectio", "sexta profectio"); date1101 8 queries (7 with hits, 371 hits);
+date1195 6 queries (6 with hits, 478 hits); rank 29 queries (17 with hits, 566 hits). Items were kept when the highlight shows a crusade context
+(Fia: CRUS regex; dates need an ordinal in the window too): 84 items. archive.org's year field is unreliable (nineteenth-century journals and
+modern books filed under early dates); every hit must be triaged from the item and checked on the page image before it counts.

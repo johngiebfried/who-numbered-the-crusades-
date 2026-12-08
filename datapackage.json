@@ -1961,7 +1961,7 @@
      {
       "name": "frame_id",
       "type": "string",
-      "description": "FP papal, FT Turk, FS sources, FO orders, FK calendar, FC chronicle, FM medieval, FN start node",
+      "description": "FP papal, FT Turk, FS sources, FO orders, FK calendar, FC chronicle, FM medieval, FN start node (protocol 6, Amendment 1.2, and candidates found by the sweep)",
       "constraints": {
        "required": true,
        "unique": true,
@@ -1982,6 +1982,7 @@
         "f_calendar",
         "f_chronicle",
         "f_medieval",
+        "start_node",
         "strand_f_citation"
        ]
       }

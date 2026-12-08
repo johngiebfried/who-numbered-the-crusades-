@@ -1,1 +1,260 @@
 frame_id,frame,author,work,editions_targeted,language,register_provisional,where_available,existing_work_ids,pair,status,notes,tier,read_plan,session,ranks,catalog_ref
+FP01,f_papal,Bartolomeo Platina,Vitae pontificum (Liber de vita Christi ac omnium pontificum),"Venice 1479 (first); Nuremberg 1481; Treviso 1485; continued editions Cologne 1529/1530, 1540, 1551 (Panvinio's continuation from 1562)",Latin,papal_history,,,,to_read,Seed. Read the first and the last continued edition before 1675 (Amendment 1.4). Lemaire de Belges (1511; English 1539) cites 'Platyne' at the second 'passage vnyuersall',1,full,1,unknown,ISTC ip00768000
+FP02,f_papal,Onofrio Panvinio,Continuation of Platina; Epitome pontificum Romanorum; Romani pontifices et cardinales,"Venice 1557 (Epitome); Venice 1562 (Platina with continuation); Cologne 1568, 1574",Latin,papal_history,,,,to_read,Seed,1,full,1,unknown,
+FP03,f_papal,Alfonso Chacón (Ciaconius),Vitae et gesta summorum pontificum,Rome 1601 (first); Rome 1630,Latin,papal_history,,,,to_read,Seed,1,full,1,unknown,
+FP04,f_papal,Cesare Baronio,"Annales ecclesiastici, t. XI-XII (to 1198)","Rome 1605, 1607; Antwerp reprints",Latin,papal_history,,,,to_read,Seed; read 1095-1198,1,full,1,unknown,
+FP05,f_papal,Abraham Bzovius,"Annales ecclesiastici post Baronium, t. XIII-",Rome/Cologne 1616-,Latin,papal_history,,,,to_read,Seed; read 1198-1272,1,full,1,unknown,
+FP06,f_papal,Gilbert Génébrard,Chronographia,Paris 1567 (2 books); Paris 1580; Paris 1585 (4 books); Lyon 1599,Latin,papal_history,,,,to_read,Seed,1,full,1,unknown,
+FP07,f_papal,Odorico Rinaldi (Raynaldus),Annales ecclesiastici ab anno 1198,Rome 1646-1677,Latin,papal_history,,,,to_read,Seed (added): Baronius's continuator for the thirteenth century inside the window,1,full,1,unknown,
+FP08,f_papal,Henri de Sponde (Spondanus),Annales ecclesiastici Baronii in epitomen redacti; Annalium ... continuatio,Paris 1612 (epitome); Paris 1639 (continuation from 1197),Latin,papal_history,,,,to_read,Seed (added),1,full,1,unknown,
+FP09,f_papal,Johannes Stella,Vitae ducentorum et triginta summorum pontificum,Venice 1505; Basel 1507,Latin,papal_history,,,,to_read,Seed (added),1,full,1,unknown,
+FP10,f_papal,Gonzalo de Illescas,Historia pontifical y católica,Salamanca/Burgos 1565-1574; Segunda parte 1622,Spanish,papal_history,,,,to_read,"Seed (added from USTC 5046414, 5014383)",1,full,1,unknown,USTC 5046414;USTC 5014383
+FT01,f_turk,Pius II (Enea Silvio Piccolomini),Orations (Mantua 1459 'Cum bellum hodie'; Frankfurt and Wiener Neustadt 1454-55) and bull 'Ezechielis prophetae' (1463),"Bull: Mainz 1463 (ISTC ip00655750, German ip00655800); orations: Opera, Basel 1551",Latin,propaganda,,,,to_read,Seed,1,full,2,unknown,
+FT02,f_turk,Bessarion,Orationes contra Turcos (Epistolae et orationes),Paris 1471; 1543 (USTC 814297),Latin,propaganda,,,,to_read,Seed,1,full,2,unknown,USTC 814297
+FT03,f_turk,Benedetto Accolti,De bello a Christianis contra barbaros gesto pro Christi sepulchro et Iudaea recuperandis,Venice 1532; Basel 1544; Florence 1623,Latin,propaganda,,,,to_read,Seed; a First Crusade history written as exhortation,1,full,2,unknown,
+FT04,f_turk,Lateran V (Leo X),Crusade bulls and orations of the Fifth Lateran Council (1512-17),Rome 1512-1517,Latin,propaganda,,,,to_read,Seed (class); editions to be identified,1,full,2,unknown,
+FT05,f_turk,Martin Luther; Sebastian Franck; others (VD16),Türkenschriften 1520-1600,"Luther, Vom Kriege wider die Türcken (Wittenberg 1529); Franck, Chronica und beschreibung der Türckey (Augsburg 1530)",German,propaganda,,,,to_read,Seed (class); the screened USTC and VD hits are the rest of the class,1,full,2,unknown,
+FT06,f_turk,Nikolaus Reusner (ed.),Selectissimarum orationum et consultationum de bello Turcico variorum et diversorum auctorum volumina,Leipzig 1595-1596,Latin,propaganda,,,,to_read,Seed (added; USTC 693168),1,full,2,unknown,USTC 693168
+FT07,f_turk,Richard Knolles,The Generall Historie of the Turkes,London 1603; 1610; 1621; 1631; 1638,English,high_narrative,,,,to_read,Seed (added). EEBO-TCP sweep: 'vndertaketh a second expedition toward the Holy land with his sons' (relative?),1,full,2,unknown,
+FT08,f_turk,Celio Agostino Curione,Sarracenicae historiae libri tres,Basel 1567/1568; English (Newton) 1575,Latin,erudite,,,,to_read,"Seed (added; USTC 617662). EEBO-TCP sweep, English 1575: 'there was a thyrde Voyage and expedition made thyther'",1,full,2,unknown,USTC 617662
+FT09,f_turk,Francesco Sansovino,Historia universale dell'origine et imperio de' Turchi,Venice 1560; 1564; 1573; 1582; 1600,Italian,erudite,,,,to_read,Seed (added),1,full,2,unknown,
+FT10,f_turk,Paolo Giovio,Commentario de le cose de' Turchi,Rome 1532; Venice 1541,Italian,erudite,,,,to_read,Seed (added),1,full,2,unknown,
+FS01,f_sources,Robert the Monk,Historia Hierosolymitana,Cologne c. 1472 (ISTC ir00207000); German Augsburg 1482; Basel 1533 (Bellum Christianorum principum),Latin,source_edition,,,,to_read,Seed; a medieval text in print (chain rule 3 if cited),1,full,2,unknown,ISTC ir00207000;USTC 748556;USTC 615746
+FS02,f_sources,William of Tyre (ed. Poyssel; Herold's continuation),Belli sacri historia; German Pantaleon; French Du Préau,"Basel 1549 (Latin); Basel 1564 and 1574 (Pantaleon, German); Paris 1573 (Du Préau, Histoire de la guerre saincte)",Latin,source_edition,,se-1549-herold-bello-sacro,,to_read,Seed. Herold 1549 read in Strand E: no number outside the medieval text. Du Préau 1573 not found in Strand E,1,full,2,unknown,USTC 663339
+FS03,f_sources,Justus Reuber (ed.),Veterum scriptorum qui Caesarum et Imperatorum Germanicorum res ... gestas literis mandarunt,Frankfurt 1584,Latin,source_edition,,,,to_read,Seed,1,full,2,unknown,
+FS04,f_sources,Reiner Reineck (ed.),"Chronicon Hierosolymitanum, id est, de bello sacro historia",Helmstedt 1584,Latin,source_edition,,se-1584-reineck-chronicon,,read,Seed; prior negative (Strand E),1,full,2,unknown,USTC 622463
+FS05,f_sources,Jacques Bongars (ed.),Gesta Dei per Francos,Hanau 1611,Latin,source_edition,,se-1611-bongars-gesta,,read,Seed; prior negative (Strand E) outside the medieval texts; vol. II holds Sanudo's Secreta (f_medieval),1,full,2,unknown,
+FS06,f_sources,Paolo Emilio,De rebus gestis Francorum,Paris 1516-1539; French translations,Latin,high_narrative,,,,to_read,Seed,1,full,2,unknown,
+FS07,f_sources,Jacob Gretser SJ,De Cruce Christi,"Ingolstadt 1598, 1600, 1605 (3 vols)",Latin,erudite,,,,to_read,Seed. Miraeus sends readers to it ('Gretserum ... consulat'); chain rule 2 applies,1,full,2,unknown,
+FS08,f_sources,Jacques de Vitry,Historia orientalis (ed. Moschus),Douai 1597,Latin,source_edition,,,,to_read,Seed (added; USTC 111095),1,full,2,unknown,USTC 111095
+FS09,f_sources,Pierre d'Outreman SJ,La vie du vénérable Pierre l'Hermite ... avec un brief recueil des croisades,Valenciennes 1632 (?); Paris 1645 (USTC 6041498); 1631 edition in USTC 1117042,French,erudite,,,,to_read,Seed (added): the title promises a 'brief recueil des croisades' before Maimbourg,1,full,2,unknown,USTC 1117042;USTC 6041498
+FO01,f_orders,Giacomo Bosio,Dell'istoria della sacra religione et illma militia di S. Giovanni Gierosolimitano,"Rome 1594-1602 (3 parts); Rome 1621-1630; French (Baudoin, Naberat) Paris 1629, 1643, 1659",Italian,erudite,,,,to_read,Seed,1,full,3,unknown,
+FO02,f_orders,Knights of St John,Statute editions (Stabilimenta Rhodiorum militum; Statuta Hospitalis Hierusalem),Ulm 1496; Rome 1556; Rome 1588,Latin,reference,,,,to_read,Seed,1,full,3,unknown,
+FO03,f_orders,Pierre Dupuy; others,Templar histories (Traitez concernant l'histoire de France: la condamnation des Templiers),Paris 1654,French,erudite,,,,to_read,Seed (class),1,full,3,unknown,
+FO04,f_orders,Caspar Schütz; others,Teutonic Order histories (Historia rerum Prussicarum),Zerbst 1592; Leipzig 1599,German,high_narrative,,,,to_read,Seed (class),1,full,3,unknown,
+FO05,f_orders,Andrés Mendo SJ,De ordinibus militaribus disquisitiones canonicae,Salamanca 1657; Lyon 1668,Latin,erudite,,,,to_read,Seed,1,full,3,unknown,
+FO06,f_orders,André Favyn,Le théâtre d'honneur et de chevalerie,Paris 1620 (first); English (The Theater of Honour and Knight-hood) London 1623,French,erudite,,,,to_read,"Seed. EEBO-TCP sweep, English 1623: 'The Second Voyage to the Holy-Land was made by our King Lewes the younger', 'the Third Voyage', 'Of the Fourth Voyage to the Holy-Land Thibault Count Palatine of Brie and of Champaigne' (1198). Also a start-node candidate (FN11)",1,full,3,unknown,
+FO07,f_orders,Aubertus Miraeus,Origines equestrium sive militarium ordinum libri duo,"Antwerp 1609 (first); Cologne 1638 (2nd, se-1638-miraeus-origines)",Latin,erudite,,se-1638-miraeus-origines,,to_read,Seed. The 1609 first edition is to be put on the page (Session 1): its text layer has no crusade chapter,1,full,3,no,
+FO08,f_orders,Heinrich Pantaleon,"Militaris ordinis Johannitarum, Rhodiorum aut Melitensium equitum ... historia",Basel 1581,Latin,erudite,,,,to_read,Seed (added; USTC 676120),1,full,3,unknown,USTC 676120
+FO09,f_orders,Francesco Sansovino,Origine de' cavalieri,Venice 1566; 1570; 1583,Italian,erudite,,,,to_read,Seed (added),1,full,3,unknown,
+FK01,f_calendar,Johannes Molanus (ed.),"Usuard, Martyrologium, with additions",Louvain 1568; Antwerp 1583,Latin,calendar,,,,to_read,Seed,1,full,3,unknown,
+FK02,f_calendar,Cesare Baronio,"Martyrologium Romanum, with notes",Rome 1586; Antwerp 1589,Latin,calendar,,,,to_read,Seed,1,full,3,unknown,
+FK03,f_calendar,Johannes Molanus,Natales sanctorum Belgii,Louvain 1595; Douai 1616,Latin,calendar,,,,to_read,Seed (Belgian fasti class),1,full,3,unknown,
+FK04,f_calendar,Filippo Ferrari,Catalogus sanctorum Italiae; Catalogus generalis sanctorum,Milan 1613; Venice 1625,Latin,calendar,,,,to_read,Seed,1,full,3,unknown,
+FK05,f_calendar,Andreas du Saussay,Martyrologium Gallicanum,Paris 1637,Latin,calendar,,,,to_read,Seed (French fasti class),1,full,3,unknown,
+FK06,f_calendar,Paul Eber,Calendarium historicum,Wittenberg 1550; German 1556; later editions,Latin,calendar,,,,to_read,Seed (added): the Protestant historical calendar; 15 July is the Jerusalem memorial,1,full,3,unknown,
+FK07,f_calendar,Michael Beuther,Ephemeris historica,Paris 1551; Basel 1556,Latin,calendar,,,,to_read,Seed (added),1,full,3,unknown,
+FC01,f_chronicle,Hartmann Schedel,Liber chronicarum / Buch der Chroniken,"Nuremberg 1493 (Latin, ISTC is00307000; German is00309000)",Latin,chronology_table,,,,to_read,Seed,1,full,3,unknown,ISTC is00307000;ISTC is00309000
+FC02,f_chronicle,Johannes Nauclerus,Memorabilium omnis aetatis et omnium gentium chronici commentarii,Tübingen 1516; Cologne 1544,Latin,chronology_table,,,,to_read,Seed,1,full,3,unknown,
+FC03,f_chronicle,Johann Carion; Philipp Melanchthon; Caspar Peucer,Chronica / Chronicon Carionis,"Wittenberg 1532 (German); Wittenberg 1558-1565 (Latin, Melanchthon and Peucer)",German,chronology_table,,1550-carion-bullinger,,to_read,"Seed. PRIOR SECONDARY CLAIM already in works.csv: 'Twelve crusades, the Third counted as three' (Carion and Bullinger, after Constable 2001, 17 n. 83); never checked on a printed page. The strongest pre-Miraeus lead in the record; read first in f_chronicle",1,full,3,unknown,
+FC04,f_chronicle,Johann Funck,Chronologia,Nuremberg 1545; Wittenberg 1570,Latin,chronology_table,,,,to_read,Seed,1,full,3,unknown,
+FC05,f_chronicle,Johannes Sleidan,De quatuor summis imperiis,Strasbourg 1556; many editions (Sulpicius Severus continuation 1626),Latin,school,,,,to_read,Seed,1,full,3,unknown,
+FC06,f_chronicle,Nicole Gilles,Les annales et croniques de France,Paris 1492 (?); Paris 1525; continued editions to 1621,French,high_narrative,,,,to_read,Seed,1,full,3,unknown,
+FC07,f_chronicle,Bernard de Girard du Haillan,Histoire générale des rois de France,Paris 1576; 1615,French,high_narrative,,,,to_read,Seed,1,full,3,unknown,
+FC08,f_chronicle,Raphael Holinshed,"Chronicles of England, Scotland and Ireland",London 1577; 1587,English,high_narrative,,,,to_read,"Seed. EEBO-TCP: 'that generall passage made into the holy lande vnder Godfrey of Bullion' (rank word, no ordinal)",1,full,3,yes,
+FC09,f_chronicle,John Stow,Chronicles of England; Annales,London 1580; 1592; 1631,English,chronology_table,,,,to_read,Seed,1,full,3,unknown,
+FC10,f_chronicle,Étienne Pasquier,Les recherches de la France,Paris 1560 (book I); 1596; 1607; 1611; 1621 (complete),French,erudite,,1590-etienne-pasquier,,to_read,"Seed (added). PRIOR SECONDARY CLAIM already in works.csv: Pasquier counts six (Tyerman, Debate, 47-50, via Wikipedia); unverified",1,full,3,unknown,
+FC11,f_chronicle,François Eudes de Mézeray,Histoire de France depuis Faramond,Paris 1643-1651,French,high_narrative,,,,to_read,Seed (added): the Abrégé (1676) calls 1101 'une seconde croisade',1,full,3,unknown,
+FC12,f_chronicle,Denis Pétau (Petavius),Rationarium temporum,Paris 1633; many editions,Latin,chronology_table,,,,to_read,Seed (added),1,full,3,unknown,
+FC13,f_chronicle,Seth Calvisius,Opus chronologicum,Leipzig 1605; Frankfurt 1620,Latin,chronology_table,,,,to_read,Seed (added),1,full,3,unknown,
+FC14,f_chronicle,Sebastian Franck,"Chronica, Zeytbuch und Geschychtbibel",Strasbourg 1531; Ulm 1536,German,chronology_table,,,,to_read,Seed (added),1,full,3,unknown,
+FC15,f_chronicle,Scipion Dupleix,Histoire générale de France,Paris 1621-1628,French,high_narrative,,,,to_read,Seed (added),1,full,3,unknown,
+FN01,start_node,Aubertus Miraeus,Fasti Belgici et Burgundici,Brussels 1622,Latin,calendar,,se-1622-miraeus-fasti,,prior_known,"Start node. Ten numbered Cruciatae expeditiones under 15 July, keyed to popes",1,full,1,no,
+FN02,start_node,Christoph Besold,Historiae urbis et regni Hierosolymitani,Strasbourg 1636,Latin,erudite,,se-1636-besold-hierosolymitani,,prior_known,Start node. 'Quarta expeditio generalis'; cites Miraeus,1,full,1,yes,VD17 39:133346V
+FN03,start_node,Thomas Fuller,The Historie of the Holy Warre,Cambridge 1639,English,high_narrative,,1639-thomas-fuller,,prior_known,Start node. Thirteen numbered voyages in the Chronologicall Table,1,full,1,no,
+FN04,start_node,Louis Maimbourg SJ,Histoire des croisades pour la délivrance de la Terre Sainte,Paris 1675-76,French,high_narrative,,1675-louis-maimbourg;se-1676-maimbourg-croisades,,prior_known,Start node. Numbers first to fourth,1,full,1,unknown,USTC 1817998;USTC 6092085
+FN05,start_node,Louis Moréri,Supplément au Grand dictionnaire historique,Paris 1689,French,reference,,sa-1689-moreri,,prior_known,Start node. Eight numbered sections,1,full,1,no,
+FN06,start_node,Jacques Lenfant,Histoire du Concile de Pise,Amsterdam 1724,French,erudite,,sr-1724-lenfant-concile-pise,,prior_known,Start node for his early sources only,1,full,1,no,
+FN07,start_node,Johann Hübner,"Kurtze Fragen aus der Politischen Historia, Theil I",Leipzig 1697 (first),German,school,,se-1697-huebner-kurtze-fragen;se-1698-huebner-kurtze-fragen,,prior_known,"Start node (Amendment 1.2). Four 'Haupt-Expeditiones' in 1697, five in 1698",1,full,1,yes,
+FN08,start_node,Adriaan Schoonebeek,Historie van alle ridderlyke en krygs-orders,Amsterdam 1697,Dutch,erudite,,se-1697-schoonebeek-krygsorders,,prior_known,Start node (Amendment 1.2). 1101 before Louis VII's 'derde kruisvaart'; counts to an eleventh,1,full,1,unknown,
+FN09,start_node,Jean Lemaire de Belges,Traicté de la différence des schismes et des conciles de l'Église,Lyon 1511 (first); Paris 1512; English 'The abbreuyacyon of all generall councellys' London 1539,French,erudite,,,,to_read,"Start-node candidate from the keyed sweep (EEBO-TCP A05310, English 1539): 'the seconde Iourney vpon the infydellys', 'the seconde passage vnyuersall the crystendome made to the holy Lande of Ierusalem ... as Platyne sayth', 'the thyrde generall viage in to the holy lande'. Three numbered general passages with a rank word. The French original is to be read on the page before it counts (the English is a translation)",1,full,1,yes,
+FN10,start_node,Jean Crespin (continued by Simon Goulart),L'estat de l'Église avec le discours des temps,Geneva 1556 (first); later continued editions; English 'The estate of the Church' London 1602,French,church_manual,,,,to_read,"Start-node candidate from the keyed sweep (EEBO-TCP A19602, English 1602): 'this was the second vniuersall voyage as Iohn le Maire saith but the third expedition to goe into Ierusalem The first vnder Vrbain and the second vnder Paschal Anno. 1101'; 'In this time was the fourth expedition made beyond the Sea' (Philip Augustus). Keyed to popes, with Miraeus's slots for 1101 and the Third Crusade. Names Lemaire. Protestant",1,full,1,yes,
+FN11,start_node,André Favyn,Le théâtre d'honneur et de chevalerie,Paris 1620; English London 1623,French,erudite,,,,to_read,"Start-node candidate from the keyed sweep (EEBO-TCP A00580, English 1623): second, third and fourth 'Voyage to the Holy-Land' of the French, the fourth in 1198 under Thibaut of Champagne (1202-04). Also seed FO (f_orders)",1,full,1,unknown,
+FN12,start_node,Louis de Mayerne Turquet,Histoire générale d'Espagne,Lyon 1587; Paris 1608; English (Grimeston) 'The generall historie of Spaine' London 1612,French,high_narrative,,,,to_read,"Candidate from the keyed sweep (EEBO-TCP A07363, English 1612): the Lateran IV crusade 'which was the fifth expedition made by publike decree and Councell by the which Andrew king of Hungarie was named Generall'. One ordinal in the English; the series it implies is to be found in the French. Protestant",1,full,1,unknown,
+FM01,f_medieval,Martinus Polonus (Martin of Opava),"Chronicon pontificum et imperatorum, with the fourteenth-century continuations","MGH SS 22 (1872), ed. Weiland; first printed Turin 1477",Latin,erudite,,,,to_read,"Dated c. 1277 (continuations to c. 1320). Before the window's start, kept because the papal frame of F2 descends from it; organized by pontificate",1,check,4,unknown,
+FM02,f_medieval,Fidenzio of Padua,Liber recuperationis Terre Sancte,"Golubovich, Biblioteca bio-bibliografica II (1913), 9-60; Evangelisti ed. (1998)",Latin,erudite,,,,to_read,Dated c. 1290-91.,1,check,4,unknown,
+FM03,f_medieval,Ramon Llull,Liber de fine; Petitio Raymundi pro conversione infidelium,"ROL IX (Madre, 1981); Petitio: Kamar ed. (1961)",Latin,erudite,,,,to_read,Dated 1305; 1295.,1,check,4,unknown,
+FM04,f_medieval,Pierre Dubois,De recuperatione Terre Sancte,Langlois ed. (Paris 1891); Diotti ed. (1977),Latin,erudite,,,,to_read,Dated 1306. passagium generale vocabulary,1,check,4,unknown,
+FM05,f_medieval,Hayton of Korykos,La flor des estoires de la terre d'Orient (Latin Flos historiarum),RHC Documents arméniens II (1906); Latin printed Haguenau 1529; English Pynson c. 1520,French/Italian,erudite,,,,to_read,Dated 1307. The 'generall passage' of the English print (EEBO-TCP A03126) is Hayton's,1,check,4,unknown,
+FM06,f_medieval,Guillaume Adam,De modo Sarracenos extirpandi,RHC Documents arméniens II (1906); Constable ed. (2012),Latin,erudite,,,,to_read,Dated 1317.,1,check,4,unknown,
+FM07,f_medieval,Marino Sanudo Torsello,Liber secretorum fidelium crucis (book III: history of the crusades),"Bongars, Gesta Dei per Francos II (Hanau 1611); Lock trans. (2011) for orientation only",Latin,erudite,,,,to_read,Dated 1321. passagium generale and particulare; book III recounts the expeditions in order,1,check,4,unknown,
+FM08,f_medieval,Francesco Pipino,Chronicon,"Muratori, RIS IX (1726)",Latin,erudite,,,,to_read,Dated c. 1314-1320.,1,check,4,unknown,
+FM09,f_medieval,Tolomeo of Lucca,Historia ecclesiastica nova,"Muratori, RIS XI (1727); MGH SS 39 (2009, Schmeidler and Clavuot)",Latin,erudite,,,,to_read,Dated 1317. Organized by pontificate,1,check,4,unknown,
+FM10,f_medieval,Bernard Gui,Flores chronicorum,"RHGF XXI (1855), extracts",Latin,erudite,,,,to_read,Dated c. 1316-1331. Organized by pontificate,1,check,4,unknown,
+FM11,f_medieval,Giovanni Villani,Nuova cronica,Porta ed. (Parma 1990-91); first printed Venice 1537,French/Italian,erudite,,,,to_read,Dated to 1348. Florentine 'passaggio' vocabulary,1,check,4,unknown,
+FM12,f_medieval,Burchard (Brocardus),Directorium ad passagium faciendum,RHC Documents arméniens II (1906),Latin,erudite,,,,to_read,Dated 1332.,1,check,4,unknown,
+FM13,f_medieval,Anonymous (Paulinus of Venice circle),De passagiis in Terram Sanctam (excerpta chronologica),G. M. Thomas ed. (Venice 1879),Latin,erudite,,,,to_read,"Dated early 14th c.. A chronicle of the passagia, the likeliest medieval list",1,check,4,unknown,
+FM14,f_medieval,Andrea Dandolo,Chronica per extensum descripta,"RIS² XII.1 (Pastorello, 1938-58)",Latin,erudite,,,,to_read,Dated c. 1350.,1,check,4,unknown,
+FM15,f_medieval,Philippe de Mézières,Le songe du vieil pelerin; Epistre lamentable et consolatoire,"Coopland ed. (1969); Kervyn de Lettenhove, Froissart XVI (1872)",French/Italian,erudite,,,,to_read,Dated 1389; 1397.,1,check,4,unknown,
+FM16,f_medieval,Jean Germain,Discours du voyage d'oultremer au roi Charles VII,"Schefer ed., Revue de l'Orient latin 3 (1895)",French/Italian,erudite,,,,to_read,Dated 1451-52. At the window's end; recites precedents for Philip the Good,1,check,4,unknown,
+FS10,f_sources,"Brant, Sebastian",De origine et conversatione bonorum regum et de laude civitatis Hierosolymae,"Basel: Bergmann, 1495",,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ib01097000
+FS11,f_sources,"Langius, Rudolphus",Historia de urbis Hierosolymae excidio,"Deventer: Pafraet, 1477-79",,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,ISTC il00059000
+FO10,f_orders,,Ordo et instructio magistri et consilii hospitalis Hierosolymitani ... in Ildrimium Ottomanum,"Venice, after 1482",,erudite,,,,to_read,catalog hit,2,sample,3,unknown,ISTC io00089460
+FO11,f_orders,,Ordo et instructio magistri et consilii hospitalis Hierosolymitani ... in Ildrimium Ottomanum,"Cologne, after 1482",,erudite,,,,to_read,catalog hit,2,sample,3,unknown,ISTC io00089465
+FO12,f_orders,,Ordo magistri et consilii hospitalis Hierosolymitani ... in Ildrimium Ottomanum,"Cologne: de Bell, 1482",,erudite,,,,to_read,catalog hit,2,sample,3,unknown,ISTC io00089470
+FS12,f_sources,Robertus de Sancto Remigio,Historia Hierosolymitana [German] Histori wie die Türcken die cristelichen kirchen angefochten haben (Steinhöwel),"Augsburg: Bämler, 1482",,source_edition,,,,to_read,catalog hit,1,full,2,unknown,ISTC ir00208000
+FS13,f_sources,"Castillioneus, Hieronymus",Fiore di Terra Sancta,"Rome: Silber, after 1491",,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,ISTC ic00251000
+FS14,f_sources,"Castillioneus, Hieronymus",Fiore di Terra Sancta,Messina: Schonberger,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,ISTC ic00252000
+FS15,f_sources,,Prologus Arminensis in mappam Terrae sanctae,"Lübeck: Brandis, c. 1478",,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,ISTC ip01010000
+FT11,f_turk,Poggius (with Alberti),Epistola ad Alexandrum VI in expeditionem contra Turcos (with Comoedia Philodoxeos),"Salamanca: Giesser, 1501",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ia00211300
+FT12,f_turk,Alexander VI,"Summaria declaratio bullae indulgentiarum contra Turcos, 5 Oct. 1500","Mainz: Schoeffer, c. 1501",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ia00381000
+FT13,f_turk,Alexander VI,"Summaria declaratio bullae indulgentiarum contra Turcos, 5 Oct. 1500",Lübeck: Arndes,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ia00381100
+FT14,f_turk,Alexander VI,"Summaria declaratio bullae indulgentiarum contra Turcos, 5 Oct. 1500",Augsburg: Froschauer,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ia00381200
+FT15,f_turk,"Arnoldi, Henricus",Litania contra Turcos,"Basel: Amerbach, c. 1477",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ia01060000
+FT16,f_turk,Calixtus III,Bulla Turcorum,"Mainz: 36-line Bible type, c. 1456",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00060000
+FT17,f_turk,Calixtus III,Bulla Turcorum [German] Die Bulla widder die Turcken,"Mainz, after 1456",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00060100
+FT18,f_turk,"Campanus, Johannes Antonius",Oratio ad principes Germanorum contra Turcos in conventu Ratisponensi 1471,"Rome: Plannck, 1481-87",,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,ISTC ic00075000
+FT19,f_turk,"Campanus, Johannes Antonius",Oratio ad principes Germanorum contra Turcos in conventu Ratisponensi 1471,"Rome: Plannck, c. 1488-90",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00076000
+FT20,f_turk,"Clementis, Leonardus",Elegia ob victoriam Turci,Strassburg: Hupfuff,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00740300
+FT21,f_turk,"Clementis, Leonardus",Elegia ob victoriam Turci,Strassburg: Grüninger,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00740350
+FT22,f_turk,"Cortesi, Marsilio",Della presa di Modone per opera dei Turchi,"Brescia: Farfengus, 1500",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00938400
+FT23,f_turk,"Cortesi, Marsilio",Della presa di Modone per opera dei Turchi,Venice: Pentius,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ic00938500
+FO13,f_orders,"Curte, Jacobus de",De urbis Rhodiae obsidione a. 1480 a Turcis tentata,"Venice: Ratdolt, 1480",,erudite,,,,to_read,catalog hit,2,sample,3,unknown,ISTC ic00994000
+FT24,f_turk,,Dialogus de ruina populi christiani ex Turcorum victoria,"Memmingen: Kunne, 1494",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC id00160000
+FT25,f_turk,,Esortazione ai Cristiani contro il Turco,Iesi,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ie00109070
+FT26,f_turk,,Esortazione ai Cristiani contro il Turco,Venice,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ie00109085
+FT27,f_turk,Georgius de Hungaria,De ritu et moribus Turcorum,"Urach: Fyner, 1480-81",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ig00151000
+FT28,f_turk,Georgius de Hungaria,De ritu et moribus Turcorum,Rome: Georgius Teutonicus,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ig00152000
+FT29,f_turk,Georgius de Hungaria,De ritu et moribus Turcorum,Cologne: Koelhoff,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ig00153000
+FT30,f_turk,Georgius de Hungaria,De ritu et moribus Turcorum,"Cologne: Zierikzee, c. 1508",,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,ISTC ig00154000
+FT31,f_turk,,Guerra del Turco contro a Rodi,"Florence: Morgiani, 1492-96",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ig00539900
+FT32,f_turk,Innocentius VIII,"Breve 8 May 1489 ""Quanto studio et labore"" ad imperatorem, reges et principes","Mainz: Schoeffer, 1489",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00100700
+FT33,f_turk,Innocentius VIII,"Breve 8 May 1489 ""Quanto studio et labore""","Bamberg: Sporer, 1489",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00100750
+FT34,f_turk,Innocentius VIII,"Bulla 16 Dec. 1488 ""Catholice fidei defensionem""",Mainz: Schoeffer,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00113800
+FT35,f_turk,Innocentius VIII,"Bulla 16 Dec. 1488 ""Catholice fidei defensionem""",Augsburg: Sorg,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00113900
+FT36,f_turk,Innocentius VIII,"Bulla 16 Dec. 1488 ""Catholice fidei defensionem""",Speyer: Drach,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00114000
+FT37,f_turk,Innocentius VIII,Summaria declaratio bullae indulgentiarum pro tuitione fidei contra Turcos (9 editions: ii00158300-ii00158800),"Mainz, Nuremberg, Leipzig, Lübeck, Ulm, Passau 1488-89",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ii00158300
+FT38,f_turk,"Justinianus, Bernardus",Oratio habita apud Sixtum IV contra Turcos (10 editions: ij00605800-ij00610000),"Rome, Venice, Padua, Mondovì 1471-87",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ij00605800
+FT39,f_turk,"Locher, Jacobus",Panegyricus ad Maximilianum. Tragoedia de Turcis et Soldano,"Strassburg: Grüninger, 1497",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC il00264000
+FT40,f_turk,"Maffeus, Celsus",Epistola ad Andream Vendraminum pro facillima expugnatione Turcorum,"Venice: Maler, Ratdolt",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC im00016000
+FT41,f_turk,Mahomet II (Laudivius Zacchia),Epistolae magni Turci (20 editions: im00056700-im00067000),Naples 1473 to Leipzig c. 1500,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC im00056700
+FT42,f_turk,,Missa pro fide contra Turcum,"Lyon: Huss, 1482-84",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC im00630200
+FT43,f_turk,Nicolaus Sagundinus,De origine et familia Turcorum,Poland,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC in00159100
+FT44,f_turk,(Philelphus and others),Orationes tres contra Turcos,Strassburg: Grüninger,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC io00069700
+FT45,f_turk,"Peraudi, Raimundus",Summaria declaratio bullae indulgentiarum iubilaei et cruciatae; Modus promerendi indulgentias sanctae cruciatae contra Turcum (17 editions: ip00261200-ip00262299),"Germany, Low Countries 1488-99",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ip00261200
+FT46,f_turk,Pius II,Brief to ecclesiastical and civil authorities of Germany (crusade contributions),"Mainz: Fust and Schoeffer, 146-",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ip00655500
+FT47,f_turk,Pius II,"De situ et origine Pruthenorum, De Livonia, De bello Turcorum et Hungarorum","Cologne: Ther Hoernen, 1471-75",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ip00745000
+FT48,f_turk,Sixtus IV,Summarium indulgentiarum bullae apostolicae pro cruciata contra Turcos (5 editions: is00583630-is00583705),"Nuremberg, Mainz, Reutlingen 1480-81",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC is00583630
+FS16,f_sources,"Vitelleschi, Bartholomaeus",Memoriale ad passagium de mortis tue faciendum,"Rome: Han, c. 1470",,source_edition,,,,to_read,catalog hit,1,full,2,unknown,ISTC iv00304950
+FT49,f_turk,"Poggius, Johannes Franciscus",Epistola ad Alexandrum VI in expeditionem contra Turcos,"Rome: Silber, c. 1500",,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,ISTC ip00877500
+FT50,f_turk,"Sadoletus, Jacobus",De bello contra Turcos oratio,"Rome: Mazochius, after 1509",,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,ISTC is00017000
+FP11,f_papal,"Platina, Bartholomaeus",Vitae pontificum,"Nuremberg: Koberger, 1481",,papal_history,,,,to_read,catalog hit,1,full,1,unknown,ISTC ip00769000
+FP12,f_papal,"Platina, Bartholomaeus",Vitae pontificum,"Treviso: Rubeus, 1485",,papal_history,,,,to_read,catalog hit,1,full,1,unknown,ISTC ip00770000
+FP13,f_papal,Riccobaldus Ferrariensis,Chronica summorum pontificum imperatorumque,"Rome: Lignamine, 1474",,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,ISTC ir00187000
+FP14,f_papal,Riccobaldus Ferrariensis,Chronica summorum pontificum imperatorumque,"Rome: Schurener, 1477",,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,ISTC ir00188000
+FP15,f_papal,Riccobaldus Ferrariensis,Chronica summorum pontificum imperatorumque,"Turin: Fabri, 1477",,papal_history,,,,to_read,catalog hit,3,listed_unread,1,unknown,ISTC ir00189000
+FC16,f_chronicle,"Schedel, Hartmann",Liber chronicarum,"Augsburg: Schönsperger, 1497",,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,ISTC is00308000
+FC17,f_chronicle,"Schedel, Hartmann",Liber chronicarum [German],"Augsburg: Schönsperger, 1496",,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,ISTC is00310000
+FC18,f_chronicle,"Schedel, Hartmann",Liber chronicarum [German],"Augsburg: Schönsperger, 1500",,chronology_table,,,,to_read,catalog hit,3,listed_unread,3,unknown,ISTC is00311000
+FC19,f_chronicle,"Rolewinck, Werner",Fasciculus temporum [Dutch],"Utrecht: Veldener, 1480",,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,ISTC ir00278000
+FC20,f_chronicle,Antoninus Florentinus,Chronicon. Partes I-III (6 editions: ia00778000-ia00781500),Nuremberg 1484 to Lyon 1517,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,ISTC ia00778000
+FC21,f_chronicle,"Sabellicus, Marcus Antonius",Decades rerum Venetarum [Italian],Milan,,chronology_table,,,,to_read,catalog hit,3,listed_unread,3,unknown,ISTC is00005400
+FS17,f_sources,"Boissières, Jean de",La croisade,1584,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 29121
+FS18,f_sources,"Boissières, Jean de",La croisade ou voyage des chrestiens en la terre saincte,1583,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 94744
+FT51,f_turk,"Cardonne, Jean de",Remonstrance aux catholiques de prendre les armes en l'armée de la croisade instituée (Toulouse),1568,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 66680
+FT52,f_turk,,La grand croisade instituee a Tolose,1568,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 74848
+FP16,f_papal,Platina,"De vita et moribus summorum pontificum historia, cui aliorum omnium qui post Platinam [continuation]",1530,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,USTC 146137
+FP17,f_papal,"Platina, Bartholomaeus",De vitis ac gestis summorum pontificum ... Huic addita [continuation],1540,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,USTC 615104
+FP18,f_papal,"Platina, Bartholomaeus",De vitis ac gestis summorum pontificum ... Huic additae [continuation],1551,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,USTC 615105
+FP19,f_papal,Platina,Vitae pontificum,1481,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,USTC 748210
+FC22,f_chronicle,"Tinctorius, Matthias","Series, genealogiam filii dei, atque pontificum ... (chronological series)",1569,,chronology_table,,,,to_read,catalog hit,3,listed_unread,3,unknown,USTC 693535
+FS19,f_sources,"Choppin, René",Ieromachia seu Bellum sacrum Gallicum,1562,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 153308
+FS20,f_sources,Haythonus,"Liber historiarum partium orientis, sive passagium terrae sanctae",1529,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 672810
+FT53,f_turk,"Menichini, Andrea",Discorso ... nel qual essorta i potentati della christianità [alla crociata],1597,,propaganda,,,,to_read,catalog hit,1,full,2,unknown,USTC 842048
+FS21,f_sources,"Negri, Giovanni Francesco","Prima crociata ouero lega di militie christiane, segnalate di croce",1658,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 1710633
+FS22,f_sources,Hans von Mergenthal,"Gründliche und wahrhafftige Beschreibung Der ... Reise und Meerfahrt (Albrecht of Saxony, 1476 pilgrimage)",1611,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,USTC 2081030
+FT54,f_turk,"Loiseau de Tourval, Jean",The French herald summoning all true Christian princes to a generall croisade,1611,,propaganda,,,,to_read,catalog hit,1,full,2,unknown,USTC 3004868
+FS23,f_sources,,Croisade pour la conservation du Roy et du Royaume (Fronde pamphlet),1652,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,USTC 6118366
+FO14,f_orders,"Brémond, Placide de","Relation du père Placide de Bremond, bénédictin, chevalier de la Croisade (4 editions)",1627,,erudite,,,,to_read,catalog hit,1,full,3,unknown,USTC 6019087
+FS24,f_sources,"Lindemann, Thomas",Programma quo ad Bellum Sacrum adornandum (Passion; not a crusade),1629,,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 2526726
+FS25,f_sources,"Esteve, José","De bello sacro religionis causa suscepto ad libros Machabeorum commentarii (1603, 1616)",1603,,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 5010615
+FC23,f_chronicle,"Curaeus, Joachim",Rerum Silesiacarum ... Chronica,1607,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,USTC 2509739
+FC24,f_chronicle,"Pirri, Rocco","Chronologia regum, penes quos Siciliae fuit imperium post exactos Saracenos",1643,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,USTC 1752547
+FS26,f_sources,"Angeli, Pietro","Syrias, hoc est expeditio illa celeberrima christianorum principum [epic]",1591,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 809393
+FS27,f_sources,"Angeli, Pietro","Hierosolyma, hoc est expeditio illa celeberrima christianorum principum [epic]",1616,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,USTC 4049278
+FT55,f_turk,"Lonicer, Philipp",Chronicorum Turcicorum,1578,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 621419
+FT56,f_turk,Cuspinianus,"De Turcorum origine, religione ac immanissima eorum in christianos tyrannide",1541,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 404858
+FT57,f_turk,Erasmus,"Utilissima consultatio de bello Turcis inferendo (also 410258; German 614615, 1531)",1530,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 403839
+FT58,f_turk,Luther,"Büchlein vom Krieg wider den Türcken (also 710463, 1569; 710507, 1593)",1593,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 615036
+FT59,f_turk,Laonicus Chalcocondylas,De origine et rebus gestis Turcorum libri decem,1556,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 671563
+FT60,f_turk,Sleidanus (attr.),Commentarii de acerrimo ac omnium difficillimo Turcarum bello,1568,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 668193
+FT61,f_turk,Contarini,Historiae de bello nuper Venetis a Selimo II illato,1573,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 667392
+FT62,f_turk,Crnko,Historia Sigethi,1568,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 662905
+FT63,f_turk,"Hutten, Ulrich von","Ad principes Germaniae, ut bellum Turcis invehant, exhortatoria (also 701576)",1518,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 701574
+FT64,f_turk,Guichard,Oratio de belli in Turcas expeditione,1518,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 111705
+FT65,f_turk,Equicola,De bello Turcis inferendo suasoria secunda,1518,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 828203
+FT66,f_turk,Aventinus,Panegyrica oratio ad Carolum quintum,1532,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 437629
+FT67,f_turk,,"Adhortatio Ungariae et Bohemiae regis, contra Turcos",1529,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 441853
+FT68,f_turk,,"Ad christifideles compendiosa adhortatio, ut adversus immanissimum Turcum",1529,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 410779
+FT69,f_turk,Sabinus,Ad ... electorem [oratio de bello Turcico],1542,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 608939
+FT70,f_turk,,La vocation de tutti li christiani alla cruciata contra turchi,1525,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 802424
+FT71,f_turk,"Sforza, Muzio","Exhortatio ad principes christianos, ad sacrum bellum",1594,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 764919
+FT72,f_turk,Muret,Oratio mandatu S.P.Q.R. habita in reditu ad urbem M. Antonii Columnae,1571,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 843764
+FT73,f_turk,"Estienne, Henri",Orationes II adversus ... de magnitudine Turcici imperii,1595,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 661944
+FT74,f_turk,Starowolski,Ad Principes Christianos de pace inter se componenda bello [Turcico],1645,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 2063533
+FT75,f_turk,Torelli,Classicum ad sacrum bellum,1645,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 4048190
+FT76,f_turk,Ladislaus,Oratio habita Norimbergae coram senatu principum,1522,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 680924
+FT77,f_turk,Fuchs,"Kurtzer unnd klarer unterricht, von des Türckischen tyrannen",1567,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 2216344
+FT78,f_turk,Pontanus z Breitenberka,Scanderbegus,1609,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 2119177
+FT79,f_turk,Schiltberger,Schildtberger. Eine wunderbarliche Histori,1605,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 2092280
+FT80,f_turk,Torquemada,Tractatus contra principales errores Mahometi et Turcorum,1511,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 143770
+FT81,f_turk,Ricoldus de Monte Crucis,"Contra sectam Mahumeticam (also 182964, 1509; 4039167, 1608)",1511,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 180594
+FT82,f_turk,Paul III,Capitula sanctissimi foederis initi inter summum pont.,1538,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 618027
+FT83,f_turk,Billerbeg,Epistola Constantinopoli recens scripta,1582,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 651510
+FT84,f_turk,,Hie nach volget die grossen krieg und streit,1515,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 662539
+FT85,f_turk,Mignault,Eidylium de foelici et christiana profectione,1572,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 171035
+FT86,f_turk,Clutin,De pugna navali christianorum adversus Turcas,1573,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 823315
+FT87,f_turk,Sansovino,Sendbrieff,1572,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 693219
+FT88,f_turk,,Opera nova dove tratta delli fatti del perfido turcho,1538,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 802851
+FO15,f_orders,Sadoleto,"De bello Turcis inferendo, oratio",1538,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,USTC 664731
+FO16,f_orders,Ursinus,Oratio de obsessa et capta Rhodo a Turcis,1568,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,USTC 680288
+FO17,f_orders,Guichard,Oratio (Rhodes),1524,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,USTC 680527
+FO18,f_orders,"Kendale, John",Indulgence of the Hospital (Rhodes),1481,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,USTC 518195
+FO19,f_orders,Fumée,"De l'origine, progrez, institution et cérémonies des chevaliers [de Malte]",1604,,erudite,,,,to_read,catalog hit,1,full,3,unknown,USTC 6016459
+FC25,f_chronicle,Kündig,Chronicorum summa,1549,,chronology_table,,,,to_read,catalog hit,3,listed_unread,3,unknown,USTC 621415
+FS28,f_sources,"Ziegler, Jacob","Terrae sanctae, quam Palaestinam nominant ... descriptio",1536,,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 696110
+FS29,f_sources,Adrichem,"Theatrum Terrae Sanctae (also 2133080, 1628)",1613,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,USTC 2094093
+FS30,f_sources,Quaresmius,Historica theologica et moralis Terrae Sanctae elucidatio,1639,,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 1510133
+FS31,f_sources,Burcardus de Monte Sion,Descriptio Terrae Sanctae,1587,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,USTC 635527
+FS32,f_sources,Bruni,Reductorium hierosolymitanum,1616,,source_edition,,,,to_read,catalog hit,3,listed_unread,2,unknown,USTC 4025834
+FT89,f_turk,Bosquier,Orator Terrae sanctae et Hungariae,1606,,propaganda,,,,to_read,catalog hit,2,sample,2,unknown,USTC 1116731
+FP20,f_papal,"Bavinck, Hermann","Catalogus, Register und inhalt Aller Römischen Päbst von S. Petro ... biss zum jetz regierenden",ca. 1630,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,VD17 12:115862G
+FP21,f_papal,"Moltke, Levin Nicolaus","Pabsts Innocentii X. Leben, der Cardinäle Uhrsprung und Gewalt, der Päbste Wahl",1657,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,VD17 39:129921Z
+FP22,f_papal,,"Päbstliche Heiligkeit, im Leben, und im Lehren",1654,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,VD17 16:744731T
+FP23,f_papal,,Theatri historici pontificio-catholici centuriae duae,1674,,papal_history,,,,to_read,catalog hit,3,listed_unread,1,unknown,VD17 12:110034N
+FP24,f_papal,"Francisci, Martinus",Historischer Nach-Schall von des Pabsthumbs Nieder-Fall,1673,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,VD17 1:004157R
+FP25,f_papal,"Philos, Maximilian","Päbstischer Triumph, darinnen die erdichte Succession (also 1:676064P, 1664)",1666,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,VD17 3:321551S
+FS33,f_sources,"Mamerot, Sébastien",Les Passaiges d'Oultremer faitz par les Francoys (written c. 1474 for Louis de Laval),1518,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb30869663q
+FS34,f_sources,"Mamerot, Sébastien",Les passages de oultremer. Du noble Godefroy de Buillon qui fut roy de Hierusalem,1525,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb30869662c
+FS35,f_sources,,Histoire de la guerre sainte faite par les Français et autres chrétiens pour la délivrance de la Judée,1620,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb364328784
+FS36,f_sources,Guillaume de Tyr,"Histoire de la guerre saincte dite proprement la Franciade orientale (Du Préau's translation, 1573/74)",1574,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb39368927t
+FS37,f_sources,Robert le Moine,Historia di Roberto Monaco della guerra fatta da principi christiani contra Saracini (Italian),1552,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb31224455m
+FS38,f_sources,Albert d'Aix (Reineck ed.),"Chronicon Hierosolymitanum, id est De bello sacro historia (= Reineck 1584)",1584,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb311928158
+FS39,f_sources,"Herold, Basilius Johannes",De bello sacro continuatae historiae libri VI (2nd ed.),1560,,source_edition,,,,to_read,catalog hit,1,full,2,unknown,BnF cb30598058b
+FS40,f_sources,Pierre des Vaux de Cernay,"Historia Albigensium et sacri belli in eos suscepti (also French 1568, 1569; 'Histoire de la ligue saincte' 1585)",1615,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,BnF cb34000645j
+FS41,f_sources,"Chifflet, Pierre-François",S. Bernardi genus illustre assertum. Accedunt Odonis de Diogilo (Odo of Deuil),1660,,source_edition,,,,to_read,catalog hit,2,sample,2,unknown,BnF cb30238206w
+FP26,f_papal,Platina,"Les Généalogies, faitz et gestes des sainctz Pères papes, empereurs et roys de France (French; 1544, 1551)",1519,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb39369889b
+FP27,f_papal,Platina,"Historia delle vite dei sommi pontefici ... sino a Clemente VIII (Italian; 1583, 1590, 1600, 1607, 1613)",1594,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb31121485n
+FP28,f_papal,Platina,"Delle Vite de' pontefici ... con l'annotationi del Panvinio et con la Cronologia ecclesiastica (Italian; 1650, 1663, 1666: the last continued edition before 1675)",1643,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb314787920
+FP29,f_papal,Platina,Historia de vitis pontificum romanorum ... usque ad Paulum V (Latin; 1611),1610,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb311214729
+FP30,f_papal,"Bale, John","Les vies des évesques et des papes de Rome (French of the Acta Romanorum pontificum, 1558; Protestant)",1561,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb30049428v
+FP31,f_papal,"Du Chesne, André","Histoire des papes et souverains chefs de l'Église (1645, 1653)",1616,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb303645981
+FP32,f_papal,"Glen, Jean-Baptiste","Histoire pontificale, contenant la vie et faicts mémorables des papes (Liège)",1615,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb30514837z
+FP33,f_papal,"Coulon, Louis",L'histoire et la vie des papes (1672),1656,,papal_history,,,,to_read,catalog hit,1,full,1,unknown,BnF cb302788291
+FP34,f_papal,"Doglioni, Giovanni Nicolò","Le théâtre universel des princes, ou Histoire générale de tous les papes, empereurs, rois",1613,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,BnF cb30345798d
+FP35,f_papal,"Gaillard, Pierre Droit de","Chronique ecclésiastique, ou Brief estat de l'Église",1638,,papal_history,,,,to_read,catalog hit,3,listed_unread,1,unknown,BnF cb30474695n
+FP36,f_papal,"Mallet, Antoine","Histoire des saincts, papes, cardinaux ... (1634-45)",1634,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,BnF cb30867482z
+FP37,f_papal,"Villette, Claude",Annales de l'Église catholique ... mariés avec l'histoire,1616,,papal_history,,,,to_read,catalog hit,2,sample,1,unknown,BnF cb31583988g
+FC26,f_chronicle,"Labbe, Philippe SJ",L'abrégé royal de l'alliance chronologique de l'histoire sacrée et profane (1664),1651,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb30702398f
+FC27,f_chronicle,,L'esprit chronologique de l'histoire sacrée et profane,1672,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb33373076q
+FC28,f_chronicle,"Chalmers, David","Histoire abrégée de tous les roys de France, Angleterre et Escosse",1579,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb30217373n
+FC29,f_chronicle,,"Recueil de l'histoire de France, contenant les gestes et vies illustres de tous les rois",1614,,chronology_table,,,,to_read,catalog hit,3,listed_unread,3,unknown,BnF cb36280540t
+FC30,f_chronicle,"Aubert, Pierre","Histoire, ou recueil des gestes ... des roys de France",1622,,chronology_table,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb30035157f
+FO20,f_orders,"Bosio, Giacomo","Histoire des chevaliers de l'Ordre de S. Jean de Hierusalem (French, Baudoin; 1643, 1659)",1629,,erudite,,,,to_read,catalog hit,1,full,3,unknown,BnF cb30134399v
+FO21,f_orders,"Goussancourt, Mathieu de","Le martyrologe des chevaliers de S. Jean de Hiérusalem, dits de Malte (1654)",1643,,erudite,,,,to_read,catalog hit,3,listed_unread,3,unknown,BnF cb305294258
+FO22,f_orders,"Caoursin, Guillaume",Établissements des chevaliers hospitaliers de S. Jean de Jérusalem à Rhodes,1493,,erudite,,,,to_read,catalog hit,3,listed_unread,3,unknown,BnF cb301932491
+FO23,f_orders,"La Grange, Claude de",Briefve histoire de la guerre faite contre l'isle et les chevaliers de Malte,1582,,erudite,,,,to_read,catalog hit,3,listed_unread,3,unknown,BnF cb30718914w
+FO24,f_orders,"Naberat, Anne de",Instruction pour faire les preuves de noblesse des chevaliers de Malte,1610,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb310010509
+FO25,f_orders,"Dupuy, Pierre","Traittez concernant l'histoire de France, sçavoir la condamnation des Templiers (= seed)",1654,,erudite,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb30383758h
+FT90,f_turk,"Baudier, Michel",Inventaire de l'histoire générale des Turcs,1641,,propaganda,,,,to_read,catalog hit,3,listed_unread,2,unknown,BnF cb30066733z
+FK08,f_calendar,"Godeau, Antoine",Les fastes de l'Église pour les douze mois de l'année,1674,,calendar,,,,to_read,catalog hit,2,sample,3,unknown,BnF cb30516813f

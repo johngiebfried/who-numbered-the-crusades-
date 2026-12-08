@@ -1,0 +1,8 @@
+lang	family	cql	total_hits	docs	note
+en	ordinal	[word="(second|seconde|third|thirde|fourth|fourthe|fift|fifth|fifte|sixt|sixth|seuenth|seventh|eight|eighth|eyghth|ninth|nynth|tenth|tenthe)"][]{0,2}[word="(voyage|voyages|viage|voiage|crusade|crusado|croisade|croisado|croysado|expedition|expeditions|passage|iourney|journey|holy-warre)"]	1652	573	first 1500 hits kept; filtered to crusade context (132)
+la	ordinal	[word="(altera|secunda|tertia|quarta|quinta|sexta|septima|octava|nona|decima|alteram|secundam|tertiam|quartam|quintam|sextam|septimam|octavam|secundum|tertium|quartum|quintum|sextum)"][]{0,1}[word="(expeditio|expeditionem|expeditione|passagium|cruciata|cruciatam|profectio|profectionem|peregrinatio)"]	1	1	Antiochus (not a crusade)
+fr	ordinal	[word="(seconde?|troisiesme|quatriesme|cinquiesme|sixiesme|septiesme|huictiesme)"][]{0,1}[word="(voyage|croisade|croisée|passage|expedition)"]	623	313	mostly English 'second'; filtered to crusade context (51)
+xx	date1101	[word="1101"]	93	62	25 in crusade or ordinal context
+xx	date1195	[word="1195"]	114	66	29 in crusade or ordinal context
+xx	rank	[word="(general|generall|generale|generalis|chiefe|chief|principall|principal|grand|capital|capitall|haupt)"][]{0,1}[word="(voyage|voyages|passage|passagium|expedition|expeditions|expeditio|crusade|crusades|croisade|croisado|croisadoes|crusadoes)"]	>=93	63	19 in crusade context
+en	ordinal	[word="(crusado|crusadoes|croisado|croisadoes|croysado|crusade|crusades|croisade|croisades|croysade)"]	451	202	47 with an ordinal in the window

@@ -173,8 +173,8 @@ LOCI=['running_head','book_title','summary','margin','table','index','toc','narr
 CONFESSIONS=['catholic','protestant','none_stated','unknown']
 SF='data/strand_f/'
 R.append(res('strand_f_frame',SF+'frame.csv','Strand F census frame (printed numbering before Miraeus, 1450-1675, with a medieval check). Same columns as data/strand_e/frame.csv plus ranks (rank-word lead, Amendment 1.3) and catalog_ref.',[
- S('frame_id','FP papal, FT Turk, FS sources, FO orders, FK calendar, FC chronicle, FM medieval, FN start node',constraints={'required':True,'unique':True,'pattern':r'^F[PTSOKCMN]\d{2,3}$'}),
- S('frame','',constraints={'required':True,**enum(['f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','strand_f_citation'])}),
+ S('frame_id','FP papal, FT Turk, FS sources, FO orders, FK calendar, FC chronicle, FM medieval, FN start node (protocol 6, Amendment 1.2, and candidates found by the sweep)',constraints={'required':True,'unique':True,'pattern':r'^F[PTSOKCMN]\d{2,3}$'}),
+ S('frame','',constraints={'required':True,**enum(['f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','start_node','strand_f_citation'])}),
  S('author',''),S('work',''),S('editions_targeted',''),S('language',''),
  S('register_provisional','Coded from title and catalog before reading',constraints=enum(REGISTERS)),
  S('where_available',''),
