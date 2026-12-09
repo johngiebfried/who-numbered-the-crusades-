@@ -59,3 +59,12 @@ Illescas (1578, 1613, 1652; weak, OCR) and Platina 1530 and 1540 read at OCR lev
 ## For the author
 
 ISTC/GW and the Lyon 1511 Lemaire; VD16 for Lonicer's source and Aventinus; EDIT16 for Bizzarri and the Italian count; Gallica for Du Chesne, Glen, Coulon, Bale; MGH SS 22 for Martinus Polonus; Thomas's *De passagiis*. The question whether the referents layer (schema option 2) happens before the article is still open; the split Third Crusade (Bizzarri) and 1101 need it.
+
+## Addendum (9 December, afternoon): Bongars 1611 image check, not completed
+
+- Item `GestaDeiPerFrancosSiveOrientaliuT1et2` has roughly 1,600–1,650 leaves (probe: leaves up to 1600 returned 200, 1650+ did not; the IIIF server also returns intermittent 500s, so the count is approximate).
+- The archive.org full-text search returns nothing on this item (degraded long-s OCR). The djvu text has no page breaks, so leaf numbers can only be estimated from text offset.
+- Fuzzy scan of the OCR finds six "prima expeditio" locations, at these fractions of the text: 0.138 (rubric "primus expeditionis Hierosolymitanae vrbis"), 0.254 ("dux Godefridus prima expeditione"), 0.525 ("primam expeditionem secutus"), 0.531 ("in prima venerat expeditione"), 0.536 ("contra primam expeditionem"), 0.608 ("tanti fuit meriti in prima expeditione"). Estimated leaves: about 225, 410, 845, 855, 862, 980 (each plus or minus 40).
+- Page images were not viewed: full-size and 50% requests for leaves 410 and 411 returned HTTP 500, though 80-pixel thumbnails of other leaves returned 200. Retry later, or try the PDF or the jp2 tar route.
+- Status: still unverified on the page image. All six are medieval text inside Tyre, so the verdict is unaffected: this is not Bongars's own count.
+- Mornay 1612 and Knolles 1603 were not reached this round.
