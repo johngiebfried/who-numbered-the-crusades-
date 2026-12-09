@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (third part) — Strand F, Session 3 (Claude's calls, for the author to confirm)
+
+- **Génébrard 1599 gets its own row** beside 1580: it is the first edition read with all three ordinals, and it adds Pontac's fifth.
+- **Coppenstein 1625 is coded after all:** the image shows "Expeditionem Ierosolymitanam I.", so his "altera" of 1101 is set against a first (the 8 December rule). The referent of the first is Gregory VII's planned expedition, recorded as `referent_text`.
+- **Three weak negatives** (Funck 1561, Beuther 1552, Usuard 1515: one or no hit for any unit noun) are rows with the weakness in the note, and their frame rows are `partial`, not `read`.
+
 ## 2026-12-09 (second part) — Strand F, Sessions 1–2 (Claude's calls, for the author to confirm)
 
 - **Pontac and Génébrard are separate rows** (1567 and 1580): the 1580 books III–IV are "augmented from Pontac", the numbers differ (L1 5 in 1567; E2 3 and E3 4 in 1580), and the 1567 ordinal is not found in 1580.

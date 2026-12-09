@@ -2,6 +2,14 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 (third part) — Strand F, Session 3 (chronicles, military orders, calendars)
+
+`notes/findings/2026-12-09-strand-f-session-3.md`. Script `scripts/add_strand_f_2026_12_09c.py`. 27 new rows (25 negatives), 5 claims.
+
+1. **Génébrard, Lyon 1599:** "tertia expeditio" (Second Crusade), "quartam expeditionem" (Third), and Pontac's Louis IX "quintae expeditionis", all in one book (images, pp. 616, 632, 646). Miraeus's first four slots match; he inserts Henry VI to Frederick II as 5–8.
+2. **Coppenstein 1625 checked on the image:** "Expeditionem Ierosolymitanam I." of Gregory VII's planned expedition (1074), with 1101 "altera"; coded.
+3. **Session 3, tier 1, negative throughout:** the chronicles (Schedel, Carion, Gilles, du Haillan, Holinshed, Stow, Franck, Calvisius, Dupleix, Pétau, Mézeray), the order histories (Bosio, Pantaleon, Sansovino, Mendo) and the calendars (Baronius's *Martyrologium*, Eber, Ferrari, Molanus, du Saussay).
+
 ## 2026-12-09 (second part) — Strand F, Session 1 closed and Session 2 (Turkish-war writing, source editions)
 
 `notes/findings/2026-12-09-strand-f-session-2.md`. Script `scripts/add_strand_f_2026_12_09b.py`. 38 new rows (35 negatives), 5 claims, 7 chain edges.

@@ -257,7 +257,7 @@ write(SF / "frame.csv", fcols, frows)
 
 # sweep leads triaged (raw list; build_strand_f_sweep_hits.py rebuilds sweep_hits.csv)
 TRI = {"cosmographiaeuni00mnst": "no_crusade", "bim_early-english-books-1641-1700_the-wo": "other_referent", "chronologicareru00buce": "not_resolved",
-       "bub_gb_hXmaLzxmFcwC": "not_resolved", "10004145bsb": "not_resolved"}
+       "bub_gb_hXmaLzxmFcwC": "not_resolved"}
 p = SF / "sweep_raw" / "archiveorg_hits.tsv"
 with open(p, newline="", encoding="utf-8") as f:
     rd = csv.DictReader(f, delimiter="\t")
