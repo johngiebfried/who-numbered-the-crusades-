@@ -2,6 +2,14 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 (fourth part) — Strand F, Session 4 (medieval check, sweep triage)
+
+`notes/findings/2026-12-09-strand-f-session-4.md`. Script `scripts/add_strand_f_2026_12_09d.py`. 13 new rows, 15 claims, 3 chain edges; 84 sweep items triaged.
+
+1. **Medieval check negative:** no crusade count in Polonus, Fidenzio, Dubois, Hayton, Adam, Brocardus, Pipino, Tolomeo, Gui, Villani, Germain; Sanudo weak. Only the Limousin rubrics "De primo/secundo passagio" (Louis IX's crossings, RHGF XXI pp. 766, 775). Llull, Paulinus, Dandolo, Mézières not reached.
+2. **Lonicer 1578** (German list, 1-5, running head "Tractatus Iohannis Auentini") and **Bizzarri 1579** (eight chapters, "De VIII. et vltima"): two more independent counts before 1622, with different slots.
+3. Lauro's "nonam expeditionem" is Bizzarri's "nouam". Browser disconnected before Bizzarri III (leaf 607) could be viewed.
+
 ## 2026-12-09 (third part) — Strand F, Session 3 (chronicles, military orders, calendars)
 
 `notes/findings/2026-12-09-strand-f-session-3.md`. Script `scripts/add_strand_f_2026_12_09c.py`. 27 new rows (25 negatives), 5 claims.

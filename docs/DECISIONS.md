@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (fourth part) — Strand F, Session 4 (Claude's calls, for the author to confirm)
+
+- **A split of one crusade gets no expedition code.** Bizzarri's 3 (Barbarossa) and 4 (Philip II and Richard I) are two halves of E3; both are coded with a blank `expedition_id` and a `referent_text`, so E3 is not double-counted in the slot tables. This is the 1101 convention.
+- **The Limousin rubrics are coded as L1 1 and L2 2 under `f_medieval`**, with the note that they count Louis IX's crossings. Option: leave them out of the slot tables and keep them as a medieval note only (decide in Session 5).
+- **Bizzarri III is coded with `image_checked = no`** rather than withheld, because the chapter's content and the neighbouring headings fix it; the note says why.
+- **Lonicer's list is coded to Lonicer**, not to Aventinus, because only the continuation page carries the running head "Tractatus Iohannis Auentini". An edge to Aventinus is in the chains table, unresolved.
+- **William of Tyre's "prima expeditio" is a note, not a claim** (relative first, pages not viewed).
+
 ## 2026-12-09 (third part) — Strand F, Session 3 (Claude's calls, for the author to confirm)
 
 - **Génébrard 1599 gets its own row** beside 1580: it is the first edition read with all three ordinals, and it adds Pontac's fifth.
