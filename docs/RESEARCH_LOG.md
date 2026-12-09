@@ -8,7 +8,7 @@ Newest first. Findings in detail go in `notes/findings/`.
 
 1. **Verdict:** Miraeus (1622) is not first. Six independent series are read on images before 1622: Lemaire 1512 (three *passaiges vniuersels*), the *Estat de l'Église* 1561 (four, 1101 second), Lonicer 1578 (five), Bizzarri 1579 (eight), Pasquier 1596 (six French voyages), Favyn 1620. Miraeus's first four slots are the *Estat*'s; his extension to ten with Henry VI fifth is new.
 2. **F1 holds; F2 sunk (strong form); F3 sunk with a denominator caveat; F4 sunk; F5 holds weakly; F6 holds in Latin and French, Italian untestable.**
-3. **Inference, flagged:** Moréri's eight agrees with Maimbourg and Hermant (4 of 4 shared slots) and not with Miraeus (1 of 8): it descends from the no-1101, Henry-VI-fourth line.
+3. **Inference, flagged (revised after stemma recheck):** Moréri's eight shares 0 of 6 slots above the third with Miraeus, so Miraeus is not its source. The earlier agreement with Maimbourg and Hermant was only slots 1–3 plus Henry VI fourth; Moréri's slots 5–8 match no earlier series read. Hermant (1699) postdates Moréri.
 4. **Gap-fill:** Illescas (weak) and Platina 1530 and 1540 negative; Du Chesne, Glen, Coulon, Bale not on archive.org. 24 tier-1 items stay unread.
 
 ## 2026-12-09 (fourth part) — Strand F, Session 4 (medieval check, sweep triage)
