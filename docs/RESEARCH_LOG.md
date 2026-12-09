@@ -2,6 +2,15 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 (sixth part) — Strand F, Session 6 (medieval vocabulary lead)
+
+`notes/findings/2026-12-09-strand-f-session-6.md`. Script `scripts/add_strand_f_2026_12_09f.py` (logs and frame notes only). No new works or claims.
+
+1. **Nothing reached, nothing ruled out.** Mamerot's *Passages d'outremer* (1473–74; 88 chapters; Le Noir 1518 partial print) is not on archive.org or MDZ and Gallica sits behind a bot check (not passed). The *Mer des histoires* copies on archive.org have unusable OCR, so the zero ordinal hits mean nothing; the weak negative stands.
+2. **Single-phrase full-text searches, 1100–1700:** *passagium generale* occurs only as an English legal term (Bracton 1569, Coke, Launoy), with no ordinal; *primum passagium* (Sozzini 1525) is a ship passage; no *secundum/tertium/quartum passagium*; no French *premier/second passage d'outremer*. Multi-phrase queries return zero on this engine.
+3. **Vocabulary fit, from catalogs only:** the French tradition's unit is *passages faits par les François*, as in Lemaire. Not evidence of numbering.
+4. **Treatises and Burgundian tracts not reached:** Thomas's *De passagiis*, Llull, Dandolo, Mézières not online.
+
 ## 2026-12-09 (fifth part) — Strand F, Session 5 (analyses and verdict)
 
 `notes/findings/2026-12-09-strand-f-session-5.md`. Code `analysis/strand_f_analyses.py`; script `scripts/add_strand_f_2026_12_09e.py`. 3 new negative rows; 517 works, 1,580 claims.

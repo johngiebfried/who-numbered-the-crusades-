@@ -2,6 +2,13 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (sixth part) — Strand F, Session 6 (Claude's calls, for the author to confirm)
+
+- **No new rows for Mamerot or the *Mer des histoires*.** Neither text was read, so neither gets a work row; their frame rows (FS33, FS34) stay `not_reached` with the reason in the notes.
+- **Bot checks are not passed.** Gallica's Cloudflare challenge (403) ended that route; logged as not reached.
+- **The 2016 English Mamerot was not borrowed.** It is lending-only on archive.org; borrowing is an account action left to the author.
+- **Single-phrase queries only** for archive.org full text: the engine returns zero for two phrases joined, so earlier conjunction queries of this kind in other sessions should not be read as negatives without a check.
+
 ## 2026-12-09 (fifth part) — Strand F, Session 5 (Claude's calls, for the author to confirm)
 
 - **F3 is called sunk with a stated caveat.** The protocol's denominator is works that contain a precedent list; that was not coded, so the 10% line is applied to `f_turk` tier-1 works read (1 of 11).
