@@ -30,7 +30,7 @@ c01535,narrative,p. 532,yes,"https://iiif.archive.org/iiif/bub_gb_iHqvNNADGBUC$5
 c01536,narrative,EEBO-TCP A07363,no,
 c01537,narrative,p. 124,yes,"https://iiif.archive.org/iiif/bub_gb_3MNzhbTUjwUC$122/full/,1600/0/default.jpg"
 c01538,narrative,offset 0.79,no,
-c01539,narrative,p. 33,yes,"https://iiif.archive.org/iiif/bub_gb_uioKe5JHEekC$252/full/,1600/0/default.jpg"
+c01539,narrative,p. 55,yes,"https://iiif.archive.org/iiif/bub_gb_uioKe5JHEekC$252/full/,1600/0/default.jpg"
 c01540,narrative,leaf 51,yes,"https://iiif.archive.org/iiif/bub_gb_Nduno1wcrDkC$51/full/,1600/0/default.jpg"
 c01541,narrative,leaf 32,yes,"https://iiif.archive.org/iiif/bub_gb_Nduno1wcrDkC$32/full/,1600/0/default.jpg"
 c01542,narrative,leaf 34,yes,"https://iiif.archive.org/iiif/bub_gb_Nduno1wcrDkC$34/full/,1600/0/default.jpg"
@@ -48,3 +48,8 @@ c01553,narrative,fol. 270v,yes,"https://api.digitale-sammlungen.de/iiif/image/v2
 c01554,narrative,fol. 270v,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10143165_00552/full/,1600/0/default.jpg"
 c01555,narrative,p. 436,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10796240_00462/full/,1600/0/default.jpg"
 c01556,narrative,leaf 632,yes,"https://iiif.archive.org/iiif/bub_gb_0c0ipp13AsoC$632/full/,1600/0/default.jpg"
+c01557,narrative,leaf 145,yes,"https://iiif.archive.org/iiif/bub_gb_CIySjLjLUdgC$145/full/,1600/0/default.jpg"
+c01558,narrative,p. 363,yes,"https://iiif.archive.org/iiif/bub_gb_IyxXbMFyflEC$386/full/,1600/0/default.jpg"
+c01559,narrative,p. 373,yes,"https://iiif.archive.org/iiif/bub_gb_IyxXbMFyflEC$396/full/,1600/0/default.jpg"
+c01560,narrative,title page,no,
+c01561,narrative,offset 0.678,no,

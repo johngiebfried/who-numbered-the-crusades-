@@ -78,3 +78,20 @@ window.Fsweep = (y0=1450, y1=1675) => bg('fsweep', async () => {
 });
 // one row per item and family, deduplicated across queries, for data/strand_f/sweep_hits.csv
 window.Fitems = (src='ia') => { const items={}; for (const [q,v] of Object.entries(F[src]||{})) { if (!v.hits) continue; for (const h of v.hits) { const k=h.id+'|'+v.fam; const it=items[k]=items[k]||{id:h.id, fam:v.fam, year:h.year, creator:h.creator||'', title:(h.title||'').slice(0,70), qs:[], hl:''}; const qq=q.replace(/"/g,''); if(!it.qs.includes(qq)) it.qs.push(qq); if(!it.hl && h.hl && h.hl[0]) it.hl=h.hl[0].replace(/\{\{\{|\}\}\}/g,'').replace(/\s+/g,' ').slice(0,160); } } return Object.values(items); };
+
+// ---- 9 December 2026 (second part): ordinal-near-unit-noun scan over archive.org djvu text, and the MDZ equivalent.
+// Verbatim from the session tab (seed tab for ordScan; hits() as in the header of this file).
+const S = w => w.replace(/s/g,'[sſf]');
+const ORD = {
+ la: ['(?:prim|secund|terti|quart|quint|sext|septim|octav|non|decim|alter)\\w{0,3}', ['expediti','profecti','pa'+S('ssag'),'cruciat','traiecti','transfretati','bell\\w{0,2} '+S('sacr')]],
+ fr: ['(?:premi|'+S('second')+'|tier|troi'+S('si')+'|quatri|quart|cinqui|'+S('si')+'xi|'+S('sept')+'i|huicti|huiti|neufvi|neuvi|dixi)\\w{0,4}', ['voyage','pa'+S('ss')+'aige','pa'+S('ss')+'age','croi'+S('s'),'expedition','guerre '+S('s')+'aincte','entrepri'+S('s')]],
+ it: ['(?:prim|'+S('second')+'|terz|quart|quint|'+S('sest')+'|'+S('settim')+'|ottav|non|decim)\\w{0,2}', ['pa'+S('ss')+'aggi','crociat','impre'+S('s'),'[se]?'+S('sp')+'edizion','[se]?'+S('sp')+'editione','viaggi','guerra '+S('s')+'acra','cruciat']],
+ de: ['(?:er'+S('st')+'|ander|zweit|dritt|viert|f[uü]nf|f[uü]nfft|'+S('s')+'ech'+S('st')+'|'+S('s')+'ieben|acht)\\w{0,3}', ['Zug','Zuͤg','Heerfahrt','Meerfahrt','Creutz','Kreutz','Rey'+S('s')+'','Rei'+S('s')+'','Expedition','Fahrt','Heerzug']],
+ en: ['(?:fir'+S('st')+'|'+S('second')+'|third|fourth|fift|'+S('sixt')+'|'+S('sevent')+'|eight|ninth|tenth)\\w{0,2}', ['voyage','pa'+S('ss')+'age','expedition','cru'+S('s')+'ad','croi'+S('s')+'ad','journey','iourney','holy war','war']],
+ es: ['(?:primer|'+S('segund')+'|tercer|quart|quint|'+S('sext')+'|'+S('septim')+'|octav)\\w{0,2}', ['jornada','iornada','pa'+S('ss')+'age','pa'+S('s')+'aje','cruzada','expedici','viage','viaje']],
+};
+window.ORDRX = Object.fromEntries(Object.entries(ORD).map(([k,[o,n]])=>[k, new RegExp('\\b'+o+'\\W{1,3}(?:[A-Za-zÀ-ÿſ]+\\W{1,3}){0,2}?(?:'+n.join('|')+')', 'gi')]));
+window.ordScan = async (id, langs, b=180, a=160, max=60) => { const t=(await iaText(id)).replace(/\s+/g,' '); const out=[]; for (const L of langs) { const R=new RegExp(ORDRX[L].source,'gi'); let x; while((x=R.exec(t)) && out.length<max) out.push((x.index/t.length).toFixed(4)+' ['+L+'] '+t.slice(Math.max(0,x.index-b), x.index+a)); } return {len:t.length, n:out.length, out}; };
+window.UNITS = { la:['expeditio','expeditionem','expeditione','expeditionis','profectio','profectionem','passagium','passagio','cruciata','cruciatam','traiectio'], de:['Zug','Heerzug','Heerfahrt','Meerfahrt','Creutzfahrt','Kreutzfahrt','Reise','Reyse','Expedition','Kriegszug'], it:['passaggio','crociata','impresa','spedizione','espeditione','viaggio','passaggi','crociate'], fr:['voyage','passage','croisade','croisée','expedition'], en:['voyage','expedition','crusade','croisade','passage','journey'] };
+window.ORDW = /(prim|secund|terti|quart|quint|sext|septim|octav|non[aou]|decim|alter|erst|ander|zweit|dritt|viert|f[uü]nf|sech|sieben|acht|second|terz|terzo|tiers|troisi|quatri|cinqui|sixi|first|third|fourth|fifth|sixth|seventh|eighth)/i;
+window.mdzOrd = async (id, L) => { const out = []; let total = 0; for (const u of UNITS[L]) { const h = await hits(id, u); total += h.length; for (const s of h) { const m = s.match(/^(\S+) :: (.*)\[\[(.*?)\]\](.*)$/); if (!m) continue; const before = m[2].slice(-45), after = m[4].slice(0,30); if (ORDW.test(before) || ORDW.test(after)) out.push(s); } } return {total, n: out.length, out}; };

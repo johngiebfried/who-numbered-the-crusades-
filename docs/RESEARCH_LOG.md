@@ -2,6 +2,16 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 (second part) — Strand F, Session 1 closed and Session 2 (Turkish-war writing, source editions)
+
+`notes/findings/2026-12-09-strand-f-session-2.md`. Script `scripts/add_strand_f_2026_12_09b.py`. 38 new rows (35 negatives), 5 claims, 7 chain edges.
+
+1. **The pope-keyed count in Catholic Paris chronologies:** Pontac's *Chronographia* (1567) makes Louis IX's first crusade "quintae expeditionis" (image); Génébrard's (1580) has the Second Crusade "3. expeditio" and the Third "quartam expeditionem" (images). The slots are those of the 1561 *Estat*; their cited sources (Platina, Emilio, Gaguin, Biondo, Palmieri, Vincent) number nothing.
+2. **Gretser on the image:** "Numerent alij arbitratu suo ... sed generales tantum" (p. 51): he counts only the general expeditions. His 1101 page corrected to p. 55.
+3. **F2:** Panvinio, Raynaldus, Spondanus and Stella negative; no papal history or annal numbers.
+4. **Session 2 (F3, F4):** the Turkish-war writing (Pius II, Bessarion, Accolti, Lateran V, Luther, Reusner, Knolles, Sansovino, Giovio) and the source editions (Robert the Monk, William of Tyre, Herold, Reuber, Emilio, Vitry, Hayton) have no ordinal past the first. Negri's *Prima crociata* (1658) calls 1101 "la seconda Crociata".
+5. **Not reached:** Mamerot, Boissières, Choppin, Vitelleschi, Menichini, d'Outreman's *Pierre l'Hermite*, Bzovius t. XIII, the *Epitome bellorum sacrorum*.
+
 ## 2026-12-09 — Strand F, Session 1 continued: earliest editions, papal annals, the start nodes' sources
 
 `notes/findings/2026-12-09-strand-f-session-1b.md`. Branch `strand-f-early-print-s0` (PR #10). Eleven new rows, 17 claims, 4 chain edges.

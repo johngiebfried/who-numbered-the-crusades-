@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (second part) — Strand F, Sessions 1–2 (Claude's calls, for the author to confirm)
+
+- **Pontac and Génébrard are separate rows** (1567 and 1580): the 1580 books III–IV are "augmented from Pontac", the numbers differ (L1 5 in 1567; E2 3 and E3 4 in 1580), and the 1567 ordinal is not found in 1580.
+- **Génébrard's "Quarti belli sacri auctor" is kept in the claim note**, not coded as a second claim: it names the pope behind the fourth, the same slot as "quartam expeditionem".
+- **Bucelin 1664 and Coppenstein 1625 are not coded** (rule of 8 December: "altera" only against a first). They are listed as `not_resolved` in the sweep table.
+- **Negatives get rows for cited sources too** (`strand_f_citation`: Biondo, Gaguin, Palmieri, Fasciculus, Nauclerus, Sabellicus, Ursperg, Vincent, Mer des histoires), so that chain edges end at a work with `to_numbers = no`. The open edge to the *Mer des histoires* is replaced.
+- **The ordinal scan is a screen, not a reading.** A volume with no hit is negative "at OCR level"; volumes with poor OCR (the *Mer des histoires*, Luther's Fraktur) are flagged as weak negatives.
+- **Session 3 order changed:** `f_chronicle` before `f_orders` and `f_calendar`, because the count keyed to pontificates lives in chronologies.
+
 ## 2026-12-09 — Strand F, Session 1 continued (Claude's calls, for the author to confirm)
 
 - **New rows for the earlier editions** (Lemaire 1512, *Estat* 1561, Pasquier 1596, Mayerne 1608) rather than notes on the later editions' rows: the editions are the evidence of date, and each has its own page images. The later rows get a cross-reference.
