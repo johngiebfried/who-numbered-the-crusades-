@@ -2,6 +2,15 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 (fifth part) — Strand F, Session 5 (analyses and verdict)
+
+`notes/findings/2026-12-09-strand-f-session-5.md`. Code `analysis/strand_f_analyses.py`; script `scripts/add_strand_f_2026_12_09e.py`. 3 new negative rows; 517 works, 1,580 claims.
+
+1. **Verdict:** Miraeus (1622) is not first. Six independent series are read on images before 1622: Lemaire 1512 (three *passaiges vniuersels*), the *Estat de l'Église* 1561 (four, 1101 second), Lonicer 1578 (five), Bizzarri 1579 (eight), Pasquier 1596 (six French voyages), Favyn 1620. Miraeus's first four slots are the *Estat*'s; his extension to ten with Henry VI fifth is new.
+2. **F1 holds; F2 sunk (strong form); F3 sunk with a denominator caveat; F4 sunk; F5 holds weakly; F6 holds in Latin and French, Italian untestable.**
+3. **Inference, flagged:** Moréri's eight agrees with Maimbourg and Hermant (4 of 4 shared slots) and not with Miraeus (1 of 8): it descends from the no-1101, Henry-VI-fourth line.
+4. **Gap-fill:** Illescas (weak) and Platina 1530 and 1540 negative; Du Chesne, Glen, Coulon, Bale not on archive.org. 24 tier-1 items stay unread.
+
 ## 2026-12-09 (fourth part) — Strand F, Session 4 (medieval check, sweep triage)
 
 `notes/findings/2026-12-09-strand-f-session-4.md`. Script `scripts/add_strand_f_2026_12_09d.py`. 13 new rows, 15 claims, 3 chain edges; 84 sweep items triaged.

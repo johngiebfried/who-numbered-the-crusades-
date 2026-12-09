@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (fifth part) — Strand F, Session 5 (Claude's calls, for the author to confirm)
+
+- **F3 is called sunk with a stated caveat.** The protocol's denominator is works that contain a precedent list; that was not coded, so the 10% line is applied to `f_turk` tier-1 works read (1 of 11).
+- **F6 is called holding in Latin and French and untestable in Italian.** Negri 1658 (*crociata*) is the only Italian count in the data; EDIT16 was not reached.
+- **"Independent series" excludes translations and later printings of the same text** (Lemaire 1533, Crespin 1581/1602, Pasquier 1633, Génébrard 1599, Miraeus 1638, Hübner 1698, English translations). Dates are of the edition read; Lemaire's 1511 and Crespin's 1556 printings are not viewed.
+- **Slot agreement is reported as resemblance, not transmission.** The suggestion that Moréri's eight descends from the Lemaire-Pasquier-Maimbourg line and not from Miraeus is labeled inference in the findings note.
+- **Sweep item A05310 (1539 councils abridgement) is the English Lemaire** and is marked `known`, not a new witness.
+- **Tier 1 is closed as read, not as complete:** 24 items stay unread and are listed in the findings note and on the author's list.
+
 ## 2026-12-09 (fourth part) — Strand F, Session 4 (Claude's calls, for the author to confirm)
 
 - **A split of one crusade gets no expedition code.** Bizzarri's 3 (Barbarossa) and 4 (Philip II and Richard I) are two halves of E3; both are coded with a blank `expedition_id` and a `referent_text`, so E3 is not double-counted in the slot tables. This is the 1101 convention.
