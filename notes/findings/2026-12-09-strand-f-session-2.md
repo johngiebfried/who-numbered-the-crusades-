@@ -59,4 +59,4 @@ Their cited sources do not number: Platina (read on 8 December), Paolo Emilio, G
 
 ## 6. Next
 
-Session 3: `f_calendar`, `f_orders` and `f_chronicle` (the chronicle frame now matters most, given Pontac and Génébrard), then Session 4 (medieval check, sweep triage) and Session 5 (analyses). Startup prompt: `notes/startup-prompt-strand-f-session-3.md`.
+Session 3: `f_chronicle` first (the count keyed to pontificates lives in chronologies), then `f_orders` and `f_calendar`; then Session 4 (medieval check, sweep triage) and Session 5 (analyses). Startup prompt: `notes/startup-prompt-strand-f-session-3.md`.
