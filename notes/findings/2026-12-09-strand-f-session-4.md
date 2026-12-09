@@ -34,7 +34,7 @@ William of Tyre (Bongars 1611, book 10 on) calls the First Crusade "prima expedi
 
 ## 4b, triage
 
-All 84 items set. Coded: Curione (3 copies, already c01537), Lonicer. Known translations: Favyn, Estat, Curione (Newton 1575 "thyrde"), Mayerne. Not resolved: the 1539 English councils abridgement ("the seconde passage vnyuersall"), Mornay 1612 "third ... voiage", Knolles 1603 (two), Briani 1624 "nona cruciata" (probably "una"). The rest are other referents (Antiochus, Mandeville, Saladin) or unnumbered "general"/croisade vocabulary.
+All 84 items set. Coded: Curione (3 copies, already c01537), Lonicer. Known translations: Favyn, Estat, Curione (Newton 1575 "thyrde"), Mayerne. Not resolved: the 1539 English councils abridgement ("the seconde passage vnyuersall"), Mornay 1612 "third ... voiage", Knolles 1603 (two), Briani 1624 is resolved on the image: "vna cruciata" (p. 114, year 1240), not "nona". The rest are other referents (Antiochus, Mandeville, Saladin) or unnumbered "general"/croisade vocabulary.
 
 ## Limits
 
