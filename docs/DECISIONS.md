@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 — Strand F, Session 1 continued (Claude's calls, for the author to confirm)
+
+- **New rows for the earlier editions** (Lemaire 1512, *Estat* 1561, Pasquier 1596, Mayerne 1608) rather than notes on the later editions' rows: the editions are the evidence of date, and each has its own page images. The later rows get a cross-reference.
+- **The 1561 *Estat de l'Église* goes under Jean de Hainault**, as MDZ catalogs it, with the attribution flagged as open; the 1581 row stays under Crespin. The count is attested in the 1561 text whoever compiled it.
+- **Pasquier's six is coded with a `total` claim** (six "voyages notables") beside the six ordinals; the count is of French expeditions, and the note says so.
+- **Mayerne's fifth is coded from a page that ends mid-word** ("expedition fai-"); the next page was not read.
+- **Negatives get work rows** (`enumerates = no`) when they are frame targets or citation targets (Ciaconius, Baronius XII, Bzovius, Platina 1666, Miraeus 1609, Mennens, Micheli), so that the frame denominators count them.
+- **Chain edges to unread sources** (the *Mer des histoires*, the *Epitome bellorum sacrorum*) are recorded with `to_numbers = open` and no stop rule.
+- **Münster 1550 is closed as an OCR error** (the image reads "nouam"); the 8 December decision that left it uncoded stands.
+- **The English Machiavelli's "fifth Expedition" is not coded:** a 1675 commentary on a projected crusade of c. 1320, outside the window's pre-1622 question and not in the Italian.
+
 ## 2026-12-08 — Strand F, Sessions 0–1 (Claude's calls, for the author to confirm)
 
 - **Branch from `strand-e-eighteenth-century`:** `main` holds only PR #1, so the stack #2–#9 is unmerged.

@@ -2,6 +2,15 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-09 — Strand F, Session 1 continued: earliest editions, papal annals, the start nodes' sources
+
+`notes/findings/2026-12-09-strand-f-session-1b.md`. Branch `strand-f-early-print-s0` (PR #10). Eleven new rows, 17 claims, 4 chain edges.
+
+1. **Earlier in print:** Lemaire's three *passaiges vniuersels* in the Paris edition of 1512 (images); the pope-keyed four with 1101 second in the 1561 *Estat de l'Église* (images; MDZ attributes it to Jean de Hainault); **Pasquier's six French voyages, 1202–04 fourth, in the 1596 *Recherches* (livre V ch. XII, image), twenty-six years before Miraeus.** Mayerne's "cinquiesme expedition" in the French of 1608 (image); Favyn's French numbers the first, not the third.
+2. **F2:** Ciaconius 1601, Baronius XI–XII, a Bzovius tome (1627) with his 1617 epitome, and Platina 1666 number nothing. The pope-keyed count is in a church chronicle and in Gretser, not in the papal histories.
+3. **Miraeus's chain:** the 1609 *Origines* has no crusade chapter, so his ten first appear between 1609 and 1622. Gretser's 1101 source is William of Tyre (rule 3) with an unidentified *Epitome bellorum sacrorum*; Gretser writes "Numerent alij arbitratu suo" (OCR). The 1561 chronicle cites the *Mer des histoires* at its count (open).
+4. **Hübner and Schoonebeek** name no source at their counts. Münster's "nonam expeditionem" is "nouam" on the image; the English Machiavelli's "fifth Expedition" is a 1675 commentary.
+
 ## 2026-12-08 — Strand F, Session 0 (frame and sweep) and Session 1 (first part): Miraeus is not first
 
 `notes/findings/2026-12-08-strand-f-session-0-1.md`. Branch `strand-f-early-print-s0`. Thirteen new rows, 31 claims, 7 chain edges.
