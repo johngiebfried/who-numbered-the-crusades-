@@ -1,7 +1,8 @@
 decade,genre,C,H6,both,none,other,unknown,rows,h6_share_of_decided
 1780s,all,1,0,0,0,0,0,1,0.00
 1780s,popular,1,0,0,0,0,0,1,0.00
-1790s,all,0,1,0,0,0,0,1,1.00
+1790s,all,1,1,0,0,0,0,2,0.50
+1790s,church_national,1,0,0,0,0,0,1,0.00
 1790s,reference,0,1,0,0,0,0,1,1.00
 1800s,all,1,1,0,0,0,0,2,0.50
 1800s,reference,0,1,0,0,0,0,1,1.00
@@ -13,9 +14,9 @@ decade,genre,C,H6,both,none,other,unknown,rows,h6_share_of_decided
 1820s,all,0,2,0,0,0,0,2,1.00
 1820s,popular,0,1,0,0,0,0,1,1.00
 1820s,reference,0,1,0,0,0,0,1,1.00
-1830s,all,4,1,1,3,3,2,14,0.33
+1830s,all,4,2,1,3,3,1,14,0.43
 1830s,church_national,0,1,0,1,0,1,3,1.00
-1830s,other,1,0,0,0,0,1,2,0.00
+1830s,other,1,1,0,0,0,0,2,0.50
 1830s,popular,0,0,1,1,1,0,3,1.00
 1830s,reference,1,0,0,1,2,0,4,0.00
 1830s,school,2,0,0,0,0,0,2,0.00
@@ -29,10 +30,10 @@ decade,genre,C,H6,both,none,other,unknown,rows,h6_share_of_decided
 1850s,popular,1,3,0,2,0,0,6,0.75
 1850s,reference,0,1,0,1,0,0,2,1.00
 1850s,school,7,1,1,1,0,0,10,0.22
-1860s,all,4,4,1,3,1,2,15,0.56
+1860s,all,5,4,0,3,1,2,15,0.44
 1860s,church_national,0,0,0,1,1,0,2,
 1860s,popular,1,1,0,2,0,1,5,0.50
-1860s,reference,1,2,1,0,0,0,4,0.75
+1860s,reference,2,2,0,0,0,0,4,0.50
 1860s,school,2,1,0,0,0,1,4,0.33
 1870s,all,8,3,1,5,0,0,17,0.33
 1870s,church_national,0,0,0,3,0,0,3,

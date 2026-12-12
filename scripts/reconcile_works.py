@@ -24,6 +24,10 @@ and the winner leaves blank is kept and flagged, because a blank in a strand row
 recorded". If the winner is better verified, its blanks stand and the other value is flagged.
 Every disagreement goes to conflicts.csv. MIT License.
 """
+
+raise SystemExit("Retired by data model v2 (2 December 2026): this script writes the v1 layout (slot columns, "
+                 "stated_count, the D2 numbering attributes). The numbering record is now data/claims.csv; "
+                 "see docs/design/data-model-v2.md and scripts/README.md. Kept as the record of what it did.")
 import csv
 import re
 from pathlib import Path

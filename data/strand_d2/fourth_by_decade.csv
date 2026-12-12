@@ -1,5 +1,6 @@
 decade,genre,country_pub,fourth_identity,rows
 1780s,popular,England,C,1
+1790s,church_national,England,C,1
 1790s,reference,Scotland,H6,1
 1800s,reference,England,H6,1
 1800s,school,Scotland,C,1
@@ -12,7 +13,7 @@ decade,genre,country_pub,fourth_identity,rows
 1830s,church_national,England,unknown,1
 1830s,church_national,Ireland,H6,1
 1830s,other,England,C,1
-1830s,other,Scotland,unknown,1
+1830s,other,Scotland,H6,1
 1830s,popular,England,none,1
 1830s,popular,England,other,1
 1830s,popular,Scotland,both,1
@@ -54,8 +55,8 @@ decade,genre,country_pub,fourth_identity,rows
 1860s,popular,England,none,1
 1860s,popular,England,unknown,1
 1860s,popular,US,none,1
+1860s,reference,England,C,1
 1860s,reference,England,H6,1
-1860s,reference,England,both,1
 1860s,reference,Scotland,C,1
 1860s,reference,US,H6,1
 1860s,school,England,C,2

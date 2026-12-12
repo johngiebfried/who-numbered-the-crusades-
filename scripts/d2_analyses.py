@@ -1,4 +1,4 @@
-"""Strand D2 analyses: derived tables from data/works.csv and data/strand_d2/attributes.csv.
+"""Strand D2 analyses: derived tables from data/works.csv, data/numbering_profile.csv and data/strand_d2/attributes.csv.
 
 Writes, in data/strand_d2/:
   fourth_by_decade.csv    fourth_identity by decade, frame and country of publication (D2 rows and the
@@ -35,6 +35,12 @@ def write(p, cols, rows):
 
 works = {w["work_id"]: w for w in read(ROOT / "works.csv")}
 attrs = {a["work_id"]: a for a in read(OUT / "attributes.csv")}
+# Since data model v2 the four numbering codes are derived from data/claims.csv (scripts/derive_from_claims.py).
+# They are merged into the D2 rows only, so that rows outside Strand D2 keep the fallbacks below.
+NUMCODES = ("fourth_identity", "fifth_identity", "edward_status", "ninth_referent")
+for p in read(ROOT / "numbering_profile.csv"):
+    if p["work_id"] in attrs:
+        attrs[p["work_id"]].update({k: p[k] for k in NUMCODES})
 cites = read(ROOT / "citations.csv")
 
 GENRE = {"d2_reference_en": "reference", "d2_school_en": "school", "d2_popular_en": "popular",
@@ -60,10 +66,8 @@ def year(w):
 
 
 def country(w, a):
-    c = (a or {}).get("country_pub", "")
-    if c:
-        return c
-    return {"GB": "England", "UK": "England", "US": "US", "CA": "Canada"}.get(w["country"], w["country"] or "unknown")
+    # Since data model v2: one field, works.pub_country (was attributes.country_pub, else works.country).
+    return w["pub_country"] or "unknown"
 
 
 def fourth(w, a):
@@ -132,11 +136,12 @@ write(OUT / "edward_firsts.csv", list(firsts[0].keys()), firsts)
 
 # 4. Conversation edges among English rows
 SL = ["H6", "C", "D", "F", "B", "L1", "L2", "E"]
-REFSLOTS = {"Gibbon": {"C": "4", "D": "5", "L1": "6", "L2": "7"},
-            "Michaud": {"H6": "4", "C": "5", "D": "6", "L1": "7", "L2": "8"},
-            "Mills": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8"},
-            "Cox": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8", "L2": "9"},
-            "Proctor": {"C": "4", "D": "5", "F": "5", "B": "6", "L1": "7", "L2": "8"}}
+# Reference counts of the authorities cited by name (keyed by agents.csv id since data model v2)
+REFSLOTS = {"gibbon-edward": {"C": "4", "D": "5", "L1": "6", "L2": "7"},
+            "michaud-joseph-francois": {"H6": "4", "C": "5", "D": "6", "L1": "7", "L2": "8"},
+            "mills-charles": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8"},
+            "cox-george-w": {"H6": "4", "C": "5", "D": "6", "F": "6", "B": "7", "L1": "8", "L2": "9"},
+            "proctor-george": {"C": "4", "D": "5", "F": "5", "B": "6", "L1": "7", "L2": "8"}}
 
 
 def slots(wid_or_name):
@@ -155,7 +160,8 @@ for e in cites:
     if not w or w["language"] != "English":
         continue
     mine = slots(e["citing_work_id"])
-    theirs = slots(e["cited"])
+    cited = e["cited_work_id"] or e["cited_agent_id"]
+    theirs = slots(cited)
     shared = [s for s in mine if s in theirs]
     if not shared:
         verdict = "no shared slot" if theirs else ""
@@ -166,8 +172,8 @@ for e in cites:
     else:
         verdict = "disagrees"
     edges.append(dict(citing=e["citing_work_id"], citing_year=w["year_sort"],
-                      citing_follows=(a or {}).get("numbers_follow", "").split(";")[0], cited=e["cited"],
-                      relation=e["relation"], confidence=e["confidence"], shared_slots=" ".join(shared),
+                      citing_follows=(a or {}).get("numbers_follow", "").split(";")[0], cited=cited,
+                      relation=e["relation"], relation_note=e["relation_note"], confidence=e["confidence"], shared_slots=" ".join(shared),
                       numbers_vs_cited=verdict))
 edges.sort(key=lambda r: (r["citing_year"], r["citing"]))
 write(OUT / "conversation_edges.csv", list(edges[0].keys()), edges)

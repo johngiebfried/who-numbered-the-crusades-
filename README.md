@@ -2,7 +2,7 @@
 
 A digital humanities project on how the crusades acquired their numbers. It began as an article on the origin of the one-to-eight sequence and grew into a survey of crusade numbering across languages, genres and countries, centered on the nineteenth and early twentieth centuries. John Giebfried, University of Vienna.
 
-**Where the answer stands (November 2026).** The modern one-to-eight sequence is first attested complete in C.-O. Desmichels's *Tableau chronologique de l'histoire du moyen âge*, a Paris school text registered in December 1822; its total goes back to Moréri's dictionary (by 1689) and its fourth to seventh slots to Koch (1771). It reached English through translated French schoolbooks from 1851 and was fixed in English reference books by Bréhier (1908) and Barker (1911). The full, graded statement is `notes/interim-conclusions-2026-11-28.md`. An earlier version of this page named Bouillet (1842); that claim is superseded.
+**Where the answer stands (December 2026).** The modern one-to-eight sequence is first attested complete in C.-O. Desmichels's *Tableau chronologique de l'histoire du moyen âge*, a Paris school text registered in December 1822; its total goes back to Moréri's dictionary (by 1689) and its fourth to seventh slots to Koch (1771). It reached English through translated French schoolbooks from 1851 and was fixed in English reference books by Bréhier (1908) and Barker (1911). The full, graded statement is `notes/interim-conclusions-2026-11-28.md`. An earlier version of this page named Bouillet (1842); that claim is superseded.
 
 ## Start here
 
@@ -13,26 +13,27 @@ A digital humanities project on how the crusades acquired their numbers. It bega
 | What every column and code means | `docs/CODEBOOK.md` (prose) and `datapackage.json` (machine-readable schema) |
 | How the evidence was gathered and graded | `docs/SEARCH_PROTOCOL.md`; for English 1800–1945 also `notes/strand-d2-protocol.md` |
 | Why the data look the way they do | `docs/DECISIONS.md` (newest first; many entries still provisional) |
-| How to query the data in SQL | `docs/QUERIES.md` |
+| How to query the data (SQL; a Neo4j loading sketch) | `docs/QUERIES.md` |
+| Why the data model is shaped as it is | `docs/design/data-model-v2.md` (v2, built 2 December 2026) |
 | How a table was built | `data/README.md`, `scripts/README.md`, `scripts/browser/README.md` |
 
 ## The data in one paragraph
 
-`data/works.csv` is the single source: one row per edition, translation or catalog read (347 rows), with bibliographic fields, provenance (verification level, URL, quotation) and eight slot columns, `H6` to `E`, holding the ordinal each edition gives each contested expedition. Those slot columns are the record. `data/numberings.csv` is the same information in long form, derived by `scripts/derive_numberings.py`; `data/expeditions.csv` is the lookup table. Around them: `citations.csv` (who cites or copies whom), `reasons/reasons.csv` (explicit statements about counts), `search_log.csv` (every search, negative ones included), census frames per strand (`strand_b/frame.csv`, `strand_d2/frame.csv`), a one-to-one extension table for the English pass (`strand_d2/attributes.csv`), reconciliation reports (`reconciliation/`), derived analysis tables, and the separate Wikipedia sub-project (`data/wikipedia/`), whose rows are page revisions, not editions.
+Two tables carry the project. `data/works.csv` has one row per edition, translation or catalog read (347 rows), with bibliographic fields and provenance. `data/claims.csv` is the numbering record: one row per thing an edition says about the numbering (1,174 claims): that it calls an expedition the Nth, names it without a number, tells it inside another, leaves it out, or states a total; each claim says which count it belongs to (the book's own, a parallel count printed beside it, a count it reports, or a passing slip) and carries its own evidence where it has been recorded. The eight slot columns of `works.csv` (`H6` to `E`), `numberings.csv` and `numbering_profile.csv` are derived from the claims. People are in `agents.csv` (with Wikidata ids where certain), linked to works by `work_agents.csv`; `citations.csv` and `stemma.csv` link works to the works or people they cite or copy. Around them: `expeditions.csv` (lookup), `reasons/reasons.csv` (explicit statements about counts), `search_log.csv` (every search, negative ones included), census frames per strand, a one-to-one extension table for the English pass (`strand_d2/attributes.csv`), derived analysis tables, and the separate Wikipedia sub-project (`data/wikipedia/`), whose rows are page revisions, not editions.
 
 ## Checking the data
 
 ```
-python3 scripts/validate.py --report data/validation_report.md
-python3 scripts/derive_numberings.py      # after any edit to the slot columns of works.csv
+python3 scripts/derive_from_claims.py     # after any edit to claims.csv
 python3 scripts/d2_analyses.py            # rebuilds the Strand D2 analysis tables
+python3 scripts/validate.py --report data/validation_report.md
 ```
 
-`validate.py` checks every file described in `datapackage.json` (columns, types, vocabularies, keys, foreign keys) with the standard library only, and fails on errors. Warnings are known debts, listed in `data/validation_report.md`. The package also validates with the Frictionless tool (`frictionless validate datapackage.json`).
+`validate.py` checks every file described in `datapackage.json` (columns, types, vocabularies, keys, foreign keys), the row rules of `claims.csv`, citations and the stemma, with the standard library only, and fails on errors. CI also fails if a derived file is out of date. Warnings are known debts, listed in `data/validation_report.md`. The package also validates with the Frictionless tool (`frictionless validate datapackage.json`).
 
 ## How reliable is a row
 
-Every row carries `verification_level`: `full_text` (read in the book, 241 rows), `contents`, `snippet` (84 rows: a search hit, a lead rather than a reading), `paper_table` (from the 2022 manuscript), `secondary`, `unverified`. Title pages are checked for few rows (`title_page_checked`). No row has had a second coder. Reading was done by Claude in browser sessions with the author deciding coding and scope questions; see the interim conclusions, section 5.2, on roles and disclosure.
+Every work and every claim carries `verification_level`: `full_text` (read in the book; 241 works), `contents`, `snippet` (84 works: a search hit, a lead rather than a reading), `paper_table` (from the 2022 manuscript), `secondary`, `unverified`. A claim also says whether its own wording and page are recorded (`evidence_scope = claim`, 131 of 1,174 on 2 December 2026) or it rests on the book's quotation. Title pages are checked for few rows (`title_page_checked`). No row has had a second coder. Reading was done by Claude in browser sessions with the author deciding coding and scope questions; see the interim conclusions, section 5.2, on roles and disclosure.
 
 ## What is here
 

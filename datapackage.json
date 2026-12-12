@@ -1,7 +1,7 @@
 {
  "name": "who-numbered-the-crusades",
  "title": "Who Numbered the Crusades? Print dataset",
- "version": "0.5.0",
+ "version": "0.7.0",
  "description": "How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py",
  "licenses": [
   {
@@ -28,7 +28,7 @@
    "profile": "tabular-data-resource",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Master table: one row per edition, translation or catalog read. The slot columns H6..E are the record.",
+   "description": "Master table: one row per edition, translation or catalog read. The numbering record is claims.csv; the slot columns H6..E are derived from it.",
    "schema": {
     "fields": [
      {
@@ -218,27 +218,14 @@
       }
      },
      {
-      "name": "stated_count",
-      "type": "string",
-      "description": "Total the text states, apart from slots; \"8 (sections)\" when only implied by numbered headings",
-      "constraints": {
-       "pattern": "^\\d+( \\(.+\\))?$"
-      }
-     },
-     {
-      "name": "stated_phrase",
-      "type": "string",
-      "description": "The words that state the total"
-     },
-     {
       "name": "numbering_shorthand",
       "type": "string",
-      "description": "Display text generated from the slot columns (legacy rows keep free text). Not the record"
+      "description": "Display text (legacy rows keep free text). Not the record: see claims.csv"
      },
      {
       "name": "H6",
       "type": "string",
-      "description": "Ordinal this edition gives Henry VI's crusade, 1195-97. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Henry VI's crusade, 1195-97 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -246,7 +233,7 @@
      {
       "name": "C",
       "type": "string",
-      "description": "Ordinal this edition gives 1202-04, Constantinople. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives 1202-04, Constantinople in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -254,7 +241,7 @@
      {
       "name": "D",
       "type": "string",
-      "description": "Ordinal this edition gives 1217-21, Andrew II and Damietta. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives 1217-21, Andrew II and Damietta in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -262,7 +249,7 @@
      {
       "name": "F",
       "type": "string",
-      "description": "Ordinal this edition gives Frederick II, 1228-29. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Frederick II, 1228-29 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -270,7 +257,7 @@
      {
       "name": "B",
       "type": "string",
-      "description": "Ordinal this edition gives Barons' crusade, 1239-41. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Barons' crusade, 1239-41 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -278,7 +265,7 @@
      {
       "name": "L1",
       "type": "string",
-      "description": "Ordinal this edition gives Louis IX, 1248-54. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Louis IX, 1248-54 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -286,7 +273,7 @@
      {
       "name": "L2",
       "type": "string",
-      "description": "Ordinal this edition gives Louis IX, Tunis, 1270. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Louis IX, Tunis, 1270 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -294,7 +281,7 @@
      {
       "name": "E",
       "type": "string",
-      "description": "Ordinal this edition gives Edward, 1271-72. THE RECORD. Blank = no number recorded (not read, or unnumbered: see notes). Two ordinals separated by \";\" when the source splits the expedition",
+      "description": "Ordinal this edition gives Edward, 1271-72 in its main count. DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. Blank = no ordinal claim in the main count (see claims.csv for unnumbered, absent and other counts). Two ordinals separated by \";\" when the source splits the expedition",
       "constraints": {
        "pattern": "^\\d+(;\\d+)*$"
       }
@@ -302,7 +289,7 @@
      {
       "name": "highest_ordinal",
       "type": "string",
-      "description": "Highest ordinal in the slots",
+      "description": "Highest ordinal the book uses for any expedition, the First to Third included (hand-coded; checked against claims.csv)",
       "x-warn": {
        "pattern": "^\\d+$"
       }
@@ -356,21 +343,6 @@
       "description": "Signature slots that differ"
      },
      {
-      "name": "stemma_parent",
-      "type": "string",
-      "description": "work_id of the entry this one was copied or abridged from (Strand A stemma). Older rows hold free text (\"Moréri family\", \"unknown\") or two ids; to be split into an id field and a note",
-      "x-references": {
-       "resource": "works",
-       "field": "work_id",
-       "severity": "warning"
-      }
-     },
-     {
-      "name": "parent_evidence",
-      "type": "string",
-      "description": "documented (shared wording) or inferred, with the evidence"
-     },
-     {
       "name": "quote",
       "type": "string",
       "description": "Original language, under 50 words"
@@ -382,11 +354,6 @@
       "constraints": {
        "required": true
       }
-     },
-     {
-      "name": "access",
-      "type": "string",
-      "description": "How it was read"
      },
      {
       "name": "url",
@@ -415,10 +382,23 @@
      {
       "name": "title_page_checked",
       "type": "string",
-      "description": "yes / no / by OCR / half-title, optionally with a note in parentheses",
+      "description": "yes = page image viewed; yes_ocr = read in the text layer; partly = imprint or title only; no",
+      "constraints": {
+       "enum": [
+        "yes",
+        "yes_ocr",
+        "partly",
+        "no"
+       ]
+      },
       "x-warn": {
-       "pattern": "^(yes|no|by OCR|half-title)\\b"
+       "required": true
       }
+     },
+     {
+      "name": "title_page_note",
+      "type": "string",
+      "description": "What was seen, or where the imprint and date come from instead"
      },
      {
       "name": "research_pass",
@@ -436,19 +416,23 @@
        "strand_b",
        "strand_d",
        "strand_d2",
-       "panel"
+       "panel",
+       "strand_c"
       ]
      },
      {
-      "name": "country",
+      "name": "pub_country",
       "type": "string",
-      "description": "Country of publication, ISO-style code",
-      "x-warn": {
+      "description": "Country of the imprint read (England, Scotland, ...; Britain when the imprint does not say which)",
+      "constraints": {
        "enum": [
-        "GB",
+        "England",
+        "Scotland",
+        "Ireland",
+        "Wales",
+        "Britain",
         "US",
-        "CA",
-        "IE"
+        "Canada"
        ]
       }
      },
@@ -472,6 +456,181 @@
      }
     ],
     "primaryKey": "work_id"
+   }
+  },
+  {
+   "name": "claims",
+   "path": "data/claims.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "THE NUMBERING RECORD (data model v2, 2 December 2026): one row per assertion a work makes about the numbering of the crusades, with its own evidence.",
+   "schema": {
+    "fields": [
+     {
+      "name": "claim_id",
+      "type": "string",
+      "description": "Stable id, never reused",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^c\\d{5}$"
+      }
+     },
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "count",
+      "type": "string",
+      "description": "main = the work's own count; alt, alt2 = a parallel count printed in the same work; reported = a count the work attributes to others; aside = an ordinal used once, outside the work's count",
+      "constraints": {
+       "required": true,
+       "pattern": "^(main|alt\\d*|reported|aside)$"
+      }
+     },
+     {
+      "name": "expedition_id",
+      "type": "string",
+      "description": "Blank for totals and for referents outside expeditions.csv (then referent_text)"
+     },
+     {
+      "name": "claim_type",
+      "type": "string",
+      "description": "ordinal = the expedition is the Nth; unnumbered = named in a numbered sequence without a number; included = told inside another expedition (shared_with) without a number of its own; absent = the account was read and the expedition is not there; unread = the entry for this ordinal exists but was not read; total = the work says there were N crusades",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "ordinal",
+        "unnumbered",
+        "included",
+        "absent",
+        "unread",
+        "total"
+       ]
+      }
+     },
+     {
+      "name": "ordinal",
+      "type": "integer",
+      "description": ""
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "last = the work calls it the last crusade",
+      "constraints": {
+       "enum": [
+        "last"
+       ]
+      }
+     },
+     {
+      "name": "shared_with",
+      "type": "list",
+      "description": "Expeditions counted under the same ordinal in the same count; for included claims, the container",
+      "delimiter": ";",
+      "itemType": "string",
+      "x-itemEnum": [
+       "E1",
+       "E2",
+       "E3",
+       "H6",
+       "C",
+       "CH",
+       "NAV",
+       "D",
+       "F",
+       "B",
+       "L1",
+       "L2",
+       "E"
+      ]
+     },
+     {
+      "name": "referent_text",
+      "type": "string",
+      "description": "What the ordinal refers to when it is not one of the thirteen expeditions, or is not identified"
+     },
+     {
+      "name": "phrase",
+      "type": "string",
+      "description": "The wording as printed (short; post-1930 works a few words only)"
+     },
+     {
+      "name": "locator",
+      "type": "string",
+      "description": "Page, section, entry or contents line"
+     },
+     {
+      "name": "evidence_scope",
+      "type": "string",
+      "description": "claim = phrase and locator support this row; work = inherited from the book-level evidence in works.csv at the v2 conversion",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "claim",
+        "work"
+       ]
+      }
+     },
+     {
+      "name": "verification_level",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "full_text",
+        "contents",
+        "snippet",
+        "paper_table",
+        "secondary",
+        "unverified"
+       ]
+      }
+     },
+     {
+      "name": "checked_on",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     },
+     {
+      "name": "coder",
+      "type": "string",
+      "description": "Who coded the claim; blank = not recorded (v1)"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "claim_id",
+    "foreignKeys": [
+     {
+      "fields": "work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     },
+     {
+      "fields": "expedition_id",
+      "reference": {
+       "resource": "expeditions",
+       "fields": "expedition_id"
+      }
+     }
+    ]
    }
   },
   {
@@ -547,7 +706,7 @@
    "profile": "tabular-data-resource",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "DERIVED from the slot columns of works.csv by scripts/derive_numberings.py; do not edit. One row per work, expedition and ordinal.",
+   "description": "DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. One row per ordinal claim of the main count that names an expedition.",
    "schema": {
     "fields": [
      {
@@ -584,11 +743,9 @@
      {
       "name": "source",
       "type": "string",
-      "description": "",
+      "description": "claim_id",
       "constraints": {
-       "enum": [
-        "works.csv"
-       ]
+       "pattern": "^c\\d{5}$"
       }
      }
     ],
@@ -606,10 +763,263 @@
        "resource": "expeditions",
        "fields": "expedition_id"
       }
+     },
+     {
+      "fields": "source",
+      "reference": {
+       "resource": "claims",
+       "fields": "claim_id"
+      }
      }
     ]
    },
-   "x-derived": "scripts/derive_numberings.py"
+   "x-derived": "scripts/derive_from_claims.py"
+  },
+  {
+   "name": "numbering_profile",
+   "path": "data/numbering_profile.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. The Strand D2 numbering codes for every work with claims (rules in the script header).",
+   "schema": {
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "fourth_identity",
+      "type": "string",
+      "description": "Blank = not read",
+      "constraints": {
+       "enum": [
+        "H6",
+        "C",
+        "both",
+        "none",
+        "other"
+       ]
+      }
+     },
+     {
+      "name": "fifth_identity",
+      "type": "string",
+      "description": "Blank = not read",
+      "constraints": {
+       "enum": [
+        "C",
+        "D",
+        "D+F",
+        "F",
+        "none",
+        "other"
+       ]
+      }
+     },
+     {
+      "name": "edward_status",
+      "type": "string",
+      "description": "Blank = no claim on E",
+      "constraints": {
+       "enum": [
+        "absent",
+        "named_unnumbered",
+        "inside_last",
+        "ninth_with_tunis",
+        "ninth_alone",
+        "other_number",
+        "last_unnumbered"
+       ]
+      }
+     },
+     {
+      "name": "ninth_referent",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "tunis",
+        "tunis+edward",
+        "edward",
+        "other"
+       ]
+      }
+     },
+     {
+      "name": "counts",
+      "type": "list",
+      "description": "Counts present",
+      "delimiter": ";",
+      "itemType": "string"
+     },
+     {
+      "name": "highest_main_ordinal",
+      "type": "integer",
+      "description": ""
+     },
+     {
+      "name": "stated_total",
+      "type": "list",
+      "description": "",
+      "delimiter": ";",
+      "itemType": "string"
+     }
+    ],
+    "primaryKey": "work_id",
+    "foreignKeys": [
+     {
+      "fields": "work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     }
+    ]
+   },
+   "x-derived": "scripts/derive_from_claims.py"
+  },
+  {
+   "name": "agents",
+   "path": "data/agents.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "People and organizations: authors, editors, translators, and authorities cited by name.",
+   "schema": {
+    "fields": [
+     {
+      "name": "agent_id",
+      "type": "string",
+      "description": "Stable slug, surname first",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^[a-z0-9][a-z0-9\\-]*$"
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Display name",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "person",
+        "organization"
+       ]
+      }
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID; blank where no confident match (matches and evidence in data/archive/2026-12-pre-v2/wikidata_matches.csv)",
+      "constraints": {
+       "unique": true,
+       "pattern": "^Q\\d+$"
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "agent_id"
+   }
+  },
+  {
+   "name": "work_agents",
+   "path": "data/work_agents.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Who made each work, in what role. Replaces parsing works.author, which is kept as transcribed.",
+   "schema": {
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "agent_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "author",
+        "editor",
+        "translator",
+        "reviser",
+        "continuator",
+        "compiler"
+       ]
+      }
+     },
+     {
+      "name": "attribution",
+      "type": "string",
+      "description": "stated = on the title page or in the text; attributed = from a catalog, the earlier paper or inference",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "stated",
+        "attributed"
+       ]
+      }
+     },
+     {
+      "name": "seq",
+      "type": "integer",
+      "description": "Order on the title page",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     },
+     {
+      "fields": "agent_id",
+      "reference": {
+       "resource": "agents",
+       "fields": "agent_id"
+      }
+     }
+    ]
+   }
   },
   {
    "name": "citations",
@@ -617,7 +1027,7 @@
    "profile": "tabular-data-resource",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Citation and copying edges between works.",
+   "description": "Citation and copying edges. Exactly one of cited_work_id and cited_agent_id: a work where the record says which edition, a person where it names only the author.",
    "schema": {
     "fields": [
      {
@@ -629,19 +1039,52 @@
       }
      },
      {
-      "name": "cited",
+      "name": "cited_work_id",
       "type": "string",
-      "description": "work_id when resolved; otherwise an author or title in words (to be resolved)",
+      "description": "",
       "x-references": {
        "resource": "works",
        "field": "work_id",
-       "severity": "warning"
+       "severity": "error"
+      }
+     },
+     {
+      "name": "cited_agent_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "agents",
+       "field": "agent_id",
+       "severity": "error"
       }
      },
      {
       "name": "relation",
       "type": "string",
-      "description": "Free text: cites, bibliography, copies, reprints, ..."
+      "description": "Controlled: cites (formal citation), names (mentioned or assessed), quotes, bibliography, reading_list, follows (declares it follows or adopts), copies (shared wording, undeclared), abridges, reprints, revises, same_author, same_series, parallel (same count, copying not shown)",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "cites",
+        "names",
+        "quotes",
+        "bibliography",
+        "reading_list",
+        "follows",
+        "copies",
+        "abridges",
+        "reprints",
+        "revises",
+        "same_author",
+        "same_series",
+        "parallel"
+       ]
+      }
+     },
+     {
+      "name": "relation_note",
+      "type": "string",
+      "description": "The relation in the recorder's words (all v1 wording kept here)"
      },
      {
       "name": "evidence",
@@ -664,6 +1107,76 @@
     "foreignKeys": [
      {
       "fields": "citing_work_id",
+      "reference": {
+       "resource": "works",
+       "fields": "work_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "stemma",
+   "path": "data/stemma.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Textual descent between reference entries and their copies (Strand A and later). One row per parent; a row with only parent_text records an unidentified or negative finding (\"unknown\", \"independent of Bouillet's text\").",
+   "schema": {
+    "fields": [
+     {
+      "name": "child_work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "parent_work_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "parent_agent_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "agents",
+       "field": "agent_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "parent_text",
+      "type": "string",
+      "description": "Part of the parent used (\"frame\", \"opening\"), or the finding when no parent is identified"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "documented",
+        "inferred"
+       ]
+      }
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "child_work_id",
       "reference": {
        "resource": "works",
        "fields": "work_id"
@@ -953,7 +1466,7 @@
    "profile": "tabular-data-resource",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Strand D2 fields for every English row of 1788-1945, one row per work (a 1:1 extension of works).",
+   "description": "Strand D2 fields for every English row of 1788-1945, one row per work (a 1:1 extension of works). The four numbering codes moved to numbering_profile.csv (derived) in v2.",
    "schema": {
     "fields": [
      {
@@ -976,81 +1489,9 @@
       }
      },
      {
-      "name": "country_pub",
-      "type": "string",
-      "description": "",
-      "x-warn": {
-       "enum": [
-        "England",
-        "Scotland",
-        "Ireland",
-        "US",
-        "Canada"
-       ]
-      }
-     },
-     {
       "name": "author_origin",
       "type": "string",
       "description": ""
-     },
-     {
-      "name": "fourth_identity",
-      "type": "string",
-      "description": "Blank = not read",
-      "constraints": {
-       "enum": [
-        "H6",
-        "C",
-        "both",
-        "none",
-        "other"
-       ]
-      }
-     },
-     {
-      "name": "fifth_identity",
-      "type": "string",
-      "description": "Blank = not read",
-      "x-warn": {
-       "enum": [
-        "C",
-        "D",
-        "D+F",
-        "F",
-        "none",
-        "other"
-       ]
-      }
-     },
-     {
-      "name": "edward_status",
-      "type": "string",
-      "description": "Blank = not read",
-      "constraints": {
-       "enum": [
-        "absent",
-        "named_unnumbered",
-        "inside_last",
-        "ninth_with_tunis",
-        "ninth_alone",
-        "other_number",
-        "last_unnumbered"
-       ]
-      }
-     },
-     {
-      "name": "ninth_referent",
-      "type": "string",
-      "description": "",
-      "constraints": {
-       "enum": [
-        "tunis",
-        "tunis+edward",
-        "edward",
-        "other"
-       ]
-      }
      },
      {
       "name": "gibbon_cited",
@@ -1104,6 +1545,16 @@
       "name": "numbers_follow_basis",
       "type": "string",
       "description": "Evidence for numbers_follow, in words"
+     },
+     {
+      "name": "read_scope",
+      "type": "string",
+      "description": "ninth_only = read only for the ninth (fourth and fifth then blank in numbering_profile.csv)",
+      "constraints": {
+       "enum": [
+        "ninth_only"
+       ]
+      }
      },
      {
       "name": "notes",

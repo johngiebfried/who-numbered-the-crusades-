@@ -2,6 +2,39 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-02 (close of phase) — State of the research
+
+`notes/state-of-research-2026-12-02.md`: end of the first phase; the answer, findings by grade, what could still change it, next directions, and an annex on the data structures and improvements. Strand C hit lists saved to `data/strand_c/` (626 query-item rows from archive.org and MDZ).
+
+## 2026-12-02 (evening) — Strand C sweep done; step 6 largely done
+
+`notes/findings/2026-12-strand-c-and-evidence.md`. Scripts `scripts/pin_evidence_2026_12_02.py`, `scripts/add_strand_c_2026_12_02.py`.
+
+1. **No modern eight before Desmichels** in two full-text corpora, archive.org and MDZ, searched for every signature string in five languages, 1750–1822 (about 400 pre-1823 items triaged, 24 read). Gallica and the Google Books API not reached.
+2. **Koch's slots 4–6 before 1823**, never with Tunis eighth: Krause 1796 (both Louis crusades "seventh"), Dippoldt 1812, Vater 1819, Prezziner 1821.
+3. **Corrections and new early witnesses:** Beck 1790 runs to a ninth (B 8, Louis IX 9), the earliest ninth in the record; Gregory 1790 (London) heads C 4, F 5, L1 6, but his text omits Damietta and leaves Tunis unnumbered, so it is a six by omission, not an early Paris seven (coded `other`); Moréri variants in Schlegel's Mosheim 1780, Sartori 1790, the Naples *Cronologia* 1792, Giroud 1820; d'Éon 1774 numbers the Children's Crusade sixth. Reasons r43 (Beck 1802), r44 (*Cronologia*).
+4. **Step 6:** 325 of 1,275 claims carry their own wording and locator. Russell 1831 has the full Henry VI nine.
+5. **Not borrowed:** no lending copy.
+
+## 2026-12-02 (afternoon) — Step 6 begun: claim-level evidence; step 5 not started
+
+Desmichels 1823 (Google Books text layer, pp. 63-66) and Koch 1771 (archive.org djvu text) pinned claim by claim in `scripts/pin_evidence_2026_12_02.py`; the Desmichels pages also add Henry VI absent, Thibaut unnumbered and Edward unnumbered after the "dernière", the negative half of the signature. Google Books metadata gives the author as Chrysanthe-Ovide Des Michels. Gallica not reached (Cloudflare check). The browser host disconnected before the other 32 bracket works and the Strand C sweep; 145 of 1,180 claims now carry their own evidence.
+
+## 2026-12-02 — Data model v2 built; Myers reread
+
+`notes/findings/2026-12-data-model-v2.md`. Branch `data-model-v2` (PR #8). Scripts `scripts/migrate_v2.py`, `scripts/migrate_v2_agents.py`, `scripts/derive_from_claims.py`.
+
+1. **Claims are the record.** 1,174 claims (ordinal, unnumbered, included, absent, unread, total) in five kinds of count; slots, `numberings.csv` and the D2 numbering codes derived. Only 131 claims carry their own wording; the rest inherit the book's quote.
+2. **Linked people and citations.** 271 agents (196 with reviewed Wikidata QIDs), 354 authorship rows; all 87 citations and 73 stemma rows resolve to a work, a person, or a recorded negative finding.
+3. **Myers reread** (1906, 1921): eight stated as custom (r42), the Fifth to Eighth grouped as "Minor Crusades" and not identified. Not a stop at the Fifth; corrected in the D2 findings and the interim conclusions.
+4. **Four D2 codes corrected by the protocol's own rules** (Mackay, Cox 1887, Townsend, Myers); the 1860s H6 share in `fourth_pivot.csv` is 0.44, not 0.56.
+5. **Not reached:** the 5,628 hit-level rows in the 28 November browser tab (closed).
+6. **Not borrowed:** no lending copy.
+
+## 2026-11-30 (afternoon) — Data model v2: design note
+
+Committed the `datapackage.json` generator (`scripts/make_datapackage.py`); CI now checks that the JSON matches it. Audited the numbering record for the redesign and wrote `docs/design/data-model-v2.md` (proposal, not yet converted). Findings: evidence is recorded per book, not per number (209 of 279 numbering rows have a quote, 71 have pages); only one multi-valued slot cell (Cantù 1842); five of the thirteen expeditions have no slot; the D2 numbering attributes duplicate the slots and contradict them in two rows. Chepmell (1857) prints Gibbon's seven with the nine in parentheses, and the slots hold only the seven. Myers, *General History* (1889): D2 has the fifth as Damietta, the slots have no fifth; needs a reread. Country is coded twice (`works.country`, `attributes.country_pub`); `access` and `how_verified` are identical in 157 rows. The browser tools were unavailable this session, so the 5,628 tab-4 hits are still not saved.
+
 ## 2026-11-30 — Opening the black box: browser code, schema and validation, a start page
 
 Branch `data-infrastructure`.
@@ -166,6 +199,13 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 ## Next
 
+- [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
+- [ ] Step 6, remainder: Barker, Gibbon, Saint-Allais, Chambers (no text layer), the *Complément* (MDZ), the Gallica items (Furetière 1701, the 1820 programme, the 1834 *Précis*); Caillot H6; Courtin C 5, D 6, B 6, L1
+- [x] Step 5, Strand C blind sweep 1750-1822 in archive.org and MDZ (2 December)
+- [ ] Strand C in Gallica when its bot check is gone; d'Éon 1774 after the sixth
+- [x] Gregory 1790 chapter text: is Tunis seventh? (2 December: no; Tunis unnumbered, Damietta absent; recoded `other`)
+- [ ] Rerun the D2 archive.org sweeps (`scripts/browser/archiveorg_d2.js`) and save the hit-level rows this time
+
 - [ ] Rename the repository to drop the trailing hyphen
 - [ ] Regenerate and commit `data/wikipedia/`, `data/ledger/`, their scripts, and standalone `site/` pages
 - [x] Dictionary chain at full text (search protocol, Strand A), French and English: 34 entries, `data/strand_a/` (10 November)
@@ -191,15 +231,17 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Avendaño (1846): contents of the fourth to sixth
 - [ ] How the eight reached English: translations of Bouillet, Cantù, Duruy; British school texts 1850–1900 (lead: Picot, *Historical Narrations in French*, 1846, reuses Bouillet's paragraph). D2: Greene 1851 (from Rendu), White and Beale 1858 (sources unknown)
 - [ ] D2 leftovers: case-insensitive headword pass on Johnson's 1876/1881, Chambers's 1888/1923, New International 1917, Americana 1904, Everyman's; the December 1917 "ninth crusade" newspaper cluster; Irish school books; EB 1938/1944 and Lamb (lending copies)
-- [ ] Decide whether the D2 attribute fields become `works.csv` columns (author)
+- [x] Decide whether the D2 attribute fields become `works.csv` columns (2 December: no, own 1:1 table; numbering codes derived)
+- [x] Approve or amend data model v2 (`docs/design/data-model-v2.md`, decisions A–E), then convert (2 December: built)
+- [x] Reread Myers, *General History* (1889 text; 1906 or 1921 printing): is the Fifth identified? (2 December: no; eight stated, Fifth to Eighth unidentified, r42)
 - [x] Charles Mills, *History of the Crusades* (1820): does he call his count nine anywhere? (28 November, D2: no; L1 8 and Tunis-Edward as the unnumbered last; the ninth is Russell's, 1831)
-- [ ] Hand-code the 22 rows in `data/numberings_unparsed.csv` (regenerated 28 November evening; several are totals only, four are D2 ninth-only rows)
-- [ ] Build `data/evidence.csv` from the review doc's quotations
+- [x] Hand-code the 22 rows in `data/numberings_unparsed.csv` (2 December: converted to claims; Kugler 1880 left for a reread)
+- [ ] Raise claim-level evidence (`evidence_scope = claim`, 131 of 1,174 on 2 December): add phrase and locator whenever a book is reopened (replaces the planned `evidence.csv`)
 - [ ] Split the grouped Dutch row into separate works
 - [x] Reconcile the ledger and the strand tables with `data/works.csv` / `numberings.csv` (28 November: `works.csv` is the single source; ledger mapped, not yet generated from it)
 - [x] EB9 (1877) and EB11 (1911): is Edward inside the last number? (28 November, D2: EB9 yes, in the ninth with Tunis; EB11 no, named and excluded)
 - [ ] Genre for 66 rows (`data/reconciliation/hand_coding.csv`)
-- [ ] Add `status` values (named, unnumbered, excluded, aside) to `works.csv`, then generate the ledger from it
+- [ ] Generate the ledger from `claims.csv` (the status values now exist as claim types and counts)
 - [x] EB9 and Newman: record the middle cells of their nine (28 November, D2: both H6 4, C 5, D+F 6, B 7, L1 8, L2+E 9)
 - [ ] Wikipedia: decide the two coding questions (options in the findings note)
 - [ ] LCSH headings for the crusades, by hand

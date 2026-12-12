@@ -1,41 +1,71 @@
-# Querying the data in SQL
+# Querying the data
 
-The CSV files can be queried in place with [DuckDB](https://duckdb.org), no database to build: `pip install duckdb`, then `duckdb` at the repository root (or `python3 -c "import duckdb; print(duckdb.sql('...'))"`). Read every file with `all_varchar=true` so ids and mixed cells stay as written; cast where you need numbers. The recipes below were run against the data on 30 November 2026.
+The CSV files can be queried in place with [DuckDB](https://duckdb.org), no database to build: `pip install duckdb`, then `duckdb` at the repository root (or `python3 -c "import duckdb; print(duckdb.sql('...'))"`). Read every file with `all_varchar=true` so ids and mixed cells stay as written; cast where you need numbers. The SQL recipes below were run against the data on 2 December 2026 (data model v2).
 
-Three things to know before writing your own queries:
+Four things to know before writing your own queries:
 
-- **The slot columns are the record.** `works.H6` … `works.E` hold the ordinal each edition gives each expedition. A cell can hold two ordinals (`5;6`); use `string_split(col, ';')`. A blank cell means "no number recorded": the work may leave the expedition unnumbered, or the reader may not have reached that passage. `notes` and, for English rows, `strand_d2/attributes.csv` say which.
-- **`numberings.csv` is the long form of the same thing**, one row per work, expedition and ordinal, with `shared_with` for expeditions counted under one number. It is derived; never edit it.
-- **Not every id resolves.** `citations.cited` and `works.stemma_parent` mix work ids with names in words; old ids resolve through `works.alt_ids` and `reconciliation/id_map.csv`. `scripts/validate.py` lists what does not resolve.
+- **`claims.csv` is the record.** One row per thing a work says about the numbering: an ordinal, an unnumbered mention, an absence, a stated total. `count` separates the work's own count (`main`) from parallel counts printed in the same book (`alt`), counts it reports from others (`reported`) and passing slips (`aside`). Most questions want `count = 'main'`; questions about what a book *says anywhere* want all counts.
+- **The slot columns of `works.csv`, `numberings.csv` and `numbering_profile.csv` are derived** from the main count. Convenient for quick work, never edited. A blank slot does not mean "unnumbered": look for an `unnumbered`, `absent` or `included` claim.
+- **Evidence is per claim, but mostly inherited.** `evidence_scope = 'claim'` means the claim's own `phrase` and `locator` support it; `work` means it inherited the book-level `works.quote` at the v2 conversion. On 2 December 2026, 131 of 1,174 claims had their own evidence.
+- **Citations and the stemma link by id.** A citation points to a work (`cited_work_id`) when the record says which edition, otherwise to a person (`cited_agent_id`). Old work ids resolve through `works.alt_ids` and `reconciliation/id_map.csv`.
 
-## Who has Henry VI's expedition as the fourth, by decade (English)
+## Who has Henry VI's expedition as the fourth, by decade (English, in any of the book's own counts)
 
 ```sql
-SELECT CAST(year_sort AS INT)//10*10 AS decade, count(*) AS n,
-       string_agg(work_id, '; ' ORDER BY year_sort) AS works
-FROM read_csv('data/works.csv', all_varchar=true)
-WHERE list_contains(string_split(H6, ';'), '4') AND language = 'English'
+SELECT CAST(w.year_sort AS INT)//10*10 AS decade, count(DISTINCT c.work_id) AS works,
+       string_agg(DISTINCT c.work_id, '; ') AS ids
+FROM read_csv('data/claims.csv', all_varchar=true) c
+JOIN read_csv('data/works.csv', all_varchar=true) w USING (work_id)
+WHERE c.expedition_id = 'H6' AND c.ordinal = '4' AND c.count IN ('main', 'alt', 'alt2')
+  AND w.language = 'English'
 GROUP BY ALL ORDER BY decade;
 ```
 
-## Every number given to Edward's crusade, with what it is counted with
+## Everything said about Edward's crusade: numbered, unnumbered, inside another, absent
 
 ```sql
-SELECT w.year_sort, w.label, n.ordinal, n.shared_with, w.verification_level
-FROM read_csv('data/numberings.csv', all_varchar=true) n
+SELECT w.year_sort, w.label, c.count, c.claim_type, c.ordinal, c.label AS last, c.shared_with, c.phrase
+FROM read_csv('data/claims.csv', all_varchar=true) c
 JOIN read_csv('data/works.csv', all_varchar=true) w USING (work_id)
-WHERE n.expedition_id = 'E'
-ORDER BY CAST(w.year_sort AS INT);
+WHERE c.expedition_id = 'E'
+ORDER BY CAST(w.year_sort AS INT), c.count;
 ```
 
-## Works that cite Gibbon, and whether they use his numbers
+## Works that cite Gibbon, how, and whether they use his numbers
 
 ```sql
-SELECT c.citing_work_id, c.relation, a.fourth_identity, a.gibbon_numbers
+SELECT c.citing_work_id, c.relation, c.relation_note, p.fourth_identity, a.gibbon_numbers
 FROM read_csv('data/citations.csv', all_varchar=true) c
-LEFT JOIN read_csv('data/strand_d2/attributes.csv', all_varchar=true) a
-       ON a.work_id = c.citing_work_id
-WHERE c.cited = 'Gibbon';
+LEFT JOIN read_csv('data/numbering_profile.csv', all_varchar=true) p ON p.work_id = c.citing_work_id
+LEFT JOIN read_csv('data/strand_d2/attributes.csv', all_varchar=true) a ON a.work_id = c.citing_work_id
+WHERE c.cited_agent_id = 'gibbon-edward' OR c.cited_work_id LIKE '%gibbon%';
+```
+
+## Books that print more than one count
+
+```sql
+SELECT work_id, count,
+       string_agg(expedition_id || ' ' || ordinal, ', ' ORDER BY CAST(ordinal AS INT)) AS numbers
+FROM read_csv('data/claims.csv', all_varchar=true)
+WHERE count <> 'main' AND claim_type = 'ordinal'
+GROUP BY ALL ORDER BY work_id, count;
+```
+
+## How much of the record rests on claim-level evidence
+
+```sql
+SELECT verification_level, evidence_scope, count(*) AS claims
+FROM read_csv('data/claims.csv', all_varchar=true)
+GROUP BY ALL ORDER BY verification_level, evidence_scope;
+```
+
+## Who wrote the most works in the corpus, with Wikidata links
+
+```sql
+SELECT a.name, a.wikidata, count(*) AS works, string_agg(DISTINCT wa.role, ', ') AS roles
+FROM read_csv('data/work_agents.csv', all_varchar=true) wa
+JOIN read_csv('data/agents.csv', all_varchar=true) a USING (agent_id)
+GROUP BY ALL ORDER BY works DESC;
 ```
 
 ## How many rows each scheme family has
@@ -49,4 +79,51 @@ GROUP BY ALL ORDER BY n DESC;
 
 ## Only what was read in the book
 
-Add `AND verification_level = 'full_text'` to any query on `works.csv`. 241 of 347 rows qualify; 84 are snippet-level leads.
+Add `AND c.verification_level = 'full_text'` (claims) or `AND w.verification_level = 'full_text'` (works). Add `AND c.evidence_scope = 'claim'` to keep only claims whose own wording is recorded.
+
+## Loading into Neo4j (sketch, not run here)
+
+The v2 tables are a property graph as they stand: works, agents and expeditions are nodes; claims, authorship, citations and stemma links are relationships. Copy `data/*.csv` into Neo4j's `import/` folder, then:
+
+```cypher
+LOAD CSV WITH HEADERS FROM 'file:///works.csv' AS r
+MERGE (w:Work {id: r.work_id}) SET w.label = r.label, w.year = toInteger(r.year_sort),
+  w.language = r.language, w.family = r.scheme_family;
+LOAD CSV WITH HEADERS FROM 'file:///agents.csv' AS r
+MERGE (a:Agent {id: r.agent_id}) SET a.name = r.name, a.wikidata = r.wikidata;
+LOAD CSV WITH HEADERS FROM 'file:///expeditions.csv' AS r
+MERGE (e:Expedition {id: r.expedition_id}) SET e.label = r.label, e.start = toInteger(r.start);
+
+LOAD CSV WITH HEADERS FROM 'file:///claims.csv' AS r
+WITH r WHERE r.expedition_id IS NOT NULL
+MATCH (w:Work {id: r.work_id}), (e:Expedition {id: r.expedition_id})
+CREATE (w)-[:CLAIMS {id: r.claim_id, count: r.count, type: r.claim_type,
+  ordinal: toInteger(r.ordinal), phrase: r.phrase, evidence: r.evidence_scope}]->(e);
+
+LOAD CSV WITH HEADERS FROM 'file:///work_agents.csv' AS r
+MATCH (w:Work {id: r.work_id}), (a:Agent {id: r.agent_id})
+CREATE (a)-[:MADE {role: r.role, attribution: r.attribution}]->(w);
+
+LOAD CSV WITH HEADERS FROM 'file:///citations.csv' AS r
+MATCH (w:Work {id: r.citing_work_id})
+OPTIONAL MATCH (t:Work {id: r.cited_work_id})
+OPTIONAL MATCH (p:Agent {id: r.cited_agent_id})
+WITH w, coalesce(t, p) AS target, r WHERE target IS NOT NULL
+CREATE (w)-[:CITES {relation: r.relation, note: r.relation_note}]->(target);
+
+LOAD CSV WITH HEADERS FROM 'file:///stemma.csv' AS r
+MATCH (c:Work {id: r.child_work_id})
+OPTIONAL MATCH (pw:Work {id: r.parent_work_id})
+OPTIONAL MATCH (pa:Agent {id: r.parent_agent_id})
+WITH c, coalesce(pw, pa) AS parent, r WHERE parent IS NOT NULL
+CREATE (c)-[:DESCENDS_FROM {basis: r.basis}]->(parent);
+```
+
+Then, for example, every path by which a book that cites Gibbon reached a count Gibbon did not use:
+
+```cypher
+MATCH (w:Work)-[:CITES]->(:Agent {id: 'gibbon-edward'}),
+      (w)-[c:CLAIMS {count: 'main'}]->(e:Expedition)
+WHERE (e.id = 'H6' AND c.ordinal = 4) OR (e.id = 'F' AND c.ordinal = 6)
+RETURN w.label, w.year, e.id, c.ordinal ORDER BY w.year;
+```
