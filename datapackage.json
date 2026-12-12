@@ -221,6 +221,14 @@
        "f_medieval",
        "strand_f_citation",
        "strand_f_sweep",
+       "g_exam",
+       "g_ref",
+       "g_school",
+       "g_prog",
+       "g_scholar",
+       "g_catholic",
+       "strand_g_citation",
+       "strand_g_sweep",
        "h_ref",
        "h_school",
        "h_church",
@@ -448,6 +456,7 @@
        "strand_e",
        "strand_f",
        "michaud_editions",
+       "strand_g",
        "strand_h"
       ]
      },
@@ -2290,7 +2299,9 @@
         "papal_history",
         "propaganda",
         "calendar",
-        "source_edition"
+        "source_edition",
+        "exam_manual",
+        "programme"
        ]
       }
      },
@@ -2760,7 +2771,9 @@
         "papal_history",
         "propaganda",
         "calendar",
-        "source_edition"
+        "source_edition",
+        "exam_manual",
+        "programme"
        ]
       }
      },
@@ -2888,6 +2901,247 @@
    }
   },
   {
+   "name": "strand_g_frame",
+   "path": "data/strand_g/frame.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Strand G census frame (French diffusion of the modern eight, 1823-1914). Protocol: notes/strand-g-protocol.md.",
+   "schema": {
+    "fields": [
+     {
+      "name": "frame_id",
+      "type": "string",
+      "description": "GX exam, GR reference, GS school, GC Catholic, GP programmes, GK scholarship",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^G[XRSCPK]\\d{2,3}$"
+      }
+     },
+     {
+      "name": "frame",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "g_exam",
+        "g_ref",
+        "g_school",
+        "g_prog",
+        "g_scholar",
+        "g_catholic"
+       ]
+      }
+     },
+     {
+      "name": "author",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "work",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "editions_targeted",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "language",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "register_provisional",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "high_narrative",
+        "erudite",
+        "philosophical",
+        "lecture_compendium",
+        "school",
+        "chronology_table",
+        "reference",
+        "church_manual",
+        "popular",
+        "papal_history",
+        "propaganda",
+        "calendar",
+        "source_edition",
+        "exam_manual",
+        "programme"
+       ]
+      }
+     },
+     {
+      "name": "where_available",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "existing_work_ids",
+      "type": "list",
+      "description": "",
+      "delimiter": ";",
+      "itemType": "string",
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "to_read",
+        "read",
+        "partial",
+        "not_reached",
+        "merged",
+        "prior_known"
+       ]
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "tier",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "1",
+        "2",
+        "3"
+       ]
+      }
+     },
+     {
+      "name": "read_plan",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "full",
+        "sample",
+        "listed_unread",
+        "check"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "frame_id"
+   }
+  },
+  {
+   "name": "strand_g_work_attrs",
+   "path": "data/strand_g/work_attrs.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Strand G work attributes, coded from title page and imprint before the crusade passage is read.",
+   "schema": {
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "unique": true
+      },
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "frame_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "strand_g_frame",
+       "field": "frame_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "register",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "high_narrative",
+        "erudite",
+        "philosophical",
+        "lecture_compendium",
+        "school",
+        "chronology_table",
+        "reference",
+        "church_manual",
+        "popular",
+        "papal_history",
+        "propaganda",
+        "calendar",
+        "source_edition",
+        "exam_manual",
+        "programme"
+       ]
+      }
+     },
+     {
+      "name": "audience",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "confession",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "catholic",
+        "protestant",
+        "none_stated",
+        "unknown"
+       ]
+      }
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "work_id"
+   }
+  },
+  {
    "name": "strand_h_frame",
    "path": "data/strand_h/frame.csv",
    "profile": "tabular-data-resource",
@@ -2959,7 +3213,9 @@
         "papal_history",
         "propaganda",
         "calendar",
-        "source_edition"
+        "source_edition",
+        "exam_manual",
+        "programme"
        ]
       }
      },
@@ -3082,7 +3338,9 @@
         "papal_history",
         "propaganda",
         "calendar",
-        "source_edition"
+        "source_edition",
+        "exam_manual",
+        "programme"
        ]
       }
      },
