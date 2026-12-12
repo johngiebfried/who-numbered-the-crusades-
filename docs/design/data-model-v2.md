@@ -1,5 +1,7 @@
 # Data model v2: design note
 
+> Since 12 December 2026 `expedition_id` is `referent_id` and bundles are single claims on author-defined referents (schema option 2). See `docs/CODEBOOK.md` and `docs/DECISIONS.md`.
+
 Status: **built, 2 December 2026** (proposal of 30 November; decisions A–E taken as recommended, by the author's leave). Section 8 records where the build departs from the proposal. Findings of the conversion: `notes/findings/2026-12-data-model-v2.md`.
 
 ## 1. What is wrong with v1

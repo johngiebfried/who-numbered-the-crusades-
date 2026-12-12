@@ -87,12 +87,12 @@ One row per assertion a work makes about the numbering of the crusades. Since 2 
 | `claim_id` | `c00001` … Stable |
 | `work_id` | The work (edition read) |
 | `count` | `main` = the work's own count. `alt`, `alt2` = a parallel count printed in the same work (Chepmell 1857's nine in parentheses beside Gibbon's seven; Adams 1883's narrative against its tables). `reported` = a count the work attributes to others ("sometimes called the Ninth"). `aside` = an ordinal used once, outside the work's count (Howells 1896's "Ninth Crusade" for 1202–04) |
-| `expedition_id` | One of the thirteen in `expeditions.csv`. Blank for `total` claims and for referents outside the list (then `referent_text`) |
+| `referent_id` | What the claim is about, from `referents.csv` (since 12 December 2026; was `expedition_id`). One of the thirteen expedition codes, or an R-code: an `author_defined` bundle (one claim for "the sixth" = D + F + B), an `event` with no standard code, a `unit` inside one expedition, or a `series` behind a bare total. Blank when the referent is not identified (then `referent_text`) and for totals whose series is not recorded |
 | `claim_type` | `ordinal` (this expedition is the Nth); `unnumbered` (named in a numbered sequence, no number); `included` (told inside another expedition, named in `shared_with`, with no number of its own); `absent` (the account was read and the expedition is not there); `unread` (the entry for this ordinal exists but was not read: a known gap); `total` (the work says there were N crusades) |
 | `ordinal` | Integer. Required for `ordinal`, `total` and `unread` |
 | `label` | `last` when the work calls it the last crusade ("huitième et dernière", "the Ninth and last") |
-| `shared_with` | Expeditions counted under the same ordinal in the same count, `;`-separated; for `included` claims, the container |
-| `referent_text` | What the ordinal refers to when it is not one of the thirteen ("crusade projected at the Second Council of Lyons (1274)", "crusade of 1101") or is not identified ("one of 'the last four expeditions' (after 1212), not identified") |
+| `shared_with` | For `included` claims, the container. For a claim on an `author_defined` referent, the expeditions it comprises, `;`-separated: a check column kept for one release, then dropped. Blank otherwise. A bundle is never coded as several claims tied by `shared_with` any more |
+| `referent_text` | The referent in the coder's words. Required when `referent_id` is blank: not identified ("one of 'the last four expeditions' (after 1212), not identified") or unverified. Kept as a description on the rows converted to referents on 12 December |
 | `phrase` | The wording as printed. Short; post-1930 works a few words only |
 | `locator` | Page, section, entry or contents line |
 | `evidence_scope` | `claim` = `phrase`/`locator` support this row. `work` = the row inherited the book-level evidence (`works.quote`, `pages`) at the v2 conversion; the gap is counted, not hidden |
@@ -100,13 +100,33 @@ One row per assertion a work makes about the numbering of the crusades. Since 2 
 | `checked_on`, `coder` | Date; who coded it (blank = not recorded, all v1 rows) |
 | `notes` | Free text; `v1 …` notes record what the conversion did |
 
-Rules checked by `validate.py`: an `ordinal` claim needs `expedition_id` or `referent_text`; `unnumbered`, `absent` and `included` claims need `expedition_id`; a `total` has none; no duplicates.
+Rules checked by `validate.py`: an `ordinal` claim needs `referent_id` or `referent_text`; `unnumbered`, `absent` and `included` claims need a standard `referent_id`; a `total` points at a `series` referent or at none, and only a total points at a series; `shared_with` on a bundle claim equals its `comprises` links, and appears elsewhere only on `included` claims; no expedition gets the same ordinal twice in one count once bundles are expanded; no duplicates.
+
+## referents.csv and referent_links.csv (schema option 2, 12 December 2026)
+
+What a claim can point at. Converted by `scripts/migrate_referents_2026_12_12.py`; edit by hand from now on. New referents take the next free R-code; ids are never reused.
+
+| Field | Meaning |
+|---|---|
+| `referent_id` | The thirteen expedition codes (kind `standard`; dates must match `expeditions.csv`), or `R0001` … |
+| `kind` | `standard`; `author_defined` (a grouping or split one author made: Moréri's sixth = D + F + B, Hübner 1697's fourth = F + L1); `event` (no standard code: 1101, the Albigensian crusade, the crusade projected at Lyon in 1274); `unit` (a part of one expedition: Barbarossa's and Richard and Philip's parts of the Third); `series` (the crusades behind a bare total: Jurieu's eight) |
+| `label`, `start`, `end` | Plain name and years |
+| `theatre` | `levant`, `egypt`, `constantinople`, `iberia`, `languedoc`, `tunis`, `aegean`, `balkans`. Blank for bundles (see their links) |
+| `target` | `muslims`, `christians`, `heretics` (replaces the note tag `[R:target=...]`) |
+| `defined_in` | The work that makes an `author_defined` or `series` referent. One author_defined referent per work, count and ordinal: two works with the same bundle get two referents |
+| `notes` | |
+
+`referent_links.csv`: `referent_id`, `relation`, `other_id`, `notes`. `comprises` (a bundle and the expeditions in it; at least two), `part_of` (a unit and its expedition; required for units), `overlaps` (partial overlap, no containment), `same_as` (an author_defined referent that turns out to equal a standard one).
+
+How bundles reach the slot tables: a claim on an `author_defined` referent fills the slot of every standard expedition it `comprises`, with `shared_with` = the others (`scripts/referents_lib.py`, `expand`). Claims on events, units and series fill no slot. In SQL, the `claim_exp` view in `docs/QUERIES.md` does the same.
+
+`reconciliation/claim_merges.csv`: the 129 claims retired when the bundles became single claims, with the claim that replaced each.
 
 ## numberings.csv and numbering_profile.csv (derived)
 
 Both written by `scripts/derive_from_claims.py`; never edit them.
 
-`numberings.csv`: one row per ordinal claim of the `main` count that names an expedition, all thirteen expeditions (v1 had only the eight slots). `work_id`, `expedition_id`, `ordinal`, `shared_with` (`;`-separated), `source` (the `claim_id`).
+`numberings.csv`: one row per expedition numbered by an ordinal claim of the `main` count, all thirteen expeditions (v1 had only the eight slots), bundles expanded. `work_id`, `expedition_id`, `ordinal`, `shared_with` (`;`-separated), `source` (the `claim_id`), `referent_id` (the expedition itself, or the bundle that comprises it).
 
 `numbering_profile.csv`: one row per work with claims. `fourth_identity`, `fifth_identity`, `edward_status`, `ninth_referent` with the values of the D2 protocol (rules 2 and 3, listed under Strand D2 below), computed by the rules in the script header; `counts` (which counts the work has), `highest_main_ordinal`, `stated_total`. Blank fourth or fifth = not read (the work was read only for the ninth, or an `unread` claim covers that ordinal); blank Edward = no claim on E.
 

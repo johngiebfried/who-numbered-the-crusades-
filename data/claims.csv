@@ -1,5 +1,5 @@
-claim_id,work_id,count,expedition_id,claim_type,ordinal,label,shared_with,referent_text,phrase,locator,evidence_scope,verification_level,checked_on,coder,notes
-c00001,1140-orderic-vitalis,main,,ordinal,3,,,Bohemond's expedition of 1107,,,work,secondary,,,"v1: Calls the 1107 expedition the ""third expedition"""
+claim_id,work_id,count,referent_id,claim_type,ordinal,label,shared_with,referent_text,phrase,locator,evidence_scope,verification_level,checked_on,coder,notes
+c00001,1140-orderic-vitalis,main,R0003,ordinal,3,,,Bohemond's expedition of 1107,,,work,secondary,,,"v1: Calls the 1107 expedition the ""third expedition"""
 c00002,1550-carion-bullinger,main,,total,12,,,,,,work,secondary,,,"v1: Twelve crusades, the Third counted as three"
 c00003,1590-etienne-pasquier,main,,total,6,,,,,,work,unverified,,,v1: Six
 c00004,1639-thomas-fuller,main,H6,ordinal,6,,,,6. VOYAGE under Henry Duke of Saxonie,"Chronologicall Table, leaf n319",claim,full_text,2026-12-05,Claude,
@@ -8,7 +8,7 @@ c00006,1639-thomas-fuller,main,D,ordinal,8,,,,8. VOYAGE under Andrew King of Hun
 c00007,1639-thomas-fuller,main,F,ordinal,9,,,,"9. VOYAGE under Frederick, who crowned himself King of Jerusalem","Chronologicall Table, leaf n321",claim,full_text,2026-12-05,Claude,
 c00008,1639-thomas-fuller,main,B,ordinal,10,,,,10. VOYAGE under Theobald King of Navarre,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,"Fuller numbers the two halves of the Barons' Crusade separately: Theobald 10, Richard of Cornwall 11"
 c00009,1639-thomas-fuller,main,L1,ordinal,12,,,,12. VOYAGE under S. Lewis King of France,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,
-c00010,1639-thomas-fuller,main,L2,ordinal,13,,E,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
+c00010,1639-thomas-fuller,main,R0012,ordinal,13,,L2;E,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
 c00011,1675-louis-maimbourg,main,H6,ordinal,4,,,,,,work,contents,,,
 c00012,sr-1686-maimbourg-croisades-2,main,H6,ordinal,4,,,,,,work,snippet,2026-11-23,,
 c00013,sa-1689-moreri,main,L2,ordinal,8,last,,,HUITIEME & DERNIERE CROISADE. L'an 1255. les Venitiens & les Genois qui étoient en Syrie se firent une cruelle guerre ... le dessein d'une nouvelle Croisade,art. CROISADE (leaf n430),claim,full_text,2026-12-05,Claude,v1 stated_count: 8 (sections)
@@ -22,48 +22,39 @@ c00020,sa-1708-furetiere,main,E1,ordinal,1,,,,,,work,snippet,2026-11-10,,from v1
 c00021,sa-1708-furetiere,main,,total,8,,,,On compte huit Croisades.,,claim,snippet,2026-11-10,,v1 stated_count
 c00022,1709-g-c-muller,main,,total,5,,,,,,work,unverified,,,v1: Five
 c00023,sr-1724-lenfant-concile-pise,main,H6,ordinal,5,,,,On rapporte à l'an 1195 une cinquième Croisade ordonnée par Celestin III. Les Chrétiens y reprirent Antioche,"Livre IV, § XVI[I], p. 65",claim,full_text,2026-12-05,Claude,
-c00024,sr-1724-lenfant-concile-pise,main,C,ordinal,6,,D,,Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième,"Livre IV, § XVII, pp. 65-66",claim,full_text,2026-12-05,Claude,"Innocent III's crusade from Zara and Constantinople through Lateran IV and its continuation under Honorius III and Gregory IX, one sixth"
+c00024,sr-1724-lenfant-concile-pise,main,R0013,ordinal,6,,C;D,,Cette Croisade fut continuée sous Honoré III ... puis sous Grégoire IX ... C'est la Sixième … Cette Croisade fut continuée sous Honoré III Successeur d'Innocent ... C'est la Sixième,"Livre IV, § XVII, pp. 65-66",claim,full_text,2026-12-05,Claude,"Innocent III's crusade from Zara and Constantinople through Lateran IV and its continuation under Honorius III and Gregory IX, one sixth"
 c00025,sr-1724-lenfant-concile-pise,main,L1,ordinal,7,,,,La Septième fut ordonnée par Innocent IV dans le Concile de Lyon tenu en 1245. Louis IX ... y alla,"Livre IV, § XVIII, p. 66",claim,full_text,2026-12-05,Claude,
 c00026,sr-1724-lenfant-concile-pise,main,L2,ordinal,8,last,,,La huitième Croisade se fit par ordre de Clement IV en 1268 ... Louis IX fit encore le voyage ... Il y mourut en 1270,"Livre IV, § XIX, p. 66",claim,full_text,2026-12-05,Claude,
 c00027,sa-1727-furetiere,main,E1,ordinal,1,,,,,,work,snippet,2026-11-10,,from v1 highest_ordinal '1'
 c00028,sa-1727-furetiere,main,,total,8,,,,On compte huit Croisades.,,claim,snippet,2026-11-10,,v1 stated_count
 c00029,sa-1728-chambers,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00030,sa-1728-chambers,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00031,sa-1728-chambers,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00032,sa-1728-chambers,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00033,sa-1728-chambers,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00031,sa-1728-chambers,main,R0014,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00034,sa-1728-chambers,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00035,sa-1728-chambers,main,L2,ordinal,8,,,,,,work,full_text,2026-11-10,,
 c00036,sa-1728-chambers,main,,total,8,,,,They reckon eight Croisades for the Conquest of the Holy Land,,claim,full_text,2026-11-10,,v1 stated_count
 c00037,sa-1732-moreri,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00038,sa-1732-moreri,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00039,sa-1732-moreri,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00040,sa-1732-moreri,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00041,sa-1732-moreri,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00039,sa-1732-moreri,main,R0015,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00042,sa-1732-moreri,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00043,sa-1732-moreri,main,L2,ordinal,8,last,,,HUITIE'ME ET DERNIERE CROISADE,,claim,full_text,2026-11-10,,v1 stated_count: 8 (sections)
 c00044,sa-1740-trevoux,main,,total,8,,,,On compte huit Croisades pour la conquête de la Terre-Sainte,,claim,snippet,2026-11-10,,v1 stated_count
 c00045,sa-1743-trevoux,main,H6,ordinal,4,,,,,,work,snippet,2026-11-10,,
 c00046,sa-1743-trevoux,main,C,ordinal,5,,,,,,work,snippet,2026-11-10,,
-c00047,sa-1743-trevoux,main,D,ordinal,6,,F;B,,,,work,snippet,2026-11-10,,
-c00048,sa-1743-trevoux,main,F,ordinal,6,,D;B,,,,work,snippet,2026-11-10,,
-c00049,sa-1743-trevoux,main,B,ordinal,6,,D;F,,,,work,snippet,2026-11-10,,
+c00047,sa-1743-trevoux,main,R0016,ordinal,6,,D;F;B,,,,work,snippet,2026-11-10,,
 c00050,sa-1743-trevoux,main,L1,ordinal,7,,,,,,work,snippet,2026-11-10,,
 c00051,sa-1743-trevoux,main,L2,ordinal,8,,,,,,work,snippet,2026-11-10,,
 c00052,sa-1743-trevoux,main,,total,8,,,,On compte huit Croisades pour la conquête de la Terre-Sainte,,claim,snippet,2026-11-10,,v1 stated_count
 c00053,sa-1752-trevoux,main,H6,ordinal,4,,,,,,work,snippet,2026-11-10,,
 c00054,sa-1752-trevoux,main,C,ordinal,5,,,,,,work,snippet,2026-11-10,,
-c00055,sa-1752-trevoux,main,D,ordinal,6,,F;B,,,,work,snippet,2026-11-10,,
-c00056,sa-1752-trevoux,main,F,ordinal,6,,D;B,,,,work,snippet,2026-11-10,,
-c00057,sa-1752-trevoux,main,B,ordinal,6,,D;F,,,,work,snippet,2026-11-10,,
+c00055,sa-1752-trevoux,main,R0017,ordinal,6,,D;F;B,,,,work,snippet,2026-11-10,,
 c00058,sa-1752-trevoux,main,L1,ordinal,7,,,,,,work,snippet,2026-11-10,,
 c00059,sa-1752-trevoux,main,L2,ordinal,8,,,,,,work,snippet,2026-11-10,,
 c00060,sa-1752-trevoux,main,,total,8,,,,,,work,snippet,2026-11-10,,v1 stated_count
 c00061,sr-1755-velly-histoire-france,main,L1,ordinal,5,,,,,,work,snippet,2026-11-23,,
 c00062,sa-de-1756-broughton-lexicon,main,H6,ordinal,4,,,,,,work,full_text,2026-11-27,,
 c00063,sa-de-1756-broughton-lexicon,main,C,ordinal,5,,,,,,work,full_text,2026-11-27,,
-c00064,sa-de-1756-broughton-lexicon,main,D,ordinal,6,,F,,,,work,full_text,2026-11-27,,
-c00065,sa-de-1756-broughton-lexicon,main,F,ordinal,6,,D,,,,work,full_text,2026-11-27,,
+c00064,sa-de-1756-broughton-lexicon,main,R0018,ordinal,6,,D;F,,,,work,full_text,2026-11-27,,
 c00066,sa-de-1756-broughton-lexicon,main,L1,ordinal,7,,,,,,work,full_text,2026-11-27,,
 c00067,sr-1758-fleury-rondet-table,main,D,ordinal,6,,,,1217. Sixième croisade. 17. Alcaçar en Portugal prise sur les Maures par les croisés ... Prise de Damiette par les croisés,"chronological table, LXXVII.17",claim,full_text,2026-12-05,Claude,
 c00068,sa-1759-moreri,main,L2,ordinal,8,,,,,,work,snippet,2026-11-10,,
@@ -71,9 +62,7 @@ c00069,sa-1771-eb1,main,E1,ordinal,1,,,,,,work,full_text,2026-11-09,,from v1 hig
 c00070,sa-1771-eb1,main,,total,8,,,,They reckon eight croisades for the conquest of the holy land,,claim,full_text,2026-11-09,,v1 stated_count
 c00071,sa-1771-trevoux,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00072,sa-1771-trevoux,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00073,sa-1771-trevoux,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00074,sa-1771-trevoux,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00075,sa-1771-trevoux,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00073,sa-1771-trevoux,main,R0019,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00076,sa-1771-trevoux,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00077,sa-1771-trevoux,main,L2,ordinal,8,,,,,,work,full_text,2026-11-10,,
 c00078,sa-1771-trevoux,main,,total,8,,,,On compte huit Croisades pour la conquête de la Terre Sainte.,,claim,full_text,2026-11-10,,v1 stated_count
@@ -84,12 +73,9 @@ c00082,sb-1771-koch-tableau,main,L1,ordinal,7,,,,"La feptieme enfin, en 1248 par
 c00083,sb-1771-koch-tableau,main,,total,7,,,,"On en compte proprement fept de ces expéditions, entreprifes en Orient","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,v1 stated_count
 c00084,sa-1778-eb2,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00085,sa-1778-eb2,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00086,sa-1778-eb2,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00087,sa-1778-eb2,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00088,sa-1778-eb2,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00086,sa-1778-eb2,main,R0020,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00089,sa-1778-eb2,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
-c00090,sa-1778-eb2,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-10,,
-c00091,sa-1778-eb2,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-10,,
+c00090,sa-1778-eb2,main,R0021,ordinal,8,,L2;E,,,,work,full_text,2026-11-10,,
 c00092,sa-1778-eb2,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-10,,v1 stated_count
 c00093,1788-edward-gibbon,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c00094,1788-edward-gibbon,main,D,ordinal,5,,,,,,work,full_text,2026-11-14,,
@@ -107,12 +93,9 @@ c00105,sb-de-1792-herder-ideen,main,D,ordinal,5,,,,,,work,snippet,2026-11-23,,
 c00106,sb-de-1795-puetter-grundriss,main,C,ordinal,5,,,,,,work,snippet,2026-11-23,,
 c00107,sa-1797-eb3,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00108,sa-1797-eb3,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00109,sa-1797-eb3,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00110,sa-1797-eb3,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00111,sa-1797-eb3,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00109,sa-1797-eb3,main,R0022,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00112,sa-1797-eb3,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
-c00113,sa-1797-eb3,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-10,,
-c00114,sa-1797-eb3,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-10,,
+c00113,sa-1797-eb3,main,R0023,ordinal,8,,L2;E,,,,work,full_text,2026-11-10,,
 c00115,sa-1797-eb3,main,,total,8,,,,,,work,full_text,2026-11-10,,v1 stated_count
 c00116,sd2-1801-tytler-elements,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00117,sd2-1801-tytler-elements,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
@@ -128,9 +111,7 @@ c00126,sa-1808-rees,main,L2,ordinal,9,,,,"The ninth, and laft, crufade was renew
 c00127,sb-1808-heeren-villers,main,E1,ordinal,1,,,,,,work,full_text,2026-11-13,,from v1 highest_ordinal '1'
 c00128,sa-1810-eb4,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00129,sa-1810-eb4,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00130,sa-1810-eb4,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-13,,
-c00131,sa-1810-eb4,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-13,,
-c00132,sa-1810-eb4,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
+c00130,sa-1810-eb4,main,R0024,ordinal,6,,D;F;B,,,,work,full_text,2026-11-13,,
 c00133,sa-1810-eb4,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00134,sa-1810-eb4,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00135,sa-1810-eb4,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-13,,v1 stated_count
@@ -143,9 +124,7 @@ c00141,1812-edward-gibbon-trans-guizot,main,C,ordinal,4,,,,,,work,contents,,,
 c00142,1812-edward-gibbon-trans-guizot,main,D,ordinal,5,,,,,,work,contents,,,
 c00143,sa-1815-eb5,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00144,sa-1815-eb5,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00145,sa-1815-eb5,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-13,,
-c00146,sa-1815-eb5,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-13,,
-c00147,sa-1815-eb5,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
+c00145,sa-1815-eb5,main,R0025,ordinal,6,,D;F;B,,,,work,full_text,2026-11-13,,
 c00148,sa-1815-eb5,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00149,sa-1815-eb5,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00150,sa-1815-eb5,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-13,,v1 stated_count
@@ -167,8 +146,7 @@ c00165,sd2-1818-hallam-middle-ages,main,C,ordinal,4,,,,,,work,full_text,2026-11-
 c00166,sd2-1818-hallam-middle-ages,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
 c00167,1820-charles-mills,main,H6,ordinal,4,,,,CHAP. III. THE FOURTH AND FIFTH CRUSADES. … Pope Celestine III. promotes a crusade .... It is embraced by Germany,"vol. 2, contents, ch. III (archive.org in.ernet.dli.2015.110073, djvu text)",claim,full_text,2026-12-02,Claude,
 c00168,1820-charles-mills,main,C,ordinal,5,,,,The establishment of the Latins in Constantinople was the important though unlooked for issue of the fifth crusade,"vol. 2, ch. III (archive.org in.ernet.dli.2015.110073, djvu text)",claim,full_text,2026-12-02,Claude,
-c00169,1820-charles-mills,main,D,ordinal,6,,F,,CHAP. IV. THE SIXTH CRUSADE. State of the East during the fifth Crusade,"vol. 2, contents, ch. IV (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,
-c00170,1820-charles-mills,main,F,ordinal,6,,D,,"CHAP. IV. THE SIXTH CRUSADE … The recovery of the Sepulchre, and other advantageous results of his Crusade","vol. 2, contents, ch. IV (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,
+c00169,1820-charles-mills,main,R0026,ordinal,6,,D;F,,"CHAP. IV. THE SIXTH CRUSADE. State of the East during the fifth Crusade … CHAP. IV. THE SIXTH CRUSADE … The recovery of the Sepulchre, and other advantageous results of his Crusade","vol. 2, contents, ch. IV (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,
 c00171,1820-charles-mills,main,B,ordinal,7,,,,"CHAP. V. THE SEVENTH AND EIGHTH CRUSADES. Royal controversies in Palestine .... Council of Spoletto … the public letter of Richard, earl of Cornwall","vol. 2, ch. V (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,
 c00172,1820-charles-mills,main,L1,ordinal,8,,,,CHAP. V. THE SEVENTH AND EIGHTH CRUSADES,"vol. 2, ch. V (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,
 c00173,1820-charles-mills,main,E,unnumbered,,last,,,"CHAP. VI. THE LAST CRUSADE, AND THE LOSS OF THE HOLY LAND. State of Palestine after the eighth Crusade","vol. 2, contents, ch. VI (archive.org in.ernet.dli.2015.110073)",claim,full_text,2026-12-02,Claude,v1 strand_d2 edward_status=last_unnumbered
@@ -179,9 +157,7 @@ c00177,sb-1820-desmichels-trognon-tableau-sommaire,main,L2,ordinal,7,,,,,,work,f
 c00178,1823-friedrich-von-raumer,main,F,unnumbered,,,,,Der Kreuzzug Friedrichs II,,claim,full_text,,,
 c00179,sa-1823-eb6,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00180,sa-1823-eb6,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00181,sa-1823-eb6,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-13,,
-c00182,sa-1823-eb6,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-13,,
-c00183,sa-1823-eb6,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
+c00181,sa-1823-eb6,main,R0027,ordinal,6,,D;F;B,,,,work,full_text,2026-11-13,,
 c00184,sa-1823-eb6,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00185,sa-1823-eb6,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00186,sa-1823-eb6,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-13,,v1 stated_count
@@ -193,9 +169,7 @@ c00191,sb-1823-desmichels-tableau-chronologique,main,L2,ordinal,8,last,,,Huitiè
 c00192,sb-1823-loriquet-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade,,claim,snippet,2026-11-23,,
 c00193,sa-1824-courtin,main,H6,ordinal,4,,,,"La 4e croisade. Au bruit de ces dissensions, le successeur de Grégoire VIII, Célestin III",p. 423 (Google Books o0FnAAAAcAAJ text view from PA423),claim,full_text,2026-12-02,Claude,
 c00194,sa-1824-courtin,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00195,sa-1824-courtin,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00196,sa-1824-courtin,main,F,ordinal,6,,D;B,,"ce fut son successeur, Henri [Honorius] III, qui fit exécuter cette 6e croisade. L'empereur Frédéric II, fils de Henri VI",p. 423 (Google Books o0FnAAAAcAAJ text view from PA423),claim,full_text,2026-12-02,Claude,OCR 'Henri III' for Honorius III
-c00197,sa-1824-courtin,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00195,sa-1824-courtin,main,R0028,ordinal,6,,D;F;B,,"ce fut son successeur, Henri [Honorius] III, qui fit exécuter cette 6e croisade. L'empereur Frédéric II, fils de Henri VI",p. 423 (Google Books o0FnAAAAcAAJ text view from PA423),claim,full_text,2026-12-02,Claude,OCR 'Henri III' for Honorius III
 c00198,sa-1824-courtin,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00199,sa-1824-courtin,main,L2,ordinal,8,,,,"la prise de Ptolémaïs, qui termina d'une manière si sanglante la huitième de ces guerres saintes",p. 422 (Google Books o0FnAAAAcAAJ text view from PA422),claim,full_text,2026-12-02,Claude,
 c00200,sa-1824-courtin,main,,total,8,,,,On compte communément huit croisades,,claim,full_text,2026-11-10,,v1 stated_count
@@ -236,16 +210,13 @@ c00234,sd2-1830-james-chivalry,main,E,unnumbered,,,,,,,work,full_text,2026-11-28
 c00235,sd2-1830-keightley-outlines,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00236,sd2-1830-keightley-outlines,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00237,sd2-1830-keightley-outlines,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
-c00238,sd2-1830-stebbing-chivalry,main,H6,ordinal,4,,C,,,,work,full_text,2026-11-28,,
-c00239,sd2-1830-stebbing-chivalry,main,C,ordinal,4,,H6,,,,work,full_text,2026-11-28,,
-c00240,sd2-1830-stebbing-chivalry,main,D,ordinal,5,,F,,,,work,full_text,2026-11-28,,
-c00241,sd2-1830-stebbing-chivalry,main,F,ordinal,5,,D,,,,work,full_text,2026-11-28,,
+c00238,sd2-1830-stebbing-chivalry,main,R0029,ordinal,4,,H6;C,,,,work,full_text,2026-11-28,,
+c00240,sd2-1830-stebbing-chivalry,main,R0030,ordinal,5,,D;F,,,,work,full_text,2026-11-28,,
 c00242,sd2-1830-stebbing-chivalry,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00243,sd2-1830-stebbing-chivalry,main,L2,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00244,sd2-1830-turner-middle-ages,main,L2,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00245,sd2-1830-turner-middle-ages,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
-c00246,sd-1831-russell-palestine,main,L2,ordinal,9,,E,,Ninth Crusade — Louis IX. and Edward I. — Death of Louis — Successes of Edward,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
-c00247,sd-1831-russell-palestine,main,E,ordinal,9,,L2,,Ninth Crusade — Louis IX. and Edward I. — Death of Louis — Successes of Edward,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c00246,sd-1831-russell-palestine,main,R0031,ordinal,9,,L2;E,,Ninth Crusade — Louis IX. and Edward I. — Death of Louis — Successes of Edward,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
 c00248,sd2-1831-americana-chron-table,main,E1,ordinal,1,,,,First Crusade,,claim,full_text,2026-11-28,,
 c00249,sd2-1831-americana-chron-table,main,E2,ordinal,3,,,,Third crusade,,claim,full_text,2026-11-28,,with Conrad III (1147)
 c00250,sd2-1831-americana-chron-table,main,E3,ordinal,4,,,,"Fourth crusade (Richard I, Coeur de Lion, Philip Augustus of France, emperor Frederic)",,claim,full_text,2026-11-28,,
@@ -255,8 +226,8 @@ c00253,sd2-1831-americana-chron-table,main,F,ordinal,8,,,,,,work,full_text,2026-
 c00254,sd2-1831-americana-chron-table,main,B,ordinal,9,,,,Ninth crusade (Thibaut),,claim,full_text,2026-11-28,,
 c00255,sd2-1831-americana-chron-table,main,L1,unnumbered,,last,,,Last crusade (Louis IX),,claim,full_text,2026-11-28,,
 c00256,sd2-1831-americana-chron-table,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
-c00257,sd2-1831-americana-chron-table,main,,ordinal,2,,,crusade of 1101,Second crusade,,claim,full_text,2026-11-28,,placed after Henry I's accession
-c00258,sd2-1831-americana-chron-table,main,,ordinal,6,,,Albigensian crusade,Crusade against the Albigenses (the sixth),,claim,full_text,2026-11-28,,
+c00257,sd2-1831-americana-chron-table,main,R0002,ordinal,2,,,crusade of 1101,Second crusade,,claim,full_text,2026-11-28,,placed after Henry I's accession
+c00258,sd2-1831-americana-chron-table,main,R0006,ordinal,6,,,Albigensian crusade,Crusade against the Albigenses (the sixth),,claim,full_text,2026-11-28,,
 c00259,sb-de-1833-stuve-leitfaden,main,L1,ordinal,5,,,,,,work,snippet,2026-11-23,,
 c00260,1834-damen-conversations-lexikon,main,D,ordinal,4,,,,,,work,full_text,,,
 c00261,1834-damen-conversations-lexikon,main,F,ordinal,5,,,,,,work,full_text,,,
@@ -285,9 +256,7 @@ c00283,1835-david-levi-alvares,main,L1,ordinal,6,,,,,,work,snippet,,,
 c00284,pn-fr-1835-academie-6,main,E1,ordinal,1,,,,,,work,full_text,2026-11-13,,from v1 highest_ordinal '1'
 c00285,sa-1835-conversation,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00286,sa-1835-conversation,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00287,sa-1835-conversation,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00288,sa-1835-conversation,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00289,sa-1835-conversation,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00287,sa-1835-conversation,main,R0032,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00290,sa-1835-conversation,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00291,sa-1835-conversation,main,L2,ordinal,8,last,,,Huitième et dernière croisade (1255 à 1291),,claim,full_text,2026-11-10,,v1 stated_count: 8 (headings)
 c00292,sb-1835-delavigne-manuel,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
@@ -298,8 +267,7 @@ c00296,sb-1835-desmichels-precis-bruxelles,main,F,ordinal,6,,,,"Sixième croisad
 c00297,sb-1835-desmichels-precis-bruxelles,main,L1,ordinal,7,,,,"Septième croisade, 1248-1254. — Chefs : saint Louis et les princes français. — Sous le pontificat d'Innocent IV","archive.org prcisdelhistoir00desmgoog, djvu text",claim,full_text,2026-12-02,Claude,
 c00298,sb-1835-desmichels-precis-bruxelles,main,L2,ordinal,8,last,,,"Huitième et dernière croisade, 1270. — Chefs : saint Louis, Charles d'Anjou, le prince Edouard d'Angleterre. — Sous le pontificat de Clément IV","archive.org prcisdelhistoir00desmgoog, djvu text",claim,full_text,2026-12-02,Claude,
 c00299,sb-de-1835-handbuch-schule-haus,main,C,ordinal,4,,,,,,work,full_text,2026-11-27,,
-c00300,sb-de-1835-handbuch-schule-haus,main,D,ordinal,5,,F,,,,work,full_text,2026-11-27,,
-c00301,sb-de-1835-handbuch-schule-haus,main,F,ordinal,5,,D,,,,work,full_text,2026-11-27,,
+c00300,sb-de-1835-handbuch-schule-haus,main,R0033,ordinal,5,,D;F,,,,work,full_text,2026-11-27,,
 c00302,sb-de-1835-handbuch-schule-haus,main,L1,ordinal,6,,,,,,work,full_text,2026-11-27,,
 c00303,sb-de-1835-handbuch-schule-haus,main,L2,ordinal,7,,,,,,work,full_text,2026-11-27,,
 c00304,sd-1835-willard-universal,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
@@ -310,16 +278,13 @@ c00308,sb-1836-bouchitte-manuel,main,F,ordinal,6,,,,"6o croisade. Frédéric II,
 c00309,sb-1836-bouchitte-manuel,main,L1,ordinal,7,,,,7o croisade. Un vœu qu'il renouvela après la guérison d'une grande maladie imposa à saint Louis la septième croisade,"second pagination, p. 159 (Google Books -Tej2l1vxU4C)",claim,full_text,2026-12-02,Claude,
 c00310,sb-1836-bouchitte-manuel,main,L2,ordinal,8,,,,,,work,full_text,2026-11-28,,
 c00311,sb-1836-bouchitte-manuel,main,,total,8,,,,8e et dernière croisade,,claim,full_text,2026-11-28,,v1 stated_count
-c00312,sd2-1836-wallen-round-church,main,L2,ordinal,9,,E,,,,work,snippet,2026-11-28,,
-c00313,sd2-1836-wallen-round-church,main,E,ordinal,9,,L2,,,,work,snippet,2026-11-28,,
+c00312,sd2-1836-wallen-round-church,main,R0034,ordinal,9,,L2;E,,,,work,snippet,2026-11-28,,
 c00314,1837-brockhaus-bilder-conversations-lexikon,main,D,ordinal,4,,,,,,work,full_text,,,
 c00315,1837-brockhaus-bilder-conversations-lexikon,main,F,ordinal,5,,,,,,work,full_text,,,
 c00316,1837-brockhaus-bilder-conversations-lexikon,main,L1,ordinal,6,,,,,,work,full_text,,,
 c00317,sa-1837-penny,main,C,ordinal,4,,,,,,work,full_text,2026-11-10,,
-c00318,sa-1837-penny,main,D,ordinal,5,,F,,,,work,full_text,2026-11-10,,
-c00319,sa-1837-penny,main,F,ordinal,5,,D,,,,work,full_text,2026-11-10,,
-c00320,sa-1837-penny,main,L1,ordinal,6,,L2,,,,work,full_text,2026-11-10,,
-c00321,sa-1837-penny,main,L2,ordinal,6,,L1,,,,work,full_text,2026-11-10,,
+c00318,sa-1837-penny,main,R0035,ordinal,5,,D;F,,,,work,full_text,2026-11-10,,
+c00320,sa-1837-penny,main,R0036,ordinal,6,,L1;L2,,,,work,full_text,2026-11-10,,
 c00322,sa-1837-penny,main,E,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00323,sb-1837-lefranc-moyen-age-3e,main,H6,ordinal,4,,,,,,work,contents,2026-11-13,,
 c00324,sb-1837-lefranc-moyen-age-3e,main,C,ordinal,5,,,,,,work,contents,2026-11-13,,
@@ -330,12 +295,9 @@ c00328,sd2-1837-reeve-church-dublin,main,H6,ordinal,4,,,,,,work,full_text,2026-1
 c00329,sd2-1837-reeve-church-dublin,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
 c00330,1838-michaud-poujoulat,main,H6,ordinal,4,,,,,,work,paper_table,,,
 c00331,1838-michaud-poujoulat,main,C,ordinal,5,,,,,,work,paper_table,,,
-c00332,1838-michaud-poujoulat,main,D,ordinal,6,,F;B,,,,work,paper_table,,,
-c00333,1838-michaud-poujoulat,main,F,ordinal,6,,D;B,,,,work,paper_table,,,
-c00334,1838-michaud-poujoulat,main,B,ordinal,6,,D;F,,,,work,paper_table,,,
+c00332,1838-michaud-poujoulat,main,R0037,ordinal,6,,D;F;B,,,,work,paper_table,,,
 c00335,1838-michaud-poujoulat,main,L1,ordinal,7,,,,,,work,paper_table,,,
-c00336,1838-michaud-poujoulat,main,L2,ordinal,8,,E,,,,work,paper_table,,,
-c00337,1838-michaud-poujoulat,main,E,ordinal,8,,L2,,,,work,paper_table,,,
+c00336,1838-michaud-poujoulat,main,R0038,ordinal,8,,L2;E,,,,work,paper_table,,,
 c00338,sa-1838-furne,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00339,sa-1838-furne,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
 c00340,sa-1838-furne,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
@@ -352,8 +314,7 @@ c00350,sb-1839-lamp-tables,main,D,ordinal,5,,,,,,work,snippet,2026-11-13,,
 c00351,sb-1839-lamp-tables,main,F,ordinal,6,,,,,,work,snippet,2026-11-13,,
 c00352,sb-1839-lamp-tables,main,L1,ordinal,7,,,,,,work,snippet,2026-11-13,,
 c00353,sb-de-1839-uschold-grundriss,main,C,ordinal,4,,,,,,work,full_text,2026-11-27,,
-c00354,sb-de-1839-uschold-grundriss,main,D,ordinal,5,,F,,,,work,full_text,2026-11-27,,
-c00355,sb-de-1839-uschold-grundriss,main,F,ordinal,5,,D,,,,work,full_text,2026-11-27,,
+c00354,sb-de-1839-uschold-grundriss,main,R0039,ordinal,5,,D;F,,,,work,full_text,2026-11-27,,
 c00356,sb-1841-buchon-chroniques-etrangeres,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00357,sb-1841-buchon-recherches,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00358,sb-1841-rendu-ansart-cours-en-t2-2e,main,C,ordinal,4,,,,,,work,snippet,2026-11-14,,
@@ -366,20 +327,17 @@ c00364,sd-1841-mackay-delusions,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,
 c00365,sd-1841-mackay-delusions,main,F,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00366,sd-1841-mackay-delusions,main,B,ordinal,8,,,,,,work,full_text,2026-11-28,,
 c00367,sd-1841-mackay-delusions,main,L1,ordinal,9,,,,,,work,full_text,2026-11-28,,
-c00368,sd-1841-mackay-delusions,main,L2,ordinal,10,,E,,"Tenth Crusade, by Louis IX. and Prince Edward of England",,claim,full_text,2026-11-28,,
-c00369,sd-1841-mackay-delusions,main,E,ordinal,10,,L2,,"Tenth Crusade, by Louis IX. and Prince Edward of England",,claim,full_text,2026-11-28,,
+c00368,sd-1841-mackay-delusions,main,R0040,ordinal,10,,L2;E,,"Tenth Crusade, by Louis IX. and Prince Edward of England",,claim,full_text,2026-11-28,,
 c00370,1842-cesare-cantu,main,C,ordinal,4,,,,,,work,snippet,,,
 c00371,1842-cesare-cantu,main,D,ordinal,5,,,,,,work,snippet,,,two ordinals for one expedition in v1 (5;6)
 c00372,1842-cesare-cantu,main,D,ordinal,6,,,,,,work,snippet,,,two ordinals for one expedition in v1 (5;6)
 c00373,1842-cesare-cantu,main,L1,ordinal,7,,,,,,work,snippet,,,
 c00374,1842-cesare-cantu,main,L2,ordinal,8,,,,,,work,snippet,,,
 c00375,1842-george-proctor,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
-c00376,1842-george-proctor,main,D,ordinal,5,,F,,,,work,full_text,2026-11-28,,
-c00377,1842-george-proctor,main,F,ordinal,5,,D,,,,work,full_text,2026-11-28,,
+c00376,1842-george-proctor,main,R0041,ordinal,5,,D;F,,,,work,full_text,2026-11-28,,
 c00378,1842-george-proctor,main,B,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00379,1842-george-proctor,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00380,1842-george-proctor,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00381,1842-george-proctor,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00380,1842-george-proctor,main,R0042,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00382,1842-marie-nicolas-bouillet,main,C,ordinal,4,,,,"La quatrième croisade, de 1202 à 1204, prêchée par Foulques de Neuilly sous le pontificat d'Innocent III, fut entreprise par Baudoin IX, comte de Flandre","pp. 440-441, art. CROISADES (archive.org dictionnaire-universel-d-histoire, vol. 1 djvu text)",claim,full_text,2026-12-02,Claude,
 c00383,1842-marie-nicolas-bouillet,main,D,ordinal,5,,,,"La cinquième croisade, entreprise sous le pontificat d'Honorius III (1218), eut pour chefs Jean de Brienne, roi titulaire de Jérusalem, et André II","pp. 440-441, art. CROISADES (archive.org dictionnaire-universel-d-histoire, vol. 1)",claim,full_text,2026-12-02,Claude,
 c00384,1842-marie-nicolas-bouillet,main,F,ordinal,6,,,,"La sixième croisade, de 1228 à 1229, fut accomplie sous le pontificat de Grégoire IX, par l'empereur Frédéric II","pp. 440-441, art. CROISADES (archive.org dictionnaire-universel-d-histoire, vol. 1)",claim,full_text,2026-12-02,Claude,
@@ -393,15 +351,12 @@ c00391,sa-1842-complement-academie,main,L1,ordinal,7,,,,,,work,full_text,2026-11
 c00392,sa-1842-complement-academie,main,L2,ordinal,8,,,,Nous avons suivi l'usage le plus général,,claim,full_text,2026-11-27,,
 c00393,sa-1842-eb7,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00394,sa-1842-eb7,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00395,sa-1842-eb7,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-13,,
-c00396,sa-1842-eb7,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-13,,
-c00397,sa-1842-eb7,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
+c00395,sa-1842-eb7,main,R0043,ordinal,6,,D;F;B,,,,work,full_text,2026-11-13,,
 c00398,sa-1842-eb7,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00399,sa-1842-eb7,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00400,sa-1842-lebas,main,C,ordinal,4,,,,"QUATRIÈME CROISADE. 1200. Prédication de la quatrième croisade, dont les chefs sont Baudouin IX, comte de Flandre",chronological table (Google Books v3hOAAAAcAAJ text view from PA255),claim,full_text,2026-12-02,Claude,
 c00401,sa-1842-lebas,main,D,ordinal,5,,,,"CINQUIÈME CROISADE. 1217. Prédication de cette croisade, dont les chefs sont: JEAN DE BRIENNE, roi de Jérusalem, et André II, roi de Hongrie","chronological table, p. 257 (Google Books v3hOAAAAcAAJ)",claim,full_text,2026-12-02,Claude,
-c00402,sa-1842-lebas,main,F,ordinal,6,,B,,"SIXIÈME CROISADE. 1226. Prédication de cette croisade, dont le chef est Frédéric II",chronological table (Google Books v3hOAAAAcAAJ),claim,full_text,2026-12-02,Claude,
-c00403,sa-1842-lebas,main,B,ordinal,6,,F,,"SIXIÈME CROISADE. … 1236. Thibaut, comte de Champagne, le duc de Bourgogne",chronological table (Google Books v3hOAAAAcAAJ),claim,full_text,2026-12-02,Claude,
+c00402,sa-1842-lebas,main,R0044,ordinal,6,,F;B,,"SIXIÈME CROISADE. 1226. Prédication de cette croisade, dont le chef est Frédéric II … SIXIÈME CROISADE. … 1236. Thibaut, comte de Champagne, le duc de Bourgogne",chronological table (Google Books v3hOAAAAcAAJ),claim,full_text,2026-12-02,Claude,
 c00404,sa-1842-lebas,main,L1,ordinal,7,,,,"SEPTIÈME CROISADE. 1248. Saint Louis et les princes français prennent la croix, et s'embarquent à Aigues-Mortes",chronological table (Google Books v3hOAAAAcAAJ),claim,full_text,2026-12-02,Claude,
 c00405,sa-1842-lebas,main,L2,ordinal,8,,,,HUITIÈME CROISADE. 1270.,,claim,full_text,2026-11-10,,v1 stated_count: 8 (headings)
 c00406,sb-1842-ansart-tablettes,main,C,ordinal,4,,,,,,work,snippet,2026-11-14,,
@@ -420,8 +375,7 @@ c00418,sd2-1842-fredet-modern-history,main,H6,ordinal,4,,,,,,work,full_text,2026
 c00419,sd2-1842-fredet-modern-history,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00420,sd2-1842-fredet-modern-history,main,B,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00421,sd2-1842-fredet-modern-history,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00422,sd2-1842-fredet-modern-history,main,L2,ordinal,8,last,E,,Eighth and last Crusade,,claim,full_text,2026-11-28,,
-c00423,sd2-1842-fredet-modern-history,main,E,ordinal,8,last,L2,,Eighth and last Crusade,,claim,full_text,2026-11-28,,
+c00422,sd2-1842-fredet-modern-history,main,R0045,ordinal,8,last,L2;E,,Eighth and last Crusade,,claim,full_text,2026-11-28,,
 c00424,sd2-1843-worcester-elements,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00425,sd2-1843-worcester-elements,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
 c00426,sa-1844-haydn,main,E1,ordinal,1,,,,,,work,full_text,2026-11-10,,from v1 highest_ordinal '1'
@@ -487,13 +441,12 @@ c00485,sd-1851-greene-middle-ages,main,F,ordinal,6,,,,208. Sixth crusade. — Fr
 c00486,sd-1851-greene-middle-ages,main,L1,ordinal,7,,,,Seventh crusade undertaken by St. Lewis and directed against Egypt,chapter summary (archive.org historygeography00gree),claim,full_text,2026-12-02,Claude,
 c00487,sd-1851-greene-middle-ages,main,L2,ordinal,8,,,,Eighth crusade in Africa. — Death of St. Lewis under the walls of Tunis,chapter summary (archive.org historygeography00gree),claim,full_text,2026-12-02,Claude,
 c00488,sd2-1851-colquhoun-civil-law,main,E,absent,,,,,,,work,snippet,2026-11-28,,v1 strand_d2 edward_status=absent
-c00489,sd2-1851-colquhoun-civil-law,main,,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),The ninth Crusade was determined on in the second Council at Lyons,,claim,snippet,2026-11-28,,
+c00489,sd2-1851-colquhoun-civil-law,main,R0007,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),The ninth Crusade was determined on in the second Council at Lyons,,claim,snippet,2026-11-28,,
 c00490,1852-michaud-trans-william-robson,main,H6,ordinal,4,,,,"The Fourth Crusade, a.d. 1195-1198","vol. 2 (historycrusades02michgoog), contents/index leaf 506",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00491,1852-michaud-trans-william-robson,main,C,ordinal,5,,,,,,work,contents,2026-11-28,,
 c00492,1852-michaud-trans-william-robson,main,D,ordinal,6,,,,"Andrew II., king of Hungary, engages in the sixth crusade, ii. 217, 224","vol. 2, index leaf 496",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00493,1852-michaud-trans-william-robson,main,L1,ordinal,7,,,,"The Seventh Crusade, a.d. 1242-1245","vol. 2, contents/index leaf 507",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
-c00494,1852-michaud-trans-william-robson,main,L2,ordinal,8,,E,,"The Eighth Crusade, a.d. 1255-1270","vol. 2, contents/index leaf 508",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
-c00495,1852-michaud-trans-william-robson,main,E,ordinal,8,,L2,,,,work,contents,2026-11-28,,
+c00494,1852-michaud-trans-william-robson,main,R0046,ordinal,8,,L2;E,,"The Eighth Crusade, a.d. 1255-1270","vol. 2, contents/index leaf 508",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00496,1853-fernando-de-castro,main,D,ordinal,5,,,,,,work,snippet,,,
 c00497,1853-georg-weber,main,C,ordinal,4,,,,,,work,full_text,,,
 c00498,1853-georg-weber,main,F,ordinal,5,,,,,,work,full_text,,,
@@ -506,8 +459,7 @@ c00504,sd2-1853-bloss-heroines,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,
 c00505,sd2-1853-bloss-heroines,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00506,sd2-1853-bloss-heroines,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00507,sd2-1853-bloss-heroines,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00508,sd2-1853-bloss-heroines,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00509,sd2-1853-bloss-heroines,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00508,sd2-1853-bloss-heroines,main,R0047,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00510,sd2-1853-goodrich-all-nations,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00511,sd2-1853-goodrich-all-nations,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00512,sd2-1853-goodrich-all-nations,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
@@ -516,9 +468,7 @@ c00514,sd2-1853-goodrich-all-nations,main,E,absent,,,,,,,work,full_text,2026-11-
 c00515,1854-herder-conversations-lexikon,main,L2,unnumbered,,,,,kaum,,claim,full_text,,,"v1: No numbers; L2 ""kaum"" a crusade"
 c00516,sa-1854-eb8,main,H6,ordinal,4,,,,,,work,full_text,2026-11-10,,
 c00517,sa-1854-eb8,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
-c00518,sa-1854-eb8,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-10,,
-c00519,sa-1854-eb8,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-10,,
-c00520,sa-1854-eb8,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-10,,
+c00518,sa-1854-eb8,main,R0048,ordinal,6,,D;F;B,,,,work,full_text,2026-11-10,,
 c00521,sa-1854-eb8,main,L1,ordinal,7,,,,,,work,full_text,2026-11-10,,
 c00522,sa-1854-eb8,main,L2,ordinal,8,,,,,,work,full_text,2026-11-10,,
 c00523,sb-de-1854-dietsch-grundriss,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
@@ -536,17 +486,13 @@ c00534,sd-1855-kerney-compendium,main,C,ordinal,5,,,,,,work,full_text,2026-11-14
 c00535,sd-1855-kerney-compendium,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00536,sd-1855-kerney-compendium,main,L2,ordinal,8,,,,,,work,full_text,2026-11-14,,
 c00537,sd2-1856-procter-philadelphia,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
-c00538,sd2-1856-procter-philadelphia,main,D,ordinal,5,,F,,,,work,full_text,2026-11-28,,
-c00539,sd2-1856-procter-philadelphia,main,F,ordinal,5,,D,,,,work,full_text,2026-11-28,,
+c00538,sd2-1856-procter-philadelphia,main,R0049,ordinal,5,,D;F,,,,work,full_text,2026-11-28,,
 c00540,sd2-1856-procter-philadelphia,main,B,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00541,sd2-1856-procter-philadelphia,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00542,sd2-1856-procter-philadelphia,main,L2,ordinal,8,last,E,,the Eighth and last Crusade,,claim,full_text,2026-11-28,,
-c00543,sd2-1856-procter-philadelphia,main,E,ordinal,8,last,L2,,the Eighth and last Crusade,,claim,full_text,2026-11-28,,
+c00542,sd2-1856-procter-philadelphia,main,R0050,ordinal,8,last,L2;E,,the Eighth and last Crusade,,claim,full_text,2026-11-28,,
 c00544,1857-pierer-universal-lexikon-4th-ed,main,D,ordinal,4,,,,,,work,full_text,,,
-c00545,1857-pierer-universal-lexikon-4th-ed,main,F,ordinal,5,,B,,,,work,full_text,,,
-c00546,1857-pierer-universal-lexikon-4th-ed,main,B,ordinal,5,,F,,,,work,full_text,,,
-c00547,1857-pierer-universal-lexikon-4th-ed,main,L1,ordinal,6,,L2,,,,work,full_text,,,
-c00548,1857-pierer-universal-lexikon-4th-ed,main,L2,ordinal,6,,L1,,,,work,full_text,,,
+c00545,1857-pierer-universal-lexikon-4th-ed,main,R0051,ordinal,5,,F;B,,,,work,full_text,,,
+c00547,1857-pierer-universal-lexikon-4th-ed,main,R0052,ordinal,6,,L1;L2,,,,work,full_text,,,
 c00549,sd2-1857-chepmell-short-course,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00550,sd2-1857-chepmell-short-course,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00551,sd2-1857-chepmell-short-course,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
@@ -561,8 +507,7 @@ c00559,sd2-1857-masonic-knights-east-west,main,E,ordinal,9,,,,,,work,snippet,202
 c00560,1858-pomba-nuova-enciclopedia-popolare,main,,total,7,,,,,,work,snippet,,,v1: Seven
 c00561,sd-1858-beale-student-textbook,main,C,ordinal,4,,,,"Fourth crusade (Baldwin of Flanders, and the Venetians). Latin empire of Constantinople founded, 1204","events list (archive.org studentstextboo01bealgoog, djvu text)",claim,full_text,2026-12-02,Claude,
 c00562,sd-1858-beale-student-textbook,main,D,ordinal,5,,,,"Fifth crusade (Andrew II., king of Hungary, and Leopold III., duke of Austria), 1217",events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
-c00563,sd-1858-beale-student-textbook,main,F,ordinal,6,,B,,"Sixth crusade (Frederick II., and Richard of Cornwall), 1228",events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
-c00564,sd-1858-beale-student-textbook,main,B,ordinal,6,,F,,"Sixth crusade (Frederick II., and Richard of Cornwall), 1228",events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
+c00563,sd-1858-beale-student-textbook,main,R0053,ordinal,6,,F;B,,"Sixth crusade (Frederick II., and Richard of Cornwall), 1228",events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
 c00565,sd-1858-beale-student-textbook,main,L1,ordinal,7,,,,Seventh crusade (Louis IX.),events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
 c00566,sd-1858-beale-student-textbook,main,L2,ordinal,8,,,,"Eighth crusade (Louis IX., Charles of Anjou, and Edward, prince of Wales), 1270",events list (archive.org studentstextboo01bealgoog),claim,full_text,2026-12-02,Claude,
 c00567,sd2-1858-taylor-students-manual,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
@@ -603,8 +548,7 @@ c00601,1862-rene-francois-rohrbacher,main,L2,ordinal,7,,,,,,work,snippet,,,
 c00602,sd2-1862-townsend-manual-dates,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00603,sd2-1862-townsend-manual-dates,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00604,sd2-1862-townsend-manual-dates,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00605,sd2-1862-townsend-manual-dates,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00606,sd2-1862-townsend-manual-dates,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00605,sd2-1862-townsend-manual-dates,main,R0054,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00607,sd2-1862-townsend-manual-dates,alt,C,ordinal,4,,,,"taken by the Latins, during the fourth crusade",entry CONSTANTINOPLE (1203),claim,full_text,2026-11-28,,
 c00608,sd2-1862-townsend-manual-dates,alt,L1,ordinal,7,,,,on the 7th crusade,entry AIGUES-MORTES (1248),claim,full_text,2026-11-28,,
 c00609,sd2-1862-townsend-manual-dates,alt,L2,ordinal,8,last,,,on the 8th and last crusade,entry AIGUES-MORTES (1270),claim,full_text,2026-11-28,,
@@ -632,19 +576,16 @@ c00630,sd2-1864-yonge-landmarks,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28
 c00631,sd2-1864-yonge-landmarks,main,E,unnumbered,,last,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=last_unnumbered
 c00632,1865-walter-c-perry,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00633,1865-walter-c-perry,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00634,1865-walter-c-perry,main,D,ordinal,6,,F,,,,work,full_text,2026-11-28,,
-c00635,1865-walter-c-perry,main,F,ordinal,6,,D,,,,work,full_text,2026-11-28,,
+c00634,1865-walter-c-perry,main,R0055,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
 c00636,1865-walter-c-perry,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00637,1865-walter-c-perry,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
 c00638,1865-walter-c-perry,main,L2,ordinal,9,,,,,,work,full_text,2026-11-28,,
 c00639,1865-walter-c-perry,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00640,sd2-1866-haydn-moxon,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00641,sd2-1866-haydn-moxon,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00642,sd2-1866-haydn-moxon,main,F,ordinal,6,,B,,,,work,full_text,2026-11-28,,
-c00643,sd2-1866-haydn-moxon,main,B,ordinal,6,,F,,,,work,full_text,2026-11-28,,
+c00642,sd2-1866-haydn-moxon,main,R0056,ordinal,6,,F;B,,,,work,full_text,2026-11-28,,
 c00644,sd2-1866-haydn-moxon,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00645,sd2-1866-haydn-moxon,main,L2,ordinal,8,last,E,,"VIII. And last, in 1270",,claim,full_text,2026-11-28,,
-c00646,sd2-1866-haydn-moxon,main,E,ordinal,8,last,L2,,"VIII. And last, in 1270",,claim,full_text,2026-11-28,,
+c00645,sd2-1866-haydn-moxon,main,R0057,ordinal,8,last,L2;E,,"VIII. And last, in 1270",,claim,full_text,2026-11-28,,
 c00647,1867-carl-ploetz,main,C,ordinal,4,,,,,,work,full_text,,,
 c00648,1867-carl-ploetz,main,F,ordinal,5,,,,,,work,full_text,,,
 c00649,1867-carl-ploetz,main,L1,ordinal,6,,,,,,work,full_text,,,
@@ -655,8 +596,7 @@ c00653,sd-1868-chambers-enc,main,L2,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00654,sd2-1868-students-gibbon,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00655,sd2-1868-students-gibbon,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00656,sd2-1868-students-gibbon,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
-c00657,sd2-1868-students-gibbon,main,L2,ordinal,7,last,E,,the seventh and last of the crusades,,claim,full_text,2026-11-28,,
-c00658,sd2-1868-students-gibbon,main,E,ordinal,7,last,L2,,the seventh and last of the crusades,,claim,full_text,2026-11-28,,
+c00657,sd2-1868-students-gibbon,main,R0058,ordinal,7,last,L2;E,,the seventh and last of the crusades,,claim,full_text,2026-11-28,,
 c00659,sa-1869-larousse,main,D,ordinal,4,,,,"on donne plus généralement le nom de quatrième croisade à celle qui fut entreprise par le roi de Hongrie, André","t. 5, art. CROISADE (archive.org LarousGrdictionnXIX05bnf, djvu text)",claim,full_text,2026-12-02,Claude,OCR 'André III' for André II
 c00660,sa-1869-larousse,main,F,ordinal,5,,,,La cinquième croisade (1229) fut accomplie par l'empereur Frédéric II,"t. 5, art. CROISADE (archive.org LarousGrdictionnXIX05bnf)",claim,full_text,2026-12-02,Claude,
 c00661,sa-1869-larousse,main,B,ordinal,6,,,,,,work,full_text,2026-11-10,,
@@ -666,19 +606,15 @@ c00664,sd2-1869-gibbon-crusades-extract,main,C,ordinal,4,,,,,,work,full_text,202
 c00665,sd2-1869-gibbon-crusades-extract,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00666,sd2-1869-haydn-harper,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00667,sd2-1869-haydn-harper,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00668,sd2-1869-haydn-harper,main,F,ordinal,6,,B,,,,work,full_text,2026-11-28,,
-c00669,sd2-1869-haydn-harper,main,B,ordinal,6,,F,,,,work,full_text,2026-11-28,,
+c00668,sd2-1869-haydn-harper,main,R0059,ordinal,6,,F;B,,,,work,full_text,2026-11-28,,
 c00670,sd2-1869-haydn-harper,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00671,sd2-1869-haydn-harper,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00672,sd2-1869-haydn-harper,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00671,sd2-1869-haydn-harper,main,R0060,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00673,sd2-1870-anderson-manual,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00674,sd2-1870-anderson-manual,main,F,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00675,sd2-1870-anderson-manual,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
-c00676,sd2-1870-anderson-manual,main,L2,ordinal,7,,E,,,,work,full_text,2026-11-28,,
-c00677,sd2-1870-anderson-manual,main,E,ordinal,7,,L2,,,,work,full_text,2026-11-28,,
+c00676,sd2-1870-anderson-manual,main,R0061,ordinal,7,,L2;E,,,,work,full_text,2026-11-28,,
 c00678,1871-storia-d-italia-ad-uso-delle-scuole,main,D,ordinal,5,,,,,,work,snippet,,,
-c00679,1871-storia-d-italia-ad-uso-delle-scuole,main,L1,ordinal,7,,L2,,,,work,snippet,,,
-c00680,1871-storia-d-italia-ad-uso-delle-scuole,main,L2,ordinal,7,,L1,,,,work,snippet,,,
+c00679,1871-storia-d-italia-ad-uso-delle-scuole,main,R0062,ordinal,7,,L1;L2,,,,work,snippet,,,
 c00681,1871-various,main,C,ordinal,4,,,,,,work,snippet,,,
 c00682,1871-various,main,F,ordinal,5,,,,,,work,snippet,,,
 c00683,1871-various,main,L1,ordinal,6,,,,,,work,snippet,,,
@@ -703,28 +639,23 @@ c00701,1873-american-cyclopaedia-crusades,main,C,ordinal,4,,,,,,work,full_text,,
 c00702,1873-american-cyclopaedia-crusades,main,D,ordinal,5,,,,,,work,full_text,,,
 c00703,1873-american-cyclopaedia-crusades,main,B,ordinal,6,,,,,,work,full_text,,,
 c00704,1873-american-cyclopaedia-crusades,main,L1,ordinal,7,,,,,,work,full_text,,,
-c00705,1873-american-cyclopaedia-crusades,main,L2,ordinal,8,,E,,,,work,full_text,,,
-c00706,1873-american-cyclopaedia-crusades,main,E,ordinal,8,,L2,,,,work,full_text,,,
+c00705,1873-american-cyclopaedia-crusades,main,R0063,ordinal,8,,L2;E,,,,work,full_text,,,
 c00707,1874-george-w-cox,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00708,1874-george-w-cox,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00709,1874-george-w-cox,main,D,ordinal,6,,F,,,,work,full_text,2026-11-28,,
-c00710,1874-george-w-cox,main,F,ordinal,6,,D,,,,work,full_text,2026-11-28,,
+c00709,1874-george-w-cox,main,R0064,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
 c00711,1874-george-w-cox,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00712,1874-george-w-cox,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00713,1874-george-w-cox,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00714,1874-george-w-cox,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00713,1874-george-w-cox,main,R0065,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00715,1874-william-swinton,main,C,ordinal,4,,,,,,work,full_text,,,
 c00716,1874-william-swinton,main,D,ordinal,5,,,,,,work,full_text,,,
 c00717,1874-william-swinton,main,B,ordinal,6,,,,,,work,full_text,,,
 c00718,1874-william-swinton,main,L1,ordinal,7,,,,,,work,full_text,,,
 c00719,1874-william-swinton,main,L2,ordinal,8,,,,,,work,full_text,,,
-c00720,sd2-1874-gilman-first-steps,main,H6,ordinal,4,,C,,,,work,full_text,2026-11-28,,
-c00721,sd2-1874-gilman-first-steps,main,C,ordinal,4,,H6,,,,work,full_text,2026-11-28,,
+c00720,sd2-1874-gilman-first-steps,main,R0066,ordinal,4,,H6;C,,,,work,full_text,2026-11-28,,
 c00722,sd2-1874-gilman-first-steps,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00723,sd2-1874-gilman-first-steps,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00724,sd2-1874-gilman-first-steps,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00725,sd2-1874-gilman-first-steps,main,L2,ordinal,8,last,E,,the eighth and last Crusade,,claim,full_text,2026-11-28,,
-c00726,sd2-1874-gilman-first-steps,main,E,ordinal,8,last,L2,,the eighth and last Crusade,,claim,full_text,2026-11-28,,
+c00725,sd2-1874-gilman-first-steps,main,R0067,ordinal,8,last,L2;E,,the eighth and last Crusade,,claim,full_text,2026-11-28,,
 c00727,sd2-1874-green-short-history,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00728,sd2-1874-lingard-england,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00729,1875-paul-riant,main,C,ordinal,4,,,,,,work,contents,,,
@@ -735,17 +666,14 @@ c00733,sd-1875-tainsh-manual,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00734,sd-1875-tainsh-manual,main,L2,ordinal,8,,,,,,work,full_text,2026-11-14,,
 c00735,sd-1875-tainsh-manual,main,,total,8,,,,eight crusades,,claim,full_text,2026-11-14,,v1 stated_count
 c00736,sd2-1875-christian-brothers-compendium,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
-c00737,sd2-1875-christian-brothers-compendium,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00738,sd2-1875-christian-brothers-compendium,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00737,sd2-1875-christian-brothers-compendium,main,R0068,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00739,ss-fr-1876-duruy-hdf,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00740,1877-eb9-crusades,main,H6,ordinal,4,,,,"The fourth crusade may be dismissed in a few words. It was an enterprize set on foot by the knights of St John, 1193, seconded by Pope Celestine III.","vol. 6, art. CRUSADES (archive.org encyclopediabrit06newyrich, djvu text)",claim,full_text,2026-12-02,Claude,
 c00741,1877-eb9-crusades,main,C,ordinal,5,,,,The fifth crusade was an undertaking of vastly greater importance. Innocent III.,"vol. 6, art. CRUSADES (archive.org encyclopediabrit06newyrich)",claim,full_text,2026-12-02,Claude,
-c00742,1877-eb9-crusades,main,D,ordinal,6,,F,,The sixth crusade. … compelled to sue for peace by surrendering Damietta,"vol. 6, art. CRUSADES (archive.org encyclopediabrit06newyrich)",claim,full_text,2026-12-02,Claude,
-c00743,1877-eb9-crusades,main,F,ordinal,6,,D,,"The treaty with Kameel, which closed the sixth crusade, was for ten years","vol. 6, art. CRUSADES, p. 631 (archive.org encyclopediabrit06newyrich)",claim,full_text,2026-12-02,Claude,
+c00742,1877-eb9-crusades,main,R0069,ordinal,6,,D;F,,"The sixth crusade. … compelled to sue for peace by surrendering Damietta … The treaty with Kameel, which closed the sixth crusade, was for ten years","vol. 6, art. CRUSADES (archive.org encyclopediabrit06newyrich); vol. 6, art. CRUSADES, p. 631 (archive.org encyclopediabrit06newyrich)",claim,full_text,2026-12-02,Claude,
 c00744,1877-eb9-crusades,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00745,1877-eb9-crusades,main,L1,ordinal,8,,,,"Louis IX., was able to set sail for Egypt on the eighth crusade","vol. 6, art. CRUSADES (archive.org encyclopediabrit06newyrich)",claim,full_text,2026-12-02,Claude,
-c00746,1877-eb9-crusades,main,L2,ordinal,9,last,E,,the ninth and last crusade,,claim,full_text,2026-11-28,,
-c00747,1877-eb9-crusades,main,E,ordinal,9,last,L2,,the ninth and last crusade,,claim,full_text,2026-11-28,,
+c00746,1877-eb9-crusades,main,R0070,ordinal,9,last,L2;E,,the ninth and last crusade,,claim,full_text,2026-11-28,,
 c00748,pn-fr-1878-academie-7,main,E1,ordinal,1,,,,,,work,full_text,2026-11-13,,from v1 highest_ordinal '1'
 c00749,sd-1878-gazeau-middle-ages,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c00750,sd-1878-gazeau-middle-ages,main,D,ordinal,5,,,,,,work,full_text,2026-11-14,,
@@ -753,8 +681,7 @@ c00751,sd-1878-gazeau-middle-ages,main,F,ordinal,6,,,,,,work,full_text,2026-11-1
 c00752,sd-1878-gazeau-middle-ages,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00753,sd-1878-gazeau-middle-ages,main,L2,ordinal,8,,,,,,work,full_text,2026-11-14,,
 c00754,sd2-1878-thompson-england-toronto,main,E,unnumbered,,last,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=last_unnumbered
-c00755,1879-joseph-chantrel,main,D,ordinal,5,,F,,,,work,snippet,,,
-c00756,1879-joseph-chantrel,main,F,ordinal,5,,D,,,,work,snippet,,,
+c00755,1879-joseph-chantrel,main,R0071,ordinal,5,,D;F,,,,work,snippet,,,
 c00757,1879-joseph-chantrel,main,L2,ordinal,8,,,,,,work,snippet,,,
 c00758,1879-reinhold-rohricht,main,D,ordinal,5,,,,,,work,contents,,,
 c00759,sd2-1880-johnston-atlas,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
@@ -762,20 +689,17 @@ c00760,sd2-1880-johnston-atlas,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00761,sd2-1880-johnston-atlas,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00762,sd2-1880-johnston-atlas,main,F,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00763,sd2-1880-johnston-atlas,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00764,sd2-1880-johnston-atlas,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00765,sd2-1880-johnston-atlas,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00764,sd2-1880-johnston-atlas,main,R0072,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00766,sd2-1882-gilbert-world-toronto,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00767,sd2-1882-gilbert-world-toronto,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00768,sd2-1882-gilbert-world-toronto,main,L2,ordinal,7,,E,,,,work,full_text,2026-11-28,,
-c00769,sd2-1882-gilbert-world-toronto,main,E,ordinal,7,,L2,,,,work,full_text,2026-11-28,,
+c00768,sd2-1882-gilbert-world-toronto,main,R0073,ordinal,7,,L2;E,,,,work,full_text,2026-11-28,,
 c00770,sd2-1882-schaff-religious-encyclopedia,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00771,sd2-1882-universal-self-instructor,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00772,sd2-1882-universal-self-instructor,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00773,sd2-1882-universal-self-instructor,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00774,sd2-1882-universal-self-instructor,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00775,sd2-1882-universal-self-instructor,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00776,sd2-1882-universal-self-instructor,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00777,sd2-1882-universal-self-instructor,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00776,sd2-1882-universal-self-instructor,main,R0074,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00778,1883-carl-ploetz,main,C,ordinal,4,,,,,,work,full_text,,,
 c00779,1883-carl-ploetz,main,F,ordinal,5,,,,,,work,full_text,,,
 c00780,1883-carl-ploetz,main,L1,ordinal,6,,,,,,work,full_text,,,
@@ -790,44 +714,35 @@ c00788,sd2-1883-adams-wars-of-cross,main,C,ordinal,4,,,,,,work,full_text,2026-11
 c00789,sd2-1883-adams-wars-of-cross,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00790,sd2-1883-adams-wars-of-cross,main,B,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00791,sd2-1883-adams-wars-of-cross,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00792,sd2-1883-adams-wars-of-cross,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00793,sd2-1883-adams-wars-of-cross,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00792,sd2-1883-adams-wars-of-cross,main,R0075,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00794,sd2-1883-adams-wars-of-cross,alt,H6,ordinal,4,,,,Pope Celestine III. proclaimed the Fourth Crusade,narrative head,claim,full_text,2026-11-28,,alt = the narrative's count
 c00795,sd2-1883-adams-wars-of-cross,alt,C,ordinal,5,,,,The Fifth Crusade,narrative head over 1202-04,claim,full_text,2026-11-28,,alt = the narrative's count
 c00796,sd2-1883-adams-wars-of-cross,alt2,D,ordinal,6,,,,The Fifth (or Sixth) Crusade 1216-1220,chronological table,claim,full_text,2026-11-28,,alt2 = the alternative in the table's parentheses; see r41
 c00797,sd2-1883-haydn-harper,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00798,sd2-1883-haydn-harper,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00799,sd2-1883-haydn-harper,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-28,,
-c00800,sd2-1883-haydn-harper,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-28,,
-c00801,sd2-1883-haydn-harper,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
+c00799,sd2-1883-haydn-harper,main,R0076,ordinal,6,,D;F;B,,,,work,full_text,2026-11-28,,
 c00802,sd2-1883-haydn-harper,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00803,sd2-1883-haydn-harper,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00804,sd2-1883-haydn-harper,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
-c00805,sd2-1883-lupton-concise,main,L2,ordinal,9,,E,,set out for the Ninth Crusade,,claim,full_text,2026-11-28,,
-c00806,sd2-1883-lupton-concise,main,E,ordinal,9,,L2,,set out for the Ninth Crusade,,claim,full_text,2026-11-28,,
+c00803,sd2-1883-haydn-harper,main,R0077,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
+c00805,sd2-1883-lupton-concise,main,R0078,ordinal,9,,L2;E,,set out for the Ninth Crusade,,claim,full_text,2026-11-28,,
 c00807,sd2-1883-swinton-canadian,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00808,sd2-1883-swinton-canadian,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00809,sd2-1883-swinton-canadian,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00810,sd2-1883-swinton-canadian,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00811,sd2-1883-swinton-canadian,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00812,sd2-1883-swinton-canadian,main,L2,ordinal,9,last,E,,what proved to be the Ninth and last,,claim,full_text,2026-11-28,,
-c00813,sd2-1883-swinton-canadian,main,E,ordinal,9,last,L2,,what proved to be the Ninth and last,,claim,full_text,2026-11-28,,
+c00812,sd2-1883-swinton-canadian,main,R0079,ordinal,9,last,L2;E,,what proved to be the Ninth and last,,claim,full_text,2026-11-28,,
 c00814,sd2-1884-boyce-introduction,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00815,sd2-1884-boyce-introduction,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00816,sd2-1884-boyce-introduction,main,D,ordinal,6,,F,,,,work,full_text,2026-11-28,,
-c00817,sd2-1884-boyce-introduction,main,F,ordinal,6,,D,,,,work,full_text,2026-11-28,,
+c00816,sd2-1884-boyce-introduction,main,R0080,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
 c00818,sd2-1884-boyce-introduction,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00819,sd2-1884-boyce-introduction,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00820,sd2-1884-boyce-introduction,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00821,sd2-1884-boyce-introduction,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00820,sd2-1884-boyce-introduction,main,R0081,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00822,1885-edwin-pears,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00823,1885-edwin-pears,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
 c00824,1885-p-v-n-myers,main,C,ordinal,4,,,,,,work,full_text,,,
 c00825,1885-p-v-n-myers,main,D,ordinal,5,,,,,,work,full_text,,,
 c00826,1885-p-v-n-myers,main,F,ordinal,6,,,,,,work,full_text,,,
 c00827,1885-p-v-n-myers,main,L1,ordinal,7,,,,,,work,full_text,,,
-c00828,1885-p-v-n-myers,main,L2,ordinal,8,,E,,,,work,full_text,,,
-c00829,1885-p-v-n-myers,main,E,ordinal,8,,L2,,,,work,full_text,,,
+c00828,1885-p-v-n-myers,main,R0082,ordinal,8,,L2;E,,,,work,full_text,,,
 c00830,sd2-1885-fisher-outlines-universal,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00831,sd2-1885-fisher-outlines-universal,main,F,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00832,sd2-1885-fisher-outlines-universal,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
@@ -840,9 +755,7 @@ c00838,1886-jules-roland,main,L2,ordinal,8,,,,,,work,snippet,,,
 c00839,1886-konstantinos-paparrigopoulos,main,C,ordinal,4,,,,,,work,snippet,,,
 c00840,sb-1886-michaud-poujoulat-abrege,main,H6,ordinal,4,,,,Chap. XVIII. — Quatrième croisade. — Prédication de la croisade en Allemagne,chapter head leaf 208; table leaf 432,claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00841,sb-1886-michaud-poujoulat-abrege,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00842,sb-1886-michaud-poujoulat-abrege,main,D,ordinal,6,,F;B,,"Commencement de la sixième croisade. — Expédition d'André II, roi de Hongrie","ch. XXIV, leaf 250; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
-c00843,sb-1886-michaud-poujoulat-abrege,main,F,ordinal,6,,D;B,,Chap. XXVII. — Suite de la sixième croisade. — Préparatifs de Frédéric II,"ch. XXVII, leaf 271; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
-c00844,sb-1886-michaud-poujoulat-abrege,main,B,ordinal,6,,D;F,,Chap. XXVIII. — Fin de la sixième croisade. — Expédition de Thibault,ch. XXVIII; table leaf 432,claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00842,sb-1886-michaud-poujoulat-abrege,main,R0083,ordinal,6,,D;F;B,,"Commencement de la sixième croisade. — Expédition d'André II, roi de Hongrie … Chap. XXVII. — Suite de la sixième croisade. — Préparatifs de Frédéric II … Chap. XXVIII. — Fin de la sixième croisade. — Expédition de Thibault","ch. XXIV, leaf 250; table leaf 432; ch. XXVII, leaf 271; table leaf 432; ch. XXVIII; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00845,sb-1886-michaud-poujoulat-abrege,main,L1,ordinal,7,,,,CONCILE DE LYON ET DÉPOSITION DE FRÉDÉRIC II — SEPTIÈME CROISADE,"ch. XXIX, leaf 285; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00846,sb-1886-michaud-poujoulat-abrege,main,L2,ordinal,8,,,,Huitième croisade. — Seconde expédition de saint Louis.,,claim,full_text,2026-11-13,,v1 stated_count: 8 (headings)
 c00847,sd2-1886-stubbs-lectures,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
@@ -860,7 +773,7 @@ c00858,sd2-1889-myers-general-history,main,,ordinal,7,last,,"one of 'the last fo
 c00859,sd2-1889-myers-general-history,main,,ordinal,8,last,,"one of 'the last four expeditions' (after 1212), not identified","The last four expeditions—the Fifth, Sixth, Seventh, and Eighth",§579 (1906); §450 (1921),claim,full_text,2026-12-02,Claude,
 c00860,sd2-1889-myers-general-history,main,,total,8,,,,Historians usually enumerate eight of these expeditions as worthy of special narration,§570 (1906 revised edition),claim,full_text,2026-12-02,Claude,"the first four 'Principal', the last four 'Minor' Crusades"
 c00861,sd2-1890-beazley-james-aragon,main,E,absent,,,,,,,work,snippet,2026-11-28,,v1 strand_d2 edward_status=absent
-c00862,sd2-1890-beazley-james-aragon,main,,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),"to preach a ninth crusade up and down his land, at the Council of Lyons",,claim,snippet,2026-11-28,,
+c00862,sd2-1890-beazley-james-aragon,main,R0007,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),"to preach a ninth crusade up and down his land, at the Council of Lyons",,claim,snippet,2026-11-28,,
 c00863,1891-victor-duruy,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00864,1891-victor-duruy,main,D,ordinal,5,,,,,,work,full_text,2026-11-13,,
 c00865,1891-victor-duruy,main,F,ordinal,6,,,,,,work,full_text,2026-11-13,,
@@ -871,22 +784,19 @@ c00869,sd2-1891-gays-circle,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00870,sd2-1891-gays-circle,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00871,sd2-1891-gays-circle,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00872,sd2-1891-gays-circle,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00873,sd2-1891-gays-circle,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00874,sd2-1891-gays-circle,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00873,sd2-1891-gays-circle,main,R0084,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00875,pn-fr-1892-grande-encyclopedie,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00876,pn-fr-1892-grande-encyclopedie,main,D,ordinal,5,,,,,,work,full_text,2026-11-13,,
 c00877,pn-fr-1892-grande-encyclopedie,main,F,ordinal,6,,,,,,work,full_text,2026-11-13,,
 c00878,pn-fr-1892-grande-encyclopedie,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00879,pn-fr-1892-grande-encyclopedie,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00880,pn-fr-1892-grande-encyclopedie,main,,total,8,,,,"On compte généralement huit croisades, dont quatre ont eu pour objectif la Palestine même",,claim,full_text,2026-11-13,,v1 stated_count
-c00881,sd2-1892-atlas-chronology,main,L2,ordinal,9,,E,,"1268 Ninth Crusade, by Louis IX. and Edward, Prince of Wales",,claim,snippet,2026-11-28,,
-c00882,sd2-1892-atlas-chronology,main,E,ordinal,9,,L2,,"1268 Ninth Crusade, by Louis IX. and Edward, Prince of Wales",,claim,snippet,2026-11-28,,
+c00881,sd2-1892-atlas-chronology,main,R0085,ordinal,9,,L2;E,,"1268 Ninth Crusade, by Louis IX. and Edward, Prince of Wales",,claim,snippet,2026-11-28,,
 c00883,sd2-1892-boyd-story,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00884,sd2-1892-boyd-story,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00885,sd2-1892-boyd-story,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00886,sd2-1892-boyd-story,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00887,sd2-1892-boyd-story,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00888,sd2-1892-boyd-story,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00887,sd2-1892-boyd-story,main,R0086,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00889,1893-greek-ministry-of-education,main,C,ordinal,4,,,,,,work,snippet,,,
 c00890,sd-1898-johnsons-universal,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c00891,sd-1898-johnsons-universal,main,F,ordinal,5,,,,,,work,full_text,2026-11-14,,
@@ -901,17 +811,14 @@ c00899,1894-j-i-mombert,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00900,1894-j-i-mombert,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00901,1894-j-i-mombert,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00902,1894-j-i-mombert,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00903,1894-j-i-mombert,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00904,1894-j-i-mombert,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00903,1894-j-i-mombert,main,R0087,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00905,1894-t-a-archer-c-l-kingsford,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00906,1894-t-a-archer-c-l-kingsford,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c00907,1894-t-a-archer-c-l-kingsford,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00908,sd2-1894-adams-civilization,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00909,sd2-1894-emerton-mediaeval-europe,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
-c00910,sd2-1894-emerton-mediaeval-europe,main,D,ordinal,5,,F,,,,work,full_text,2026-11-28,,
-c00911,sd2-1894-emerton-mediaeval-europe,main,F,ordinal,5,,D,,,,work,full_text,2026-11-28,,
-c00912,sd2-1894-emerton-mediaeval-europe,main,L1,ordinal,6,,L2,,,,work,full_text,2026-11-28,,
-c00913,sd2-1894-emerton-mediaeval-europe,main,L2,ordinal,6,,L1,,,,work,full_text,2026-11-28,,
+c00910,sd2-1894-emerton-mediaeval-europe,main,R0088,ordinal,5,,D;F,,,,work,full_text,2026-11-28,,
+c00912,sd2-1894-emerton-mediaeval-europe,main,R0089,ordinal,6,,L1;L2,,,,work,full_text,2026-11-28,,
 c00914,sd2-1894-smith-historical-geography,main,D,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00915,sd2-1894-smith-historical-geography,main,L2,ordinal,8,,,,,,work,full_text,2026-11-28,,
 c00916,sd2-1894-smith-historical-geography,aside,L1,ordinal,9,,,,"in the Ninth Crusade, when an expedition of Louis of France conquered all the Jordan Valley",text,claim,full_text,2026-11-28,,Louis's Palestine years after 1250; the footnote's count is main
@@ -932,12 +839,9 @@ c00930,sd2-1897-conder-latin-kingdom,main,B,ordinal,7,,,,,,work,full_text,2026-1
 c00931,sd2-1897-conder-latin-kingdom,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
 c00932,sd2-1898-haydn-toronto,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00933,sd2-1898-haydn-toronto,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00934,sd2-1898-haydn-toronto,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-28,,
-c00935,sd2-1898-haydn-toronto,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-28,,
-c00936,sd2-1898-haydn-toronto,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
+c00934,sd2-1898-haydn-toronto,main,R0090,ordinal,6,,D;F;B,,,,work,full_text,2026-11-28,,
 c00937,sd2-1898-haydn-toronto,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00938,sd2-1898-haydn-toronto,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00939,sd2-1898-haydn-toronto,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00938,sd2-1898-haydn-toronto,main,R0091,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00940,sd2-1898-lane-poole-saladin,main,E,absent,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=absent
 c00941,sd2-1898-oman-art-of-war,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00942,sd2-1898-oman-art-of-war,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
@@ -948,26 +852,22 @@ c00946,sd2-1898-tout-empire-papacy,main,L2,ordinal,7,,,,,,work,full_text,2026-11
 c00947,sd2-1898-tout-empire-papacy,main,E,unnumbered,,,,,,,work,full_text,2026-11-28,,v1 strand_d2 edward_status=named_unnumbered
 c00948,1899-a-h-newman,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00949,1899-a-h-newman,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00950,1899-a-h-newman,main,D,ordinal,6,,F,,,,work,full_text,2026-11-28,,
-c00951,1899-a-h-newman,main,F,ordinal,6,,D,,,,work,full_text,2026-11-28,,
+c00950,1899-a-h-newman,main,R0092,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
 c00952,1899-a-h-newman,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00953,1899-a-h-newman,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00954,1899-a-h-newman,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00955,1899-a-h-newman,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00954,1899-a-h-newman,main,R0093,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00956,sd2-1900-michaud-robson-ny,main,H6,ordinal,4,,,,,,work,contents,2026-11-28,,
 c00957,sd2-1900-michaud-robson-ny,main,C,ordinal,5,,,,,,work,contents,2026-11-28,,
 c00958,sd2-1900-michaud-robson-ny,main,D,ordinal,6,,,,,,work,contents,2026-11-28,,
 c00959,sd2-1900-michaud-robson-ny,main,L1,ordinal,7,,,,,,work,contents,2026-11-28,,
-c00960,sd2-1900-michaud-robson-ny,main,L2,ordinal,8,,E,,,,work,contents,2026-11-28,,
-c00961,sd2-1900-michaud-robson-ny,main,E,ordinal,8,,L2,,,,work,contents,2026-11-28,,
+c00960,sd2-1900-michaud-robson-ny,main,R0094,ordinal,8,,L2;E,,,,work,contents,2026-11-28,,
 c00962,sd-1901-chambers-enc,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c00963,sd-1901-chambers-enc,main,F,ordinal,5,,,,,,work,full_text,2026-11-14,,
 c00964,sd-1901-chambers-enc,main,L1,ordinal,6,,,,,,work,full_text,2026-11-14,,
 c00965,sd-1901-chambers-enc,main,L2,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00966,sd-1901-cox-crusades-12,main,H6,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c00967,sd-1901-cox-crusades-12,main,C,ordinal,5,,,,,,work,full_text,2026-11-14,,
-c00968,sd-1901-cox-crusades-12,main,D,ordinal,6,,F,,,,work,full_text,2026-11-14,,
-c00969,sd-1901-cox-crusades-12,main,F,ordinal,6,,D,,,,work,full_text,2026-11-14,,
+c00968,sd-1901-cox-crusades-12,main,R0095,ordinal,6,,D;F,,,,work,full_text,2026-11-14,,
 c00970,sd-1901-cox-crusades-12,main,B,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c00971,ss-fr-1901-langlois-lectures,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00972,sd-1902-new-international,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
@@ -978,8 +878,7 @@ c00976,sd-1902-new-international,main,,total,7,,,,seven principal Crusades,,clai
 c00977,sd2-1897-desmond-mooted,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c00978,sd2-1897-desmond-mooted,main,L2,ordinal,9,last,,,"The last or ninth Crusade went out, A.D. 1270, under St. Louis",,claim,full_text,2026-11-28,,
 c00979,sd2-1903-clinton-novels-list,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c00980,sd2-1903-clinton-novels-list,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c00981,sd2-1903-clinton-novels-list,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c00980,sd2-1903-clinton-novels-list,main,R0096,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c00982,sd-1904-great-events,main,D,ordinal,5,,,,,,work,full_text,2026-11-14,,
 c00983,sd-1904-great-events,main,F,ordinal,6,,,,,,work,full_text,2026-11-14,,
 c00984,sd-1904-great-events,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
@@ -989,12 +888,10 @@ c00987,sd2-1904-harbottle-battles,main,L1,ordinal,5,,,,,,work,full_text,2026-11-
 c00988,sd2-1904-harbottle-battles,main,L2,ordinal,9,,,,,,work,full_text,2026-11-28,,
 c00989,sd2-1904-historians-history-v8,main,H6,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00990,sd2-1904-historians-history-v8,main,C,ordinal,5,,,,,,work,full_text,2026-11-28,,
-c00991,sd2-1904-historians-history-v8,main,D,ordinal,6,,F,,,,work,full_text,2026-11-28,,
-c00992,sd2-1904-historians-history-v8,main,F,ordinal,6,,D,,,,work,full_text,2026-11-28,,
+c00991,sd2-1904-historians-history-v8,main,R0097,ordinal,6,,D;F,,,,work,full_text,2026-11-28,,
 c00993,sd2-1904-historians-history-v8,main,B,ordinal,7,,,,,,work,full_text,2026-11-28,,
 c00994,sd2-1904-historians-history-v8,main,L1,ordinal,8,,,,,,work,full_text,2026-11-28,,
-c00995,sd2-1904-historians-history-v8,main,L2,ordinal,9,,E,,,,work,full_text,2026-11-28,,
-c00996,sd2-1904-historians-history-v8,main,E,ordinal,9,,L2,,,,work,full_text,2026-11-28,,
+c00995,sd2-1904-historians-history-v8,main,R0098,ordinal,9,,L2;E,,,,work,full_text,2026-11-28,,
 c00997,sd2-1905-chronological-chart,main,L2,ordinal,9,,,,,,work,snippet,2026-11-28,,
 c00998,pn-fr-1906-petit-larousse,main,C,ordinal,4,,,,,,work,full_text,2026-11-13,,
 c00999,pn-fr-1906-petit-larousse,main,D,ordinal,5,,,,,,work,full_text,2026-11-13,,
@@ -1003,8 +900,7 @@ c01001,pn-fr-1906-petit-larousse,main,L1,ordinal,7,,,,,,work,full_text,2026-11-1
 c01002,pn-fr-1906-petit-larousse,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c01003,pn-fr-1906-petit-larousse,main,,total,8,,,,Les Croisades sont au nombre de huit,,claim,full_text,2026-11-13,,v1 stated_count
 c01004,1907-david-s-schaff,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
-c01005,1907-david-s-schaff,main,D,ordinal,5,,F,,,,work,full_text,2026-11-14,,
-c01006,1907-david-s-schaff,main,F,ordinal,5,,D,,,,work,full_text,2026-11-14,,
+c01005,1907-david-s-schaff,main,R0099,ordinal,5,,D;F,,,,work,full_text,2026-11-14,,
 c01007,1907-david-s-schaff,main,L1,ordinal,6,,,,,,work,full_text,2026-11-14,,
 c01008,1907-david-s-schaff,main,L2,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c01009,1907-nuttall-encyclopaedia,main,,total,8,,,,to the number of eight,,claim,full_text,,,
@@ -1017,8 +913,7 @@ c01015,1907-w-b-stevenson,main,,total,8,,,,"""the eight crusades""",,claim,full_
 c01016,1907-w-b-stevenson,alt,L1,ordinal,7,,,,"""Seventh crusade"" 3, 335 ff. (or 343 ff.)",index,claim,full_text,2026-11-28,,the index's alternative page makes Louis IX's first crusade the seventh
 c01017,1908-louis-brehier,main,C,ordinal,4,,,,"the fourth, during which Constantinople was taken, 1204","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
 c01018,1908-louis-brehier,main,D,ordinal,5,,,,"the fifth, which included the conquest of Damietta, 1217","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
-c01019,1908-louis-brehier,main,F,ordinal,6,,B,,"the sixth, in which Frederick II took part (1228-29)","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
-c01020,1908-louis-brehier,main,B,ordinal,6,,F,,"the sixth, in which Frederick II took part (1228-29); also Thibaud de Champagne and Richard of Cornwall (1239)","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
+c01019,1908-louis-brehier,main,R0100,ordinal,6,,F;B,,"the sixth, in which Frederick II took part (1228-29); also Thibaud de Champagne and Richard of Cornwall (1239)","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
 c01021,1908-louis-brehier,main,L1,ordinal,7,,,,"the seventh, led by St. Louis, 1249-52","vol. 4, 'Division', p. 544",claim,full_text,2026-12-02,Claude,
 c01022,1908-louis-brehier,main,L2,ordinal,8,,,,"the eighth, also under St. Louis, 1270. This division is arbitrary","vol. 4, 'Division', pp. 544-545",claim,full_text,2026-12-02,Claude,
 c01023,1908-louis-brehier,main,,total,8,,,,It has been customary to describe the Crusades as eight in number,,claim,full_text,2026-11-27,,v1 stated_count
@@ -1028,9 +923,7 @@ c01026,sd-1909-collegiate-home-study,main,F,ordinal,6,,,,,,work,full_text,2026-1
 c01027,sd-1909-collegiate-home-study,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c01028,sd-1910-haydn-dates-25,main,H6,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c01029,sd-1910-haydn-dates-25,main,C,ordinal,5,,,,,,work,full_text,2026-11-14,,
-c01030,sd-1910-haydn-dates-25,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-14,,
-c01031,sd-1910-haydn-dates-25,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-14,,
-c01032,sd-1910-haydn-dates-25,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-14,,
+c01030,sd-1910-haydn-dates-25,main,R0101,ordinal,6,,D;F;B,,,,work,full_text,2026-11-14,,
 c01033,sd-1910-haydn-dates-25,main,L1,ordinal,7,,,,,,work,full_text,2026-11-14,,
 c01034,sd-1910-haydn-dates-25,main,L2,ordinal,8,,,,,,work,full_text,2026-11-14,,
 c01035,sd-1910-haydn-dates-25,main,,total,8,,,,VIII. and last,,claim,full_text,2026-11-14,,v1 stated_count
@@ -1067,8 +960,7 @@ c01065,sd2-1916-previte-orton-outlines,main,E,unnumbered,,last,,,,,work,full_tex
 c01066,sd2-1917-nelsons-perpetual,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c01067,sd2-1917-nelsons-perpetual,main,F,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c01068,sd2-1917-nelsons-perpetual,main,L1,ordinal,6,,,,,,work,full_text,2026-11-28,,
-c01069,sd2-1917-nelsons-perpetual,main,L2,ordinal,7,,E,,,,work,full_text,2026-11-28,,
-c01070,sd2-1917-nelsons-perpetual,main,E,ordinal,7,,L2,,,,work,full_text,2026-11-28,,
+c01069,sd2-1917-nelsons-perpetual,main,R0102,ordinal,7,,L2;E,,,,work,full_text,2026-11-28,,
 c01071,sd2-1917-paetow-guide,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c01072,sd2-1917-paetow-guide,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c01073,sd2-1917-webster-early-european,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
@@ -1123,11 +1015,10 @@ c01121,sd2-1940-langer-encyclopedia,main,C,ordinal,4,,,,,,work,full_text,2026-11
 c01122,sd2-1940-langer-encyclopedia,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
 c01123,sd2-1940-langer-encyclopedia,main,F,ordinal,6,,,,,,work,full_text,2026-11-28,,
 c01124,sd2-1940-langer-encyclopedia,main,L1,ordinal,7,,,,,,work,full_text,2026-11-28,,
-c01125,sd2-1940-langer-encyclopedia,main,L2,ordinal,8,,E,,,,work,full_text,2026-11-28,,
-c01126,sd2-1940-langer-encyclopedia,main,E,ordinal,8,,L2,,,,work,full_text,2026-11-28,,
+c01125,sd2-1940-langer-encyclopedia,main,R0103,ordinal,8,,L2;E,,,,work,full_text,2026-11-28,,
 c01127,sd2-1940-langer-encyclopedia,main,,total,8,,,,,,work,full_text,2026-11-28,,v1 stated_count
-c01128,sd2-1944-anderson-biography-cathedral,main,,ordinal,9,,,crusade of 1344 (Smyrna),"XIII. Ninth Crusade, 1344",,claim,snippet,2026-11-28,,earlier items of the list not read
-c01129,sd2-1944-anderson-biography-cathedral,main,,ordinal,10,,,crusade of 1353,"XIV. Tenth Crusade, 1353",,claim,snippet,2026-11-28,,
+c01128,sd2-1944-anderson-biography-cathedral,main,R0008,ordinal,9,,,crusade of 1344 (Smyrna),"XIII. Ninth Crusade, 1344",,claim,snippet,2026-11-28,,earlier items of the list not read
+c01129,sd2-1944-anderson-biography-cathedral,main,R0009,ordinal,10,,,crusade of 1353,"XIV. Tenth Crusade, 1353",,claim,snippet,2026-11-28,,
 c01130,sd-1953-americana,main,C,ordinal,4,,,,,,work,full_text,2026-11-14,,
 c01131,sd-1953-americana,main,F,ordinal,5,,,,,,work,full_text,2026-11-14,,
 c01132,sd-1953-americana,main,L1,ordinal,6,,,,,,work,full_text,2026-11-14,,
@@ -1146,11 +1037,9 @@ c01144,sd-1979-scott-giles-wimsey,main,E,ordinal,9,,,,,,work,snippet,2026-11-23,
 c01145,sd-2002-toropov-popes,main,E,ordinal,9,,,,,,work,snippet,2026-11-23,,
 c01146,2007-peter-jackson,main,L1,ordinal,7,,,,,,work,contents,,,
 c01147,2018-netzwerk-lernen-classroom-unit,main,C,ordinal,4,,,,,,work,contents,,,
-c01148,2018-netzwerk-lernen-classroom-unit,main,D,ordinal,5,,F,,,,work,contents,,,
-c01149,2018-netzwerk-lernen-classroom-unit,main,F,ordinal,5,,D,,,,work,contents,,,
+c01148,2018-netzwerk-lernen-classroom-unit,main,R0104,ordinal,5,,D;F,,,,work,contents,,,
 c01150,2018-netzwerk-lernen-classroom-unit,main,L1,ordinal,6,,,,,,work,contents,,,
-c01151,2018-netzwerk-lernen-classroom-unit,main,L2,ordinal,7,,E,,,,work,contents,,,
-c01152,2018-netzwerk-lernen-classroom-unit,main,E,ordinal,7,,L2,,,,work,contents,,,
+c01151,2018-netzwerk-lernen-classroom-unit,main,R0105,ordinal,7,,L2;E,,,,work,contents,,,
 c01153,2026-atlas-school-handout,main,C,ordinal,4,,,,,,work,full_text,,,
 c01154,2026-atlas-school-handout,main,D,ordinal,5,,,,,,work,full_text,,,
 c01155,2026-atlas-school-handout,main,F,ordinal,6,,,,,,work,full_text,,,
@@ -1167,8 +1056,7 @@ c01165,2026-english-wikipedia,main,L1,ordinal,7,,,,,,work,secondary,,,v1: One to
 c01166,2026-english-wikipedia,main,L2,ordinal,8,,,,,,work,secondary,,,v1: One to eight; see the Wikipedia sub-project
 c01167,2026-english-wikipedia,reported,E,ordinal,9,,,,sometimes called the Ninth,,claim,secondary,,,
 c01168,2026-german-wikipedia,main,C,ordinal,4,,,,,,work,full_text,,,
-c01169,2026-german-wikipedia,main,D,ordinal,5,,F,,,,work,full_text,,,
-c01170,2026-german-wikipedia,main,F,ordinal,5,,D,,,,work,full_text,,,
+c01169,2026-german-wikipedia,main,R0106,ordinal,5,,D;F,,,,work,full_text,,,
 c01171,2026-german-wikipedia,main,L1,ordinal,6,,,,,,work,full_text,,,
 c01172,2026-german-wikipedia,main,L2,ordinal,7,,,,,,work,full_text,,,
 c01173,2026-library-of-congress,main,F,ordinal,6,,,,,,work,full_text,,,
@@ -1184,8 +1072,7 @@ c01182,sa-1689-moreri,main,C,ordinal,5,,,,La cinquième Croifade fut publiée pa
 c01183,sa-1689-moreri,main,D,ordinal,6,,,,Sixième Croisade. Le Pape Innocent III. (fçachant combien il étoit neceffaire d'envoyer du fécours aux Chrétiens de la Terre Sainte,"archive.org bub_gb_6qg-AAAAcAAJ, djvu text, art. CROISADE",claim,full_text,2026-12-02,Claude,Moréri's long sixth begins with Innocent III's call (1213); its later contents not read today
 c01184,sd-1831-russell-palestine,main,H6,ordinal,4,,,,"The fourth Crusade was called into existence by the active zeal of Pope Celestine the Third, and of Henry the Sixth, the German emperor","archive.org palestineorholy00russgoog, djvu text",claim,full_text,2026-12-02,Claude,
 c01185,sd-1831-russell-palestine,main,C,ordinal,5,,,,Fifth Crusade— Fall of Constantinople,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
-c01186,sd-1831-russell-palestine,main,D,ordinal,6,,F,,"It was in the year 1216 that the sixth Crusade, consisting chiefly of Hungarians and the soldiers of Lower Germany, landed at Acre","archive.org palestineorholy00russgoog, djvu text",claim,full_text,2026-12-02,Claude,
-c01187,sd-1831-russell-palestine,main,F,ordinal,6,,D,,Sixth Crusade — Damietta taken — Reverses — Frederick the Second made King of Jerusalem,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
+c01186,sd-1831-russell-palestine,main,R0107,ordinal,6,,D;F,,"It was in the year 1216 that the sixth Crusade, consisting chiefly of Hungarians and the soldiers of Lower Germany, landed at Acre … Sixth Crusade — Damietta taken — Reverses — Frederick the Second made King of Jerusalem","chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
 c01188,sd-1831-russell-palestine,main,B,ordinal,7,,,,Seventh Crusade — Christians admitted into the Holy City — Inroad of Karismians,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,"referent inferred from position (between Frederick II's sixth and Louis IX's eighth) and content (Jerusalem restored to the Christians before the Khwarazmian sack, 1244)"
 c01189,sd-1831-russell-palestine,main,L1,ordinal,8,,,,Eighth Crusade under Louis IX. — He takes Damietta — His Losses and Return to Europe,"chapter contents (archive.org palestineorholy00russgoog, djvu text)",claim,full_text,2026-12-02,Claude,
 c01190,sb-1835-desmichels-precis-bruxelles,main,E,included,,,L2,,"Huitième et dernière croisade, 1270. — Chefs : saint Louis, Charles d'Anjou, le prince Edouard d'Angleterre","archive.org prcisdelhistoir00desmgoog, djvu text",claim,full_text,2026-12-02,Claude,Edward among the leaders of the eighth
@@ -1250,9 +1137,7 @@ c01248,sc-1820-giroud-beautes-croisades,main,E2,ordinal,2,,,,Cette seconde crois
 c01249,sc-1820-giroud-beautes-croisades,main,E3,ordinal,3,,,,Troisième croisade. Mort de Frédéric Barberousse,"table des matières, p. 193",claim,full_text,2026-12-02,Claude,
 c01250,sc-1820-giroud-beautes-croisades,main,H6,ordinal,4,,,,Quatrième croisade. Les Allemands rompent la trêve conclue par Richard avec Saladin,"heading and table, p. 215",claim,full_text,2026-12-02,Claude,
 c01251,sc-1820-giroud-beautes-croisades,main,C,ordinal,5,,,,Innocent III fait prêcher la cinquième croisade,table des matières,claim,full_text,2026-12-02,Claude,
-c01252,sc-1820-giroud-beautes-croisades,main,D,ordinal,6,,F;B,,"Sixième croisade ordonnée par le concile général de Latran. Expédition d'André II, roi de Hongrie","table des matières, p. 241",claim,full_text,2026-12-02,Claude,
-c01253,sc-1820-giroud-beautes-croisades,main,F,ordinal,6,,D;B,,aussi cette sixième croisade n'eut aucun résultat important ... Frédéric II,text,claim,full_text,2026-12-02,Claude,
-c01254,sc-1820-giroud-beautes-croisades,main,B,ordinal,6,,D;F,,"La sixième croisade, qui embrasse un espace de vingt-cinq ans, se termina par le voyage ... de Thibaut IV",text,claim,full_text,2026-12-02,Claude,
+c01252,sc-1820-giroud-beautes-croisades,main,R0108,ordinal,6,,D;F;B,,"Sixième croisade ordonnée par le concile général de Latran. Expédition d'André II, roi de Hongrie … aussi cette sixième croisade n'eut aucun résultat important ... Frédéric II … La sixième croisade, qui embrasse un espace de vingt-cinq ans, se termina par le voyage ... de Thibaut IV","table des matières, p. 241; text",claim,full_text,2026-12-02,Claude,
 c01255,sc-1820-giroud-beautes-croisades,main,L1,ordinal,7,,,,Publication de la septième croisade. Départ de saint Louis,heading,claim,full_text,2026-12-02,Claude,
 c01256,sc-1820-giroud-beautes-croisades,main,L2,ordinal,8,,,,"Clément IV, firent prêcher la huitième croisade par toute l'Europe",text,claim,full_text,2026-12-02,Claude,
 c01257,sc-1821-prezziner-storia-chiesa,main,E2,ordinal,2,,,,seconda Crociata pe' Luoghi santi 64,"index (MDZ bsb10026912, canvas 334)",claim,full_text,2026-12-02,Claude,
@@ -1272,18 +1157,16 @@ c01270,sb-de-1790-beck-entwurf,main,CH,unnumbered,,,,,Nachspiel eines Kreuzzugs 
 c01271,sb-de-1790-beck-entwurf,main,D,ordinal,6,,,,"Sechste Cruciate. Andreas, K. von Ungarn. Wilhelm, Graf von Holland",p. 21,claim,full_text,2026-12-02,Claude,
 c01272,sb-de-1790-beck-entwurf,main,F,ordinal,7,,,,Siebenter Kreuzzug. Kaiser Friedrich II. excommunicirt 1228,p. 21,claim,full_text,2026-12-02,Claude,
 c01273,sb-de-1790-beck-entwurf,main,B,ordinal,8,,,,"Achter Kreuzzug. Theobald, Kön. von Navarra. Richard, Graf von Cornwall",p. 21,claim,full_text,2026-12-02,Claude,
-c01274,sb-de-1790-beck-entwurf,main,L1,ordinal,9,,L2,,"Neunter Kreuzzug. Ludwig IX. Kön. von Frankreich 1248., gefangen 1250",p. 21,claim,full_text,2026-12-02,Claude,
-c01275,sb-de-1790-beck-entwurf,main,L2,ordinal,9,,L1,,Sein Zug gegen Tunis 1270,"p. 21, under the ninth",claim,full_text,2026-12-02,Claude,
+c01274,sb-de-1790-beck-entwurf,main,R0109,ordinal,9,,L1;L2,,"Neunter Kreuzzug. Ludwig IX. Kön. von Frankreich 1248., gefangen 1250 … Sein Zug gegen Tunis 1270","p. 21, under the ninth",claim,full_text,2026-12-02,Claude,
 c01276,sc-1790-gregory-christian-church,main,D,absent,,,,,Rome still continued to animate the languishing zeal of the European princes ... a new expedition undertaken; which was to be commanded by the Emperor Frederic II.,"vol. 2, ch. I, text after the 1202-04 section (archive.org djvu text)",claim,full_text,2026-12-02,Claude,Damietta and Andrew II not mentioned between the Fourth and Frederick II's expedition
 c01277,sc-1790-gregory-christian-church,main,L2,unnumbered,,,,,He therefore resolved upon a new expedition ... Lewis was the last of the European princes who embarked in the holy war,"vol. 2, ch. I, text (archive.org djvu text)",claim,full_text,2026-12-02,Claude,
 c01278,1639-thomas-fuller,main,E1,ordinal,1,,,,1. VOYAGE under Godfrey Duke of Bouillon. | In the first voyage went forth (as the most conscionable counters report) three hundred thousand,"Chronologicall Table, leaf n309; text leaf n283",claim,full_text,2026-12-05,Claude,
-c01279,1639-thomas-fuller,main,,ordinal,2,,,crusade of 1101,2. VOYAGE under severall Princes & Prelates,"Chronologicall Table, leaf n309",claim,full_text,2026-12-05,Claude,
+c01279,1639-thomas-fuller,main,R0002,ordinal,2,,,crusade of 1101,2. VOYAGE under severall Princes & Prelates,"Chronologicall Table, leaf n309",claim,full_text,2026-12-05,Claude,
 c01280,1639-thomas-fuller,main,E2,ordinal,3,,,,"3. VOYAGE under Conrade the Emperour, & Lewis King of France. | In the third voyage, Conrade the Emperour led forth no fewer then two hundred thousand foot","Chronologicall Table, leaf n313; text leaf n283",claim,full_text,2026-12-05,Claude,
 c01281,1639-thomas-fuller,main,E3,ordinal,4,,,,4. VOYAGE under Frederick surnamed Barbarossa,"Chronologicall Table, leaf n317",claim,full_text,2026-12-05,Claude,"Fuller splits the Third Crusade: Barbarossa 4, Richard and Philip 5"
 c01282,1639-thomas-fuller,main,E3,ordinal,5,,,,5. VOYAGE under Rich. of Engl. Philip of Fran.,"Chronologicall Table, leaf n317",claim,full_text,2026-12-05,Claude,
 c01283,1639-thomas-fuller,main,CH,unnumbered,,,,,An army of children going to the Holy warre wofully perish by the way,"Chronologicall Table, leaf n319",claim,full_text,2026-12-05,Claude,
 c01284,1639-thomas-fuller,main,B,ordinal,11,,,,11. VOYAGE under Richard Earl of Cornwall,"Chronologicall Table, leaf n323",claim,full_text,2026-12-05,Claude,
-c01285,1639-thomas-fuller,main,E,ordinal,13,,L2,,"13. VOYAGE under S. Lewis King of France, Charles of Sicilie, and our Prince Edward","Chronologicall Table, leaf n325",claim,full_text,2026-12-05,Claude,
 c01286,se-1676-maimbourg-croisades,main,E1,ordinal,1,,,,"la Victoire des Chrétiens, qui fut la fin de cette première Croisade | la fin de cette première Croisade","vol. 1 (bub_gb_CNb-dU5hXKYC), Sommaire des livres, Livre III; end of Livre III",claim,full_text,2026-12-05,Claude,
 c01287,se-1676-maimbourg-croisades,main,E2,ordinal,2,,,,"Vézelay en Bourgogne, & l'assemblée qui s'y tint pour la seconde Croisade, 2. t. | Concile de Chartres pour la seconde Croisade","vol. 4 (bub_gb_6fy2aWCtvRMC), Table des matières",claim,full_text,2026-12-05,Claude,
 c01288,se-1676-maimbourg-croisades,main,E3,ordinal,3,,,,"ce fameux Marquis Conrad, Prince de Tyr, qui aquit tant d'honneur par les belles choses qu'il fit durant la troisième Croisade","vol. 3 (bub_gb_GJ7SMdbBEQIC), Livre VII, p. 79 (1201)",claim,full_text,2026-12-05,Claude,An aside; the index of vol. 4 has 'la troisième Croisade' once more (OCR)
@@ -1344,7 +1227,7 @@ c01342,se-1699-hermant-conciles,main,H6,ordinal,4,,,,"La mort de Saladin qui arr
 c01343,se-1706-echard-roman-history-4,main,E1,ordinal,1,,,,The first Croisade which we are about to treat of was esteem'd invincible,vol. IV,claim,full_text,2026-12-05,Claude,
 c01344,se-1706-echard-roman-history-4,main,E2,ordinal,2,,,,his Treachery to Conrade in the second Croisade,vol. IV,claim,full_text,2026-12-05,Claude,
 c01345,se-1706-echard-roman-history-4,main,E3,ordinal,3,,,,The next Year was Famous for the Third Croisade; the Chief of which were Frederick Barbarossa,vol. IV,claim,full_text,2026-12-05,Claude,
-c01346,se-1706-echard-roman-history-4,reported,,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade,vol. IV,claim,full_text,2026-12-05,Claude,
+c01346,se-1706-echard-roman-history-4,reported,R0005,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",though the Expedition of these Two Monarchs is reckon'd by some Writers to make the Fourth Croisade,vol. IV,claim,full_text,2026-12-05,Claude,
 c01347,se-1742-broughton-dictionary,main,,total,8,,,,"There were eight of these Crusades, or holy wars. The first was in the year 1096","vol. I, s.v. Crusade",claim,full_text,2026-12-05,Claude,
 c01348,se-1742-broughton-dictionary,main,E2,ordinal,2,,,,"The second Crusade, in the year 1144, was headed by the Emperor Conrad III, and Lewis VII",s.v. Crusade,claim,full_text,2026-12-05,Claude,
 c01349,se-1742-broughton-dictionary,main,E3,ordinal,3,,,,"The third Crusade, in the year 1188, immediately followed the taking of Jerusalem by Saladin",s.v. Crusade,claim,full_text,2026-12-05,Claude,
@@ -1358,13 +1241,12 @@ c01356,sr-1758-fleury-rondet-table,main,C,ordinal,5,,,,1198. Cinquième croisade
 c01357,sr-1758-fleury-rondet-table,main,B,ordinal,7,,,,Conquêtes de S. Ferdinand sur les Maures. 45. Septième croisade. 47. Cordoue reprise sur les Maures,"chronological table, LXXX.47 (between 1234 and 1236)",claim,full_text,2026-12-05,Claude,placed between entries dated 1234 and 1236: Gregory IX's call that became the Barons' Crusade; Frederick II (LXXIX.1) has no number
 c01358,sr-1758-fleury-rondet-table,main,E2,ordinal,2,,,,Seconde croisade. ... Le mauvais succès de la seconde croisade,"chronological table, LXIX.11",claim,full_text,2026-12-05,Claude,
 c01359,sr-1724-lenfant-concile-pise,main,E1,ordinal,1,,,,Cette premiere expedition fut fort heureuse. Jerusalem fut prise par la valeur de Godefroi de Bouillon,"Livre IV, §§ XII-XIV, pp. 63-64",claim,full_text,2026-12-05,Claude,
-c01360,sr-1724-lenfant-concile-pise,main,,ordinal,2,,,crusade of 1101,"La seconde, qui se fit en 1101 sous ce Pape, fut fatale aux Chrétiens","Livre IV, § XV, p. 64",claim,full_text,2026-12-05,Claude,
+c01360,sr-1724-lenfant-concile-pise,main,R0002,ordinal,2,,,crusade of 1101,"La seconde, qui se fit en 1101 sous ce Pape, fut fatale aux Chrétiens","Livre IV, § XV, p. 64",claim,full_text,2026-12-05,Claude,
 c01361,sr-1724-lenfant-concile-pise,main,E2,ordinal,3,,,,La troisième en 1145 sous Eugène III fut aussi fort malheureuse. L'Empereur [Conrad] & Louïs VII Roi de France,"Livre IV, § XVI, p. 64",claim,full_text,2026-12-05,Claude,
 c01362,sr-1724-lenfant-concile-pise,main,E3,ordinal,4,,,,La quatrième fut entreprise sur la fin du XII. Siècle sous le Pape Lucius III contre Saladin,"Livre IV, § XVII, pp. 64-65",claim,full_text,2026-12-05,Claude,
-c01363,sr-1724-lenfant-concile-pise,main,D,ordinal,6,,C,,Cette Croisade fut continuée sous Honoré III Successeur d'Innocent ... C'est la Sixième,"Livre IV, § XVII, pp. 65-66",claim,full_text,2026-12-05,Claude,
 c01364,se-1722-gran-teatro-storico,main,E2,ordinal,2,,,,una nuova Crociata (che fu la seconda Capitale nel numero),cap. X,claim,full_text,2026-12-05,Claude,
 c01365,se-1722-gran-teatro-storico,main,E3,ordinal,3,,,,Terza Capitale Crociata,p. 278 (margin),claim,full_text,2026-12-05,Claude,
-c01366,se-1722-gran-teatro-storico,main,,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",La quarta Crociata Capitale,"p. 280, margin beside Richard and Philip",claim,full_text,2026-12-05,Claude,the text closes this part with 'questa terza Crociata Capitale'
+c01366,se-1722-gran-teatro-storico,main,R0005,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",La quarta Crociata Capitale,"p. 280, margin beside Richard and Philip",claim,full_text,2026-12-05,Claude,the text closes this part with 'questa terza Crociata Capitale'
 c01367,se-1722-gran-teatro-storico,main,H6,ordinal,5,,,,Quinta capital Crociata,"p. 283, margin beside Henry VI",claim,full_text,2026-12-05,Claude,
 c01368,se-1722-gran-teatro-storico,main,C,ordinal,6,,,,Sesta Crociata capitale,"p. 285, margin beside 1202",claim,full_text,2026-12-05,Claude,
 c01369,se-1722-gran-teatro-storico,main,D,ordinal,7,,,,Il Concilio Lateranese conchiude la settima Crociata,p. 286 (margin),claim,full_text,2026-12-05,Claude,
@@ -1374,7 +1256,7 @@ c01372,se-1718-uomo-di-un-libro,main,E1,ordinal,1,,,,fu risoluto di far la prima
 c01373,se-1718-uomo-di-un-libro,main,E3,ordinal,3,,,,"Per le premure di Clemente III s'intraprese una terza Crociata, dove Federico ... si annegò nel fiume Cidno","Parte IV, cap. VIII",claim,full_text,2026-12-05,Claude,
 c01374,se-1718-uomo-di-un-libro,main,C,ordinal,4,,,,"Innocenzo III impegna a ripigliare una quarta Crociata, le di cui prime esecuzioni furono il ristabilimento di Alessio III in Costantinopoli","Parte IV, cap. VIII",claim,full_text,2026-12-05,Claude,
 c01375,se-1622-miraeus-fasti,main,E1,ordinal,1,,,,"PRIMA an. 1096 contra Saracenos Urbano II Pontifice suscepta est, Petro Eremita incentore","15 July, p. 412",claim,full_text,2026-12-05,Claude,
-c01376,se-1622-miraeus-fasti,main,,ordinal,2,,,crusade of 1101,"SECUNDA expeditionem an. 1101 Insubres, Germani ac Galli susceperunt","15 July, p. 413",claim,full_text,2026-12-05,Claude,
+c01376,se-1622-miraeus-fasti,main,R0002,ordinal,2,,,crusade of 1101,"SECUNDA expeditionem an. 1101 Insubres, Germani ac Galli susceperunt","15 July, p. 413",claim,full_text,2026-12-05,Claude,
 c01377,se-1622-miraeus-fasti,main,E2,ordinal,3,,,,TERTIAM an. 1146 Eugenius Papa per S. Bernardum Clarae-Vallis Abbatem publicavit,"15 July, p. 413",claim,full_text,2026-12-05,Claude,
 c01378,se-1622-miraeus-fasti,main,E3,ordinal,4,,,,"QUARTA an. 1188 contra Saladinum ... in qua primi fuere Fredericus Caesar, Philippus Galliae Rex","15 July, p. 414",claim,full_text,2026-12-05,Claude,
 c01379,se-1622-miraeus-fasti,main,H6,ordinal,5,,,,QUINTA sub Coelestino Papa an. 1195 ductu Henrici Imperatoris,"15 July, p. 414",claim,full_text,2026-12-05,Claude,
@@ -1384,7 +1266,7 @@ c01382,se-1622-miraeus-fasti,main,F,ordinal,8,,,,OCTAVA an. 1228 a Foederico II 
 c01383,se-1622-miraeus-fasti,main,L1,ordinal,9,,,,NONA sub Innocentio IV an. 1245 duce S. Ludovico Galliae Rege ... Damiata tunc expugnata,"15 July, p. 415",claim,full_text,2026-12-05,Claude,
 c01384,se-1622-miraeus-fasti,main,L2,ordinal,10,last,,,DECIMA an. 1268 ab eodem Ludovico Rege suscepta ... Medio in cursu Tuneti moritur Ludovicus,"15 July, p. 416",claim,full_text,2026-12-05,Claude,
 c01385,se-1638-miraeus-origines,main,E1,ordinal,1,,,,Prima ann. 1096 Urbano II Pontifice instituta est,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
-c01386,se-1638-miraeus-origines,main,,ordinal,2,,,crusade of 1101,"Secundam expeditionem anno 1101 Insubres, Germani ac Galli susceperunt","lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
+c01386,se-1638-miraeus-origines,main,R0002,ordinal,2,,,crusade of 1101,"Secundam expeditionem anno 1101 Insubres, Germani ac Galli susceperunt","lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
 c01387,se-1638-miraeus-origines,main,E2,ordinal,3,,,,Tertiam anno 1146 Eugenius Papa per S. Bernardum ... publicavit,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
 c01388,se-1638-miraeus-origines,main,E3,ordinal,4,,,,Quarta anno 1188 contra Saladinum,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
 c01389,se-1638-miraeus-origines,main,H6,ordinal,5,,,,"Quinta sub Coelestino Papa, ductu Henrici Imperatoris","lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
@@ -1393,7 +1275,7 @@ c01391,se-1638-miraeus-origines,main,D,ordinal,7,,,,"VII. Septima sub Honorio II
 c01392,se-1638-miraeus-origines,main,F,ordinal,8,,,,VIII. Octava anno 1228 a Frederico II Imp. instituitur,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
 c01393,se-1638-miraeus-origines,main,L1,ordinal,9,,,,Nona sub Innocentio IV anno 1245 duce S. Ludovico Galliae Rege,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
 c01394,se-1638-miraeus-origines,main,L2,ordinal,10,last,,,Decima anno 1268 ab eodem Ludovico Rege suscepta,"lib. II, cap. XVII",claim,full_text,2026-12-05,Claude,
-c01395,se-1636-besold-hierosolymitani,main,,ordinal,2,,,crusade of 1101,"Altera expeditio ad Annum Domini 1101 indicta, pene priori poterat numero aequari",§ 3,claim,full_text,2026-12-05,Claude,
+c01395,se-1636-besold-hierosolymitani,main,R0002,ordinal,2,,,crusade of 1101,"Altera expeditio ad Annum Domini 1101 indicta, pene priori poterat numero aequari",§ 3,claim,full_text,2026-12-05,Claude,
 c01396,se-1636-besold-hierosolymitani,main,E2,ordinal,3,,,,"Tertiam expeditionem indixit Eugenius III Anno ... 1145, atque eam Conradum Imperatorem & Ludovicum Galliarum Regem evocavit",§ 4,claim,full_text,2026-12-05,Claude,
 c01397,se-1636-besold-hierosolymitani,main,E3,ordinal,4,,,,"Quarta expeditio generalis suscepta fuit a Friderico I Imperatore, a Philippo Rege Galliarum, ab Henrico Rege Angliae",§ 5,claim,full_text,2026-12-05,Claude,
 c01398,se-1636-besold-hierosolymitani,main,H6,ordinal,5,,,,Quinta expeditio indicta fuit a Coelestino III ad Annum Domini 1195,§ 5,claim,full_text,2026-12-05,Claude,
@@ -1412,12 +1294,12 @@ c01410,se-1722-daniel-histoire-france,main,F,unnumbered,,,,,"Aprés la conclusio
 c01411,se-1729-daniel-histoire-france,main,E1,ordinal,1,,,,"Premiere Croisade, 155",t. III Table; t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
 c01412,se-1729-daniel-histoire-france,main,E2,ordinal,2,,,,"Seconde Croisade, 230 & suiv.",t. III Table; t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
 c01413,se-1729-daniel-histoire-france,main,E3,ordinal,3,,,,"Troisiéme pour la Terre-Sainte sous Philippe-Auguste, 418",t. III Table; t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
-c01414,se-1729-daniel-histoire-france,alt,,ordinal,4,,,crusade against the Albigensians (1209-29),"Quatriéme contre les Albigeois, 510",t. III Table,claim,full_text,2026-12-05,Claude,
+c01414,se-1729-daniel-histoire-france,alt,R0006,ordinal,4,,,crusade against the Albigensians (1209-29),"Quatriéme contre les Albigeois, 510",t. III Table,claim,full_text,2026-12-05,Claude,
 c01415,se-1729-daniel-histoire-france,main,L1,ordinal,4,,,,la quatriéme mit le Roi de France dans les fers,t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
 c01416,se-1729-daniel-histoire-france,main,L2,ordinal,5,last,,,& la cinquiéme dans le tombeau: aussi fut-elle la derniere,t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
 c01417,se-1729-daniel-histoire-france,main,,total,5,,,,"Ainsi des cinq grandes Croisades, où la France eut toujours plus de part que les autres Nations",t. IV pp. 279-280,claim,full_text,2026-12-05,Claude,
 c01418,se-1676-mezeray-abrege,main,E1,ordinal,1,,,,jusqu'au temps de la premiere Croisade,t. II (Philippe I),claim,full_text,2026-12-05,Claude,
-c01419,se-1676-mezeray-abrege,main,,ordinal,2,,,crusade of 1101,"Il se fit donc une seconde croisade composée de plus de trois cent mille hommes François, Allemands & Italiens","t. II pp. 505-506; index 'seconde Croisade, 505'",claim,full_text,2026-12-05,Claude,
+c01419,se-1676-mezeray-abrege,main,R0002,ordinal,2,,,crusade of 1101,"Il se fit donc une seconde croisade composée de plus de trois cent mille hommes François, Allemands & Italiens","t. II pp. 505-506; index 'seconde Croisade, 505'",claim,full_text,2026-12-05,Claude,
 c01420,se-1752-voltaire-croisades,main,E1,ordinal,1,,,,depuis la premiere Croisade,Histoire des croisades,claim,full_text,2026-12-05,Claude,
 c01421,se-1752-voltaire-croisades,main,C,unnumbered,,,,,dans cette prise de Constantinople,Histoire des croisades,claim,full_text,2026-12-05,Claude,
 c01422,se-1752-voltaire-croisades,main,L1,unnumbered,,,,,"Il prepara pendant quatre années cette expedition; enfin laissant à sa mere le gouvernement du Royaume, il part avec sa femme",Histoire des croisades,claim,full_text,2026-12-05,Claude,
@@ -1435,14 +1317,14 @@ c01434,se-1697-schoonebeek-krygsorders,main,E2,ordinal,3,,,,een algemeene kerkve
 c01435,se-1697-schoonebeek-krygsorders,main,E3,ordinal,4,,,,"vermaande de kristenen weer zeer nadrukkelyk tot een vierde tocht, die in 't jaar 1188",p. 167,claim,full_text,2026-12-05,Claude,
 c01436,se-1697-schoonebeek-krygsorders,main,H6,unnumbered,,,,,"Aan Frederik volgde zyn zoon Henrik VI, die onder Coenraad, Bisschop van Hildesheim, een machtige vloot na Syrien zond",p. 167,claim,full_text,2026-12-05,Claude,
 c01437,se-1697-schoonebeek-krygsorders,main,C,ordinal,5,,,,"Ondertusschen schreef Innocent III de vyfde Kruisvaart uit, hier op togen Boudewyn, Grave van Vlaanderen",p. 167,claim,full_text,2026-12-05,Claude,
-c01438,se-1697-schoonebeek-krygsorders,main,,ordinal,6,,,crusade of Las Navas de Tolosa (1212),"Roderik Ximenes, Aartsbisschop van Toledo, na den Paus te zenden om een zesde Kruisvaart te bevorderen",p. 166,claim,full_text,2026-12-05,Claude,
+c01438,se-1697-schoonebeek-krygsorders,main,NAV,ordinal,6,,,,"Roderik Ximenes, Aartsbisschop van Toledo, na den Paus te zenden om een zesde Kruisvaart te bevorderen",p. 166,claim,full_text,2026-12-05,Claude,referent_text 'crusade of Las Navas de Tolosa (1212)' mapped to NAV (12 Dec 2026)
 c01439,se-1697-schoonebeek-krygsorders,main,D,ordinal,7,,,,een algemeene kerkvergadering te Lateraan beriep; daar de zevende Kruisvaart beslooten,p. 166,claim,full_text,2026-12-05,Claude,
 c01440,se-1697-schoonebeek-krygsorders,main,B,ordinal,8,,,,"den Paus verkondigde de agtste Kruisvaart ... Thibaut, Koning van Navarre wiert ... tot leitsman van dezen tocht gekoren",p. 168,claim,full_text,2026-12-05,Claude,
 c01441,se-1697-schoonebeek-krygsorders,main,L1,ordinal,9,,,,waar door den Paus zyn brieven en gezanten tot een negende Kruisvaart afzond ... Koning Louis de Heilige toe Leidsman verkoren,p. 169,claim,full_text,2026-12-05,Claude,
 c01442,se-1697-schoonebeek-krygsorders,main,L2,ordinal,11,,,,Dit gaf gelegentheid om in 't jaar [1270] de elfde Kruisvaart te ondernemen S. Louis Koning van Vrankryk,p. 170,claim,full_text,2026-12-05,Claude,no tenth is named; the year is lost in the OCR
 c01443,se-1711-smids-schatkamer,main,E2,ordinal,2,,,,"1147, geschiede de tweede Kruisvaart, naar het Heilig Land",chronological register,claim,full_text,2026-12-05,Claude,
 c01444,se-1711-smids-schatkamer,main,E3,ordinal,3,,,,"1187, ging de derde Kruisvaart aan, onder Barbarossa",chronological register,claim,full_text,2026-12-05,Claude,
-c01445,se-1711-smids-schatkamer,main,,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92","1190, was de vierde Kruisvaart, naar het Heiligh Land",chronological register,claim,full_text,2026-12-05,Claude,
+c01445,se-1711-smids-schatkamer,main,R0005,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92","1190, was de vierde Kruisvaart, naar het Heiligh Land",chronological register,claim,full_text,2026-12-05,Claude,
 c01446,se-1791-butler-vidas,main,D,ordinal,6,,,,El Exercito Christiano que havia emprendido la sexta Cruzada estaba entonces delante de Damiata en Egipto,life of St Francis,claim,full_text,2026-12-05,Claude,
 c01447,se-1709-buddeus-lexicon,main,E1,ordinal,1,,,,mit welchem siege diese erste creutzfahrt sich endigte,s.v. CREUTZFAHRT,claim,full_text,2026-12-05,Claude,
 c01448,se-1709-buddeus-lexicon,main,E2,ordinal,2,,,,Die andere Creutzfahrt geschahe an. 1144 ... Käyser Conradus III und Ludovicus VII,s.v. CREUTZFAHRT,claim,full_text,2026-12-05,Claude,
@@ -1464,7 +1346,7 @@ c01463,se-1774-macquer-kirchengeschichte-de,main,C,ordinal,4,,,,1202. Der vierte
 c01464,se-1774-macquer-kirchengeschichte-de,main,L2,unnumbered,,last,,,"Der letzte Kreutzzug war jener, wo der heil. Ludwig starb",t. III,claim,full_text,2026-12-05,Claude,
 c01465,se-1703-grand-theatre-historique,main,E2,ordinal,2,,,,"Eugene troisieme fit prêcher une Croisade, (ce fut la seconde,)",p. 313,claim,full_text,2026-12-05,Claude,
 c01466,se-1703-grand-theatre-historique,main,E3,ordinal,3,,,,Troisiéme Croisade,margin at Gregory VIII and Barbarossa,claim,full_text,2026-12-05,Claude,
-c01467,se-1703-grand-theatre-historique,main,,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",Voila quel fut le succés de cette quatriéme Croisade,"c. p. 316, end of Richard's part",claim,full_text,2026-12-05,Claude,
+c01467,se-1703-grand-theatre-historique,main,R0005,ordinal,4,,,"Richard I and Philip II's expedition, 1190-92",Voila quel fut le succés de cette quatriéme Croisade,"c. p. 316, end of Richard's part",claim,full_text,2026-12-05,Claude,
 c01468,se-1703-grand-theatre-historique,main,H6,ordinal,5,,,,Cinquiéme Croisade,margin at Celestine III and Henry VI,claim,full_text,2026-12-05,Claude,
 c01469,se-1703-grand-theatre-historique,main,C,ordinal,6,,,,Sixiéme Croisade,margin at 1199,claim,full_text,2026-12-05,Claude,
 c01470,se-1703-grand-theatre-historique,main,D,ordinal,7,,,,Le Concile de Latran résout la septiéme Croisade,margin at Lateran IV,claim,full_text,2026-12-05,Claude,
@@ -1474,8 +1356,8 @@ c01473,se-1776-lebeau-bas-empire,main,H6,ordinal,4,,,,"Le Pape Célestin III avo
 c01474,se-1776-lebeau-bas-empire,main,C,ordinal,5,,,,Cinquième Croisade. Foulques Curé de Neuilly prêche la Croisade,"t. XX sommaire, Livre XCIII art. XXXVIII; t. XXI p. 310",claim,full_text,2026-12-05,Claude,
 c01475,se-1788-gibbon-dublin-index,main,E2,ordinal,2,,,,"The second crusade, 98",General Index,claim,full_text,2026-12-05,Claude,
 c01476,se-1788-gibbon-dublin-index,main,E3,ordinal,3,,,,"The third crusade, 127",General Index,claim,full_text,2026-12-05,Claude,
-c01477,se-1788-gibbon-dublin-index,main,C,ordinal,4,,D,,"Fourth and fifth crusades, 138 ... Recapitulation of the fourth crusade, 180",General Index,claim,full_text,2026-12-05,Claude,one index entry for the fourth and fifth; the recapitulation entry fixes the fourth on 1202-04
-c01478,se-1788-gibbon-dublin-index,main,D,ordinal,5,,C,,"Fourth and fifth crusades, 138",General Index,claim,full_text,2026-12-05,Claude,
+c01477,se-1788-gibbon-dublin-index,main,C,ordinal,4,,,,"Fourth and fifth crusades, 138 ... Recapitulation of the fourth crusade, 180",General Index,claim,full_text,2026-12-05,Claude,"one index entry for the fourth and fifth; the recapitulation entry fixes the fourth on 1202-04; shared_with D cleared 12 Dec 2026: one index entry gives two ordinals, not one ordinal to two expeditions"
+c01478,se-1788-gibbon-dublin-index,main,D,ordinal,5,,,,"Fourth and fifth crusades, 138",General Index,claim,full_text,2026-12-05,Claude,"shared_with C cleared 12 Dec 2026: one index entry gives two ordinals, not one ordinal to two expeditions"
 c01479,se-1788-gibbon-dublin-index,main,L1,ordinal,6,,,,"Sixth crusade, 144",General Index,claim,full_text,2026-12-05,Claude,
 c01480,se-1788-gibbon-dublin-index,main,L2,ordinal,7,,,,"Seventh crusade, 148",General Index,claim,full_text,2026-12-05,Claude,
 c01481,se-1726-vertot-hospitaliers,main,E1,ordinal,1,,,,la premiere Croisade étoit sortie de France,t. I,claim,full_text,2026-12-05,Claude,
@@ -1488,8 +1370,7 @@ c01487,se-1780-mailly-esprit,main,E1,ordinal,1,,,,fameux dans l'Histoire de la p
 c01488,se-1697-huebner-kurtze-fragen,main,E1,ordinal,1,,,,Der erste Zug geschahe Anno 1099 zur Zeit Kaysers Henrici IV. als Godofredus von Bouillon die Armee commandirte,p. 597,claim,full_text,2026-12-05,Claude,dated 1099 in print
 c01489,se-1697-huebner-kurtze-fragen,main,E2,ordinal,2,,,,Der andre Zug geschach Anno 1147. zur Zeit Kaysers Conradi III.,p. 598,claim,full_text,2026-12-05,Claude,
 c01490,se-1697-huebner-kurtze-fragen,main,E3,ordinal,3,,,,Der dritte Zug geschach Anno 1189. zur Zeit Kaysers Friderici Barbarossae,p. 598,claim,full_text,2026-12-05,Claude,
-c01491,se-1697-huebner-kurtze-fragen,main,F,ordinal,4,,L1,,Der vierdte Zug geschahe Anno 1230. zur Zeit Kaysers Friderici II. welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte,p. 598,claim,full_text,2026-12-05,Claude,Louis IX's crusade a continuation of the fourth
-c01492,se-1697-huebner-kurtze-fragen,main,L1,ordinal,4,,F,,welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte,p. 598,claim,full_text,2026-12-05,Claude,
+c01491,se-1697-huebner-kurtze-fragen,main,R0110,ordinal,4,,F;L1,,Der vierdte Zug geschahe Anno 1230. zur Zeit Kaysers Friderici II. welchen hernach der König in Franckreich Ludovicus IX. weiter fortsetzte,p. 598,claim,full_text,2026-12-05,Claude,Louis IX's crusade a continuation of the fourth
 c01493,se-1697-huebner-kurtze-fragen,main,,total,4,,,,wenn man die Haupt-Expeditiones rechnen will / so sind ihrer viere gewesen,p. 597,claim,full_text,2026-12-05,Claude,
 c01494,se-1698-huebner-kurtze-fragen,main,E3,ordinal,3,,,,Der dritte Zug geschach Anno 1189.,p. 601,claim,full_text,2026-12-05,Claude,
 c01495,se-1698-huebner-kurtze-fragen,main,F,ordinal,4,,,,Der vierdte Zug geschahe Anno 1230. zur Zeit Kaysers Friderici II.,p. 601,claim,full_text,2026-12-05,Claude,
@@ -1512,12 +1393,12 @@ c01511,sf-1533-lemaire-promptuaire,main,E3,ordinal,3,,,,"Aussi se croisa oudit p
 c01512,sf-1539-lemaire-abbreuyacyon,main,E2,ordinal,2,,,,whiche was the seconde passage vnyuersall the crystendome made to the holy Lande of Ierusalem,EEBO-TCP A05310,claim,full_text,2026-12-08,Claude,[Q:rank=vnyuersall] also 'the seconde Iourney vpon the infydellys' (Vézelay)
 c01513,sf-1539-lemaire-abbreuyacyon,main,E3,ordinal,3,,,,which was called the thyrde generall viage in to the holy lande,EEBO-TCP A05310,claim,full_text,2026-12-08,Claude,[Q:rank=generall]
 c01514,sf-1581-crespin-estat-eglise,main,E1,ordinal,1,,,,La premiere sous Vrbain II.,p. 295 (leaf 366),claim,full_text,2026-12-08,Claude,
-c01515,sf-1581-crespin-estat-eglise,main,,ordinal,2,,,crusade of 1101,la seconde sous Paschal l'an 1101,p. 295 (leaf 366),claim,full_text,2026-12-08,Claude,
+c01515,sf-1581-crespin-estat-eglise,main,R0002,ordinal,2,,,crusade of 1101,la seconde sous Paschal l'an 1101,p. 295 (leaf 366),claim,full_text,2026-12-08,Claude,
 c01516,sf-1581-crespin-estat-eglise,main,E2,ordinal,3,,,,Mais ce fut la tierce expedition pour aller en Ierusalem,p. 295 (leaf 366),claim,full_text,2026-12-08,Claude,
 c01517,sf-1581-crespin-estat-eglise,main,E3,ordinal,4,,,,"De son temps fut faite la quatrieme expedition outre Mer & se croiserent le Roy de France, Philippe Auguste, Henry roy d'Angleterre",p. 310 (leaf 381),claim,full_text,2026-12-08,Claude,"seen on the page image 2026-12-09 (p. 310, leaf 381)"
 c01518,sf-1581-crespin-estat-eglise,reported,E2,ordinal,2,,,,"& fut le secod passage vniuersel, ce dit Iean le Maire",p. 295 (leaf 366),claim,full_text,2026-12-08,Claude,"[Q:rank=vniuersel] Lemaire's count, reported and set against Crespin's own ('Mais ce fut la tierce expedition')"
 c01519,sf-1602-crespin-estate-church,main,E1,ordinal,1,,,,The first vnder Vrbain,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,
-c01520,sf-1602-crespin-estate-church,main,,ordinal,2,,,crusade of 1101,and the second vnder Paschal Anno. 1101,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,
+c01520,sf-1602-crespin-estate-church,main,R0002,ordinal,2,,,crusade of 1101,and the second vnder Paschal Anno. 1101,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,
 c01521,sf-1602-crespin-estate-church,main,E2,ordinal,3,,,,but the third expedition to goe into Ierusalem,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,
 c01522,sf-1602-crespin-estate-church,main,E3,ordinal,4,,,,In this time was the fourth expedition made beyond the Sea and there were crossed vnto it the King of France Philip Augustus,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,
 c01523,sf-1602-crespin-estate-church,reported,E2,ordinal,2,,,,this was the second vniuersall voyage as Iohn le Maire saith,EEBO-TCP A19602,claim,full_text,2026-12-08,Claude,[Q:rank=vniuersall]
@@ -1534,14 +1415,14 @@ c01533,sf-1633-pasquier-recherches,main,C,ordinal,4,,,,le quart par Baudoüin Co
 c01534,sf-1633-pasquier-recherches,main,L1,ordinal,5,,,,les 5. & 6. par sainct Louys,p. 532,claim,full_text,2026-12-08,Claude,the fifth and sixth are given together; the text then has Louis taken in the first and dead in the second
 c01535,sf-1633-pasquier-recherches,main,L2,ordinal,6,last,,,les 5. & 6. par sainct Louys,p. 532,claim,full_text,2026-12-08,Claude,
 c01536,sf-1612-mayerne-generall-historie,main,D,ordinal,5,,,,the Councell of Saint Iohn de Latran held by Pope Innocent the third which was the fifth expedition made by publike decree and Councell by the which Andrew king of Hungarie was named Generall,EEBO-TCP A07363,claim,full_text,2026-12-08,Claude,[Q:rank=publike decree and Councell]
-c01537,sf-1567-curione-sarracenicae,main,,ordinal,2,,,crusade of 1101,"altera expeditio in Syriam facta est: profecti sunt Vuilhelmus Aquitaniae dux, Vgo Magnus ... Stephanus Carnutum comes, qui ex priore expeditione domum reuersus erat","lib. III, p. 124 (leaf 122)",claim,full_text,2026-12-08,Claude,'altera' set against 'priore'; put under Baldwin II by Curione
+c01537,sf-1567-curione-sarracenicae,main,R0002,ordinal,2,,,crusade of 1101,"altera expeditio in Syriam facta est: profecti sunt Vuilhelmus Aquitaniae dux, Vgo Magnus ... Stephanus Carnutum comes, qui ex priore expeditione domum reuersus erat","lib. III, p. 124 (leaf 122)",claim,full_text,2026-12-08,Claude,'altera' set against 'priore'; put under Baldwin II by Curione
 c01538,sf-1605-gretser-de-cruce-3,main,E1,ordinal,1,,,,"Auctore Anonymo quodam, qui illo ipso tempore, quo prima expeditio, Duce Godefrido Bullionio, suscepta est, vivebat",book II (text offset 0.79; OCR),claim,full_text,2026-12-08,Claude,OCR only; several other 'prima expeditio' places
-c01539,sf-1605-gretser-de-cruce-3,main,,ordinal,2,,,crusade of 1101,altera haec expeditio Cruciata in terram sanctam miserrime dissipata,p. 55 (leaf 252),claim,full_text,2026-12-08,Claude,"[Q:rank=publica] 'ex hac altera, eaque publica expeditione' on the same page [2026-12-09b: page number corrected from the image]"
+c01539,sf-1605-gretser-de-cruce-3,main,R0002,ordinal,2,,,crusade of 1101,altera haec expeditio Cruciata in terram sanctam miserrime dissipata,p. 55 (leaf 252),claim,full_text,2026-12-08,Claude,"[Q:rank=publica] 'ex hac altera, eaque publica expeditione' on the same page [2026-12-09b: page number corrected from the image]"
 c01540,sf-1512-lemaire-traictie,main,E1,ordinal,1,,,,Et fut lors publie/le grand passaige/et le premier vniuersel/de Godefroy de Buillon,leaf 51,claim,full_text,2026-12-09,Claude,[Q:rank=vniuersel]
 c01541,sf-1512-lemaire-traictie,main,E2,ordinal,2,,,,et autres princes et fut le second passaige vniuersel,leaf 32,claim,full_text,2026-12-09,Claude,[Q:rank=vniuersel] heading on the same leaf: 'Du concille de Vezelay en Bourgoigne/celebre du temps du roy Loys le Jeune/ou se publia la seconde croisee'
 c01542,sf-1512-lemaire-traictie,main,E3,ordinal,3,,,,Aussi se croisa oudit passaige/lempereur Federic/premier de ce nom surnomme Barberousse. Et fut lors le troisiesme passaige vniuersel,leaf 34,claim,full_text,2026-12-09,Claude,[Q:rank=vniuersel] abbreviations expanded
 c01543,sf-1561-crespin-estat-eglise,main,E1,ordinal,1,,,,La premiere sous Vrbain II.,p. 367,claim,full_text,2026-12-09,Claude,
-c01544,sf-1561-crespin-estat-eglise,main,,ordinal,2,,,crusade of 1101,la seconde sous Paschal l'an mille cent & vn,p. 367,claim,full_text,2026-12-09,Claude,
+c01544,sf-1561-crespin-estat-eglise,main,R0002,ordinal,2,,,crusade of 1101,la seconde sous Paschal l'an mille cent & vn,p. 367,claim,full_text,2026-12-09,Claude,
 c01545,sf-1561-crespin-estat-eglise,main,E2,ordinal,3,,,,Mais ce fut la tierce expedition pour aller en Ierusalem,p. 367,claim,full_text,2026-12-09,Claude,
 c01546,sf-1561-crespin-estat-eglise,main,E3,ordinal,4,,,,"De son temps fut la quatrieme expedition outre mer, & se croiserent le roy de France Philipe auguste, Henry roy d'Angleterre",p. 384,claim,full_text,2026-12-09,Claude,margin 'Disme Saladin'; the paragraph ends 'Iean le Maire.'
 c01547,sf-1561-crespin-estat-eglise,reported,E2,ordinal,2,,,,"& fut le second passage vniuersel, ce dit Iean le Maire",p. 367,claim,full_text,2026-12-09,Claude,[Q:rank=vniuersel]
@@ -1558,23 +1439,23 @@ c01557,sf-1567-pontac-chronographia,main,L1,ordinal,5,,,,D. Ludouico Franc. Rege
 c01558,sf-1580-genebrard-chronographia,main,E2,ordinal,3,,,,Illa fuit 3. expeditio contra Turcas,p. 363 (leaf 386),claim,full_text,2026-12-09,Claude,"also on the page: 'Bellum sacrum tertium Eugenij tempore, cui praefuerunt Conradus Imp. & Ludouicus Iunior'"
 c01559,sf-1580-genebrard-chronographia,main,E3,ordinal,4,,,,quartam expeditionem contra Turcas precibus huius Clementis Papae suscipiunt,p. 373 (leaf 396),claim,full_text,2026-12-09,Claude,the pope above is 'Quarti belli sacri auctor'
 c01560,sf-1658-negri-prima-crociata,main,E1,ordinal,1,,,,Prima Crociata ouero Lega di Militie Christiane,title,claim,full_text,2026-12-09,Claude,
-c01561,sf-1658-negri-prima-crociata,main,,ordinal,2,,,crusade of 1101,"d'altri Signori, che leggeremo nel racconto della seconda CROCIATA",text offset 0.678 (OCR),claim,full_text,2026-12-09,Claude,"William of Poitou, Stephen of Blois, Stephen of Burgundy"
+c01561,sf-1658-negri-prima-crociata,main,R0002,ordinal,2,,,crusade of 1101,"d'altri Signori, che leggeremo nel racconto della seconda CROCIATA",text offset 0.678 (OCR),claim,full_text,2026-12-09,Claude,"William of Poitou, Stephen of Blois, Stephen of Burgundy"
 c01562,sf-1599-genebrard-chronographia,main,E2,ordinal,3,,,,Illa fuit tertia expeditio contra Turcas,p. 616 (leaf 721),claim,full_text,2026-12-09,Claude,also 'Bellum ergo sacrum tertium Eugenij tempore'
 c01563,sf-1599-genebrard-chronographia,main,E3,ordinal,4,,,,quartam expeditionem contra Turcas precibus huius Clementis Papae suscipiunt,p. 632 (leaf 736),claim,full_text,2026-12-09,Claude,
 c01564,sf-1599-genebrard-chronographia,main,L1,ordinal,5,,,,D. Ludouico Franc. Rege constituto Duce illius quintae expeditionis,p. 646 (leaf 750),claim,full_text,2026-12-09,Claude,"council of Lyon (1245), under Innocent IV"
-c01565,sf-1625-coppenstein-index,main,,ordinal,1,,,Gregory VII's planned expedition (1074),"Papa adornat Expeditionem Ierosolymitanam I. contra Saracenos & Northmannos, inuitatque ad eam literis Principes Imperij",p. 249 (leaf 258),claim,full_text,2026-12-09,Claude,under 1073-74; the 'I.' read on the page image
-c01566,sf-1625-coppenstein-index,main,,ordinal,2,,,crusade of 1101,Instituta altera Expeditio Cruciata frequentat victorias,under 1101 (text offset 0.857; OCR),claim,full_text,2026-12-09,Claude,'altera' set against the 'I.' of Gregory VII's plan; Urban II's expedition is not numbered
+c01565,sf-1625-coppenstein-index,main,R0001,ordinal,1,,,Gregory VII's planned expedition (1074),"Papa adornat Expeditionem Ierosolymitanam I. contra Saracenos & Northmannos, inuitatque ad eam literis Principes Imperij",p. 249 (leaf 258),claim,full_text,2026-12-09,Claude,under 1073-74; the 'I.' read on the page image
+c01566,sf-1625-coppenstein-index,main,R0002,ordinal,2,,,crusade of 1101,Instituta altera Expeditio Cruciata frequentat victorias,under 1101 (text offset 0.857; OCR),claim,full_text,2026-12-09,Claude,'altera' set against the 'I.' of Gregory VII's plan; Urban II's expedition is not numbered
 c01567,sf-1579-bizzarri-senatus-genuensis,main,E1,ordinal,1,,,,DE PRIMA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 589 (leaf 596),claim,full_text,2026-12-09,Claude,chapter heading
 c01568,sf-1579-bizzarri-senatus-genuensis,main,E2,ordinal,2,,,,DE SECVNDA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 598 (leaf 605),claim,full_text,2026-12-09,Claude,chapter heading; margin '1147'; Conrad III and Louis VII at Eugenius III's urging
-c01569,sf-1579-bizzarri-senatus-genuensis,main,,ordinal,3,,,Frederick Barbarossa's expedition (1189-90),DE TERTIA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 600 (leaf 607),claim,full_text,2026-12-09,Claude,"Heading read on the page image (leaf 607, p. 600). 'huius tertij Orientalis belli a Frederico'. Half of the Third Crusade; Philip and Richard are the fourth"
-c01570,sf-1579-bizzarri-senatus-genuensis,main,,ordinal,4,,,"Philip II and Richard I (1190-91), the Anglo-French half of the Third Crusade",DE QVARTA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 604 (leaf 611),claim,full_text,2026-12-09,Claude,"chapter heading; 'Philippus Galliae, & Ricardus Angliae ... nouam expeditionem in Orietem adornarunt'. Gregorio di Lauro 1660 quotes this"
+c01569,sf-1579-bizzarri-senatus-genuensis,main,R0004,ordinal,3,,,Frederick Barbarossa's expedition (1189-90),DE TERTIA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 600 (leaf 607),claim,full_text,2026-12-09,Claude,"Heading read on the page image (leaf 607, p. 600). 'huius tertij Orientalis belli a Frederico'. Half of the Third Crusade; Philip and Richard are the fourth"
+c01570,sf-1579-bizzarri-senatus-genuensis,main,R0005,ordinal,4,,,"Philip II and Richard I (1190-91), the Anglo-French half of the Third Crusade",DE QVARTA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 604 (leaf 611),claim,full_text,2026-12-09,Claude,"chapter heading; 'Philippus Galliae, & Ricardus Angliae ... nouam expeditionem in Orietem adornarunt'. Gregorio di Lauro 1660 quotes this"
 c01571,sf-1579-bizzarri-senatus-genuensis,main,H6,ordinal,5,,,,DE QVINTA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 609 (leaf 616),claim,full_text,2026-12-09,Claude,"chapter heading; begins 'Interea temporis, cum Henricus Caesar'"
 c01572,sf-1579-bizzarri-senatus-genuensis,main,D,ordinal,6,,,,DE SEXTA CHRISTIANORVM IN SYRIAM EXPEDITIONE,p. 611 (leaf 618),claim,full_text,2026-12-09,Claude,"chapter heading; 'Anno ... millesimo ducentesimo decimo septimo, Andreas' (1217). The Fourth Crusade (1202) has no chapter"
 c01573,sf-1579-bizzarri-senatus-genuensis,main,F,ordinal,7,,,,Haec septima expeditio suscepta fuit a Friderico secundo,p. 615 (leaf 622),claim,full_text,2026-12-09,Claude,under the heading '[DE VII] CHRISTIANORVM IN ASIAM EXPEDITIONE'
 c01574,sf-1579-bizzarri-senatus-genuensis,main,L1,ordinal,8,,,,DE VIII. ET VLTIMA CHRISTIANORVM IN SYRIAM SEV PALAESTINAM EXPEDITIONE,p. 616 (leaf 623),claim,full_text,2026-12-09,Claude,'Vltimam expeditionem a Ludouico IX Galliarum rege suscepta fuit' (1249); Louis IX's second crusade (1270) is not in the series
 c01575,sf-1578-lonicer-chronicorum-turcicorum,main,E1,ordinal,1,,,,Prima expeditio ex Europa & Germania in Asiam aduersus Saracenos suscepta incidit in annum millesimum nonagesimum sextum,p. 128 (leaf 271),claim,full_text,2026-12-09,Claude,under 'Expeditiones Germanorum contra Saracenos'
 c01576,sf-1578-lonicer-chronicorum-turcicorum,main,E2,ordinal,2,,,,"Altera expeditio aduersus Saracenos facta est, anno Christi millesimo centesimo quadragesimo septimo",p. 128 (leaf 271),claim,full_text,2026-12-09,Claude,"Conrad III, Louis VII, Roger of Sicily"
-c01577,sf-1578-lonicer-chronicorum-turcicorum,main,,ordinal,3,,,Frederick Barbarossa's expedition (1189-90),Tertiam aduersus Saracenos expeditionem suscepit Fridericus Barbarossa,p. 128 (leaf 271),claim,full_text,2026-12-09,Claude,Philip II and Richard I are not numbered ('Anno ... 1189 in Asiam simul ... arma mouerunt')
+c01577,sf-1578-lonicer-chronicorum-turcicorum,main,R0004,ordinal,3,,,Frederick Barbarossa's expedition (1189-90),Tertiam aduersus Saracenos expeditionem suscepit Fridericus Barbarossa,p. 128 (leaf 271),claim,full_text,2026-12-09,Claude,Philip II and Richard I are not numbered ('Anno ... 1189 in Asiam simul ... arma mouerunt')
 c01578,sf-1578-lonicer-chronicorum-turcicorum,main,H6,ordinal,4,,,,"Fuitque haec quarta expeditio, cui interfuere Rex Vngariae, Duces Saxoniae, Boiariae, Austriae",leaf 272,claim,full_text,2026-12-09,Claude,"Henry VI, 1198 (Lonicer's year); page number not read; running head 'Tractatus Iohannis Auentini'; no page number printed on leaf 272 (image)"
 c01579,sf-1578-lonicer-chronicorum-turcicorum,main,D,ordinal,5,,,,"Quinta expeditio incidit in annum Christi millesimum, ducentesimum decimum octauum",leaf 272,claim,full_text,2026-12-09,Claude,Ludwig of Bavaria and the Count Palatine; Frederick II (1229) and Louis IX (1249) follow unnumbered; no page number printed on leaf 272 (image)
 c01580,sf-1855-rhgf21-majus-chronicon-lemovicense,main,L1,ordinal,1,,,Louis IX's first crossing (1248),De PRIMO PASSAGIO. - M.CC.XLVIII.,p. 766 (leaf 858),claim,full_text,2026-12-09,Claude,"rubric; counts Louis's own passages; medieval layer, f_medieval"
@@ -1601,14 +1482,12 @@ c01600,sc-1807-goffaux-epoques,main,L2,ordinal,6,,,,,"Gallica texteBrut, page no
 c01601,sc-1782-condillac-cours-etude-t9,main,H6,ordinal,4,,,,quatrième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"1195, under Henry VI"
 c01602,sc-1782-condillac-cours-etude-t9,main,C,ordinal,5,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,1201/02
 c01603,sc-1821-segur-histoire-universelle-t9,main,C,ordinal,5,,,,dans l'année 1202 on vit se former la cinquième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
-c01604,sc-1766-mehegan-tableau-t1,main,,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",CINQUIEME CROISADE,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:target=heretics] the crusade against heretics numbered in the eastern series
+c01604,sc-1766-mehegan-tableau-t1,main,R0006,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",CINQUIEME CROISADE,"running head, page not recorded",claim,full_text,2026-12-12,Claude,the crusade against heretics numbered in the eastern series
 c01605,sc-1766-mehegan-tableau-t1,main,D,ordinal,6,,,,SIXIEME CROISADE,"running head, page not recorded",claim,full_text,2026-12-12,Claude,Damietta under the cardinal legate
-c01606,sc-1766-mehegan-tableau-t1,main,L1,ordinal,7,last,L2,,SEPTIEME ET DERNIERE Croisade,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2] Tunis folded into the seventh
-c01607,sc-1766-mehegan-tableau-t1,main,L2,ordinal,7,last,L1,,SEPTIEME ET DERNIERE Croisade,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2]
-c01608,sc-1804-masson-encyclopedie-enfans,main,,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"[R:target=heretics] Méhégan's scheme in his words; the fourth (1202-04) is implied, not coded"
+c01606,sc-1766-mehegan-tableau-t1,main,R0111,ordinal,7,last,L1;L2,,SEPTIEME ET DERNIERE Croisade,"running head, page not recorded",claim,full_text,2026-12-12,Claude,Tunis folded into the seventh
+c01608,sc-1804-masson-encyclopedie-enfans,main,R0006,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"Méhégan's scheme in his words; the fourth (1202-04) is implied, not coded"
 c01609,sc-1804-masson-encyclopedie-enfans,main,D,ordinal,6,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,Andrew II and John of Brienne at Damietta
-c01610,sc-1804-masson-encyclopedie-enfans,main,L1,ordinal,7,last,L2,,la dernière ... la septième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2] both of Louis IX's expeditions together
-c01611,sc-1804-masson-encyclopedie-enfans,main,L2,ordinal,7,last,L1,,la dernière ... la septième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2]
+c01610,sc-1804-masson-encyclopedie-enfans,main,R0112,ordinal,7,last,L1;L2,,la dernière ... la septième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,both of Louis IX's expeditions together
 c01612,se-1744-henault-abrege-1st,main,E3,ordinal,3,,,,Philippe & Richard s'embarquent aussi pour la troisiéme Croisade,p. 104 (1189-90),claim,full_text,2026-12-12,Claude,
 c01613,se-1744-henault-abrege-1st,main,C,ordinal,4,,,,"Quatriéme Croisade; Thibaud Comte de Champagne, [Baudouin] Comte de Flandre ... vont à Constantinople",p. 106 (1204-05),claim,full_text,2026-12-12,Claude,
 c01614,se-1744-henault-abrege-1st,main,L1,ordinal,5,,,,Cinquiéme Croisade. S. Louis part pour la Terre sainte,p. 116 (1248),claim,full_text,2026-12-12,Claude,
@@ -1620,28 +1499,20 @@ c01619,se-1720-fleury-he-t18-paris,main,E1,ordinal,1,,,,la premiere Croisade,dis
 c01620,se-1720-fleury-he-t18-paris,main,E2,ordinal,2,,,,la seconde Croisade,discourse on the crusades,claim,full_text,2026-12-12,Claude,
 c01621,se-1720-fleury-he-t18-paris,main,C,ordinal,4,,,,ce qui arriva cinquante ans après à la quatriéme Croisade ... celle où les François entraînez par les Venitiens allèrent d'abord attaquer Zara,discourse on the crusades,claim,full_text,2026-12-12,Claude,
 c01622,se-1720-fleury-he-t18-paris,main,L2,unnumbered,,last,,,La dernière Croisade qui eut son exécution fut celle où mourut S. Louis,discourse on the crusades,claim,full_text,2026-12-12,Claude,
-c01623,se-1704-trevoux,main,,total,8,,,,On compte 8. Croisades,"s.v. CROISADE, Gallica view f551",claim,full_text,2026-12-12,Claude,[R:slots=none] total without a list
+c01623,se-1704-trevoux,main,R0011,total,8,,,,On compte 8. Croisades,"s.v. CROISADE, Gallica view f551",claim,full_text,2026-12-12,Claude,total without a list
 c01624,se-1704-trevoux,main,E1,ordinal,1,,,,La premiere Croisade fut concluë au Concile tenu à Clermont l'an 1095. sous le Pape Urbain II.,"s.v. CROISADE, Gallica view f551",claim,full_text,2026-12-12,Claude,
-c01625,se-1685-jurieu-prejuges,main,,total,8,,,,Dans l'espace de deux cens ans on fit huit Croisades,partie 2; page not recovered (texteBrut),claim,full_text,2026-12-12,Claude,"[R:slots=none] bare total in a polemic, no list. The sweep note suggested count 'reported'; coded main because Jurieu states it in his own voice"
+c01625,se-1685-jurieu-prejuges,main,R0010,total,8,,,,Dans l'espace de deux cens ans on fit huit Croisades,partie 2; page not recovered (texteBrut),claim,full_text,2026-12-12,Claude,"bare total in a polemic, no list. The sweep note suggested count 'reported'; coded main because Jurieu states it in his own voice"
 c01626,1822-michaud-histoire-croisades,main,H6,ordinal,4,,,,Quatrième Croisade.,"vol. 7 (Bibliographie), leaf 46; also leaf 351 note 'la quatrième croisade sous Henri VI'",claim,full_text,2026-12-12,Claude,
 c01627,1822-michaud-histoire-croisades,main,C,ordinal,5,,,,Cinquième Croisade.,"vol. 7 (Bibliographie), leaf 52",claim,full_text,2026-12-12,Claude,
-c01628,1822-michaud-histoire-croisades,main,D,ordinal,6,,F;B,,Sixième Croisade. — Expédition du roi de Hongrie. — Prise de Damiette.,"vol. 7 (Bibliographie), leaf 62",claim,full_text,2026-12-12,Claude,"[R:comprises=D+F+B] 'cette sixième croisade, qui renferme un espace de près de trente ans' (body text of later editions)"
-c01629,1822-michaud-histoire-croisades,main,F,ordinal,6,,D;B,,"Expédition de Frédéric II, ou suite de la sixième Croisade.","vol. 7 (Bibliographie), leaf 73",claim,full_text,2026-12-12,Claude,[R:comprises=D+F+B]
-c01630,1822-michaud-histoire-croisades,main,B,ordinal,6,,D;F,,"Suite de la sixième Croisade. — Expédition de Thibaut, roi de Navarre","vol. 7 (Bibliographie), leaf 83",claim,full_text,2026-12-12,Claude,[R:comprises=D+F+B]
+c01628,1822-michaud-histoire-croisades,main,R0113,ordinal,6,,D;F;B,,"Sixième Croisade. — Expédition du roi de Hongrie. — Prise de Damiette. … Expédition de Frédéric II, ou suite de la sixième Croisade. … Suite de la sixième Croisade. — Expédition de Thibaut, roi de Navarre","vol. 7 (Bibliographie), leaf 62; vol. 7 (Bibliographie), leaf 73; vol. 7 (Bibliographie), leaf 83",claim,full_text,2026-12-12,Claude,"'cette sixième croisade, qui renferme un espace de près de trente ans' (body text of later editions)"
 c01631,1822-michaud-histoire-croisades,main,L1,ordinal,7,,,,SEPTIÈME CROISADE.,"vol. 4, leaf 15 (book heading; running head 'SEPTIÈME CROISADE. LIVRE XIII')",claim,full_text,2026-12-12,Claude,
 c01632,1822-michaud-histoire-croisades,main,L2,ordinal,8,,,,HUITIÈME CROISADE.,"vol. 4, leaf 341 (book heading; running head 'HUITIÈME CROISADE. LIVRE XV')",claim,full_text,2026-12-12,Claude,
 c01633,1822-michaud-histoire-croisades,aside,C,ordinal,6,,,,"cet empire latin, fondé par la sixième croisade","vol. 4, leaf 58",claim,full_text,2026-12-12,Claude,slip: Michaud's own count makes 1202-04 the fifth; Robson keeps it ('the empire founded by the sixth crusade')
 c01634,1849-michaud-furne-jouvet,main,H6,ordinal,4,,,,"Quatrième croisade, prêchée par Célestin III, II, 181","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,
 c01635,1849-michaud-furne-jouvet,main,C,ordinal,5,,,,"Cinquième croisade, provoquée par le pape Innocent III, II, 209","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,
-c01636,1849-michaud-furne-jouvet,main,CH,ordinal,6,,D,,"Sixième croisade : réunion de cinquante mille enfants, II, 358","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,[R:comprises=CH+D]
-c01637,1849-michaud-furne-jouvet,main,D,ordinal,6,,CH,,Sixième croisade : réunion de cinquante mille enfants ... Damiette,"vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,[R:comprises=CH+D]
-c01638,1849-michaud-furne-jouvet,main,F,ordinal,7,,B,,"Septième croisade : Frédéric II, III, 1 et suiv.","vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=F+B]
-c01639,1849-michaud-furne-jouvet,main,B,ordinal,7,,F,,Septième croisade : Frédéric II ... Thibaut,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=F+B] Barons placed by the 4 Dec reading of the editor's summaries
-c01640,1849-michaud-furne-jouvet,main,L1,ordinal,8,,L2;E,,"Huitième CROISADE : concile de Lyon, III, 74 ... Louis IX prend la croix","vol. 4, index, leaf 478; vol. 3 leaf 61, Livre XIV heading 'Première croisade de saint Louis ... Huitième croisade'",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
-c01641,1849-michaud-furne-jouvet,main,L2,ordinal,8,,L1;E,,Huitième croisade : ... seconde croisade de saint Louis,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
-c01642,1849-michaud-furne-jouvet,main,E,ordinal,8,,L1;L2,,Huitième croisade : ... arrivée du prince Édouard,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
-c01643,1849-michaud-furne-jouvet,alt,D,ordinal,6,,F;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,"Michaud's body text, contradicted by the editor's apparatus"
-c01644,1849-michaud-furne-jouvet,alt,F,ordinal,6,,D;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,
-c01645,1849-michaud-furne-jouvet,alt,B,ordinal,6,,D;F,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,
+c01636,1849-michaud-furne-jouvet,main,R0114,ordinal,6,,CH;D,,"Sixième croisade : réunion de cinquante mille enfants, II, 358 … Sixième croisade : réunion de cinquante mille enfants ... Damiette","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,
+c01638,1849-michaud-furne-jouvet,main,R0115,ordinal,7,,F;B,,"Septième croisade : Frédéric II, III, 1 et suiv. … Septième croisade : Frédéric II ... Thibaut","vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,Barons placed by the 4 Dec reading of the editor's summaries
+c01640,1849-michaud-furne-jouvet,main,R0116,ordinal,8,,L1;L2;E,,"Huitième CROISADE : concile de Lyon, III, 74 ... Louis IX prend la croix … Huitième croisade : ... seconde croisade de saint Louis … Huitième croisade : ... arrivée du prince Édouard","vol. 4, index, leaf 478; vol. 3 leaf 61, Livre XIV heading 'Première croisade de saint Louis ... Huitième croisade'",claim,full_text,2026-12-12,Claude,
+c01643,1849-michaud-furne-jouvet,alt,R0117,ordinal,6,,D;F;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,"Michaud's body text, contradicted by the editor's apparatus"
 c01646,1831-michaud-ungewitter-de,main,H6,ordinal,4,,,,"Der vierte Kreuzzug, den wir eben berichten wollen","vol. 3, leaf 212",claim,full_text,2026-12-12,Claude,
 c01647,1831-michaud-ungewitter-de,main,C,ordinal,5,,,,,not recorded (seen 4 Dec),claim,full_text,2026-12-12,Claude,

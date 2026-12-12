@@ -15,7 +15,6 @@ c00008,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/fu
 c01284,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/full/,1400/0/default.jpg"
 c00009,table,leaf n323,yes,"https://iiif.archive.org/iiif/fullerholywarre$323/full/,1400/0/default.jpg"
 c00010,table,leaf n325,yes,"https://iiif.archive.org/iiif/fullerholywarre$325/full/,1400/0/default.jpg"
-c01285,table,leaf n325,yes,"https://iiif.archive.org/iiif/fullerholywarre$325/full/,1400/0/default.jpg"
 c01286,summary,"vol. 1, Sommaire, Livre III",no,
 c01286,narrative,"vol. 1, end of Livre III",no,
 c01287,index,"vol. 4, Table des matières (V, C)",no,
@@ -118,9 +117,6 @@ c00025,margin,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci0
 c00026,narrative,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
 c00026,summary,"t. II, Livre IV sommaire",no,
 c00026,margin,"t. II, p. 66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
-c01363,narrative,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
-c01363,summary,"t. II, Livre IV sommaire",no,
-c01363,margin,"t. II, pp. 65-66",yes,"https://iiif.archive.org/iiif/histoireduconci00lenfgoog$530/full/,1000/0/default.jpg"
 c01336,narrative,"p. 115, leaf 128",yes,"https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$128/full/,1000/0/default.jpg"
 c01338,narrative,"p. 132, leaf 145",yes,"https://iiif.archive.org/iiif/bub_gb_eETLBETqgwAC$145/full/,1000/0/default.jpg"
 c01325,narrative,"p. 285, leaf 296",yes,"https://iiif.archive.org/iiif/gri_33125008462679$296/full/,1400/0/default.jpg"
@@ -274,7 +270,6 @@ c01488,narrative,p. 597,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bs
 c01489,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
 c01490,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
 c01491,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
-c01492,narrative,p. 598,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00660/full/,1600/0/default.jpg"
 c01493,narrative,p. 597,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032494_00659/full/,1600/0/default.jpg"
 c01494,narrative,p. 601,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032498_00715/full/,1600/0/default.jpg"
 c01495,narrative,p. 601,yes,"https://api.digitale-sammlungen.de/iiif/image/v2/bsb10032498_00715/full/,1600/0/default.jpg"

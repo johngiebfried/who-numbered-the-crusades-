@@ -10,6 +10,7 @@ Checks every resource in datapackage.json:
              "warning".
   claims   - row rules for data/claims.csv that one column cannot express (see check_claims), and the
              consistency of works.enumerates and works.highest_ordinal with the claims.
+  referents - referents.csv against expeditions.csv, and the links each kind needs (see check_referents).
 Exits 1 if there is any error, 0 otherwise. Standard library only. MIT License.
 """
 import argparse
@@ -68,27 +69,53 @@ def check_claims(tables, out):
     claims, works = tables.get("claims"), {w["work_id"]: w for w in tables.get("works", [])}
     if claims is None:
         return
+    refs = {r["referent_id"]: r for r in tables.get("referents", [])}
+    comp = defaultdict(set)
+    for l in tables.get("referent_links", []):
+        if l["relation"] == "comprises":
+            comp[l["referent_id"]].add(l["other_id"])
+    kind = lambda rid: refs.get(rid, {}).get("kind", "")
     seen = Counter()
     for i, c in enumerate(claims, start=2):
-        t, lab = c["claim_type"], f"line {i} ({c['claim_id']})"
+        t, lab, rid = c["claim_type"], f"line {i} ({c['claim_id']})", c["referent_id"]
         if t in ("ordinal", "total", "unread", "relative") and not c["ordinal"]:
             out.append(("error", "claims: ordinal required for ordinal, total, unread and relative claims", lab))
         if t in ("unnumbered", "absent") and c["ordinal"]:
             out.append(("error", "claims: no ordinal on unnumbered or absent claims", lab))
-        if t in ("ordinal", "relative") and not (c["expedition_id"] or c["referent_text"]):
-            out.append(("error", "claims: an ordinal or relative claim needs expedition_id or referent_text", lab))
-        if t in ("unnumbered", "absent", "included") and not c["expedition_id"]:
-            out.append(("error", "claims: unnumbered, absent and included claims need expedition_id", lab))
+        if t in ("ordinal", "relative") and not (rid or c["referent_text"]):
+            out.append(("error", "claims: an ordinal or relative claim needs referent_id or referent_text", lab))
+        if t in ("unnumbered", "absent", "included") and kind(rid) != "standard":
+            out.append(("error", "claims: unnumbered, absent and included claims need a standard referent_id", lab))
         if t == "included" and not c["shared_with"]:
             out.append(("error", "claims: an included claim names its container in shared_with", lab))
-        if t == "total" and c["expedition_id"]:
-            out.append(("error", "claims: a total claim has no expedition_id", lab))
+        if t == "total" and rid and kind(rid) != "series":
+            out.append(("error", "claims: a total claim points at a series referent or at none", lab))
+        if t != "total" and kind(rid) == "series":
+            out.append(("error", "claims: only a total claim points at a series referent", lab))
+        if t != "included" and kind(rid) == "author_defined":
+            if set(c["shared_with"].split(";")) - {""} != comp[rid]:
+                out.append(("error", "claims: shared_with differs from the referent's comprises links",
+                            f"{lab}: {c['shared_with']!r} vs {'+'.join(sorted(comp[rid]))}"))
+        elif t != "included" and c["shared_with"]:
+            out.append(("error", "claims: shared_with outside an included claim needs an author_defined referent "
+                                 "(a bundle is one claim on one referent)", lab))
         if c["evidence_scope"] == "claim" and not (c["phrase"] or c["locator"]):
             out.append(("error", "claims: evidence_scope claim needs a phrase or locator", lab))
-        seen[(c["work_id"], c["count"], c["expedition_id"], c["referent_text"], t, c["ordinal"])] += 1
+        seen[(c["work_id"], c["count"], rid, c["referent_text"], t, c["ordinal"])] += 1
     for k, n in seen.items():
         if n > 1:
             out.append(("error", "claims: duplicate claim", f"{k} occurs {n} times"))
+    # one ordinal claim per expedition and ordinal in a count, bundles expanded
+    exp = Counter()
+    for c in claims:
+        if c["claim_type"] == "ordinal":
+            for e in (comp[c["referent_id"]] if kind(c["referent_id"]) == "author_defined" else [c["referent_id"]]):
+                if e:
+                    exp[(c["work_id"], c["count"], e, c["ordinal"])] += 1
+    for k, n in exp.items():
+        if n > 1:
+            out.append(("error", "claims: an expedition gets the same ordinal twice in one count (bundle overlap)",
+                        f"{k} occurs {n} times"))
     main, anyc = defaultdict(list), defaultdict(list)
     for c in claims:
         if c["claim_type"] == "ordinal":
@@ -105,6 +132,45 @@ def check_claims(tables, out):
         h = w["highest_ordinal"]
         if n and h.isdigit() and int(h) < max(n):
             out.append(("warning", "works.highest_ordinal: below the highest ordinal claim", f"{wid}: {h} < {max(n)}"))
+
+
+def check_referents(tables, out):
+    """referents.csv agrees with expeditions.csv; each kind has the links and fields it needs."""
+    refs, links = tables.get("referents", []), tables.get("referent_links", [])
+    exps = {e["expedition_id"]: e for e in tables.get("expeditions", [])}
+    std = {r["referent_id"]: r for r in refs if r["kind"] == "standard"}
+    if set(std) != set(exps):
+        out.append(("error", "referents: standard rows differ from expeditions.csv",
+                    f"{sorted(set(std) ^ set(exps))}"))
+    for k, r in std.items():
+        if k in exps and (r["start"], r["end"]) != (exps[k]["start"], exps[k]["end"]):
+            out.append(("error", "referents: standard row dates differ from expeditions.csv", k))
+    by = defaultdict(list)
+    for l in links:
+        by[l["referent_id"]].append(l)
+        if l["referent_id"] == l["other_id"]:
+            out.append(("error", "referent_links: a referent linked to itself", l["referent_id"]))
+    kinds = {r["referent_id"]: r["kind"] for r in refs}
+    for r in refs:
+        k, rid, ls = r["kind"], r["referent_id"], by.get(r["referent_id"], [])
+        if k != "standard" and not rid.startswith("R"):
+            out.append(("error", "referents: only standard referents keep expedition codes", rid))
+        if k == "standard" and ls:
+            out.append(("error", "referents: a standard referent has outgoing links", rid))
+        if k == "author_defined":
+            c = [l for l in ls if l["relation"] == "comprises"]
+            if len(c) < 2 and not any(l["relation"] in ("overlaps", "same_as") for l in ls):
+                out.append(("error", "referents: an author_defined referent comprises two or more referents "
+                                     "(or overlaps / is the same as one)", rid))
+            if any(kinds.get(l["other_id"]) != "standard" for l in c):
+                out.append(("warning", "referents: a bundle comprises a non-standard referent (not expanded into "
+                                       "slots)", rid))
+        if k in ("author_defined", "series") and not r["defined_in"]:
+            out.append(("error", "referents: author_defined and series referents name the work in defined_in", rid))
+        if k == "unit" and not any(l["relation"] == "part_of" for l in ls):
+            out.append(("error", "referents: a unit is part_of a larger referent", rid))
+        if k == "event" and not (r["start"] and r["theatre"] or r["notes"]):
+            out.append(("warning", "referents: an event without dates and theatre", rid))
 
 
 def check_links(tables, out):
@@ -182,6 +248,7 @@ def main():
                     if v not in target:
                         out.append((sev, f"{label}.{fld}: does not resolve to {rres}.{rfld}", f"line {i}: {v!r}"))
     check_claims(tables, out)
+    check_referents(tables, out)
     check_links(tables, out)
     # report
     errs = [o for o in out if o[0] == "error"]

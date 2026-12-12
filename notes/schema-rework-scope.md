@@ -1,5 +1,7 @@
 # Schema rework: scope of options 1 and 2, with the witness layer recorded for later
 
+> **Status, 12 December 2026:** option 2 (the referents layer) is built: see `docs/DECISIONS.md` (12 Dec) and `docs/CODEBOOK.md`. Option 1 (qualifiers) is not built; the `[Q:]` tags in the claim notes wait for it. Option 3 remains unscheduled.
+
 Written 5 December 2026, at the close of Strand E. This turns the discussion of that day into a work plan. The evidence is the 18 entries in `notes/schema-oddities.md`. The plan is to build option 1 in a separate conversation, then option 2 before Strand F begins coding. Option 3, the witness layer, is a future expansion and is not scheduled.
 
 ## Where things stand

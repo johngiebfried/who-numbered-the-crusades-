@@ -5,6 +5,16 @@ from collections import Counter, defaultdict
 import pandas as pd
 D = os.path.join(os.environ.get("CRUSADE_REPO", "/home/claude/johngiebfried/who-numbered-the-crusades-"), "data") + "/"
 w = pd.read_csv(D + "works.csv", dtype=str); c = pd.read_csv(D + "claims.csv", dtype=str)
+# referents layer (12 Dec 2026): expand claims on author-defined bundles to one row per comprised expedition
+_std = set(pd.read_csv(D + "referents.csv", dtype=str).query("kind == 'standard'").referent_id)
+_comp = pd.read_csv(D + "referent_links.csv", dtype=str).query("relation == 'comprises'").groupby("referent_id").other_id.apply(list).to_dict()
+_rows = []
+for _, r in c.iterrows():
+    for e in _comp.get(r.referent_id, [r.referent_id]):
+        x = r.copy(); x["expedition_id"] = e if e in _std else None
+        if r.referent_id in _comp: x["shared_with"] = ";".join(o for o in _comp[r.referent_id] if o != e)
+        _rows.append(x)
+c = pd.DataFrame(_rows)
 w["yr"] = pd.to_numeric(w.year_sort, errors="coerce"); meta = w.set_index("work_id")
 c = c[c["count"] == "main"]
 P = ["H6", "C", "D", "F", "B", "L1", "L2", "E"]
