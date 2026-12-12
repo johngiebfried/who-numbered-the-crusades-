@@ -1,6 +1,6 @@
 # Strand G, session 1: French diffusion of the modern eight, 1823–1914
 
-12 December 2026. Scoping, protocol (`notes/strand-g-protocol.md`) and a first sweep. Script: `scripts/add_strand_g_2026_12_12.py`. New: 13 works, 2 Bouillet rows upgraded from snippet to full text, 60 claims, 2 stemma rows, `data/strand_g/` (frame of 23 seeds, work attributes). Record: 1,577 claims, 0 errors, 177 warnings (none new).
+12 December 2026. Scoping, protocol (`notes/strand-g-protocol.md`) and a first sweep. Script: `scripts/add_strand_g_2026_12_12.py`. New: 15 works (13 first pass, 2 added in the follow-up), 2 Bouillet rows upgraded from snippet to full text, 70 claims, 2 stemma rows, `data/strand_g/` (frame of 23 seeds, work attributes). Record: 1,587 claims, 0 errors, 177 warnings (none new).
 
 **Read in full text** (archive.org djvu text, read in the browser; imprints from archive.org metadata; no page images viewed this session): Encyclopédie catholique t. 9 (1840), Desmichels *Précis* (Brussels, 1847), Dantier (Dezobry, 1852), Bouillet 1847, 1851, 1854, Buisson *Dictionnaire de pédagogie* (1887), Raffy (1890), Malet (1900), Vaublanc *Tables* (1828). **Contents or index level only:** Darras t. 43 table (1875), Anquetil 1817 tables and indexes. **Snippet only:** Huré and Picard (1864), Le Bas (1847), both Gallica search results. Gallica texteBrut was not opened, so John was not asked for ticks.
 
@@ -29,6 +29,8 @@ Phrase counts (archive.org items with the phrase, French, 1823–1914, nine wind
 **G4, school series and "usual practice": partly supported.** By 1842 at least Desmichels (several editions), the 1824 *Manuel*, Bouchitté, Ansart, the Encyclopédie catholique and Bouillet had the eight, which makes the *Complément*'s "l'usage le plus général" a fair report of the Paris market. The series after 1842 are mostly unread (Duruy, Lavisse–Rambaud, Gazier, Ducoudray, Mame, Poussielgue, Colin, Belin).
 
 **Counter-patterns, recorded.** Michaud's own eight (H6 fourth) runs to the 1886 abridgement; the *Dictionnaire de la conversation* (1832–35, Michaud's) stays on it; Larousse's GDU (1866–69) keeps its own; Vaublanc 1828 keeps Moréri's slots; Le Bas's *France. Dictionnaire encyclopédique* (1840–45) names a "sixième croisade" at Damietta and a "huitième" at Tunis (Michaud-type, not coded: the article was not located). The modern eight was dominant, not exclusive, to the end of the window.
+
+**Follow-up reads, same day.** Lavisse–Rambaud *Histoire générale* t. 2 (Colin, 1893) has the modern eight in its crusades chapter ("cinquième croisade" 1217, "sixième croisade" for Frederick, "septième croisade (1248)", "Les septième et huitième croisades"). Loriquet–Gazeau's Catholic *Histoire ecclésiastique* (Mame, 1881) has it too, with a merged heading "Cinquième et sixième croisade. Frédéric II"; the same Loriquet title had the Moréri eight (Henry VI fourth) in 1815, so one Catholic series changed scheme between 1815 and 1881. Duruy's French 1861 *Histoire du moyen âge* (Hachette) was already coded with the full eight. Bouillet 1858, 1867, 1869 and 1908 gave no usable hits with the ordinal regex (the Croisades passage sits elsewhere or OCR differs); not resolved.
 
 ## 3. Method notes for the next session
 
