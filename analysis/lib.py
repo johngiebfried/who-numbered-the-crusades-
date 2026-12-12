@@ -10,12 +10,16 @@ import math
 import os
 from collections import Counter, defaultdict
 
+import sys
+
 import pandas as pd
 
 REPO = os.environ.get(
     "CRUSADE_REPO", "/home/claude/johngiebfried/who-numbered-the-crusades-"
 )
 DATA = os.path.join(REPO, "data")
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+from referents_lib import expanded_claims  # noqa: E402
 
 # Post-Third expeditions in chronological order (the disputed zone).
 POST3 = ["H6", "C", "D", "F", "B", "L1", "L2", "E"]
@@ -30,7 +34,9 @@ MODERN = {"C": 4, "D": 5, "F": 6, "L1": 7, "L2": 8}  # H6, B, E unnumbered
 
 def load():
     w = pd.read_csv(os.path.join(DATA, "works.csv"), dtype=str)
-    c = pd.read_csv(os.path.join(DATA, "claims.csv"), dtype=str)
+    # claims on author-defined referents (bundles) are expanded to one row per comprised expedition, so that
+    # expedition_id and shared_with mean what they meant before the referents layer (12 December 2026)
+    c = pd.DataFrame(expanded_claims(DATA), dtype=str).replace("", float("nan"))
     w["year"] = pd.to_numeric(w["year_sort"], errors="coerce")
     c["ordinal_i"] = pd.to_numeric(c["ordinal"], errors="coerce")
     return w, c

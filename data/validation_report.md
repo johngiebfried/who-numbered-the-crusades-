@@ -1,6 +1,6 @@
 # Validation report
 
-`python3 scripts/validate.py` against `datapackage.json` (25 resources). **0 errors, 179 warnings.** Errors fail the check; warnings are known debts.
+`python3 scripts/validate.py` against `datapackage.json` (28 resources). **0 errors, 179 warnings.** Errors fail the check; warnings are known debts.
 
 ## Errors (0)
 

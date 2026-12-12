@@ -4,8 +4,9 @@ Writes:
   data/works.csv            the eight slot columns H6 C D F B L1 L2 E, from the ordinal claims of the `main`
                             count (other columns untouched). A cell holds two ordinals ("5;6") when the
                             book gives one expedition two numbers in the same count.
-  data/numberings.csv       one row per ordinal claim of the main count that names an expedition (all 13
-                            expedition ids, not only the eight slots); `source` is the claim id.
+  data/numberings.csv       one row per expedition numbered by an ordinal claim of the main count (all 13
+                            expedition ids, not only the eight slots); `source` is the claim id, `referent_id` what
+                            the claim points at.
   data/numbering_profile.csv  one row per work with claims: the D2 numbering codes, computed by the rules
                             below, plus the counts present, the highest ordinal of the main count and any
                             stated total.
@@ -26,11 +27,18 @@ Rules for the profile (they reproduce the Strand D2 protocol, rules 2 and 3):
                    `absent`; blank if no claim on E.
   ninth_referent   from the first of main, alt, reported, aside that has a ninth: `tunis+edward` (L2 and E),
                    `tunis`, `edward`, else `other`; blank if no ninth.
-Run after any change to claims.csv; CI checks that the outputs are up to date. MIT License.
+Referents (schema option 2, 12 December 2026): claims point at referents. A claim on an author_defined referent
+(a bundle such as Moréri's sixth = D + F + B) fills the slot of each standard expedition the referent `comprises`,
+with `shared_with` = the others, which reproduces the v2 output. Claims on events, units and series fill no slot.
+The expansion is scripts/referents_lib.py.
+Run after any change to claims.csv, referents.csv or referent_links.csv; CI checks that the outputs are up to date.
+MIT License.
 """
 import csv
 from collections import defaultdict
 from pathlib import Path
+
+from referents_lib import expanded_claims
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 SLOTS = ["H6", "C", "D", "F", "B", "L1", "L2", "E"]
@@ -50,7 +58,7 @@ def write(p, cols, rows):
         w.writerows(rows)
 
 
-_, claims = read(DATA / "claims.csv")
+claims = expanded_claims(DATA)
 wcols, works = read(DATA / "works.csv")
 _, attrs = read(DATA / "strand_d2" / "attributes.csv")
 scope = {a["work_id"]: a["read_scope"] for a in attrs}
@@ -67,9 +75,9 @@ write(DATA / "works.csv", wcols, works)
 
 # 2. numberings.csv
 rows = [dict(work_id=c["work_id"], expedition_id=c["expedition_id"], ordinal=c["ordinal"],
-             shared_with=c["shared_with"], source=c["claim_id"])
+             shared_with=c["shared_with"], source=c["claim_id"], referent_id=c["referent_id"])
         for c in claims if c["count"] == "main" and c["claim_type"] == "ordinal" and c["expedition_id"]]
-write(DATA / "numberings.csv", ["work_id", "expedition_id", "ordinal", "shared_with", "source"], rows)
+write(DATA / "numberings.csv", ["work_id", "expedition_id", "ordinal", "shared_with", "source", "referent_id"], rows)
 
 
 # 3. Profile
@@ -156,4 +164,4 @@ for w in works:
                      highest_main_ordinal=str(max(main)) if main else "", stated_total=";".join(tot)))
 write(DATA / "numbering_profile.csv", ["work_id", "fourth_identity", "fifth_identity", "edward_status",
                                        "ninth_referent", "counts", "highest_main_ordinal", "stated_total"], prof)
-print(f"{len(claims)} claims -> {len(rows)} numbering rows, {len(prof)} profile rows; slots rewritten in works.csv")
+print(f"{len({c['claim_id'] for c in claims})} claims ({len(claims)} expanded) -> {len(rows)} numbering rows, {len(prof)} profile rows; slots rewritten in works.csv")

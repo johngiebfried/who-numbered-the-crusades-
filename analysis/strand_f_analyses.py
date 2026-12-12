@@ -10,7 +10,9 @@ D = Path(__file__).resolve().parents[1] / "data"
 OUT = D / "strand_f" / "analysis"
 rd = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
 W = {r["work_id"]: r for r in rd(D / "works.csv")}
-C = rd(D / "claims.csv")
+import sys; sys.path.insert(0, str(D.parent / "scripts"))
+from referents_lib import expanded_claims  # bundles -> one row per comprised expedition (12 Dec 2026)
+C = expanded_claims(D)
 A = {r["work_id"]: r for r in rd(D / "strand_f/work_attrs.csv")}
 U = {r["claim_id"]: r for r in rd(D / "strand_f/claim_attrs.csv")}
 F = rd(D / "strand_f/frame.csv")

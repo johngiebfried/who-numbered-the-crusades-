@@ -68,19 +68,19 @@ R.append(res('claims','data/claims.csv','THE NUMBERING RECORD (data model v2, 2 
  S('claim_id','Stable id, never reused',constraints={'required':True,'unique':True,'pattern':r'^c\d{5}$'}),
  S('work_id','',constraints={'required':True}),
  S('count','main = the work\'s own count; alt, alt2 = a parallel count printed in the same work; reported = a count the work attributes to others; aside = an ordinal used once, outside the work\'s count',constraints={'required':True,'pattern':COUNTS}),
- S('expedition_id','Blank for totals and for referents outside expeditions.csv (then referent_text)'),
+ S('referent_id','What the claim is about: a referent in referents.csv (the thirteen expedition codes, or an R-code for a bundle, event, unit or series; schema option 2, 12 Dec 2026). Blank when the referent is not identified (then referent_text) and for totals whose series is not recorded'),
  S('claim_type','ordinal = the expedition is the Nth; unnumbered = named in a numbered sequence without a number; included = told inside another expedition (shared_with) without a number of its own; absent = the account was read and the expedition is not there; unread = the entry for this ordinal exists but was not read; total = the work says there were N crusades; relative = an ordinal relative to a person, not to the series ("secunda eius expeditio" of Louis IX; added for Strand F, 5 Dec 2026), which does not count as numbering the crusades',constraints={'required':True,**enum(['ordinal','unnumbered','included','absent','unread','total','relative'])}),
  S('ordinal','',type='integer'),
  S('label','last = the work calls it the last crusade',constraints=enum(['last'])),
- S('shared_with','Expeditions counted under the same ordinal in the same count; for included claims, the container',**LIST,**{'x-itemEnum':EXP}),
- S('referent_text','What the ordinal refers to when it is not one of the thirteen expeditions, or is not identified'),
+ S('shared_with','For included claims, the container. For claims on an author_defined referent, the expeditions it comprises: a check column kept for one release (validate.py compares it with referent_links.csv), then dropped. Blank otherwise',**LIST,**{'x-itemEnum':EXP}),
+ S('referent_text','The referent in the coder\'s words: required when referent_id is blank (not identified, unverified), optional otherwise'),
  S('phrase','The wording as printed (short; post-1930 works a few words only)'),
  S('locator','Page, section, entry or contents line'),
  S('evidence_scope','claim = phrase and locator support this row; work = inherited from the book-level evidence in works.csv at the v2 conversion',constraints={'required':True,**enum(['claim','work'])}),
  S('verification_level','',constraints={'required':True,**enum(VERIF)}),
  S('checked_on','',constraints={'pattern':DATE}),
  S('coder','Who coded the claim; blank = not recorded (v1)'),
- S('notes','')],'claim_id',[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id')]))
+ S('notes','')],'claim_id',[('work_id','works','work_id'),('referent_id','referents','referent_id')]))
 R.append(res('expeditions','data/expeditions.csv','Lookup table of the expeditions that works number.',[
  S('expedition_id','Code used everywhere else',constraints={'required':True,'unique':True,**enum(EXP)}),
  S('label','Plain name'),S('start','First year',type='integer'),S('end','Last year',type='integer'),
@@ -88,7 +88,23 @@ R.append(res('expeditions','data/expeditions.csv','Lookup table of the expeditio
 R.append(res('numberings','data/numberings.csv','DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. One row per ordinal claim of the main count that names an expedition.',[
  S('work_id','',constraints={'required':True}),S('expedition_id','',constraints={'required':True}),
  S('ordinal','',type='integer',constraints={'required':True}),S('shared_with','Other expeditions counted under the same ordinal',**LIST),
- S('source','claim_id',constraints={'pattern':r'^c\d{5}$'})],None,[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id'),('source','claims','claim_id')],{'x-derived':'scripts/derive_from_claims.py'}))
+ S('source','claim_id',constraints={'pattern':r'^c\d{5}$'}),
+ S('referent_id','What the claim points at: the expedition itself, or the author_defined bundle that comprises it',constraints={'required':True})],None,[('work_id','works','work_id'),('expedition_id','expeditions','expedition_id'),('source','claims','claim_id'),('referent_id','referents','referent_id')],{'x-derived':'scripts/derive_from_claims.py'}))
+R.append(res('referents','data/referents.csv','What a claim can point at (schema option 2, 12 December 2026): the thirteen standard expeditions under their codes, and R-coded referents for groupings an author made, events and units with no standard code, and series known only by a total.',[
+ S('referent_id','Expedition code for kind standard; R0001... otherwise. Stable, never reused',constraints={'required':True,'unique':True,'pattern':r'^(E1|E2|E3|H6|C|CH|NAV|D|F|B|L1|L2|E|R\d{4})$'}),
+ S('kind','standard = one of expeditions.csv; author_defined = a grouping one author made (comprises links); event = something with no standard code (1101, the Albigensian crusade); unit = a part of one expedition (part_of link); series = the crusades behind a bare total, members unknown unless linked',constraints={'required':True,**enum(['standard','author_defined','event','unit','series'])}),
+ S('label','Plain name',constraints={'required':True}),S('start','First year',type='integer'),S('end','Last year',type='integer'),
+ S('theatre','Where it went or was aimed; blank for bundles (see their links)',constraints=enum(['levant','egypt','constantinople','iberia','languedoc','tunis','aegean','balkans'])),
+ S('target','Against whom',constraints=enum(['muslims','christians','heretics'])),
+ S('defined_in','work_id where an author_defined or series referent is defined',**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('notes','')],'referent_id'))
+R.append(res('referent_links','data/referent_links.csv','Relations between referents.',[
+ S('referent_id','',constraints={'required':True}),
+ S('relation','comprises = made up of (a bundle and its expeditions); part_of = a piece of a larger referent; overlaps = partial overlap without containment; same_as = an author_defined referent equal to a standard one',constraints={'required':True,**enum(['comprises','part_of','overlaps','same_as'])}),
+ S('other_id','',constraints={'required':True}),S('notes','')],None,[('referent_id','referents','referent_id'),('other_id','referents','referent_id')]))
+R.append(res('claim_merges','data/reconciliation/claim_merges.csv','Claims retired on 12 December 2026, when each bundle of claims tied by shared_with became one claim on an author_defined referent. Resolve an old claim_id here.',[
+ S('retired_claim_id','',constraints={'required':True,'unique':True,'pattern':r'^c\d{5}$'}),S('claim_id','The surviving claim',constraints={'required':True}),
+ S('referent_id','',constraints={'required':True}),S('expedition_id','What the retired claim pointed at',constraints={'required':True,**enum(EXP)})],None,[('claim_id','claims','claim_id'),('referent_id','referents','referent_id')]))
 R.append(res('numbering_profile','data/numbering_profile.csv','DERIVED from claims.csv by scripts/derive_from_claims.py; do not edit. The Strand D2 numbering codes for every work with claims (rules in the script header).',[
  S('work_id','',constraints={'required':True,'unique':True}),
  S('fourth_identity','Blank = not read',constraints=enum(['H6','C','both','none','other'])),
@@ -219,7 +235,7 @@ R.append(res('strand_f_divisions','data/strand_f/divisions.csv','Strand F divisi
  S('work_id','',constraints={'required':True}),S('seq','',type='integer',constraints={'required':True}),
  S('division_label',''),S('division_start',''),S('numbered_unit','')]))
 
-dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.8.0',
+dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.9.0',
  'description':'How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py',
  'licenses':[{'name':'CC-BY-4.0','path':'https://creativecommons.org/licenses/by/4.0/'}],
  'contributors':[{'title':'John Giebfried','role':'author'}],

@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-12 — Referents layer built (schema option 2; the author's decision, option A: full build before the article)
+
+- **Claims point at referents.** `claims.expedition_id` is renamed `referent_id`; new tables `referents.csv` and `referent_links.csv`. Spec: `notes/schema-rework-scope.md`, option 2. Script: `scripts/migrate_referents_2026_12_12.py`.
+- **A bundle is one claim.** The 106 groups of claims tied by `shared_with` became one claim each on an `author_defined` referent that `comprises` the expeditions; 129 claims were retired (lowest id survives; `reconciliation/claim_merges.csv`). Evidence fields come from the best-evidenced member. One referent per work, count and ordinal, so "D + F as the sixth" in Mills and in the EB9 are two referents; a later `same_as` or shared definition is possible.
+- **Slots are unchanged.** A claim on a bundle fills the slot of each comprised expedition, so `works.csv` slots, `numbering_profile.csv` and the Frame-and-Fill and Strand F analyses come out identical. `numberings.csv` differs only in the explained rows below and a new `referent_id` column.
+- **Two exceptions, Claude's calls for the author to confirm.** The Gibbon Dublin index ("Fourth and fifth crusades, 138") is one entry giving two ordinals, not one ordinal for two expeditions: its `shared_with` is cleared (C 4 and D 5 stay). Schoonebeek 1697's sixth (Las Navas) gets the existing code NAV instead of `referent_text`, so it now has a `numberings.csv` row.
+- **Events and units get R-codes** (1074, 1101, 1107, Barbarossa's and Richard and Philip's parts of the Third, the Albigensian crusade, Lyon 1274, Smyrna 1344, 1353). The 4 December rule that a split of one crusade gets no expedition code stands: units are `part_of` E3 and fill no slot. Unidentified and unverified referents keep `referent_text` and no referent.
+- **Bare totals point at `series` referents** (Jurieu 1685, Trévoux 1704), with no links until a list is found.
+- **Note tags.** `[R:comprises]`, `[R:target]` and `[R:slots=none]` are removed from the notes; the tables now hold them. `[Q:]` tags wait for option 1; `[W:]` tags (in `works.csv`) for option 3.
+- **Session scripts before this date** (`add_*`) write the pre-referents layout and must not be rerun on the new tables.
+
 ## 2026-12-09 (sixth part) — Strand F, Session 6 (Claude's calls, for the author to confirm)
 
 - **No new rows for Mamerot or the *Mer des histoires*.** Neither text was read, so neither gets a work row; their frame rows (FS33, FS34) stay `not_reached` with the reason in the notes.

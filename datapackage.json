@@ -1,7 +1,7 @@
 {
  "name": "who-numbered-the-crusades",
  "title": "Who Numbered the Crusades? Print dataset",
- "version": "0.8.0",
+ "version": "0.9.0",
  "description": "How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py",
  "licenses": [
   {
@@ -519,9 +519,9 @@
       }
      },
      {
-      "name": "expedition_id",
+      "name": "referent_id",
       "type": "string",
-      "description": "Blank for totals and for referents outside expeditions.csv (then referent_text)"
+      "description": "What the claim is about: a referent in referents.csv (the thirteen expedition codes, or an R-code for a bundle, event, unit or series; schema option 2, 12 Dec 2026). Blank when the referent is not identified (then referent_text) and for totals whose series is not recorded"
      },
      {
       "name": "claim_type",
@@ -558,7 +558,7 @@
      {
       "name": "shared_with",
       "type": "list",
-      "description": "Expeditions counted under the same ordinal in the same count; for included claims, the container",
+      "description": "For included claims, the container. For claims on an author_defined referent, the expeditions it comprises: a check column kept for one release (validate.py compares it with referent_links.csv), then dropped. Blank otherwise",
       "delimiter": ";",
       "itemType": "string",
       "x-itemEnum": [
@@ -580,7 +580,7 @@
      {
       "name": "referent_text",
       "type": "string",
-      "description": "What the ordinal refers to when it is not one of the thirteen expeditions, or is not identified"
+      "description": "The referent in the coder's words: required when referent_id is blank (not identified, unverified), optional otherwise"
      },
      {
       "name": "phrase",
@@ -649,10 +649,10 @@
       }
      },
      {
-      "fields": "expedition_id",
+      "fields": "referent_id",
       "reference": {
-       "resource": "expeditions",
-       "fields": "expedition_id"
+       "resource": "referents",
+       "fields": "referent_id"
       }
      }
     ]
@@ -772,6 +772,14 @@
       "constraints": {
        "pattern": "^c\\d{5}$"
       }
+     },
+     {
+      "name": "referent_id",
+      "type": "string",
+      "description": "What the claim points at: the expedition itself, or the author_defined bundle that comprises it",
+      "constraints": {
+       "required": true
+      }
      }
     ],
     "foreignKeys": [
@@ -795,10 +803,257 @@
        "resource": "claims",
        "fields": "claim_id"
       }
+     },
+     {
+      "fields": "referent_id",
+      "reference": {
+       "resource": "referents",
+       "fields": "referent_id"
+      }
      }
     ]
    },
    "x-derived": "scripts/derive_from_claims.py"
+  },
+  {
+   "name": "referents",
+   "path": "data/referents.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "What a claim can point at (schema option 2, 12 December 2026): the thirteen standard expeditions under their codes, and R-coded referents for groupings an author made, events and units with no standard code, and series known only by a total.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referent_id",
+      "type": "string",
+      "description": "Expedition code for kind standard; R0001... otherwise. Stable, never reused",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^(E1|E2|E3|H6|C|CH|NAV|D|F|B|L1|L2|E|R\\d{4})$"
+      }
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "standard = one of expeditions.csv; author_defined = a grouping one author made (comprises links); event = something with no standard code (1101, the Albigensian crusade); unit = a part of one expedition (part_of link); series = the crusades behind a bare total, members unknown unless linked",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "standard",
+        "author_defined",
+        "event",
+        "unit",
+        "series"
+       ]
+      }
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Plain name",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "First year"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "Last year"
+     },
+     {
+      "name": "theatre",
+      "type": "string",
+      "description": "Where it went or was aimed; blank for bundles (see their links)",
+      "constraints": {
+       "enum": [
+        "levant",
+        "egypt",
+        "constantinople",
+        "iberia",
+        "languedoc",
+        "tunis",
+        "aegean",
+        "balkans"
+       ]
+      }
+     },
+     {
+      "name": "target",
+      "type": "string",
+      "description": "Against whom",
+      "constraints": {
+       "enum": [
+        "muslims",
+        "christians",
+        "heretics"
+       ]
+      }
+     },
+     {
+      "name": "defined_in",
+      "type": "string",
+      "description": "work_id where an author_defined or series referent is defined",
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "referent_id"
+   }
+  },
+  {
+   "name": "referent_links",
+   "path": "data/referent_links.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Relations between referents.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referent_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "relation",
+      "type": "string",
+      "description": "comprises = made up of (a bundle and its expeditions); part_of = a piece of a larger referent; overlaps = partial overlap without containment; same_as = an author_defined referent equal to a standard one",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "comprises",
+        "part_of",
+        "overlaps",
+        "same_as"
+       ]
+      }
+     },
+     {
+      "name": "other_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "referent_id",
+      "reference": {
+       "resource": "referents",
+       "fields": "referent_id"
+      }
+     },
+     {
+      "fields": "other_id",
+      "reference": {
+       "resource": "referents",
+       "fields": "referent_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "claim_merges",
+   "path": "data/reconciliation/claim_merges.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Claims retired on 12 December 2026, when each bundle of claims tied by shared_with became one claim on an author_defined referent. Resolve an old claim_id here.",
+   "schema": {
+    "fields": [
+     {
+      "name": "retired_claim_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^c\\d{5}$"
+      }
+     },
+     {
+      "name": "claim_id",
+      "type": "string",
+      "description": "The surviving claim",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "referent_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "expedition_id",
+      "type": "string",
+      "description": "What the retired claim pointed at",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "E1",
+        "E2",
+        "E3",
+        "H6",
+        "C",
+        "CH",
+        "NAV",
+        "D",
+        "F",
+        "B",
+        "L1",
+        "L2",
+        "E"
+       ]
+      }
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "claim_id",
+      "reference": {
+       "resource": "claims",
+       "fields": "claim_id"
+      }
+     },
+     {
+      "fields": "referent_id",
+      "reference": {
+       "resource": "referents",
+       "fields": "referent_id"
+      }
+     }
+    ]
+   }
   },
   {
    "name": "numbering_profile",

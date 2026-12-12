@@ -13,7 +13,6 @@ c00008,VOYAGE,ordinal+name
 c01284,VOYAGE,ordinal+name
 c00009,VOYAGE,ordinal+name
 c00010,VOYAGE,ordinal+name
-c01285,VOYAGE,ordinal+name
 c01286,Croisade,ordinal
 c01287,Croisade,ordinal
 c01288,Croisade,ordinal
@@ -97,7 +96,6 @@ c01360,Croisade,pope
 c01361,Croisade,pope
 c01362,Croisade,pope
 c00023,Croisade,pope
-c01363,Croisade,pope
 c00024,Croisade,pope
 c00025,Croisade,pope
 c00026,Croisade,pope
@@ -228,7 +226,6 @@ c01488,Zug,ordinal
 c01489,Zug,ordinal
 c01490,Zug,ordinal
 c01491,Zug,ordinal
-c01492,Zug,ordinal
 c01493,Expeditiones,ordinal
 c01494,Zug,ordinal
 c01495,Zug,ordinal

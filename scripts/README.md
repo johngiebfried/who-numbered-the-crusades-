@@ -14,7 +14,8 @@ Every search still goes in `data/search_log.csv`. CI runs the first and third an
 
 | Script | Does |
 |---|---|
-| `derive_from_claims.py` | Writes the slot columns of `works.csv`, `numberings.csv` and `numbering_profile.csv` from `claims.csv`. The header states the rules for the profile codes |
+| `derive_from_claims.py` | Writes the slot columns of `works.csv`, `numberings.csv` and `numbering_profile.csv` from `claims.csv`, `referents.csv` and `referent_links.csv`. The header states the rules for the profile codes |
+| `referents_lib.py` | Reads the referents layer and expands claims on bundles into one row per comprised expedition (used by the deriver and the analyses) |
 | `validate.py` | Checks every table in `datapackage.json`, the row rules for `claims.csv`, and the agreement of `works.enumerates` and `highest_ordinal` with the claims |
 | `make_datapackage.py` | Generates `datapackage.json`. Edit this, not the JSON |
 | `d2_analyses.py` | Writes the D2 analysis tables in `data/strand_d2/` (Fourth by decade, pivot and series; Gibbon; Edward timeline and firsts; conversation edges; national) |
@@ -31,6 +32,8 @@ Every search still goes in `data/search_log.csv`. CI runs the first and third an
 Run `derive_from_claims.py`, `d2_analyses.py` and `validate.py` after either.
 
 ## One-time conversions (do not rerun)
+
+- `migrate_referents_2026_12_12.py` (12 Dec): schema option 2. Renamed `expedition_id` to `referent_id`, wrote `referents.csv`, `referent_links.csv` and `reconciliation/claim_merges.csv`, merged bundles into single claims, moved their loci and attributes. Guarded: exits if `claims.csv` has no `expedition_id`. The session scripts `add_*` before this date write the old layout and must not be rerun.
 
 - `migrate_v2.py` (2 Dec): converted the v1 numbering record into `claims.csv`, from the v1 files frozen in `data/archive/2026-12-pre-v2/`. Deterministic, so rerunning it reproduces the conversion, but it would overwrite every claim added or corrected since. `data/archive/2026-12-pre-v2/unconverted.csv` lists what it left for review.
 - `reconcile_works.py` (28 Nov): merged the strand tables into `works.csv`. Guarded: exits if run.

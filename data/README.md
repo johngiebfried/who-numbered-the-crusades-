@@ -9,6 +9,7 @@ Since 2 December 2026 (data model v2) the numbering record is `claims.csv`, and 
 | `numberings.csv`, `numbering_profile.csv`, slot columns of `works.csv` | Long form of the main-count ordinals; the D2 numbering codes per work | No: `scripts/derive_from_claims.py` |
 | `agents.csv`, `work_agents.csv` | People and organizations (Wikidata ids where certain); who made each work, in what role | Yes |
 | `expeditions.csv` | Expedition codes | Yes |
+| `referents.csv`, `referent_links.csv` | What a claim points at: the thirteen expeditions, author-defined bundles, events, units, series; and their relations (12 Dec 2026) | Yes |
 | `citations.csv` | Who cites or copies whom: each edge to a work or a person | Yes |
 | `stemma.csv` | Textual descent of reference entries | Yes |
 | `reasons/reasons.csv` | Explicit reasons for a count; `entry_id` resolves through `reconciliation/id_map.csv` | Yes |
@@ -17,6 +18,7 @@ Since 2 December 2026 (data model v2) the numbering record is `claims.csv`, and 
 | `strand_b/frame.csv` | The strand B census frame (works listed, not read) | Yes |
 | `strand_d2/` | English print 1800–1945: `frame.csv` (census frame), `attributes.csv` (D2 fields per English row), the analysis tables written by `scripts/d2_analyses.py`, and two hand-built records (`census_archiveorg_titles.csv`, `ninth_crusade_hits_by_work.csv`). Fields in `docs/CODEBOOK.md` | `frame.csv`, `attributes.csv` and the two records yes (by dated script); the analysis tables no |
 | `reconciliation/` | `id_map.csv` (every old id to its `work_id`), `conflicts.csv`, `ledger_map.csv`, `hand_coding.csv` | No: `scripts/reconcile_works.py` |
+| `reconciliation/claim_merges.csv` | Claims retired on 12 Dec 2026 when each bundle became one claim, with the claim that replaced each | No: `scripts/migrate_referents_2026_12_12.py` |
 | `archive/2026-12-pre-v2/` | The v1 `works.csv`, numberings, unparsed rows, D2 attributes and citations as they stood before v2; `unconverted.csv` (left for review); `wikidata_matches.csv` (the reviewed matches and their evidence) | Never |
 | `archive/2026-11-28-pre-reconciliation/` | The legacy `works.csv`, its numberings, and the six strand and panel entry tables as they stood before the merge | Never |
 | `ledger/` | Visualization tables (print corpus plus Wikipedia runs) | Built by scripts; see `ledger/README.md` |
