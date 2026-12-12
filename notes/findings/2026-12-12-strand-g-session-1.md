@@ -1,6 +1,6 @@
 # Strand G, session 1: French diffusion of the modern eight, 1823–1914
 
-12 December 2026. Scoping, protocol (`notes/strand-g-protocol.md`) and a first sweep. Script: `scripts/add_strand_g_2026_12_12.py`. New: 15 works (13 first pass, 2 added in the follow-up), 2 Bouillet rows upgraded from snippet to full text, 70 claims, 2 stemma rows, `data/strand_g/` (frame of 23 seeds, work attributes). Record: 1,587 claims, 0 errors, 177 warnings (none new).
+12 December 2026. Scoping, protocol (`notes/strand-g-protocol.md`) and a first sweep. Script: `scripts/add_strand_g_2026_12_12.py`. New: 18 works (13 first pass, 2 in the follow-up, 3 in the archive.org series pass: Lefranc 1850, Chevallier 1859, Grégoire–Gaillard 1895), 2 Bouillet rows upgraded from snippet to full text, 87 claims, 2 stemma rows, `data/strand_g/` (frame of 23 seeds, work attributes). Record: 1,604 claims, 0 errors, 177 warnings (none new).
 
 **Read in full text** (archive.org djvu text, read in the browser; imprints from archive.org metadata; no page images viewed this session): Encyclopédie catholique t. 9 (1840), Desmichels *Précis* (Brussels, 1847), Dantier (Dezobry, 1852), Bouillet 1847, 1851, 1854, Buisson *Dictionnaire de pédagogie* (1887), Raffy (1890), Malet (1900), Vaublanc *Tables* (1828). **Contents or index level only:** Darras t. 43 table (1875), Anquetil 1817 tables and indexes. **Snippet only:** Huré and Picard (1864), Le Bas (1847), both Gallica search results. Gallica texteBrut was not opened, so John was not asked for ticks.
 
@@ -58,3 +58,10 @@ Phrase counts (archive.org items with the phrase, French, 1823–1914, nine wind
 3. Hachette's school list 1840–1880 and the Bouillet editions 1858–1908.
 4. Programmes, via Gallica.
 5. Then the analyses in protocol section 6.
+
+## Addendum: archive.org series pass (full text, OCR only)
+
+- Lefranc (Lecoffre, Catholic) 1850 carries the modern eight; the same series had H6-fourth in 1837 (contents level). Second same-series scheme change after Loriquet 1815 to 1881.
+- Chevallier 1859 and Grégoire–Gaillard 1895 (Delagrave) carry the modern eight.
+- Ducoudray, Histoire sommaire 1886 (Hachette): one passing line ("la septième et la huitième croisade furent exclusivement françaises"). Not coded. Blanchet 1904 (Belin): passing mentions only. Ducoudray 1888 gave no hits.
+- Still unresolved: Bouillet 1858/1869/1908, Larousse Nouveau 1898 Croisades article, Rohrbacher, Gagnol, Poussielgue lists.
