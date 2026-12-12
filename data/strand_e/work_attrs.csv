@@ -1,0 +1,94 @@
+work_id,frame_id,register,audience,confession,division_match,loci_agree,narrates_post3,prior_known,notes
+1675-louis-maimbourg,EC02,high_narrative,court;general,catholic,some,,,yes,"Jesuit; dedicated to Louis XIV; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sr-1686-maimbourg-croisades-2,EC02,high_narrative,court;general,catholic,some,,,yes,"Jesuit; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1689-moreri,ER01,reference,general,catholic,all,,8,no,"Author a priest; imprint of the edition read not recorded; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1690-furetiere,ER03,reference,general,none_stated,,,,no,"Catholic author, Protestant printer (Leers, The Hague); coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1701-furetiere,,reference,general,protestant,,,,no,"Basnage de Beauval's revision (Huguenot), Leers; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1702-moreri,,reference,general,catholic,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-de-1704-huebner,ERF07,reference,general,protestant,,,,no,"Zeitungs-Lexicon: written for newspaper readers; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1708-furetiere,,reference,general,protestant,,,,no,"Basnage revision; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+1709-g-c-muller,,erudite,university;scholars,unknown,,,,no,"Academic dissertation; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sr-1724-lenfant-concile-pise,EC28,erudite,scholars,protestant,,,,no,"Huguenot pastor in Berlin; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1727-furetiere,,reference,general,protestant,,,,no,"Basnage revision, reedited by Brutel de la Rivière; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1728-chambers,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1732-moreri,,reference,general,catholic,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1740-trevoux,,reference,general,catholic,,,,no,"Jesuit dictionary; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1743-trevoux,,reference,general,catholic,,,,no,"Jesuit dictionary; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1752-trevoux,,reference,general,catholic,,,,no,"Jesuit dictionary; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1754-encyclopedie,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sr-1755-velly-histoire-france,EC08,high_narrative,general,catholic,,,,yes,"Abbé, ex-Jesuit; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-de-1756-broughton-lexicon,,reference,general,protestant,,,,no,"Anglican author; German translation; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sr-1758-fleury-rondet-table,ET19,reference,clergy;scholars,catholic,,,,yes,"Index volume to Fleury; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1759-moreri,,reference,general,catholic,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1771-eb1,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1771-trevoux,,reference,general,catholic,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-1771-koch-tableau,ES16,lecture_compendium,university,protestant,,,,yes,"Strasbourg (Lutheran university); coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1774-eon-loisirs,,philosophical,general,none_stated,,,,no,"Miscellany on administration; mixed register; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1778-eb2,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sr-1778-lenglet-tablettes,ET09,chronology_table,general,catholic,,,,no,"Abbé; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1780-mosheim-schlegel-tafeln,EC21,erudite,scholars;clergy,protestant,,,,no,"Row is the chronological table volume of an erudite church history; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+1788-edward-gibbon,EC27,high_narrative,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1790-sartori-abriss,,church_manual,clergy,catholic,,,,no,"Augsburg; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-de-1790-beck-entwurf,ES14,lecture_compendium,university,protestant,,,,no,"Leipzig; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-de-1790-abriss-kirchengeschichte,,church_manual,unstated,unknown,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1790-gregory-christian-church,ES21,church_manual,general,protestant,,,,yes,"Anglican clergyman; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-de-1791-gibbon-de,EC27,high_narrative,general,none_stated,,,,no,"Translation; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1792-cronologia-crociate,,chronology_table,court;general,catholic,,,,no,"Naples; dedicated to Acton; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-de-1792-herder-ideen,EC29,philosophical,general,protestant,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sb-de-1795-puetter-grundriss,ES18,lecture_compendium,university,protestant,,,,no,"Göttingen; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sc-1796-krause-begebenheiten,ES15,school,college,protestant,,,,no,"Halle; a handbook for schoolmasters; coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+sa-1797-eb3,,reference,general,none_stated,,,,no,"coded 2026-12-05 from title, imprint and author (catalog level), before reading"
+1639-thomas-fuller,EC01,high_narrative,general,protestant,none,yes,8,no,Register coded from title page and format before reading. The numbers live in the chronological table; the narrative repeats two of them.
+se-1676-maimbourg-croisades,EC02,high_narrative,court;general,catholic,some,yes,7,yes,The fourth begins at Livre VII and the second part; the first ends at the end of Livre III; the second crosses Livres III-IV. Prior knowledge: 'cette quatrième Croisade' (1686 Gallica row).
+se-1685-maimbourg-nalson,EC02,high_narrative,general,protestant,some,,,no,"Translation (Nalson, Church of England). Numbers only in the contents summaries read."
+se-1683-moreri-3e,ER01,reference,general,catholic,n/a,,0,no,No CROISADE article.
+se-1694-moreri-english,ERF02,reference,general,protestant,n/a,,8,no,"English Moréri, London 1694 (Anglican imprint); register coded from the title page in the text layer before the entry was read."
+se-1677-hofmann-lexicon,ERF01,reference,scholars,protestant,n/a,,,no,
+se-1698-hofmann-lexicon,ERF01,reference,scholars,protestant,n/a,,,no,
+se-1682-pufendorf-einleitung,ES23,school,court;general,protestant,n/a,,5,no,Dedication to a prince; preface addresses young readers
+se-1695-pufendorf-english,ES23,school,general,protestant,n/a,,,no,
+se-1549-herold-bello-sacro,EP01,erudite,scholars,protestant,n/a,,,no,
+se-1584-reineck-chronicon,EP01,erudite,scholars,protestant,n/a,,,no,Added during the pre-1639 search
+se-1611-bongars-gesta,EP03,erudite,scholars,protestant,n/a,,,no,
+se-1702-huebner-kurtze-fragen,ES08,school,college,protestant,n/a,,2,no,Question-and-answer book for gymnasium pupils
+se-1708-huebner-lexicon,ERF07,reference,general,protestant,n/a,,,no,
+se-1694-corneille-arts,,reference,general,catholic,n/a,,8,no,"Found by the sweep; not in the frame (the frame has Corneille's 1708 geographical dictionary, ERF04)"
+se-1716-fleury-discours-croisades,EC04,philosophical,clergy;general,catholic,n/a,,,no,
+se-1746-henault-abrege,ET08,chronology_table,general,catholic,n/a,,2,no,
+se-1699-hermant-conciles,,erudite,clergy,catholic,some,,,no,Chapters are councils and crusades; each numbered crusade has its own chapter up to the fourth
+se-1706-echard-roman-history-4,,high_narrative,general,protestant,n/a,,,no,
+se-1742-broughton-dictionary,,reference,general,protestant,n/a,,8,yes,Prior knowledge: the German translation of 1756
+se-1687-jurieu-accomplishment,,church_manual,general,protestant,n/a,,,no,"Huguenot prophecy polemic; the register list has no 'polemic' value, church_manual is the nearest"
+se-1744-torchet-marine,,erudite,general,catholic,n/a,,,no,
+se-1722-gran-teatro-storico,,high_narrative,general,unknown,none,,7,no,Translation of a translation; numbers only in the margins of one long chapter
+se-1718-uomo-di-un-libro,,popular,general,catholic,n/a,,,no,
+se-1622-miraeus-fasti,,church_manual,clergy;general,catholic,n/a,,7,no,A calendar of saints and memorials (Fasti); the list is one entry. Miraeus was dean of Antwerp cathedral and chaplain to the Archduchess Isabella
+se-1638-miraeus-origines,,erudite,scholars,catholic,n/a,,7,no,
+se-1636-besold-hierosolymitani,,erudite,scholars,catholic,n/a,,,no,Besold converted from Lutheranism to Catholicism in 1635; coded by the confession at publication
+se-1722-daniel-histoire-france,EC07,high_narrative,court;general,catholic,n/a,,5,no,Register and audience coded from the title page (dedication to the king) and the format before reading
+se-1729-daniel-histoire-france,EC07,high_narrative,court;general,catholic,n/a,,5,no,
+se-1676-mezeray-abrege,EC06,chronology_table,general,catholic,n/a,,,no,"The Abrégé is a chronological abridgment with year margins; the frame target was the Histoire de France, which numbers nothing"
+se-1752-voltaire-croisades,EC11,philosophical,general,none_stated,n/a,,5,no,
+se-1773-millot-elemens-france,ES05,school,college;general,catholic,n/a,,4,no,Preface: 'Livres élémentaires ... pour l'éducation de la jeunesse'
+se-1771-millot-elements-france-en,,school,general,catholic,n/a,,,no,
+se-1697-schoonebeek-krygsorders,,erudite,general,protestant,n/a,,7,no,"Published in Amsterdam by a Dutch engraver; confession coded from place and publisher, to verify"
+se-1711-smids-schatkamer,,reference,general,protestant,n/a,,,no,
+se-1791-butler-vidas,,church_manual,general,catholic,n/a,,,no,
+se-1709-buddeus-lexicon,,reference,general,protestant,n/a,,8,no,
+se-1733-heinsius-kurtze-fragen,,school,children;college,protestant,n/a,,8,no,
+se-1747-desing-auxilia,,reference,college,catholic,n/a,,2,no,
+se-1751-macquer-abrege-eccl,,chronology_table,general,catholic,n/a,,,no,
+se-1774-macquer-kirchengeschichte-de,,chronology_table,general,catholic,n/a,,,no,
+se-1703-grand-theatre-historique,,high_narrative,court;general,unknown,none,,7,no,Dedicated to the crown prince of Prussia; Leiden imprint
+se-1776-lebeau-bas-empire,EC24,high_narrative,scholars;general,catholic,n/a,,,no,
+se-1788-gibbon-dublin-index,EC27,high_narrative,general,protestant,n/a,,,yes,Gibbon's seven already in the record from the text
+se-1726-vertot-hospitaliers,EC09,high_narrative,general,catholic,n/a,,8,no,
+se-1756-deguignes-huns,EC13,erudite,scholars,catholic,n/a,,,no,
+se-1762-hume-england,EC15,philosophical,general,none_stated,n/a,,2,no,
+se-1769-robertson-view,EC16,philosophical,general,protestant,n/a,,,no,
+se-1780-mailly-esprit,EC17,high_narrative,general,catholic,n/a,,0,no,
+se-1697-huebner-kurtze-fragen,,school,pupils,protestant,n/a,,,no,thread C
+se-1698-huebner-kurtze-fragen,,school,pupils,protestant,n/a,,,no,thread C
+se-1765-maclaine-mosheim,EC20,erudite,general,protestant,n/a,,,no,
+se-1797-schroeckh-kg-25,EC22,erudite,scholars,protestant,n/a,,,no,
+se-1707-fleury-he-13-16,EC03,erudite,general,catholic,n/a,,,no,

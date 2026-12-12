@@ -5,9 +5,9 @@ def enum(vals): return {'enum': vals}
 LIST=dict(type='list', delimiter=';', itemType='string')
 SLOT_PAT=r'^\d+(;\d+)*$'
 FAMILIES=['modern_eight','near_modern','moreri_eight','moreri_eight_variant','nine_F7','nine_H6','nine_B7','barons_sixth','barons_sixth_variant','larousse_eight','german_six','gibbon_seven','frederick_fifth_seven','frederick_fifth_seven_variant','other','stated_only','none']
-FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en']
+FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en','e_canon','e_chronology','e_school','e_reference','e_reference_gaps','e_pre1639','strand_e_sweep','strand_e_thread']
 GENRES=['Reference','School','Popular history','Popular history (juvenile)','Scholarship','Church and national history','Church history','Universal history','Universal history (translation)','History','History (translation)','Chronology','Syllabus','Catalog','Other']
-PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c']
+PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c','strand_e']
 VERIF=['full_text','contents','snippet','paper_table','secondary','unverified']
 EXP=['E1','E2','E3','H6','C','CH','NAV','D','F','B','L1','L2','E']
 DATE=r'^\d{4}-\d{2}-\d{2}$'
@@ -27,7 +27,7 @@ works_fields=[
  S('pages','Pages of the crusade passage'),
  S('headword','Dictionary headword, for reference works'),
  S('language','Language of the text read',constraints=enum(['English','French','German','Italian','Spanish','Latin','Latin/German','Greek','Dutch'])),
- S('tradition','Country or school of transmission',**{'x-warn':enum(['Britain','France','US','Germany','Italy','Spain','Canada','Ireland','Greece','Netherlands','Belgium/Netherlands (French-derived)','Britain/US','Germany (in English)','prehistory','Wikipedia','Israel'])}),
+ S('tradition','Country or school of transmission',**{'x-warn':enum(['Britain','France','US','Germany','Italy','Spain','Canada','Ireland','Greece','Netherlands','Belgium/Netherlands (French-derived)','Britain/US','Germany (in English)','prehistory','Wikipedia','Israel','Switzerland','Southern Netherlands'])}),
  S('genre','Genre of the work',**{'x-warn':{'required':True,**enum(GENRES)}}),
  S('census_frame','Closed frame(s) the row belongs to; blank = found outside any frame',**LIST,**{'x-itemEnum':FRAMES}),
  S('enumerates','yes = numbers the crusades; partial = one or two ordinals in passing; no = names or narrates only',constraints=enum(['yes','partial','no']),**{'x-warn':{'required':True}}),

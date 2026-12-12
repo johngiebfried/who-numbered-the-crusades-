@@ -2,6 +2,61 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-05 (late evening) — Strand E, Session 2 begun: threads A–C, sweep extension
+
+`notes/findings/2026-12-05-strand-e-session-2.md`. Twenty new rows, three citations.
+
+1. **Thread A, the modern fourth:** Fleury 1716 → Hénault 1746 → Macquer 1751 ("Quatrième Croisade", 1202) → Millot (English 1771, French 1773: C 4, L1 5). On the page of his fourth Millot quotes Fleury's sixth discourse. Daniel's *Histoire de France* (1722, 1729) counts the "cinq grandes Croisades" France led (E1–E3, L1 4, L2 5); Hénault's six is that five plus 1202–04.
+2. **Thread B:** Moréri's eight in German by 1709 (Buddeus, *Creutzfahrt*) and in a Hübner-method catechism of 1733 (*Creutz-Zug*). This corrects Session 1: German ordinals with *Kreuzzug* exist before 1750.
+3. **Thread C:** Desing's *Auxilia historica* (1747) has Hübner's five (F 4, L1 5). "Crociata Capitale" in the *Gran teatro* is the Italian translator's word; the French *Grand théâtre* (1703) has plain "Croisade".
+4. **Sweep extension (es/nl/pt):** Schoonebeek 1697 counts to an eleventh (Las Navas sixth, Tunis eleventh). Smids 1711 splits the Third. Butler in Spanish (1791) makes Damietta sixth.
+5. **Negatives:** Voltaire 1752 and Mézeray's *Histoire de France* have no ordinals. Velly's "Cinquième Croisade" margin is not found in the 1758–61 copies (flagged).
+
+## 2026-12-05 (afternoon and evening) — Strand E, Session 1: origin works and the blind sweep
+
+Branch `strand-e-eighteenth-century` (PR #9). Details: `notes/findings/2026-12-05-strand-e-session-1.md`.
+
+1. **The oldest numbered series is Miraeus's ten (Brussels, 1622)**, in the *Fasti Belgici et Burgundici* under 15 July: "Sacras expeditiones, quas Cruciatas vocant ... PRIMA an. 1096 ... DECIMA an. 1268" (pages viewed). Found through Besold (1636), who copies and cites it, and Miraeus's *Origines equestrium* (2nd ed., 1638). Fuller's table (1639) is second; its first five are Miraeus's with the third split.
+2. **The total of eight is stated in 1694, in French and English** (Corneille's *Dictionnaire des arts et des sciences*; the English Moréri). Moréri's numbered article is new in the 1689 *Supplément*.
+3. **The modern fourth (1202–04) is attested in 1716** (Fleury's discourse), 1718 (an Italian compendium) and 1746 (Hénault's French six, C 4, L1 5, L2 6), long before Koch (1771). Rondet's index to Fleury (1758) follows Moréri instead.
+4. **Other counts.** Lenfant (1724) has an eight by pope; Hübner's school book counts five (1702), his Lexicon eight (1708); a Venetian *Gran teatro storico* (1722) counts "Crociate capitali" to an eighth. An English Roman history of 1706 reports that "some Writers" make Richard and Philip the fourth.
+5. **Hypotheses.** H3 (origin by division) is sunk in its strong form: the oldest series are a calendar list and a table column. H4 holds (no German ordinal with Kreuzzug before 1750). The confession prediction holds at the origin (Catholic Miraeus, then Besold, then Protestant Fuller).
+6. **Sweep.** 163 queries in five languages, 1600–1750: 125 items, all triaged (`data/strand_e/sweep_hits.csv`); 17 new or reread rows. Image checks for Lenfant, Hénault, Corneille, the *Gran teatro* and Miraeus.
+7. **Not reached or not found:** Moréri 1674, Jurieu's French text (1686), Hénault's first edition (1744); Gallica, HathiTrust and Google Books not used.
+
+Next: Miraeus's remaining pages and Besold on the page; whether Fuller knew Miraeus; catalog correction before Session 3; second coding of the origin rows; usage counts; Session 2 (the canon).
+
+## 2026-12-05 — Strand E opened: protocol frozen, frames built, scripts committed
+
+Branch `strand-e-eighteenth-century`. `notes/strand-e-protocol.md` (frozen), `data/strand_e/frame.csv`, `analysis/`.
+
+1. **Protocol.** Six hypotheses on register, locus, origin by division, the count noun, the university compendia and same-author pairs, each with a stated result that would sink it. Register and audience are coded from the title page and preface before the crusade pages are read. Loci go in a long companion table (one claim can have several). Results known before the freeze (Velly's margin, Rondet's index, Koch's table, Gregory's chapter argument, Maimbourg's "quatrième Croisade") are flagged and reported with and without.
+2. **Frames.** 151 targets in six frames: canon 32, chronologies 21, schools and compendia 60, reference 32, reference gaps 3, pre-1639 check 3. Tier 1 (76) read in full; a seeded sample of 20 from tier 2; 55 listed and unread. A title-only archive.org catalog pass (12 searches) added the reference frame and 39 textbooks; nothing was read before the freeze. New targets that bear on the origin of the frame: Hofmann's *Lexicon universale* (1677), Pufendorf's *Einleitung* (1682), the English Moréri (1694), Buddeus (1709), the Basel *Lexicon* (1726–29), Zedler (1733).
+3. **Corrections to the startup prompt.** Fabre's continuation of Fleury begins after 1414 and covers no crusade of 1095–1291; Bossuet's *Discours* stops at Charlemagne. Hypothesis 4 is restated as an order-of-attestation test.
+4. **Analysis scripts** of 4 December committed to `analysis/`; rerun on 0b1e96c, the figures match the report.
+5. **Michaud rows** not yet entered: the 4 December note gives phrases without page locators; they go in when the items are reopened.
+
+## 2026-12-04 (evening) — Michaud's editions
+
+`claude/findings-2026-12-04-michaud-editions.md` (project only). 78 archive.org full texts (French 1812–1886, English 1852–1973, German 1831–32) searched through the built-in browser for every ordinal plus *croisade/crusade/Kreuzzug*; hits from the Fourth up read in context.
+
+1. **Michaud never took the modern eight.** Henry VI is the Fourth in every edition, abridgment and translation; no Ninth anywhere. His own count (1822 running heads and bibliography; abridged 1838–1886; Robson 1852–1900) is the Moréri type: Damietta, Frederick II and Thibaut in one Sixth, Louis IX seventh and eighth.
+2. **A third eight in 1849.** The Furne–Jouvet "nouvelle édition" rebuilt the fill in its summaries and index (Children's Crusade and Damietta 6, Frederick II and Thibaut 7, both Louis IX crusades and Edward 8) and kept Henry VI fourth, while the body text still calls the Sixth a thirty-year crusade.
+3. **Database:** recheck the 1811 Michaud row (Frederick seventh); new rows listed in the note.
+
+## 2026-12-04 — Analysis phase begun: Frame and Fill
+
+`claude/findings-2026-12-04-frame-and-fill.md` (project only), the Markdown copy of the Claude doc [Frame and Fill](https://claude.ai/artifact/FLnr8DKD79Y8ahuJaCs2Rs), which holds the six charts. Scripts now in `analysis/` (committed 5 December); they read branch `data-model-v2` at 0b1e96c and change nothing.
+
+1. **Frame and fill.** Eight is the most conserved element in the record and its contents among the least: 19 of the 41 distinct complete configurations total eight and carry 80 of the 133 complete schemes; 37 of 46 stated totals say eight.
+2. **Switch and hinge.** Henry VI is Fourth in 72 of the 75 works that number him: deleted, never demoted. The Sixth is the least stable ordinal in English (6.6 effective meanings) and French; the German hinge is the Fifth.
+3. **Merges follow stories.** Damietta and Frederick II share a number in 41 of 108 schemes, the Barons' Crusade and Louis IX's first in none of 51, at the same seven-year gap.
+4. **"Simultaneous creation" fails as synthesis.** As a compromise among pre-1823 print the modern eight ranks 52nd of 255 merge-free numberings; simulated compilers produce it 3 to 11 percent of the time. It spread by replication in school and reference books.
+5. **Copying, not citation.** Stemma links agree on every shared slot 89 percent of the time, citations 45 percent.
+6. **Genre, nation, critique.** Reference works number in 65 of 93 cases, scholarship in 2 of 23. Edward is counted in 37 of 98 English numbering works (1788–1945), 1 of 35 French, none of 18 German. All 16 statements that explain, excuse or reject the numbering as a whole are in English.
+7. **Compensation is not a rule.** Significant counting works (p < 0.0001), not counting distinct configurations (p = 0.29): the frame survived because a few compensated schemes were copied.
+8. **Six conjectures** with tests and falsifiers in the findings note; tests added to Next.
+
 ## 2026-12-02 (close of phase) — State of the research
 
 `notes/state-of-research-2026-12-02.md`: end of the first phase; the answer, findings by grade, what could still change it, next directions, and an annex on the data structures and improvements. Strand C hit lists saved to `data/strand_c/` (626 query-item rows from archive.org and MDZ).
@@ -199,6 +254,16 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 
 ## Next
 
+- [x] Strand E, Session 1 (origin first) and the blind sweep 1600–1750 (5 December: Miraeus 1622 the oldest series; eight stated 1694; modern fourth 1716; `notes/findings/2026-12-05-strand-e-session-1.md`)
+- [ ] Strand E: Besold 1636 and Miraeus 1638 on the page; the 1609 *Origines* on the page; Fuller's list of authors (did he know Miraeus?)
+- [ ] Strand E: catalog correction (VD17, VD18, ESTC, CCFr) before Session 3; second coding of the origin rows; usage counts by decade 1650–1800
+- [ ] Strand E, Session 2: the canon (frame `e_canon`) — begun 5 December (thread A works); Gibbon's reading list next
+- [ ] Strand E threads: page images for Millot, Macquer, Buddeus, Desing, Schoonebeek, the *Grand théâtre*; the German original of the *Grand théâtre*; Hübner 1697
+- [ ] Enter the Michaud rows of 4 December with page locators
+- [ ] Frame and Fill conjectures 1, 3 and 5 (reading): prefaces of Fiedler 1834, Beale 1858 and White 1858, and the 1858 Locals syllabi and papers; "eighth", "tenth" and "eleventh crusade" metaphor sweeps by decade; Bréhier 1907, Larousse, the *Grande encyclopédie*, German encyclopedias after 1880
+- [ ] Frame and Fill conjectures 2 and 4: the founding revisions of each Wikipedia edition (Russian against Brockhaus–Efron); how far Mayer, Hehl, Jaspert and the *LexMA* headings number
+- [ ] Frame and Fill conjecture 6: rerun the consensus score (`analysis/a1b_median_variants.py`) on the closed Strand B frame
+- [x] Commit the analysis scripts to `analysis/` (5 December)
 - [ ] Review list of 2 December: Kugler 1880 (scheme not recorded), Harbottle 1904 (which count is main), Mackay 1841 (where contents and text disagree), numbers of Trévoux 1740 and Bouillet 1847/1851, *New American* 1859 `enumerates`
 - [ ] Step 6, remainder: Barker, Gibbon, Saint-Allais, Chambers (no text layer), the *Complément* (MDZ), the Gallica items (Furetière 1701, the 1820 programme, the 1834 *Précis*); Caillot H6; Courtin C 5, D 6, B 6, L1
 - [x] Step 5, Strand C blind sweep 1750-1822 in archive.org and MDZ (2 December)
@@ -246,3 +311,9 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Wikipedia: decide the two coding questions (options in the findings note)
 - [ ] LCSH headings for the crusades, by hand
 - [ ] Add codes PEO, C1101, ALX, NIC, VAR to `expeditions.csv` if approved
+
+### 2026-12-05 (late): Gibbon's reading list, first pass
+Coded Le Beau 1776–81 (H6 as "ordinairement la quatrième", C fifth), the Dublin 1788 Gibbon index, and negative rows for Vertot, de Guignes, Hume, Robertson, Mailly. Reasons r45–r48. Frame statuses updated. 407 works, 1486 claims, 0 errors. Mosheim, Schröckh, Fleury HE t. XIII–XV, Hübner 1697 still not reached.
+
+### 2026-12-05 (late): Strand E closed (option B)
+Gap-fill: Hübner 1697 first edition (MDZ) counts four Haupt-Expeditiones, the 1698 edition five; Maclaine's Mosheim (1765) tables have C 4, D 5 and a second fifth for Louis IX; Schröckh XXV (1797) numbers to three; Fleury HE t. XIII–XVI negative; Gibbon's index entries are the same in the London quarto 1788 and octavo 1790. Page images confirmed for Macquer, Millot, Buddeus (1709 already has H6 4 and C 5), Desing (Num. 152; third dated 1160), Schoonebeek (6th and 7th on p. 166), Grand théâtre (t. III p. 321). Closing note, schema-oddities 15 revised and 17–18 added, schema rework scoped (options 1–2; witness layer as future expansion), startup prompt for option 1. 412 works, 1507 claims, 0 errors.

@@ -1,0 +1,15 @@
+work_id,seq,division_label,division_start,numbered_unit
+1639-thomas-fuller,1,Book I (pp. 1-42),leaf n22,"E1 (voyage 1, inside the book; the book opens on the background of the war)"
+1639-thomas-fuller,2,Book II (p. 43): 'Godfrey of Bouillon chosen king',leaf n64,"voyages 2, 3 begin inside the book"
+1639-thomas-fuller,3,"Book III (p. 109), after 'Jerusalem wonne by the Turk' (1187) closes Book II",about leaf n130,voyages 4-9 begin inside the book
+1639-thomas-fuller,4,Book IIII (p. 165): 'Frederick battered with the Popes force',leaf n186,voyages 10-13 and the last begin inside the book; Frederick's voyage 9 ends Book III
+1639-thomas-fuller,5,Book V (p. 229): 'A Supplement of the Historie of the Holy Warre',leaf n250,none
+se-1676-maimbourg-croisades,1,Livre I (vol. 1),vol. 1,"E1 begins with the book (Council of Clermont, 1095)"
+se-1676-maimbourg-croisades,3,"Livre III (vol. 1), ends 'la fin de cette première Croisade'",vol. 1,E1 ends with the book; E2 (preaching of 1146-47) begins inside it
+se-1676-maimbourg-croisades,4,"Livre IV (vol. 2), opens in January 1148 on the march through Laodicea",vol. 2,none (E2 continues across the division)
+se-1676-maimbourg-croisades,7,"Livre VII (vol. 3, first book of the second part), opens 1195: 'cette quatrième Croisade'","vol. 3, Sommaire leaf n14; p. 1",H6 (the fourth) begins with the book and the part
+se-1676-maimbourg-croisades,8,Livre VIII (vol. 3): siege of Constantinople,vol. 3,C (unnumbered) told inside Livres VII-IX
+se-1676-maimbourg-croisades,10,Livre X (vol. 4): Damietta,vol. 4,"D, F (unnumbered)"
+se-1676-maimbourg-croisades,12,"Livre XII (vol. 4): Louis IX after captivity, Tunis, Edward",vol. 4,"L2, E (unnumbered)"
+sa-1689-moreri,1,"art. CROISADE, eight centred section headings, PREMIERE to HUITIEME & DERNIERE CROISADE",p. 411,each numbered unit is a section; the sections are the units (division_match all by construction)
+se-1694-moreri-english,1,"art. Croisade, one run-in paragraph sequence ('The Second in 1144', 'The Third in 1188' ...)",leaf n385,no divisions: the English text runs the 1689 sections on as sentences
