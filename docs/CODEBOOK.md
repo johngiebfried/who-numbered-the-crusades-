@@ -62,7 +62,7 @@ The master table since 28 November 2026: one row per edition, translation or cat
 | `verification_level` | `full_text`, `contents`, `snippet`, `paper_table`, `secondary`, `unverified` |
 | `title_page_checked` | `yes` (page image viewed), `yes_ocr` (read in the text layer), `partly` (imprint or title only), `no` |
 | `title_page_note` | What was seen, or where imprint and date come from instead |
-| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, strand_d2, panel) |
+| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, strand_d2, panel, strand_c, strand_e, strand_f, michaud_editions) |
 | `pub_country` | Country of the imprint read: England, Scotland, Ireland, Wales, US, Canada; `Britain` when the imprint does not say which. Replaces `country` (ISO-style) and `strand_d2/attributes.country_pub` |
 | `channel` | Strand D: channel of transmission into English |
 | `notes` | Free text. Merged rows prefix each source's note with its table, e.g. `[works]` |
@@ -149,7 +149,7 @@ Added to `works.csv` and used in every new table. Existing rows get them as they
 |---|---|
 | `enumerates` | `yes` (numbers the crusades), `no` (names or narrates only), `partial` (one or two ordinals in passing) |
 | `stated_count`, `stated_phrase` | Moved to `claims.csv` on 2 December 2026: a stated total is a `total` claim; the phrase that marks the top of a count is the `phrase` of that claim |
-| `census_frame` | The closed frame the row belongs to: `strand_a_fr_en`, `strand_a_de`, `roots_1675_1771`, `strand_b_fr_1800_1842`, `strand_b_de_1780_1860`, `strand_c_sweep`, `strand_d_en`, `panel_1770_1930`, `school_series`, `d2_*` (Strand D2), and for Strand E `e_canon`, `e_chronology`, `e_school`, `e_reference`, `e_reference_gaps`, `e_pre1639`, `strand_e_sweep`. Blank if found outside any frame |
+| `census_frame` | The closed frame the row belongs to: `strand_a_fr_en`, `strand_a_de`, `roots_1675_1771`, `strand_b_fr_1800_1842`, `strand_b_de_1780_1860`, `strand_c_sweep`, `strand_d_en`, `panel_1770_1930`, `school_series`, `d2_*` (Strand D2), and for Strand E `e_canon`, `e_chronology`, `e_school`, `e_reference`, `e_reference_gaps`, `e_pre1639`, `strand_e_sweep`; `strand_c_gallica` (the 12 Dec 2026 Gallica sweep); `michaud_editions` (Michaud's *Histoire des croisades* across its editions, 4 Dec 2026). Blank if found outside any frame |
 | `scheme_family` | One of the codes below |
 | `signature_match` | `modern`, `near_modern` (three or four of the five signature slots right) or `no` |
 | `differing_slots` | For anything but `modern`, the signature slots that differ (fourth, fifth, sixth, seventh, eighth) |

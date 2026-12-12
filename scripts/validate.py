@@ -71,12 +71,12 @@ def check_claims(tables, out):
     seen = Counter()
     for i, c in enumerate(claims, start=2):
         t, lab = c["claim_type"], f"line {i} ({c['claim_id']})"
-        if t in ("ordinal", "total", "unread") and not c["ordinal"]:
-            out.append(("error", "claims: ordinal required for ordinal, total and unread claims", lab))
+        if t in ("ordinal", "total", "unread", "relative") and not c["ordinal"]:
+            out.append(("error", "claims: ordinal required for ordinal, total, unread and relative claims", lab))
         if t in ("unnumbered", "absent") and c["ordinal"]:
             out.append(("error", "claims: no ordinal on unnumbered or absent claims", lab))
-        if t == "ordinal" and not (c["expedition_id"] or c["referent_text"]):
-            out.append(("error", "claims: an ordinal claim needs expedition_id or referent_text", lab))
+        if t in ("ordinal", "relative") and not (c["expedition_id"] or c["referent_text"]):
+            out.append(("error", "claims: an ordinal or relative claim needs expedition_id or referent_text", lab))
         if t in ("unnumbered", "absent", "included") and not c["expedition_id"]:
             out.append(("error", "claims: unnumbered, absent and included claims need expedition_id", lab))
         if t == "included" and not c["shared_with"]:

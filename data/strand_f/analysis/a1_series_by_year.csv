@@ -1,0 +1,26 @@
+year_read,work_id,language,frame,genre,register,confession,n_ordinals,flag
+1512,sf-1512-lemaire-traictie,French,strand_f_sweep,Church history,erudite,catholic,3,
+1533,sf-1533-lemaire-promptuaire,French,strand_f_sweep,Church history,erudite,catholic,3,later printing of sf-1512-lemaire-traictie
+1561,sf-1561-crespin-estat-eglise,French,strand_f_sweep,Church history,church_manual,protestant,4,
+1578,sf-1578-lonicer-chronicorum-turcicorum,Latin,f_turk,History,propaganda,protestant,5,
+1579,sf-1579-bizzarri-senatus-genuensis,Latin,strand_f_sweep,History,erudite,unknown,8,
+1581,sf-1581-crespin-estat-eglise,French,strand_f_sweep,Church history,church_manual,protestant,4,later printing of sf-1561-crespin-estat-eglise
+1596,sf-1596-pasquier-recherches,French,f_chronicle,History,erudite,catholic,6,
+1599,sf-1599-genebrard-chronographia,Latin,f_papal,Chronology,chronology_table,catholic,3,later printing of sf-1580-genebrard-chronographia
+1602,sf-1602-crespin-estate-church,English,strand_f_sweep,Church history,church_manual,protestant,4,translation
+1620,sf-1620-favyn-theatre,French,f_orders,History,erudite,catholic,3,
+1622,se-1622-miraeus-fasti,Latin,strand_e_sweep,Church and national history,,,10,
+1623,sf-1623-favyn-theater-english,English,f_orders,History (translation),erudite,unknown,3,translation
+1633,sf-1633-pasquier-recherches,French,f_chronicle,History,erudite,catholic,6,later printing of sf-1596-pasquier-recherches
+1636,se-1636-besold-hierosolymitani,Latin,strand_e_sweep,History,,,6,
+1638,se-1638-miraeus-origines,Latin,strand_e_sweep,Church and national history,,,10,later printing of se-1622-miraeus-fasti
+1639,1639-thomas-fuller,English,e_canon,History,,,13,
+1676,se-1676-maimbourg-croisades,French,e_canon,History,,,4,
+1685,se-1685-maimbourg-nalson,English,e_canon,History (translation),,,3,translation
+1689,sa-1689-moreri,French,e_reference_gaps,Reference,,,8,
+1694,se-1694-moreri-english,English,e_reference,Reference,,,8,translation
+1694,se-1694-corneille-arts,French,strand_e_sweep,Reference,,,3,
+1697,se-1697-schoonebeek-krygsorders,Dutch,strand_e_sweep,History,,,8,
+1697,se-1697-huebner-kurtze-fragen,German,strand_e_thread,School,,,4,
+1698,se-1698-huebner-kurtze-fragen,German,strand_e_thread,School,,,3,later printing of se-1697-huebner-kurtze-fragen
+1699,se-1699-hermant-conciles,French,strand_e_sweep,Church history,,,4,

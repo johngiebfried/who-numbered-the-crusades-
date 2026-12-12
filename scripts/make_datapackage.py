@@ -5,9 +5,9 @@ def enum(vals): return {'enum': vals}
 LIST=dict(type='list', delimiter=';', itemType='string')
 SLOT_PAT=r'^\d+(;\d+)*$'
 FAMILIES=['modern_eight','near_modern','moreri_eight','moreri_eight_variant','nine_F7','nine_H6','nine_B7','barons_sixth','barons_sixth_variant','larousse_eight','german_six','gibbon_seven','frederick_fifth_seven','frederick_fifth_seven_variant','other','stated_only','none']
-FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en','e_canon','e_chronology','e_school','e_reference','e_reference_gaps','e_pre1639','strand_e_sweep','strand_e_thread']
+FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_c_gallica','michaud_editions','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en','e_canon','e_chronology','e_school','e_reference','e_reference_gaps','e_pre1639','strand_e_sweep','strand_e_thread','f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','strand_f_citation','strand_f_sweep']
 GENRES=['Reference','School','Popular history','Popular history (juvenile)','Scholarship','Church and national history','Church history','Universal history','Universal history (translation)','History','History (translation)','Chronology','Syllabus','Catalog','Other']
-PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c','strand_e']
+PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c','strand_e','strand_f','michaud_editions']
 VERIF=['full_text','contents','snippet','paper_table','secondary','unverified']
 EXP=['E1','E2','E3','H6','C','CH','NAV','D','F','B','L1','L2','E']
 DATE=r'^\d{4}-\d{2}-\d{2}$'
@@ -69,7 +69,7 @@ R.append(res('claims','data/claims.csv','THE NUMBERING RECORD (data model v2, 2 
  S('work_id','',constraints={'required':True}),
  S('count','main = the work\'s own count; alt, alt2 = a parallel count printed in the same work; reported = a count the work attributes to others; aside = an ordinal used once, outside the work\'s count',constraints={'required':True,'pattern':COUNTS}),
  S('expedition_id','Blank for totals and for referents outside expeditions.csv (then referent_text)'),
- S('claim_type','ordinal = the expedition is the Nth; unnumbered = named in a numbered sequence without a number; included = told inside another expedition (shared_with) without a number of its own; absent = the account was read and the expedition is not there; unread = the entry for this ordinal exists but was not read; total = the work says there were N crusades',constraints={'required':True,**enum(['ordinal','unnumbered','included','absent','unread','total'])}),
+ S('claim_type','ordinal = the expedition is the Nth; unnumbered = named in a numbered sequence without a number; included = told inside another expedition (shared_with) without a number of its own; absent = the account was read and the expedition is not there; unread = the entry for this ordinal exists but was not read; total = the work says there were N crusades; relative = an ordinal relative to a person, not to the series ("secunda eius expeditio" of Louis IX; added for Strand F, 5 Dec 2026), which does not count as numbering the crusades',constraints={'required':True,**enum(['ordinal','unnumbered','included','absent','unread','total','relative'])}),
  S('ordinal','',type='integer'),
  S('label','last = the work calls it the last crusade',constraints=enum(['last'])),
  S('shared_with','Expeditions counted under the same ordinal in the same count; for included claims, the container',**LIST,**{'x-itemEnum':EXP}),
@@ -164,7 +164,62 @@ R.append(res('strand_b_frame','data/strand_b/frame.csv','Strand B census frame (
  S('work_id','Frame id (F01 ...)',constraints={'required':True,'unique':True}),S('author',''),S('title',''),S('first_year','A year, or a year with a note',**{'x-warn':{'pattern':r'^\d{4}$'}}),S('editions_in_window',''),S('genre',''),S('publisher',''),S('source_of_listing',''),
  S('status','Free text; starts with a status word',**{'x-warn':{'pattern':r'^(not_reached|coded|coded_previously|coded_task\d)\b'}})],'work_id'))
 
-dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.7.0',
+# ---------------------------------------------------------------- Strand F companion tables (5-8 December 2026)
+# Vocabularies of the Strand E companion tables (protocol 4.2-4.4), with the Strand F additions (protocol 5, decision 11.5).
+REGISTERS=['high_narrative','erudite','philosophical','lecture_compendium','school','chronology_table','reference','church_manual','popular',
+           'papal_history','propaganda','calendar','source_edition']
+NAMING_MODES=['ordinal','ordinal+name','ordinal+date','leader_name','place','date','pope','description','passagium']
+LOCI=['running_head','book_title','summary','margin','table','index','toc','narrative','note','preface']
+CONFESSIONS=['catholic','protestant','none_stated','unknown']
+SF='data/strand_f/'
+R.append(res('strand_f_frame',SF+'frame.csv','Strand F census frame (printed numbering before Miraeus, 1450-1675, with a medieval check). Same columns as data/strand_e/frame.csv plus ranks (rank-word lead, Amendment 1.3) and catalog_ref.',[
+ S('frame_id','FP papal, FT Turk, FS sources, FO orders, FK calendar, FC chronicle, FM medieval, FN start node (protocol 6, Amendment 1.2, and candidates found by the sweep)',constraints={'required':True,'unique':True,'pattern':r'^F[PTSOKCMN]\d{2,3}$'}),
+ S('frame','',constraints={'required':True,**enum(['f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','start_node','strand_f_citation'])}),
+ S('author',''),S('work',''),S('editions_targeted',''),S('language',''),
+ S('register_provisional','Coded from title and catalog before reading',constraints=enum(REGISTERS)),
+ S('where_available',''),
+ S('existing_work_ids','',**LIST,**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('pair',''),
+ S('status','',constraints={'required':True,**enum(['to_read','read','partial','not_reached','merged','prior_known'])}),
+ S('notes',''),
+ S('tier','1 = read in full; 2 = seeded sample; 3 = listed, unread',constraints={'required':True,**enum(['1','2','3'])}),
+ S('read_plan','',constraints=enum(['full','sample','listed_unread','check'])),
+ S('session','Planned session (protocol 10)'),
+ S('ranks','Does the work rank expeditions (generalis, Haupt-, capitale, passagium generale)? Amendment 1.3',constraints={'required':True,**enum(['yes','no','unknown'])}),
+ S('catalog_ref','Catalog ids: ISTC, GW, USTC, VD16, VD17, EDIT16, ESTC, BnF; ";"-separated',**LIST)],'frame_id'))
+R.append(res('strand_f_chains','data/strand_f/chains.csv','Strand F citation chains (protocol 6): one row per edge, from a numbering witness to a source it names in or near its crusade passage.',[
+ S('from_work','work_id of the citing witness',constraints={'required':True},**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('to_work','work_id of the cited source, when it has a row',**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('to_label','The cited source in words (always filled; the only reference when the source has no row)',constraints={'required':True}),
+ S('cited_phrase','The citing wording',constraints={'required':True}),
+ S('locator','Where in the citing work'),
+ S('to_numbers','',constraints={'required':True,**enum(['yes','no','not_reached','open'])}),
+ S('hop','1 = named by a start node',type='integer',constraints={'required':True}),
+ S('stop_rule','Protocol 6 stopping rule that ends the branch, or blank if it continues',constraints=enum(['1','2','3','4'])),
+ S('notes','')]))
+R.append(res('strand_f_sweep_hits','data/strand_f/sweep_hits.csv','Strand F background sweep (protocol 8 and Amendment 1.3): one row per item and query family, triaged.',[
+ S('corpus','',constraints={'required':True}),S('family','ordinal, date1101, date1195 or rank',constraints={'required':True,**enum(['ordinal','date1101','date1195','rank','other'])}),
+ S('query',''),S('identifier','',constraints={'required':True}),S('year',''),S('author',''),S('title',''),S('snippet',''),
+ S('status','untriaged until read in context',constraints={'required':True,**enum(['untriaged','coded','known','derivative','other_referent','relative','army_wave','no_crusade','misdated','not_resolved','medieval_text'])}),
+ S('work_id','',**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),S('note','')]))
+R.append(res('strand_f_claim_loci','data/strand_f/claim_loci.csv','Strand F claim loci (Strand E protocol 4.2). Before 1622 every ordinal claim needs image_checked = yes (Strand F protocol 5).',[
+ S('claim_id','',constraints={'required':True},**{'x-references':{'resource':'claims','field':'claim_id','severity':'error'}}),
+ S('locus','',constraints={'required':True,**enum(LOCI)}),S('page',''),S('image_checked','',constraints={'required':True,**enum(['yes','no'])}),S('image_url','')]))
+R.append(res('strand_f_claim_attrs','data/strand_f/claim_attrs.csv','Strand F claim attributes (Strand E protocol 4.3, Strand F protocol 5).',[
+ S('claim_id','',constraints={'required':True,'unique':True},**{'x-references':{'resource':'claims','field':'claim_id','severity':'error'}}),
+ S('unit_term','Noun the ordinal or the name attaches to, as printed'),S('naming_mode','',constraints=enum(NAMING_MODES))],'claim_id'))
+R.append(res('strand_f_work_attrs','data/strand_f/work_attrs.csv','Strand F work attributes (Strand E protocol 4.4), coded from title page and catalog before reading.',[
+ S('work_id','',constraints={'required':True,'unique':True},**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('frame_id','',**{'x-references':{'resource':'strand_f_frame','field':'frame_id','severity':'error'}}),
+ S('register','',constraints=enum(REGISTERS)),S('audience',''),S('confession','',constraints=enum(CONFESSIONS)),
+ S('division_match','',constraints=enum(['all','some','none','n/a'])),S('loci_agree','',constraints=enum(['yes','no','partly'])),
+ S('narrates_post3','',type='integer'),S('prior_known','',constraints=enum(['yes','no'])),
+ S('ranks','',constraints=enum(['yes','no','unknown'])),S('notes','')],'work_id'))
+R.append(res('strand_f_divisions','data/strand_f/divisions.csv','Strand F divisions beside numbered units (Strand E protocol 5).',[
+ S('work_id','',constraints={'required':True}),S('seq','',type='integer',constraints={'required':True}),
+ S('division_label',''),S('division_start',''),S('numbered_unit','')]))
+
+dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.8.0',
  'description':'How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py',
  'licenses':[{'name':'CC-BY-4.0','path':'https://creativecommons.org/licenses/by/4.0/'}],
  'contributors':[{'title':'John Giebfried','role':'author'}],

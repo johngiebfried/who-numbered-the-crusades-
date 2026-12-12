@@ -2,6 +2,69 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-09 (sixth part) — Strand F, Session 6 (Claude's calls, for the author to confirm)
+
+- **No new rows for Mamerot or the *Mer des histoires*.** Neither text was read, so neither gets a work row; their frame rows (FS33, FS34) stay `not_reached` with the reason in the notes.
+- **Bot checks are not passed.** Gallica's Cloudflare challenge (403) ended that route; logged as not reached.
+- **The 2016 English Mamerot was not borrowed.** It is lending-only on archive.org; borrowing is an account action left to the author.
+- **Single-phrase queries only** for archive.org full text: the engine returns zero for two phrases joined, so earlier conjunction queries of this kind in other sessions should not be read as negatives without a check.
+
+## 2026-12-09 (fifth part) — Strand F, Session 5 (Claude's calls, for the author to confirm)
+
+- **F3 is called sunk with a stated caveat.** The protocol's denominator is works that contain a precedent list; that was not coded, so the 10% line is applied to `f_turk` tier-1 works read (1 of 11).
+- **F6 is called holding in Latin and French and untestable in Italian.** Negri 1658 (*crociata*) is the only Italian count in the data; EDIT16 was not reached.
+- **"Independent series" excludes translations and later printings of the same text** (Lemaire 1533, Crespin 1581/1602, Pasquier 1633, Génébrard 1599, Miraeus 1638, Hübner 1698, English translations). Dates are of the edition read; Lemaire's 1511 and Crespin's 1556 printings are not viewed.
+- **Slot agreement is reported as resemblance, not transmission.** The suggestion that Moréri's eight descends from the Lemaire-Pasquier-Maimbourg line is withdrawn after the stemma recheck (slots 1–3 are universal; above the third no earlier series matches more than Henry VI fourth). Only the exclusion of Miraeus stands, labeled inference.
+- **Sweep item A05310 (1539 councils abridgement) is the English Lemaire** and is marked `known`, not a new witness.
+- **Tier 1 is closed as read, not as complete:** 24 items stay unread and are listed in the findings note and on the author's list.
+
+## 2026-12-09 (fourth part) — Strand F, Session 4 (Claude's calls, for the author to confirm)
+
+- **A split of one crusade gets no expedition code.** Bizzarri's 3 (Barbarossa) and 4 (Philip II and Richard I) are two halves of E3; both are coded with a blank `expedition_id` and a `referent_text`, so E3 is not double-counted in the slot tables. This is the 1101 convention.
+- **The Limousin rubrics are coded as L1 1 and L2 2 under `f_medieval`**, with the note that they count Louis IX's crossings. Option: leave them out of the slot tables and keep them as a medieval note only (decide in Session 5).
+- **Bizzarri III is coded with `image_checked = no`** rather than withheld, because the chapter's content and the neighbouring headings fix it; the note says why.
+- **Lonicer's list is coded to Lonicer**, not to Aventinus, because only the continuation page carries the running head "Tractatus Iohannis Auentini". An edge to Aventinus is in the chains table, unresolved.
+- **William of Tyre's "prima expeditio" is a note, not a claim** (relative first, pages not viewed).
+
+## 2026-12-09 (third part) — Strand F, Session 3 (Claude's calls, for the author to confirm)
+
+- **Génébrard 1599 gets its own row** beside 1580: it is the first edition read with all three ordinals, and it adds Pontac's fifth.
+- **Coppenstein 1625 is coded after all:** the image shows "Expeditionem Ierosolymitanam I.", so his "altera" of 1101 is set against a first (the 8 December rule). The referent of the first is Gregory VII's planned expedition, recorded as `referent_text`.
+- **Three weak negatives** (Funck 1561, Beuther 1552, Usuard 1515: one or no hit for any unit noun) are rows with the weakness in the note, and their frame rows are `partial`, not `read`.
+
+## 2026-12-09 (second part) — Strand F, Sessions 1–2 (Claude's calls, for the author to confirm)
+
+- **Pontac and Génébrard are separate rows** (1567 and 1580): the 1580 books III–IV are "augmented from Pontac", the numbers differ (L1 5 in 1567; E2 3 and E3 4 in 1580), and the 1567 ordinal is not found in 1580.
+- **Génébrard's "Quarti belli sacri auctor" is kept in the claim note**, not coded as a second claim: it names the pope behind the fourth, the same slot as "quartam expeditionem".
+- **Bucelin 1664 and Coppenstein 1625 are not coded** (rule of 8 December: "altera" only against a first). They are listed as `not_resolved` in the sweep table.
+- **Negatives get rows for cited sources too** (`strand_f_citation`: Biondo, Gaguin, Palmieri, Fasciculus, Nauclerus, Sabellicus, Ursperg, Vincent, Mer des histoires), so that chain edges end at a work with `to_numbers = no`. The open edge to the *Mer des histoires* is replaced.
+- **The ordinal scan is a screen, not a reading.** A volume with no hit is negative "at OCR level"; volumes with poor OCR (the *Mer des histoires*, Luther's Fraktur) are flagged as weak negatives.
+- **Session 3 order changed:** `f_chronicle` before `f_orders` and `f_calendar`, because the count keyed to pontificates lives in chronologies.
+
+## 2026-12-09 — Strand F, Session 1 continued (Claude's calls, for the author to confirm)
+
+- **New rows for the earlier editions** (Lemaire 1512, *Estat* 1561, Pasquier 1596, Mayerne 1608) rather than notes on the later editions' rows: the editions are the evidence of date, and each has its own page images. The later rows get a cross-reference.
+- **The 1561 *Estat de l'Église* goes under Jean de Hainault**, as MDZ catalogs it, with the attribution flagged as open; the 1581 row stays under Crespin. The count is attested in the 1561 text whoever compiled it.
+- **Pasquier's six is coded with a `total` claim** (six "voyages notables") beside the six ordinals; the count is of French expeditions, and the note says so.
+- **Mayerne's fifth is coded from a page that ends mid-word** ("expedition fai-"); the next page was not read.
+- **Negatives get work rows** (`enumerates = no`) when they are frame targets or citation targets (Ciaconius, Baronius XII, Bzovius, Platina 1666, Miraeus 1609, Mennens, Micheli), so that the frame denominators count them.
+- **Chain edges to unread sources** (the *Mer des histoires*, the *Epitome bellorum sacrorum*) are recorded with `to_numbers = open` and no stop rule.
+- **Münster 1550 is closed as an OCR error** (the image reads "nouam"); the 8 December decision that left it uncoded stands.
+- **The English Machiavelli's "fifth Expedition" is not coded:** a 1675 commentary on a projected crusade of c. 1320, outside the window's pre-1622 question and not in the Italian.
+
+## 2026-12-08 — Strand F, Sessions 0–1 (Claude's calls, for the author to confirm)
+
+- **Branch from `strand-e-eighteenth-century`:** `main` holds only PR #1, so the stack #2–#9 is unmerged.
+- **Vocabulary in `make_datapackage.py`:** the Strand F frames, `strand_f_citation`, `strand_f_sweep`, pass `strand_f`, claim type `relative` (with `validate.py` rules), and the Strand F companion tables as validated resources, with the registers (`papal_history`, `propaganda`, `calendar`, `source_edition`) and naming mode `passagium`. The Strand E companion tables are left unregistered (their values include `pupils` and `ordinal+date`, outside the protocol's lists).
+- **Frame columns:** Strand E's columns plus `ranks` (Amendment 1.3) and `catalog_ref`. Start nodes get frame value `start_node` (FN rows).
+- **Catalog screen:** catalog hits enter the frame only after two title screens (browser and builder). Editions of one text are grouped in one row with the range in the title. Raw counts per query are in the search log; unscreened records are not kept.
+- **Seeds added beyond the protocol's examples** (marked "Seed (added)"): Raynaldus, Spondanus, Stella, Illescas, Reusner, Knolles, Curione, Sansovino, Giovio, d'Outreman, Pantaleon, Eber, Beuther, Pasquier, Mézeray, Petavius, Calvisius, Franck, Dupleix.
+- **Unverified prior claims made seeds:** `1550-carion-bullinger` (twelve) and `1590-etienne-pasquier` (six) were already in `works.csv` but not in the protocol's prior-known list. Both went into tier 1, and Pasquier was read in Session 1.
+- **Sweep leads read in Session 1, ahead of Session 4's triage:** Lemaire, Crespin, Favyn, Pasquier and Curione number before 1622, so they are start nodes by protocol 6. Their originals were put on page images before the papal histories were finished.
+- **Translations keep their own rows** (Lemaire 1539, Crespin 1602, Favyn 1623, Mayerne 1612) with `[W:translates=...]` in the notes. They are not evidence for the originals.
+- **"altera expeditio" is coded as ordinal 2** only where the text sets it against a first (Curione "priore", Gretser "prima"). OCR "nonam" (Münster 1550) is not coded: it is probably "nouam".
+- **Crespin's report of Lemaire's count** is a `reported` claim (E2 2, "ce dit Iean le Maire"), beside his own `main` count.
+
 ## 2026-12-05 (late) — Strand E closed; schema rework scoped
 
 - **Strand E closed with option B** (the author's choice): gap-fill and page images, then close. The items still open are listed for the author in `notes/findings/2026-12-05-strand-e-close.md` §3.

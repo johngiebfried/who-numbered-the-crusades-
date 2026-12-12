@@ -2,6 +2,80 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-12 — Gallica sweep and Michaud's editions entered; warnings triaged
+
+`notes/findings/2026-12-12-gallica-sweep.md`, `notes/findings/2026-12-04-michaud-editions.md`. Scripts `scripts/add_gallica_michaud_2026_12_12.py` and `scripts/fix_warnings_2026_12_12.py`. 19 new works, 66 new claims; 536 works, 1,646 claims; 0 errors, 179 warnings (from 269).
+
+1. **Gallica (Strand C):** Grillet 1788, Condillac 1782, Ségur 1821–22 (Moréri type); Koch 1807 and 1814 (Koch seven); Sismondi 1807 (D 5 *reported*) and *Histoire des Français* VI (C 4, D 5; volume date 1823? unchecked); Goffaux 1807 (Hénault six); Méhégan 1766 and Masson 1804, the Albigensian-fifth seven (new; `other`). "Desmichels first" holds on Gallica too.
+2. **Strand E redates:** Hénault's six is in the 1744 first edition; Millot's C 4, L1 5 and the Fleury quotation are in the 1768 first edition; Gallica's Fleury t. XVIII is a 1720 Paris reissue (1716 Brussels stays earliest). Trévoux 1704 has the total of eight but not the list (added 1704–28). Furetière 1690 confirmed on the image: no total.
+3. **Jurieu 1685** (*Préjugés légitimes*): a bare total of eight, four years before Moréri's article. Coded `total` 8, main count, `[R:slots=none]`. The sweep note called it the original of the English Jurieu (1687); it is a different book, corrected.
+4. **Mamerot 1518** (Le Noir print): table of chapters on page images, no ordinals. Negative row; FS33 partial.
+5. **Michaud:** rows for the 1822 first edition (H6 4, C 5, D+F+B 6, L1 7, L2 8; leaf locators in vols. 4 and 7), the 1849 Furne–Jouvet apparatus (H6 4, C 5, CH+D 6, F+B 7, L1+L2+E 8; body text as `alt`) and the German translation of 1831 (H6 4, C 5). Locators added to the Robson 1852 and Mame 1886 claims. `1811-joseph-francois-michaud`'s F 7 is not supported by any Michaud text (noted on the row and claim; not deleted).
+6. **Warnings:** mechanical fixes only (title_page_checked blank → `no`, 74; off-vocabulary genres mapped, 11; highest_ordinal text, 3; tradition, 1; enumerates, 1). Left, needing judgement: `enumerates` blank (76), `genre` blank (62), `signature_match` 'yes'/'partial' (9), `enumerates` yes/partial with only a total (4: Trévoux 1740, Bouillet 1847, 1851, Hübner 1708), Dezobry n.d. `year_sort` (1); and two structural ones (reasons.expeditions_affected free text, 13; strand_b_frame.first_year free text, 14).
+
+## 2026-12-09 (sixth part) — Strand F, Session 6 (medieval vocabulary lead)
+
+`notes/findings/2026-12-09-strand-f-session-6.md`. Script `scripts/add_strand_f_2026_12_09f.py` (logs and frame notes only). No new works or claims.
+
+1. **Nothing reached, nothing ruled out.** Mamerot's *Passages d'outremer* (1473–74; 88 chapters; Le Noir 1518 partial print) is not on archive.org or MDZ and Gallica sits behind a bot check (not passed). The *Mer des histoires* copies on archive.org have unusable OCR, so the zero ordinal hits mean nothing; the weak negative stands.
+2. **Single-phrase full-text searches, 1100–1700:** *passagium generale* occurs only as an English legal term (Bracton 1569, Coke, Launoy), with no ordinal; *primum passagium* (Sozzini 1525) is a ship passage; no *secundum/tertium/quartum passagium*; no French *premier/second passage d'outremer*. Multi-phrase queries return zero on this engine.
+3. **Vocabulary fit, from catalogs only:** the French tradition's unit is *passages faits par les François*, as in Lemaire. Not evidence of numbering.
+4. **Treatises and Burgundian tracts not reached:** Thomas's *De passagiis*, Llull, Dandolo, Mézières not online.
+
+## 2026-12-09 (fifth part) — Strand F, Session 5 (analyses and verdict)
+
+`notes/findings/2026-12-09-strand-f-session-5.md`. Code `analysis/strand_f_analyses.py`; script `scripts/add_strand_f_2026_12_09e.py`. 3 new negative rows; 517 works, 1,580 claims.
+
+1. **Verdict:** Miraeus (1622) is not first. Six independent series are read on images before 1622: Lemaire 1512 (three *passaiges vniuersels*), the *Estat de l'Église* 1561 (four, 1101 second), Lonicer 1578 (five), Bizzarri 1579 (eight), Pasquier 1596 (six French voyages), Favyn 1620. Miraeus's first four slots are the *Estat*'s; his extension to ten with Henry VI fifth is new.
+2. **F1 holds; F2 sunk (strong form); F3 sunk with a denominator caveat; F4 sunk; F5 holds weakly; F6 holds in Latin and French, Italian untestable.**
+3. **Inference, flagged (revised after stemma recheck):** Moréri's eight shares 0 of 6 slots above the third with Miraeus, so Miraeus is not its source. The earlier agreement with Maimbourg and Hermant was only slots 1–3 plus Henry VI fourth; Moréri's slots 5–8 match no earlier series read. Hermant (1699) postdates Moréri.
+4. **Gap-fill:** Illescas (weak) and Platina 1530 and 1540 negative; Du Chesne, Glen, Coulon, Bale not on archive.org. 24 tier-1 items stay unread.
+
+## 2026-12-09 (fourth part) — Strand F, Session 4 (medieval check, sweep triage)
+
+`notes/findings/2026-12-09-strand-f-session-4.md`. Script `scripts/add_strand_f_2026_12_09d.py`. 13 new rows, 15 claims, 3 chain edges; 84 sweep items triaged.
+
+1. **Medieval check negative:** no crusade count in Polonus, Fidenzio, Dubois, Hayton, Adam, Brocardus, Pipino, Tolomeo, Gui, Villani, Germain; Sanudo weak. Only the Limousin rubrics "De primo/secundo passagio" (Louis IX's crossings, RHGF XXI pp. 766, 775). Llull, Paulinus, Dandolo, Mézières not reached.
+2. **Lonicer 1578** (German list, 1-5, running head "Tractatus Iohannis Auentini") and **Bizzarri 1579** (eight chapters, "De VIII. et vltima"): two more independent counts before 1622, with different slots.
+3. Lauro's "nonam expeditionem" is Bizzarri's "nouam". Browser disconnected before Bizzarri III (leaf 607) could be viewed.
+
+## 2026-12-09 (third part) — Strand F, Session 3 (chronicles, military orders, calendars)
+
+`notes/findings/2026-12-09-strand-f-session-3.md`. Script `scripts/add_strand_f_2026_12_09c.py`. 27 new rows (25 negatives), 5 claims.
+
+1. **Génébrard, Lyon 1599:** "tertia expeditio" (Second Crusade), "quartam expeditionem" (Third), and Pontac's Louis IX "quintae expeditionis", all in one book (images, pp. 616, 632, 646). Miraeus's first four slots match; he inserts Henry VI to Frederick II as 5–8.
+2. **Coppenstein 1625 checked on the image:** "Expeditionem Ierosolymitanam I." of Gregory VII's planned expedition (1074), with 1101 "altera"; coded.
+3. **Session 3, tier 1, negative throughout:** the chronicles (Schedel, Carion, Gilles, du Haillan, Holinshed, Stow, Franck, Calvisius, Dupleix, Pétau, Mézeray), the order histories (Bosio, Pantaleon, Sansovino, Mendo) and the calendars (Baronius's *Martyrologium*, Eber, Ferrari, Molanus, du Saussay).
+
+## 2026-12-09 (second part) — Strand F, Session 1 closed and Session 2 (Turkish-war writing, source editions)
+
+`notes/findings/2026-12-09-strand-f-session-2.md`. Script `scripts/add_strand_f_2026_12_09b.py`. 38 new rows (35 negatives), 5 claims, 7 chain edges.
+
+1. **The pope-keyed count in Catholic Paris chronologies:** Pontac's *Chronographia* (1567) makes Louis IX's first crusade "quintae expeditionis" (image); Génébrard's (1580) has the Second Crusade "3. expeditio" and the Third "quartam expeditionem" (images). The slots are those of the 1561 *Estat*; their cited sources (Platina, Emilio, Gaguin, Biondo, Palmieri, Vincent) number nothing.
+2. **Gretser on the image:** "Numerent alij arbitratu suo ... sed generales tantum" (p. 51): he counts only the general expeditions. His 1101 page corrected to p. 55.
+3. **F2:** Panvinio, Raynaldus, Spondanus and Stella negative; no papal history or annal numbers.
+4. **Session 2 (F3, F4):** the Turkish-war writing (Pius II, Bessarion, Accolti, Lateran V, Luther, Reusner, Knolles, Sansovino, Giovio) and the source editions (Robert the Monk, William of Tyre, Herold, Reuber, Emilio, Vitry, Hayton) have no ordinal past the first. Negri's *Prima crociata* (1658) calls 1101 "la seconda Crociata".
+5. **Not reached:** Mamerot, Boissières, Choppin, Vitelleschi, Menichini, d'Outreman's *Pierre l'Hermite*, Bzovius t. XIII, the *Epitome bellorum sacrorum*.
+
+## 2026-12-09 — Strand F, Session 1 continued: earliest editions, papal annals, the start nodes' sources
+
+`notes/findings/2026-12-09-strand-f-session-1b.md`. Branch `strand-f-early-print-s0` (PR #10). Eleven new rows, 17 claims, 4 chain edges.
+
+1. **Earlier in print:** Lemaire's three *passaiges vniuersels* in the Paris edition of 1512 (images); the pope-keyed four with 1101 second in the 1561 *Estat de l'Église* (images; MDZ attributes it to Jean de Hainault); **Pasquier's six French voyages, 1202–04 fourth, in the 1596 *Recherches* (livre V ch. XII, image), twenty-six years before Miraeus.** Mayerne's "cinquiesme expedition" in the French of 1608 (image); Favyn's French numbers the first, not the third.
+2. **F2:** Ciaconius 1601, Baronius XI–XII, a Bzovius tome (1627) with his 1617 epitome, and Platina 1666 number nothing. The pope-keyed count is in a church chronicle and in Gretser, not in the papal histories.
+3. **Miraeus's chain:** the 1609 *Origines* has no crusade chapter, so his ten first appear between 1609 and 1622. Gretser's 1101 source is William of Tyre (rule 3) with an unidentified *Epitome bellorum sacrorum*; Gretser writes "Numerent alij arbitratu suo" (OCR). The 1561 chronicle cites the *Mer des histoires* at its count (open).
+4. **Hübner and Schoonebeek** name no source at their counts. Münster's "nonam expeditionem" is "nouam" on the image; the English Machiavelli's "fifth Expedition" is a 1675 commentary.
+
+## 2026-12-08 — Strand F, Session 0 (frame and sweep) and Session 1 (first part): Miraeus is not first
+
+`notes/findings/2026-12-08-strand-f-session-0-1.md`. Branch `strand-f-early-print-s0`. Thirteen new rows, 31 claims, 7 chain edges.
+
+1. **Frame:** 259 rows (seeds, 12 start nodes, a 16-text medieval check, screened ISTC/USTC/VD17/BnF hits); tiers seeded 20261206. VD16, EDIT16, ESTC, CCFr and EEBO-TCP at Michigan were not reached by script (author's list).
+2. **Sweep:** EarlyPrint (EEBO-TCP keyed text) and the DTA first, archive.org OCR as control; 169 items in `data/strand_f/sweep_hits.csv`.
+3. **F1 holds.** Lemaire de Belges numbers three *passages vniuersels* (1511; read 1533, images). Crespin numbers four expeditions keyed to popes, 1101 second (Geneva 1556; read 1581, image). Favyn has the 1202–04 expedition as the fourth French voyage (Paris 1620, images). Pasquier counts six French voyages, 1202–04 fourth (read 1633, image; first edition of the chapter unknown).
+4. **Miraeus's chain, first hop:** Gretser's *De Cruce* (1605) already has "altera haec expeditio Cruciata" for 1101. Platina (1481; 1562 with Panvinio) numbers nothing at OCR level.
+5. **Two families:** a papal-expedition count with 1101 second (Crespin → Gretser → Miraeus) and a French-voyage count with 1202–04 fourth (Pasquier, Favyn → Daniel, Hénault), both with Lemaire's universal passages behind them.
+
 ## 2026-12-05 (late evening) — Strand E, Session 2 begun: threads A–C, sweep extension
 
 `notes/findings/2026-12-05-strand-e-session-2.md`. Twenty new rows, three citations.

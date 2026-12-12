@@ -1,0 +1,22 @@
+year,language,work_id,unit_terms,flag
+1512,French,sf-1512-lemaire-traictie,passage vniuersel x2; passaige vniuersel x1,
+1533,French,sf-1533-lemaire-promptuaire,passage vniuersel x3,
+1539,English,sf-1539-lemaire-abbreuyacyon,passage vnyuersall x1; generall viage x1,translation
+1561,French,sf-1561-crespin-estat-eglise,expedition x4,
+1567,Latin,sf-1567-curione-sarracenicae,expeditio x1,
+1567,Latin,sf-1567-pontac-chronographia,expeditio x1,
+1578,Latin,sf-1578-lonicer-chronicorum-turcicorum,expeditio x5,
+1579,Latin,sf-1579-bizzarri-senatus-genuensis,expeditio x8,
+1580,Latin,sf-1580-genebrard-chronographia,expeditio x2,
+1581,French,sf-1581-crespin-estat-eglise,expedition x4,
+1596,French,sf-1596-pasquier-recherches,voyage x6,
+1599,Latin,sf-1599-genebrard-chronographia,expeditio x3,
+1602,English,sf-1602-crespin-estate-church,expedition x4,translation
+1605,Latin,sf-1605-gretser-de-cruce-3,expeditio x1; expeditio Cruciata x1,
+1608,French,sf-1608-mayerne-histoire-espagne,expedition x1,
+1612,English,sf-1612-mayerne-generall-historie,expedition x1,translation
+1620,French,sf-1620-favyn-theatre,Voyage x2; Voyage d'Outre-Mer x1,
+1623,English,sf-1623-favyn-theater-english,Voyage x3,translation
+1625,Latin,sf-1625-coppenstein-index,Expeditio Ierosolymitana x1; Expeditio Cruciata x1,
+1633,French,sf-1633-pasquier-recherches,voyage x6,
+1658,Italian,sf-1658-negri-prima-crociata,Crociata x2,
