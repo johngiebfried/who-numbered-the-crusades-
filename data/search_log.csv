@@ -500,3 +500,12 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-12,"Gallica (built-in browser, IIIF images and texteBrut)",Hénault 1744; Millot 1768; Fleury t. XVIII 1720; Furetière 1690 f397; Trévoux 1704 f551; Jurieu 1685,,6,6,se-1744-henault-abrege-1st; se-1768-millot-elemens-france-1st; se-1720-fleury-he-t18-paris; se-1704-trevoux; se-1685-jurieu-prejuges,Claude
 2026-12-12,"archive.org advancedsearch and djvu text (browser, 4 Dec)","creator Michaud, title croisades / crusades / Kreuzzüge; ordinals first to tenth + croisade/crusade/Kreuzzug",,78 items,78,1822-michaud-histoire-croisades; 1849-michaud-furne-jouvet; 1831-michaud-ungewitter-de (entered 12 Dec),Claude
 2026-12-12,"archive.org in-book search (fulltext/inside.php, browser)","Michaud 1822 vols. 4, 7; 1849 vols. 3, 4; Robson 1852 vol. 2; Mame 1886; Ungewitter 1831 vol. 3: ordinal + croisade/crusade/Kreuzzug",,,,leaf locators for the Michaud rows,Claude
+2026-12-12,archive.org full text (fts),"""quatrième croisade""","1823-1914, nine windows",3393 items,0,,Claude
+2026-12-12,archive.org full text (fts),"""cinquième croisade""","1823-1914, nine windows",1141 items,0,,Claude
+2026-12-12,archive.org full text (fts),"""sixième croisade""","1823-1914, nine windows",784 items,0,,Claude
+2026-12-12,archive.org full text (fts),"""septième croisade""","1823-1914, nine windows",651 items,0,,Claude
+2026-12-12,archive.org full text (fts),"""huitième croisade""","1823-1914, nine windows",324 items,165 candidate books triaged by classifier,see findings,Claude
+2026-12-12,archive.org full text (fts),"""huitième et dernière croisade""","1823-1914, nine windows",77 items,all read as hit snippets,see findings,Claude
+2026-12-12,archive.org full text (fts),"""neuvième croisade""","1823-1914, nine windows",70 items,0,,Claude
+2026-12-12,"Gallica (built-in browser, site search)","""huitième et dernière croisade"" + Desmichels",,7,3,sg-1864-hure-picard-sous-officier; sg-1847-lebas-moyen-age-t2; Buisson (via archive.org),Claude
+2026-12-12,"Gallica (built-in browser, site search)","""huitième croisade""",,707,0,result list only; not worked through,Claude
