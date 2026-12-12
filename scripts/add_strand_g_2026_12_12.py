@@ -100,6 +100,10 @@ W = [
          place_publisher="Paris: A. Colin", language="French", tradition="France", genre="History", census_frame="g_school;g_scholar", enumerates="yes", numbering_shorthand="C 4, D 5, F 6, L1 7, L2 8", highest_ordinal="8", organized_by="section headings", scheme_family="modern_eight", signature_match="modern",
          how_verified=IAV, url=IA("histoiregnraledu02lavi"), verification_level="full_text", title_page_checked="no", title_page_note=TPN, research_pass="strand_g",
          notes="The scholarly-pedagogical standard reference of the Third Republic has the modern eight in its crusades chapter, and adds that the seventh 'fut presque la reproduction de la cinquième'. Contrast Lavisse's Histoire de France t. 3 (1900), index only 'huitième croisade, 1270'."),
+    dict(work_id="sg-1867-bouillet-t1", label="Bouillet, Dictionnaire universel d'histoire et de géographie, t. 1 (Hachette, 1867), art. Croisades", author="Marie-Nicolas Bouillet", work="Dictionnaire universel d'histoire et de géographie",
+         year_label="1867", year_sort="1867", place_publisher="Paris: L. Hachette", volume="1", headword="CROISADES", language="French", tradition="France", genre="Reference", census_frame="g_ref", enumerates="partial",
+         numbering_shorthand="total 8; C 4 ('La 4e croisade, de 1202 à 1204')", highest_ordinal="4", organized_by="pontificates", scheme_family="modern_eight", signature_match="modern", how_verified=IAV, url=IA("dictionnaireuniv01boui"), verification_level="full_text", title_page_checked="no", title_page_note=TPN,
+         research_pass="strand_g", notes="The headword article itself, in abbreviated ordinals ('La 2e croisade', 'La 3e', 'La 4e'), with the stated total 'On compte généralement 8 croisades'. Only the first four read; the rest of the article not extracted. Same wording as the 1842 article beyond the abbreviation."),
 ]
 
 # ---------------------------------------------------------------- claims: (work, count, referent, type, ordinal, phrase, locator, extra)
@@ -171,6 +175,8 @@ CL = [
     ("sg-1893-lavisse-rambaud-histoire-generale-t2", "main", "F", "ordinal", "6", "l'empereur ne partit que dix ans après (sixième croisade)", AR + "c. 33% of vol. 2 text", {}),
     ("sg-1893-lavisse-rambaud-histoire-generale-t2", "main", "L1", "ordinal", "7", "La septième croisade (1248) fut presque la reproduction de la cinquième", AR + "c. 34% of vol. 2 text", {}),
     ("sg-1893-lavisse-rambaud-histoire-generale-t2", "main", "L2", "ordinal", "8", "Les septième et huitième croisades.", AR + "c. 34% of vol. 2 text (heading)", {}),
+    ("sg-1867-bouillet-t1", "main", "", "total", "8", "On compte généralement 8 croisades.", AR + "art. CROISADES, c. 47% of vol. 1 text", {}),
+    ("sg-1867-bouillet-t1", "main", "C", "ordinal", "4", "La 4e croisade, de 1202 à 1204, prêchée par Foulques de Neuilly sous le pontificat d'Innocent III", AR + "art. CROISADES, c. 47% of vol. 1 text", {}),
     ("sg-1828-vaublanc-tables", "main", "E3", "ordinal", "3", "l'un des chefs de la troisième croisade (Richard I)", AR + "c. 21% of text", {}),
     ("sg-1828-vaublanc-tables", "main", "H6", "ordinal", "4", "Du tems de Henri arriva la quatrième croisade (Henri de Champagne, d. 1197)", AR + "c. 22% of text", {"notes": "[Q:slot-by-context] the fourth is placed under Henri de Champagne, 1195-97, i.e. Henry VI's expedition"}),
     ("sg-1828-vaublanc-tables", "main", "L1", "ordinal", "7", "1245. Septième croisade sous saint Louis, pour reconquérir Jérusalem", AR + "c. 22% of text", {}),
@@ -199,6 +205,7 @@ WA = [
     ("sg-1817-anquetil-histoire-de-france", "GK06", "high_narrative", "general", "unknown", "Janet et Cotelle", "", "Ordinals in tables and indexes only"),
     ("sg-1881-loriquet-gazeau-hist-eccl", "GC04", "church_manual", "school", "catholic", "Mame", "Loriquet", "Jesuit-tradition series"),
     ("sg-1893-lavisse-rambaud-histoire-generale-t2", "GS11", "lecture_compendium", "school;general", "none_stated", "Colin", "Lavisse", ""),
+    ("sg-1867-bouillet-t1", "GR01", "reference", "general", "none_stated", "Hachette", "Bouillet", ""),
     ("sg-1828-vaublanc-tables", "GK04", "chronology_table", "general", "unknown", "Janet et Cotelle", "Anquetil continuations", ""),
 ]
 # frame_id, frame, author, work, editions, language, register, where, existing ids, status, notes, tier, plan
