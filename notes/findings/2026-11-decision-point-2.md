@@ -1,6 +1,6 @@
 # Decision point after the five delegated tasks
 
-13 November 2026. Combines the reports of tasks 1–5 in `docs/NEXT_STEPS_2026-11-13.md`. Task notes: `2026-11-schoell-koch.md`, `2026-11-strand-b.md`, `2026-11-strand-a-gaps.md`, `2026-11-brehier-wikipedia.md`, `2026-11-strand-a-german.md`, `2026-11-french-diffusion.md`. The pages the author should read himself are in `notes/read_lists/`.
+13 November 2026. Combines the reports of tasks 1–5 in `docs/archive/NEXT_STEPS_2026-11-13.md`. Task notes: `2026-11-schoell-koch.md`, `2026-11-strand-b.md`, `2026-11-strand-a-gaps.md`, `2026-11-brehier-wikipedia.md`, `2026-11-strand-a-german.md`, `2026-11-french-diffusion.md`. The pages the author should read himself are in `notes/read_lists/`.
 
 ## Access in this run
 

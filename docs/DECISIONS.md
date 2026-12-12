@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-11-30 — Schema and validation (provisional, for the author to confirm)
+
+- **`datapackage.json` is the machine-readable codebook.** `docs/CODEBOOK.md` stays the prose version; a change to one is made in both.
+- **Errors and warnings.** Structural rules (columns and their order, keys, types, the scheme, verification and enumerates vocabularies, slot patterns, foreign keys of the derived and extension tables) are errors and fail the check. Rules the data should meet but do not yet (genre for every row, citation targets as ids, `stemma_parent` as ids, a closed vocabulary for `title_page_checked`) are warnings (`x-warn`), so the check passes today and each debt is listed. A warning becomes an error once its debt is cleared.
+- **Browser code is part of the record.** Code run in a browser tab is saved under `scripts/browser/` in the same session, with what is verbatim and what is reconstructed marked in the file.
+
 ## 2026-11-28 (evening) — Strand D2, English print 1800–1945 (provisional, for the author to confirm)
 
 - **D2 fields stay out of `works.csv`.** `fourth_identity`, `fifth_identity`, `edward_status`, `ninth_referent`, `gibbon_cited`, `gibbon_edition`, `gibbon_numbers`, `sources_named`, `numbers_follow`, `country_pub` and `author_origin` live in `data/strand_d2/attributes.csv`, keyed by `work_id`, as the startup prompt asked. Whether they become columns is the author's call.

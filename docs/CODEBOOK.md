@@ -1,5 +1,7 @@
 # Codebook
 
+The machine-readable form of this codebook is `datapackage.json` (Frictionless Data Package: types, allowed values, keys, foreign keys); `python3 scripts/validate.py` checks the data against it. Where the two disagree, fix the schema and this file together.
+
 Version 0.5, 28 November 2026 (evening): `nine_B7` added; the Strand D2 tables (`data/strand_d2/`) and their attribute fields described; reason kinds listed, with `attribution` and `explanation`; country code `CA`. Version 0.4, 28 November 2026: the strand tables merged into `works.csv`, which is now the single source (section "works.csv" rewritten); slot cells may hold two ordinals; `other` and `barons_sixth_variant` listed. Version 0.3, 27 November 2026: `german_seven` renamed `frederick_fifth_seven`, `gibbon_seven` added. Version 0.2 of 10 November (fields for the search protocol); version 0.1 of 8 November, with the Wikipedia section added the same day.
 
 ## expeditions.csv

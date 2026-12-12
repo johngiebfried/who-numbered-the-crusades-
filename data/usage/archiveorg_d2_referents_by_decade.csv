@@ -141,78 +141,78 @@ phrase,decade,items_total,items_classified,referent,items
 """ninth crusade""",1930s,62,62,louis+edward,3
 """ninth crusade""",1940s,26,26,?,19
 """ninth crusade""",1940s,26,26,louis,7
-"""eighth crusade"" AND Edward",1800s,7,7,?,4
-"""eighth crusade"" AND Edward",1800s,7,7,egypt,1
-"""eighth crusade"" AND Edward",1800s,7,7,louis,1
-"""eighth crusade"" AND Edward",1800s,7,7,louis+egypt,1
-"""eighth crusade"" AND Edward",1820s,27,27,?,24
-"""eighth crusade"" AND Edward",1820s,27,27,louis,3
-"""eighth crusade"" AND Edward",1830s,54,54,?,28
-"""eighth crusade"" AND Edward",1830s,54,54,egypt,19
-"""eighth crusade"" AND Edward",1830s,54,54,louis,6
-"""eighth crusade"" AND Edward",1830s,54,54,louis+edward,1
-"""eighth crusade"" AND Edward",1840s,54,54,?,25
-"""eighth crusade"" AND Edward",1840s,54,54,edward,3
-"""eighth crusade"" AND Edward",1840s,54,54,egypt,10
-"""eighth crusade"" AND Edward",1840s,54,54,louis,13
-"""eighth crusade"" AND Edward",1840s,54,54,louis+edward,2
-"""eighth crusade"" AND Edward",1840s,54,54,louis+egypt,1
-"""eighth crusade"" AND Edward",1850s,136,100,?,80
-"""eighth crusade"" AND Edward",1850s,136,100,edward,1
-"""eighth crusade"" AND Edward",1850s,136,100,egypt,6
-"""eighth crusade"" AND Edward",1850s,136,100,egypt+edward,2
-"""eighth crusade"" AND Edward",1850s,136,100,louis,11
-"""eighth crusade"" AND Edward",1860s,38,38,?,27
-"""eighth crusade"" AND Edward",1860s,38,38,edward,4
-"""eighth crusade"" AND Edward",1860s,38,38,egypt,2
-"""eighth crusade"" AND Edward",1860s,38,38,louis,5
-"""eighth crusade"" AND Edward",1870s,121,100,?,53
-"""eighth crusade"" AND Edward",1870s,121,100,edward,7
-"""eighth crusade"" AND Edward",1870s,121,100,egypt,11
-"""eighth crusade"" AND Edward",1870s,121,100,louis,12
-"""eighth crusade"" AND Edward",1870s,121,100,louis+edward,3
-"""eighth crusade"" AND Edward",1870s,121,100,louis+egypt,7
-"""eighth crusade"" AND Edward",1870s,121,100,louis+egypt+edward,7
-"""eighth crusade"" AND Edward",1880s,117,100,?,49
-"""eighth crusade"" AND Edward",1880s,117,100,edward,2
-"""eighth crusade"" AND Edward",1880s,117,100,egypt,8
-"""eighth crusade"" AND Edward",1880s,117,100,louis,30
-"""eighth crusade"" AND Edward",1880s,117,100,louis+edward,5
-"""eighth crusade"" AND Edward",1880s,117,100,louis+egypt,6
-"""eighth crusade"" AND Edward",1890s,184,100,?,61
-"""eighth crusade"" AND Edward",1890s,184,100,edward,2
-"""eighth crusade"" AND Edward",1890s,184,100,egypt,4
-"""eighth crusade"" AND Edward",1890s,184,100,louis,22
-"""eighth crusade"" AND Edward",1890s,184,100,louis+edward,3
-"""eighth crusade"" AND Edward",1890s,184,100,louis+egypt,7
-"""eighth crusade"" AND Edward",1890s,184,100,louis+egypt+edward,1
-"""eighth crusade"" AND Edward",1900s,269,100,?,68
-"""eighth crusade"" AND Edward",1900s,269,100,edward,9
-"""eighth crusade"" AND Edward",1900s,269,100,egypt,8
-"""eighth crusade"" AND Edward",1900s,269,100,louis,10
-"""eighth crusade"" AND Edward",1900s,269,100,louis+edward,3
-"""eighth crusade"" AND Edward",1900s,269,100,louis+egypt,1
-"""eighth crusade"" AND Edward",1900s,269,100,louis+egypt+edward,1
-"""eighth crusade"" AND Edward",1910s,219,100,?,67
-"""eighth crusade"" AND Edward",1910s,219,100,edward,2
-"""eighth crusade"" AND Edward",1910s,219,100,egypt,8
-"""eighth crusade"" AND Edward",1910s,219,100,louis,14
-"""eighth crusade"" AND Edward",1910s,219,100,louis+edward,2
-"""eighth crusade"" AND Edward",1910s,219,100,louis+egypt,7
-"""eighth crusade"" AND Edward",1920s,128,100,?,61
-"""eighth crusade"" AND Edward",1920s,128,100,edward,3
-"""eighth crusade"" AND Edward",1920s,128,100,egypt,8
-"""eighth crusade"" AND Edward",1920s,128,100,louis,21
-"""eighth crusade"" AND Edward",1920s,128,100,louis+edward,1
-"""eighth crusade"" AND Edward",1920s,128,100,louis+egypt,6
-"""eighth crusade"" AND Edward",1930s,135,100,?,52
-"""eighth crusade"" AND Edward",1930s,135,100,edward,3
-"""eighth crusade"" AND Edward",1930s,135,100,egypt,6
-"""eighth crusade"" AND Edward",1930s,135,100,louis,23
-"""eighth crusade"" AND Edward",1930s,135,100,louis+egypt,16
-"""eighth crusade"" AND Edward",1940s,115,100,?,39
-"""eighth crusade"" AND Edward",1940s,115,100,edward,2
-"""eighth crusade"" AND Edward",1940s,115,100,egypt,2
-"""eighth crusade"" AND Edward",1940s,115,100,louis,35
-"""eighth crusade"" AND Edward",1940s,115,100,louis+edward,13
-"""eighth crusade"" AND Edward",1940s,115,100,louis+egypt,9
+"""eighth crusade""",1800s,7,7,?,4
+"""eighth crusade""",1800s,7,7,egypt,1
+"""eighth crusade""",1800s,7,7,louis,1
+"""eighth crusade""",1800s,7,7,louis+egypt,1
+"""eighth crusade""",1820s,27,27,?,24
+"""eighth crusade""",1820s,27,27,louis,3
+"""eighth crusade""",1830s,54,54,?,28
+"""eighth crusade""",1830s,54,54,egypt,19
+"""eighth crusade""",1830s,54,54,louis,6
+"""eighth crusade""",1830s,54,54,louis+edward,1
+"""eighth crusade""",1840s,54,54,?,25
+"""eighth crusade""",1840s,54,54,edward,3
+"""eighth crusade""",1840s,54,54,egypt,10
+"""eighth crusade""",1840s,54,54,louis,13
+"""eighth crusade""",1840s,54,54,louis+edward,2
+"""eighth crusade""",1840s,54,54,louis+egypt,1
+"""eighth crusade""",1850s,136,100,?,80
+"""eighth crusade""",1850s,136,100,edward,1
+"""eighth crusade""",1850s,136,100,egypt,6
+"""eighth crusade""",1850s,136,100,egypt+edward,2
+"""eighth crusade""",1850s,136,100,louis,11
+"""eighth crusade""",1860s,38,38,?,27
+"""eighth crusade""",1860s,38,38,edward,4
+"""eighth crusade""",1860s,38,38,egypt,2
+"""eighth crusade""",1860s,38,38,louis,5
+"""eighth crusade""",1870s,121,100,?,53
+"""eighth crusade""",1870s,121,100,edward,7
+"""eighth crusade""",1870s,121,100,egypt,11
+"""eighth crusade""",1870s,121,100,louis,12
+"""eighth crusade""",1870s,121,100,louis+edward,3
+"""eighth crusade""",1870s,121,100,louis+egypt,7
+"""eighth crusade""",1870s,121,100,louis+egypt+edward,7
+"""eighth crusade""",1880s,117,100,?,49
+"""eighth crusade""",1880s,117,100,edward,2
+"""eighth crusade""",1880s,117,100,egypt,8
+"""eighth crusade""",1880s,117,100,louis,30
+"""eighth crusade""",1880s,117,100,louis+edward,5
+"""eighth crusade""",1880s,117,100,louis+egypt,6
+"""eighth crusade""",1890s,184,100,?,61
+"""eighth crusade""",1890s,184,100,edward,2
+"""eighth crusade""",1890s,184,100,egypt,4
+"""eighth crusade""",1890s,184,100,louis,22
+"""eighth crusade""",1890s,184,100,louis+edward,3
+"""eighth crusade""",1890s,184,100,louis+egypt,7
+"""eighth crusade""",1890s,184,100,louis+egypt+edward,1
+"""eighth crusade""",1900s,269,100,?,68
+"""eighth crusade""",1900s,269,100,edward,9
+"""eighth crusade""",1900s,269,100,egypt,8
+"""eighth crusade""",1900s,269,100,louis,10
+"""eighth crusade""",1900s,269,100,louis+edward,3
+"""eighth crusade""",1900s,269,100,louis+egypt,1
+"""eighth crusade""",1900s,269,100,louis+egypt+edward,1
+"""eighth crusade""",1910s,219,100,?,67
+"""eighth crusade""",1910s,219,100,edward,2
+"""eighth crusade""",1910s,219,100,egypt,8
+"""eighth crusade""",1910s,219,100,louis,14
+"""eighth crusade""",1910s,219,100,louis+edward,2
+"""eighth crusade""",1910s,219,100,louis+egypt,7
+"""eighth crusade""",1920s,128,100,?,61
+"""eighth crusade""",1920s,128,100,edward,3
+"""eighth crusade""",1920s,128,100,egypt,8
+"""eighth crusade""",1920s,128,100,louis,21
+"""eighth crusade""",1920s,128,100,louis+edward,1
+"""eighth crusade""",1920s,128,100,louis+egypt,6
+"""eighth crusade""",1930s,135,100,?,52
+"""eighth crusade""",1930s,135,100,edward,3
+"""eighth crusade""",1930s,135,100,egypt,6
+"""eighth crusade""",1930s,135,100,louis,23
+"""eighth crusade""",1930s,135,100,louis+egypt,16
+"""eighth crusade""",1940s,115,100,?,39
+"""eighth crusade""",1940s,115,100,edward,2
+"""eighth crusade""",1940s,115,100,egypt,2
+"""eighth crusade""",1940s,115,100,louis,35
+"""eighth crusade""",1940s,115,100,louis+edward,13
+"""eighth crusade""",1940s,115,100,louis+egypt,9

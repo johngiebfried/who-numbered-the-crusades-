@@ -1,5 +1,7 @@
 # Next five research steps, for delegation
 
+*Superseded. Historical record of the delegation of 13 November 2026; the results are in `notes/findings/2026-11-decision-point-2.md` and later notes.*
+
 13 November 2026. Written at the decision point after Strand A (French and English) and the prior-literature check. Each brief below is meant to be handed whole to a fresh Opus or Sonnet session with no memory of earlier work. Give the agent this file plus `docs/SEARCH_PROTOCOL.md`, `docs/CODEBOOK.md` and `notes/findings/2026-11-strand-a.md`.
 
 ## Where the project stands
