@@ -1,0 +1,28 @@
+work_id,frame_id,register,audience,confession,publisher,series,notes
+sh-1807-koch-gemaehlde-de,HT01,high_narrative,general,unknown,Sander (Berlin),,Translation
+sh-1826-saint-maurice-kreuzzuege-de-2,HT01,popular,general,unknown,,,Translation
+sh-1830-wilken-kreuzzuege-6,HK01,high_narrative,scholarly,protestant,Vogel (Leipzig),,Author Protestant (Berlin university librarian); coded from author
+sh-1847-braconnier-schwab-geographie,HT01,school,school,catholic,Fr. Wagner (Freiburg),,"Freiburg Catholic milieu; coded from place and publisher, provisional"
+sh-1836-ritter-kirchengeschichte-2,HC01,church_manual,school;scholarly,catholic,,Ritter,"Catholic theologian (Bonn, Breslau)"
+sh-1851-ritter-kirchengeschichte-1,HC01,church_manual,school;scholarly,catholic,Marcus (Bonn),Ritter,
+sh-1853-brockhaus-10-9,HR01,reference,general,none_stated,Brockhaus,Brockhaus,
+sh-1865-meyer-neues-cl-10,HR02,reference,general,none_stated,Bibliographisches Institut,Meyer,
+sh-1866-brockhaus-11-9,HR01,reference,general,none_stated,Brockhaus,Brockhaus,
+sh-1890-meyers-4-10,HR02,reference,general,none_stated,Bibliographisches Institut,Meyer,
+sh-1909-meyers-6-11,HR02,reference,general,none_stated,Bibliographisches Institut,Meyer,
+sh-1905-herder-3-5,HR04,reference,general,catholic,Herder,Herder,Catholic publisher
+sh-1859-assmann-handbuch-2-2,HS01,school,school,unknown,Vieweg,,
+sh-1894-jaeger-weltgeschichte-2,HS01,lecture_compendium,general;school,protestant,Velhagen & Klasing,,Author a Prussian Gymnasium director; coded from author
+sh-1903-weiss-weltgeschichte-5,HS01,lecture_compendium,general,catholic,Styria,,Catholic Graz historian
+sh-1891-roehricht-fuenfter-kreuzzug,HK01,erudite,scholarly,protestant,Wagner (Innsbruck),,Author a Protestant Berlin Gymnasium teacher; coded from author
+sh-1833-bayerischer-elementarschueler,HS01,school,school,unknown,,,Snippet only
+sh-1835-neuestes-conversationslexikon-4,HR08,reference,general,unknown,,,Snippet only
+sh-1856-geschichte-deutschen-volkes-katholiken,HS01,school,school,catholic,,,Title: 'von mehreren Katholiken'
+sh-1895-sickenberger-deutsche-geschichte,HS01,school,school,unknown,,,Snippet only
+sh-1871-essen-handbuechlein,HC01,church_manual,school,catholic,,,Author 'Monsgr.'
+sh-1880-corvin-held-weltgeschichte,,popular,general,none_stated,Otto Spamer,,Snippet only
+sh-1868-alzog-grundriss,HC01,church_manual,scholarly,catholic,,Alzog,Snippet only
+sh-1889-absolutorialaufgaben-bayern-2,HS01,school,school,unknown,,,Exam answers; snippet only
+sh-1890-welter-hechelmann-auszug,HS01,school,school,catholic,,Welter,Münster Catholic series; snippet only
+sh-1793-dialogen-vater-sohn,,popular,general,unknown,,,Snippet only
+sh-1792-raff-geschichte,,school,school,unknown,,,Snippet only

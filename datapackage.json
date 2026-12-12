@@ -228,7 +228,13 @@
        "g_scholar",
        "g_catholic",
        "strand_g_citation",
-       "strand_g_sweep"
+       "strand_g_sweep",
+       "h_ref",
+       "h_school",
+       "h_church",
+       "h_scholar",
+       "h_transl",
+       "strand_h_sweep"
       ]
      },
      {
@@ -450,7 +456,8 @@
        "strand_e",
        "strand_f",
        "michaud_editions",
-       "strand_g"
+       "strand_g",
+       "strand_h"
       ]
      },
      {
@@ -3069,6 +3076,246 @@
       "description": "",
       "x-references": {
        "resource": "strand_g_frame",
+       "field": "frame_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "register",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "high_narrative",
+        "erudite",
+        "philosophical",
+        "lecture_compendium",
+        "school",
+        "chronology_table",
+        "reference",
+        "church_manual",
+        "popular",
+        "papal_history",
+        "propaganda",
+        "calendar",
+        "source_edition",
+        "exam_manual",
+        "programme"
+       ]
+      }
+     },
+     {
+      "name": "audience",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "confession",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "catholic",
+        "protestant",
+        "none_stated",
+        "unknown"
+       ]
+      }
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     }
+    ],
+    "primaryKey": "work_id"
+   }
+  },
+  {
+   "name": "strand_h_frame",
+   "path": "data/strand_h/frame.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Strand H census frame (German diffusion and the Frederick-fifth seven, 1780-1914). Protocol: notes/strand-h-protocol.md.",
+   "schema": {
+    "fields": [
+     {
+      "name": "frame_id",
+      "type": "string",
+      "description": "HR reference, HS school, HC church history, HK scholarship, HT translations",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^H[RSCKT]\\d{2,3}$"
+      }
+     },
+     {
+      "name": "frame",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "h_ref",
+        "h_school",
+        "h_church",
+        "h_scholar",
+        "h_transl"
+       ]
+      }
+     },
+     {
+      "name": "author",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "work",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "editions_targeted",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "language",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "register_provisional",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "high_narrative",
+        "erudite",
+        "philosophical",
+        "lecture_compendium",
+        "school",
+        "chronology_table",
+        "reference",
+        "church_manual",
+        "popular",
+        "papal_history",
+        "propaganda",
+        "calendar",
+        "source_edition",
+        "exam_manual",
+        "programme"
+       ]
+      }
+     },
+     {
+      "name": "where_available",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "existing_work_ids",
+      "type": "list",
+      "description": "",
+      "delimiter": ";",
+      "itemType": "string",
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "to_read",
+        "read",
+        "partial",
+        "not_reached",
+        "merged",
+        "prior_known"
+       ]
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": ""
+     },
+     {
+      "name": "tier",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "1",
+        "2",
+        "3"
+       ]
+      }
+     },
+     {
+      "name": "read_plan",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "enum": [
+        "full",
+        "sample",
+        "listed_unread",
+        "check"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "frame_id"
+   }
+  },
+  {
+   "name": "strand_h_work_attrs",
+   "path": "data/strand_h/work_attrs.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Strand H work attributes, coded from title, imprint and catalog record before the crusade passage is read.",
+   "schema": {
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "",
+      "constraints": {
+       "required": true,
+       "unique": true
+      },
+      "x-references": {
+       "resource": "works",
+       "field": "work_id",
+       "severity": "error"
+      }
+     },
+     {
+      "name": "frame_id",
+      "type": "string",
+      "description": "",
+      "x-references": {
+       "resource": "strand_h_frame",
        "field": "frame_id",
        "severity": "error"
       }

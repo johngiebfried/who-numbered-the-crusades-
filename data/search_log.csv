@@ -509,3 +509,22 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-12,archive.org full text (fts),"""neuvième croisade""","1823-1914, nine windows",70 items,0,,Claude
 2026-12-12,"Gallica (built-in browser, site search)","""huitième et dernière croisade"" + Desmichels",,7,3,sg-1864-hure-picard-sous-officier; sg-1847-lebas-moyen-age-t2; Buisson (via archive.org),Claude
 2026-12-12,"Gallica (built-in browser, site search)","""huitième croisade""",,707,0,result list only; not worked through,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""fünfte Kreuzzug""",year 1780-1914,145,77 (first page as returned),snippets classified; see findings,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""Fünfter Kreuzzug""",none (pre-1915 kept),227,60,snippets classified,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""sechste Kreuzzug""",year 1780-1914,44,44,sh-1871-essen-handbuechlein; sh-1880-corvin-held-weltgeschichte; sh-1856-geschichte-deutschen-volkes-katholiken; sh-1895-sickenberger-deutsche-geschichte,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""sechsten Kreuzzug""",none (1780-1914 kept),108,60,,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""siebente Kreuzzug""",year 1780-1914,29,29,sh-1890-welter-hechelmann-auszug,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""achte Kreuzzug""",year 1780-1914,4,4,sh-1859-assmann-handbuch-2-2,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""achten Kreuzzug""",year 1780-1914,4,4,sh-1847-braconnier-schwab-geographie; sh-1793-dialogen-vater-sohn,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""achter Kreuzzug""",year 1780-1914,,0,server error; not run,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""Sechster Kreuzzug""; ""siebenten Kreuzzug""; ""den vierten Kreuzzug""",year 1780-1914,,0,server errors; not run,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""sechsten und letzten Kreuzzug""",none,8,8,sh-1833-bayerischer-elementarschueler; sh-1835-neuestes-conversationslexikon-4; sh-1792-raff-geschichte,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""siebenten und letzten Kreuzzug""",none,5,5,sh-1807-koch-gemaehlde-de; sh-1889-absolutorialaufgaben-bayern-2; sh-1894-jaeger-weltgeschichte-2; sh-1868-alzog-grundriss,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""vierte Kreuzzug""",year 1800-1914,515,69,no reference work among the first page,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""gewöhnlich als den vierten""",none,3,3,sh-1853-brockhaus-10-9; sh-1866-brockhaus-11-9,Claude
+2026-12-12,"archive.org full-text search (fts), via web-fetch tool","""sogenannten fünften Kreuzzug""",none,3,3,"Brockhaus 1853; Hessel, Bologna 1910 (not coded)",Claude
+2026-12-12,archive.org scrape API,title Real-Encyklopädie gebildeten Stände; title Konversations-Lexikon 1840-1914; creator Wilken; creator Ritter,,c. 120 items,lists,volume identification for Brockhaus 1827-48 failed (no volume field),Claude
+2026-12-12,archive.org in-book search (fulltext/inside.php),Kreuzzug (and follow-ups) in 17 items,,,17,the full_text rows of this script,Claude
+2026-12-12,zeno.org,"Pierer-1857 Kreuzzüge (stored copy); Meyers-1905, Brockhaus-1809 Kreuzzüge",,1 of 3,1,robots.txt unreachable for the other two,Claude
+2026-12-12,Google Books API,"""fünfte Kreuzzug""",,,0,quota exhausted (HTTP 429); not reached,Claude
+2026-12-12,de.wikisource.org,MKL1888:Kreuzzüge,,,0,not reachable through the fetch tool,Claude
