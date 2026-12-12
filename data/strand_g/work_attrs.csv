@@ -1,0 +1,15 @@
+work_id,frame_id,register,audience,confession,publisher,series,notes
+sg-1840-encyclopedie-catholique-t9,GR12,reference,general,catholic,Desbarres,,Catholic encyclopedia; coded from title and imprint
+sg-1847-desmichels-precis-meline,GX01,school,school,none_stated,"Meline, Cans",Desmichels,Brussels reprint
+sg-1852-dantier-moyen-age,GS07,school,school,none_stated,Dezobry et Magdeleine,Dezobry,
+sg-1854-bouillet-t1,GR01,reference,general,none_stated,Hachette,Bouillet,
+sa-1847-bouillet,GR01,reference,general,none_stated,Hachette,Bouillet,
+sa-1851-bouillet,GR01,reference,general,none_stated,Hachette,Bouillet,
+sg-1887-buisson-pedagogie,GR13,reference,school,none_stated,Hachette,,"State teacher-training dictionary; editor of liberal Protestant background, coded none_stated (secular state project)"
+sg-1890-raffy-repetitions,GX02,school,school,unknown,Thorin,,
+sg-1900-malet-histoire-de-france,GS10,school,school,none_stated,Hachette,Malet,
+sg-1875-darras-eglise-t43-table,GC03,church_manual,general,catholic,Vivès,,
+sg-1864-hure-picard-sous-officier,,popular,military,unknown,,,Snippet only
+sg-1847-lebas-moyen-age-t2,GS03,school,school,unknown,,Le Bas,Snippet only
+sg-1817-anquetil-histoire-de-france,GK06,high_narrative,general,unknown,Janet et Cotelle,,Ordinals in tables and indexes only
+sg-1828-vaublanc-tables,GK04,chronology_table,general,unknown,Janet et Cotelle,Anquetil continuations,

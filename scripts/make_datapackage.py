@@ -5,9 +5,9 @@ def enum(vals): return {'enum': vals}
 LIST=dict(type='list', delimiter=';', itemType='string')
 SLOT_PAT=r'^\d+(;\d+)*$'
 FAMILIES=['modern_eight','near_modern','moreri_eight','moreri_eight_variant','nine_F7','nine_H6','nine_B7','barons_sixth','barons_sixth_variant','larousse_eight','german_six','gibbon_seven','frederick_fifth_seven','frederick_fifth_seven_variant','other','stated_only','none']
-FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_c_gallica','michaud_editions','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en','e_canon','e_chronology','e_school','e_reference','e_reference_gaps','e_pre1639','strand_e_sweep','strand_e_thread','f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','strand_f_citation','strand_f_sweep']
+FRAMES=['strand_a_fr_en','strand_a_de','roots_1675_1771','strand_b_fr_1800_1842','strand_b_de_1780_1860','strand_c_sweep','strand_c_gallica','michaud_editions','strand_d_en','panel_1770_1930','school_series','d2_reference_en','d2_school_en','d2_popular_en','d2_scholarly_en','d2_church_en','e_canon','e_chronology','e_school','e_reference','e_reference_gaps','e_pre1639','strand_e_sweep','strand_e_thread','f_papal','f_turk','f_sources','f_orders','f_calendar','f_chronicle','f_medieval','strand_f_citation','strand_f_sweep','g_exam','g_ref','g_school','g_prog','g_scholar','g_catholic','strand_g_citation','strand_g_sweep']
 GENRES=['Reference','School','Popular history','Popular history (juvenile)','Scholarship','Church and national history','Church history','Universal history','Universal history (translation)','History','History (translation)','Chronology','Syllabus','Catalog','Other']
-PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c','strand_e','strand_f','michaud_editions']
+PASSES=['review','citation','german','four-language','origin','strand_a','strand_b','strand_d','strand_d2','panel','strand_c','strand_e','strand_f','michaud_editions','strand_g']
 VERIF=['full_text','contents','snippet','paper_table','secondary','unverified']
 EXP=['E1','E2','E3','H6','C','CH','NAV','D','F','B','L1','L2','E']
 DATE=r'^\d{4}-\d{2}-\d{2}$'
@@ -183,7 +183,7 @@ R.append(res('strand_b_frame','data/strand_b/frame.csv','Strand B census frame (
 # ---------------------------------------------------------------- Strand F companion tables (5-8 December 2026)
 # Vocabularies of the Strand E companion tables (protocol 4.2-4.4), with the Strand F additions (protocol 5, decision 11.5).
 REGISTERS=['high_narrative','erudite','philosophical','lecture_compendium','school','chronology_table','reference','church_manual','popular',
-           'papal_history','propaganda','calendar','source_edition']
+           'papal_history','propaganda','calendar','source_edition','exam_manual','programme']
 NAMING_MODES=['ordinal','ordinal+name','ordinal+date','leader_name','place','date','pope','description','passagium']
 LOCI=['running_head','book_title','summary','margin','table','index','toc','narrative','note','preface']
 CONFESSIONS=['catholic','protestant','none_stated','unknown']
@@ -234,6 +234,21 @@ R.append(res('strand_f_work_attrs','data/strand_f/work_attrs.csv','Strand F work
 R.append(res('strand_f_divisions','data/strand_f/divisions.csv','Strand F divisions beside numbered units (Strand E protocol 5).',[
  S('work_id','',constraints={'required':True}),S('seq','',type='integer',constraints={'required':True}),
  S('division_label',''),S('division_start',''),S('numbered_unit','')]))
+
+SG='data/strand_g/'
+R.append(res('strand_g_frame',SG+'frame.csv','Strand G census frame (French diffusion of the modern eight, 1823-1914). Protocol: notes/strand-g-protocol.md.',[
+ S('frame_id','GX exam, GR reference, GS school, GC Catholic, GP programmes, GK scholarship',constraints={'required':True,'unique':True,'pattern':r'^G[XRSCPK]\d{2,3}$'}),
+ S('frame','',constraints={'required':True,**enum(['g_exam','g_ref','g_school','g_prog','g_scholar','g_catholic'])}),
+ S('author',''),S('work',''),S('editions_targeted',''),S('language',''),
+ S('register_provisional','',constraints=enum(REGISTERS)),S('where_available',''),
+ S('existing_work_ids','',**LIST,**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('status','',constraints={'required':True,**enum(['to_read','read','partial','not_reached','merged','prior_known'])}),
+ S('notes',''),S('tier','',constraints={'required':True,**enum(['1','2','3'])}),S('read_plan','',constraints=enum(['full','sample','listed_unread','check']))],'frame_id'))
+R.append(res('strand_g_work_attrs',SG+'work_attrs.csv','Strand G work attributes, coded from title page and imprint before the crusade passage is read.',[
+ S('work_id','',constraints={'required':True,'unique':True},**{'x-references':{'resource':'works','field':'work_id','severity':'error'}}),
+ S('frame_id','',**{'x-references':{'resource':'strand_g_frame','field':'frame_id','severity':'error'}}),
+ S('register','',constraints=enum(REGISTERS)),S('audience',''),S('confession','',constraints=enum(CONFESSIONS)),
+ S('publisher',''),S('series',''),S('notes','')],'work_id'))
 
 dp={'name':'who-numbered-the-crusades','title':'Who Numbered the Crusades? Print dataset','version':'0.9.0',
  'description':'How works from the twelfth century to the present number the crusades. Core tables, Strand D2 tables and reconciliation tables. Derived analysis tables (data/strand_d2/*_pivot etc., data/usage/), the ledger and the Wikipedia tables are not yet described here; see data/README.md. Validate with: python3 scripts/validate.py',
