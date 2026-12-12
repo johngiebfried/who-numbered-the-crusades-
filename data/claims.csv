@@ -1516,3 +1516,92 @@ c01640,1849-michaud-furne-jouvet,main,R0116,ordinal,8,,L1;L2;E,,"Huitième CROIS
 c01643,1849-michaud-furne-jouvet,alt,R0117,ordinal,6,,D;F;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,"Michaud's body text, contradicted by the editor's apparatus"
 c01646,1831-michaud-ungewitter-de,main,H6,ordinal,4,,,,"Der vierte Kreuzzug, den wir eben berichten wollen","vol. 3, leaf 212",claim,full_text,2026-12-12,Claude,
 c01647,1831-michaud-ungewitter-de,main,C,ordinal,5,,,,,not recorded (seen 4 Dec),claim,full_text,2026-12-12,Claude,
+c02001,sh-1807-koch-gemaehlde-de,main,D,ordinal,5,,,,"Den fünften Kreuzzug, der im J. 1217 Statt [fand]",leaf 294 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02002,sh-1807-koch-gemaehlde-de,main,F,unnumbered,,,,,1228 Kreuzzug Kaiser Friedrichs II.,"leaf 82 (archive.org in-book search), chronological table",claim,full_text,2026-12-12,Claude,
+c02003,sh-1807-koch-gemaehlde-de,main,L1,ordinal,7,last,,,"im Jahre 1248, den siebenten und letzten Kreuzzug nach dem Orient unternahm",leaf 295 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02004,sh-1826-saint-maurice-kreuzzuege-de-2,main,E2,ordinal,2,,,,Zweiter Kreuzzug.,"leaf 2 (archive.org in-book search), heading",claim,full_text,2026-12-12,Claude,
+c02005,sh-1826-saint-maurice-kreuzzuege-de-2,main,E3,ordinal,3,,,,Dritter Kreuzzug.,"leaf 22 (archive.org in-book search), heading",claim,full_text,2026-12-12,Claude,
+c02006,sh-1826-saint-maurice-kreuzzuege-de-2,main,H6,ordinal,4,,,,Vierter Kreuzzug. ... So glücklich dieser vierte Kreuzzug auch angefangen hatte,"leaf 50 (archive.org in-book search)-56, heading and close; Heinrich VI. on leaves 49-53",claim,full_text,2026-12-12,Claude,"[Q:slot-by-context] referent from the chapter's content (Henry VI, Henri de Champagne), not from a date in the heading"
+c02007,sh-1826-saint-maurice-kreuzzuege-de-2,main,C,ordinal,5,,,,Fünfter Kreuzzug.,"leaf 56 (archive.org in-book search), heading; Constantinople leaves 63-84",claim,full_text,2026-12-12,Claude,[Q:slot-by-context]
+c02008,sh-1847-braconnier-schwab-geographie,main,C,ordinal,4,,,,"Bei dem vierten Kreuzzug gründete der Graf von Flandern und Hennegau, Balduin, zu Konstantinopel",leaf 237 (archive.org in-book search); also leaf 563 'Der vierte Kreuzzug schifft sich auf Venedigs Schiffen ein',claim,full_text,2026-12-12,Claude,
+c02009,sh-1847-braconnier-schwab-geographie,main,D,ordinal,5,,,,"den fünften Kreuzzug an, der so schmachvoll erniedrigend, so unglücklich für die christlichen Heere ausfiel",leaf 179 (archive.org in-book search); fts snippet ties the fifth to the 1217 expedition,claim,full_text,2026-12-12,Claude,referent from the fts snippet and the wording (the Damietta disaster); the in-book hit itself names no leader
+c02010,sh-1847-braconnier-schwab-geographie,main,F,ordinal,6,,,,"Der sechste Kreuzzug, angeführt von Kaiser Friedrich II. gewann den Kreuzfahrern Jerusalem",leaf 44 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02011,sh-1847-braconnier-schwab-geographie,main,L1,ordinal,7,,,,unternahm dieser heilige König den siebenten Kreuzzug (1248),leaf 281 (archive.org in-book search); also leaf 564,claim,full_text,2026-12-12,Claude,
+c02012,sh-1847-braconnier-schwab-geographie,main,L2,ordinal,8,last,,,"Der achte und letzte Kreuzzug, durch den unglücklichen Ludwig den Heiligen, König von Frankreich","leaf 44 (archive.org in-book search); also leaves 281, 610",claim,full_text,2026-12-12,Claude,
+c02013,sh-1836-ritter-kirchengeschichte-2,main,E2,ordinal,2,,,,"Er brachte den zweiten großen Kreuzzug zu Stande, den Ludwig VII. von Frankreich und Konrad III. anführten.",leaf 298 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02014,sh-1836-ritter-kirchengeschichte-2,main,E3,ordinal,3,,,,so scheiterte auch der dritte Kreuzzug.,leaf 308 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02015,sh-1836-ritter-kirchengeschichte-2,main,F,unnumbered,,,,,im August 1227 den Kreuzzug anzutreten,leaf 313 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02016,sh-1851-ritter-kirchengeschichte-1,main,E2,ordinal,2,,,,"Den zweiten Kreuzzug, 1148, veranlaßte der Verlust von Edessa",leaf 550 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02017,sh-1851-ritter-kirchengeschichte-1,main,E3,ordinal,3,,,,"Dritter Kreuzzug, 1189.",leaf 550 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02018,sh-1851-ritter-kirchengeschichte-1,main,C,ordinal,4,,,,Der vierte Kreuzzug ging 1202 von Venedig aus,leaf 550 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02019,sh-1851-ritter-kirchengeschichte-1,main,D,ordinal,5,,,,"Den fünften Kreuzzug führte der König von Ungarn, Andreas II., 1217 zu Wasser aus",leaf 550 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02020,sh-1851-ritter-kirchengeschichte-1,main,F,ordinal,6,,,,"Der sechste Kreuzzug. Friedrich II., der Enkel Barbarossa's",leaf 550 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02021,sh-1851-ritter-kirchengeschichte-1,main,L1,unnumbered,,,,,der durch Ludwig IX. im Jahre darauf unternommene Kreuzzug endigte mit Gefangennehmung des Königs,leaf 571 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02022,sh-1853-brockhaus-10-9,main,E3,ordinal,3,,,,hatte den dritten Kreuzzug zur Folge,leaf 227 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02023,sh-1853-brockhaus-10-9,main,C,unnumbered,,,,,Ein neuer Kreuzzug,leaf 227 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02024,sh-1853-brockhaus-10-9,main,D,ordinal,4,,,,den man gewöhnlich als den vierten rechnet,leaf 227 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02025,sh-1853-brockhaus-10-9,main,F,ordinal,5,,,,"1228 wirklich den sogenannten fünften Kreuzzug, landete zu Acre",leaf 227 (archive.org in-book search); fts snippet,claim,full_text,2026-12-12,Claude,[Q:so-called]
+c02026,sh-1853-brockhaus-10-9,main,L2,unnumbered,,,,,einen neuen Kreuzzuge,leaf 752 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02027,sh-1865-meyer-neues-cl-10,main,E2,ordinal,2,,,,Den zweiten Kreuzzug veranlaßte die 1144 erfolgte Eroberung Edessa's durch die Türken,leaf 353 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02028,sh-1865-meyer-neues-cl-10,main,E3,ordinal,3,,,,veranlaßte den dritten Kreuzzug,leaf 353 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02029,sh-1865-meyer-neues-cl-10,main,D,ordinal,4,,,,den man gewöhnlich als den vierten rechnet,leaf 354 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom] the 1217 expedition of Andrew II; the 1202-04 expedition is not numbered
+c02030,sh-1865-meyer-neues-cl-10,main,L2,unnumbered,,,,,einem neuen Kreuzzug,leaf 354 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02031,sh-1866-brockhaus-11-9,main,E2,ordinal,2,,,,Den zweiten Kreuzzug veranlaßte die 1144 ...,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02032,sh-1866-brockhaus-11-9,main,E3,ordinal,3,,,,hatte den dritten Kreuzzug zur Folge,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02033,sh-1866-brockhaus-11-9,main,C,unnumbered,,,,,Ein neuer Kreuzzug,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02034,sh-1866-brockhaus-11-9,main,D,ordinal,4,,,,den man gewöhnlich als den vierten rechnet,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02035,sh-1866-brockhaus-11-9,main,F,ordinal,5,,,,sog. fünften Kreuzzug,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:so-called]
+c02036,sh-1866-brockhaus-11-9,main,L1,ordinal,6,,,,welcher den sechsten Kreuzzug unternahm,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02037,sh-1866-brockhaus-11-9,main,L2,ordinal,7,,,,wird als der siebente Kreuzzug bezeichnet,leaf 83 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02038,sh-1890-meyers-4-10,main,E2,ordinal,2,,,,Den zweiten Kreuzzug veranlaßte die 1144 erfolgte Eroberung Edessas durch die Türken,leaf 242 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02039,sh-1890-meyers-4-10,main,E3,ordinal,3,,,,Die Veranlassung zum dritten Kreuzzug (1189 bis 1193) war die Eroberung von Jerusalem,leaf 243 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02040,sh-1890-meyers-4-10,main,C,ordinal,4,,,,Der sogen. vierte Kreuzzug (1202 — 1204) hatte ursprünglich Ägypten zum Ziel.,leaf 243 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:so-called]
+c02041,sh-1890-meyers-4-10,main,D,unnumbered,,,,,[setting aside the Children's Crusade 1212 and Andrew II's expedition to Syria 1217-18],leaf 243 (archive.org in-book search) (paraphrase by the fetch tool; wording not secured),claim,full_text,2026-12-12,Claude,[Q:exclusion]
+c02042,sh-1890-meyers-4-10,main,F,ordinal,5,,,,folgt als fünfter Kreuzzug der Zug Friedrichs II. 1228 – 29,leaf 243 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02043,sh-1890-meyers-4-10,main,L1,ordinal,6,,,,"den sechsten Kreuzzug (1248-54), den er in schwerer Krankheit gelobt hatte",leaf 243 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02044,sh-1890-meyers-4-10,main,L2,ordinal,7,,,,den siebenten Kreuzzug zunächst nach Tunis,leaf 243 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02045,sh-1909-meyers-6-11,main,E2,ordinal,2,,,,Den zweiten Kreuzzug veranlaßte die am 23. Dez. 1143 ...,leaf 779 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02046,sh-1909-meyers-6-11,main,E3,ordinal,3,,,,Die Veranlassung zum dritten Kreuzzug (1189 bis 1193),leaf 779 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02047,sh-1909-meyers-6-11,main,C,ordinal,4,,,,Der sogen. vierte Kreuzzug (1202-04),leaf 779 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:so-called]
+c02048,sh-1909-meyers-6-11,main,D,unnumbered,,,,,den erfolglosen Zügen des Königs Andreas II. von Ungarn nach Syrien (1217 — 18),leaf 779 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02049,sh-1909-meyers-6-11,main,F,ordinal,5,,,,1228-29 Fünfter Kreuzzug. Kaiser Friedrich II. in Jerusalem.,"leaf 42 (archive.org in-book search), chronological table (article text at leaf 780 garbled)",claim,full_text,2026-12-12,Claude,
+c02050,sh-1909-meyers-6-11,main,L1,ordinal,6,,,,den sechsten Kreuzzug (1248 — 54),leaf 780 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02051,sh-1909-meyers-6-11,main,L2,ordinal,7,,,,den siebenten Kreuzzug zunächst nach Tunis,leaf 780 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02052,sh-1905-herder-3-5,main,E2,ordinal,2,,,,zum 2. Kreuzzug (1147),leaf 137 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02053,sh-1905-herder-3-5,reported,F,ordinal,6,,,,von einigen als 6. Kreuzzug gezählt,leaf 138 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:attributed_to=einige]
+c02054,sh-1905-herder-3-5,main,L1,ordinal,7,,,,Apr. 1250 (7. bzw. 6. Kreuzzug),leaf 138 (archive.org in-book search),claim,full_text,2026-12-12,Claude,"[Q:alternative] main 7, alt 6"
+c02055,sh-1905-herder-3-5,alt,L1,ordinal,6,,,,Apr. 1250 (7. bzw. 6. Kreuzzug),leaf 138 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02056,sh-1905-herder-3-5,main,L2,ordinal,8,,,,starb dort an der Lagerseuche (8. Kreuzzug),leaf 138 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02057,sh-1905-herder-3-5,main,D,unnumbered,,,,,"eroberten 1219 Damiette, mußten es aber nach einer Niederlage bei Mansurah 1221 wieder aufgeben",leaf 138 (archive.org in-book search); whether a '5.' stands nearby was not confirmed,claim,full_text,2026-12-12,Claude,
+c02058,sh-1859-assmann-handbuch-2-2,main,C,ordinal,4,,,,Der vierte Kreuzzug 1204,"leaf 7 (archive.org in-book search), contents; heading '4. Der vierte Kreuzzug.' leaf 45",claim,full_text,2026-12-12,Claude,
+c02059,sh-1859-assmann-handbuch-2-2,main,D,ordinal,5,,,,Der fünfte Kreuzzug 1217 ff.,"leaf 7 (archive.org in-book search), contents",claim,full_text,2026-12-12,Claude,
+c02060,sh-1859-assmann-handbuch-2-2,main,F,ordinal,6,,,,Der sechste Kreuzzug 1228 fg.,"leaf 7 (archive.org in-book search), contents",claim,full_text,2026-12-12,Claude,
+c02061,sh-1859-assmann-handbuch-2-2,main,L1,ordinal,7,,,,Der siebente Kreuzzug (1248 — 1252),leaf 13 (archive.org in-book search); contents leaf 7 'Der siebente Kreuzzug 1248 ff.',claim,full_text,2026-12-12,Claude,
+c02062,sh-1859-assmann-handbuch-2-2,main,L2,ordinal,8,,,,Der achte Kreuzzug (1270),leaf 13 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02063,sh-1894-jaeger-weltgeschichte-2,main,E2,ordinal,2,,,,der zweite Kreuzzug nach der herkömmlichen Zählung (1147–49),leaf 298 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02064,sh-1894-jaeger-weltgeschichte-2,main,E3,ordinal,3,,,,Dieser dritte Kreuzzug (1188-1192),leaf 324 (archive.org in-book search),claim,full_text,2026-12-12,Claude,
+c02065,sh-1894-jaeger-weltgeschichte-2,main,C,ordinal,4,,,,Der vierte Kreuzzug.,"leaf 350 (archive.org in-book search), heading",claim,full_text,2026-12-12,Claude,
+c02066,sh-1894-jaeger-weltgeschichte-2,main,F,ordinal,5,,,,Dieser Kreuzzug — der fünfte nach der herkömmlichen Zählung — von einem Exkommunizierten unternommen,leaf 358 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02067,sh-1894-jaeger-weltgeschichte-2,main,L1,ordinal,6,,,,Sechster Kreuzzug.,"leaf 391 (archive.org in-book search), running head or side heading (OCR '2.' for the date)",claim,full_text,2026-12-12,Claude,
+c02068,sh-1894-jaeger-weltgeschichte-2,main,L2,ordinal,7,last,,,den siebenten und letzten Kreuzzug zu nennen pflegt (1270),leaf 392 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:statement_of_custom]
+c02069,sh-1903-weiss-weltgeschichte-5,main,C,ordinal,4,,,,Der vierte Kreuzzug ... der sogenannte vierte Kreuzzug,"leaf 488 (archive.org in-book search), heading and text",claim,full_text,2026-12-12,Claude,[Q:so-called]
+c02070,sh-1903-weiss-weltgeschichte-5,main,F,ordinal,5,,,,den Kreuzzug Friedrichs II. als den fünften ... bezeichnete,leaf 14 (archive.org in-book search); heading 'Der fünfte Kreuzzug' leaf 526,claim,full_text,2026-12-12,Claude,
+c02071,sh-1903-weiss-weltgeschichte-5,main,L1,ordinal,6,,,,die Kreuzzüge Ludwigs IX. aber als sechsten und siebenten,leaf 14 (archive.org in-book search); fts snippet 'Der sechste Kreuzzug 1248.',claim,full_text,2026-12-12,Claude,
+c02072,sh-1903-weiss-weltgeschichte-5,main,L2,ordinal,7,,,,die Kreuzzüge Ludwigs IX. aber als sechsten und siebenten,leaf 14 (archive.org in-book search); fts snippet 'Der siebente Kreuzzug. Palästina und Tunis',claim,full_text,2026-12-12,Claude,
+c02073,sh-1903-weiss-weltgeschichte-5,reported,L2,ordinal,8,,,,"die Bezeichnung als sechsten, siebenten und achten Kreuzzug ... längst allgemein aufgegeben",leaf 14 (archive.org in-book search),claim,full_text,2026-12-12,Claude,[Q:rejection] the count the author rejects; 'sechsten' presumably Frederick's
+c02074,sh-1891-roehricht-fuenfter-kreuzzug,main,D,ordinal,5,,,,Studien zur Geschichte des fünften Kreuzzuges,title (archive.org metadata); heading 'Der Kreuzzug des Königs Andreas II. von Ungarn (1217)' leaf 32 (archive.org in-book search),claim,contents,2026-12-12,Claude,
+c02075,sh-1833-bayerischer-elementarschueler,main,L1,ordinal,6,last,,,Den sechsten und letzten Kreuzzug führte 1248 Ludwig der Heilige,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02076,sh-1835-neuestes-conversationslexikon-4,main,L1,ordinal,6,last,,,der Heilige von Frankreich den sechsten und letzten Kreuzzug,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02077,sh-1856-geschichte-deutschen-volkes-katholiken,main,D,ordinal,5,,,,[fünfte Kreuzzug] ... Andreas II (1217),archive.org fts snippet (paraphrased highlight),claim,snippet,2026-12-12,Claude,
+c02078,sh-1856-geschichte-deutschen-volkes-katholiken,main,F,ordinal,6,,,,"Der sechste Kreuzzug, 1228 von dem",archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02079,sh-1895-sickenberger-deutsche-geschichte,main,D,ordinal,5,,,,Fünfter Kreuzzug 1217-1221,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02080,sh-1895-sickenberger-deutsche-geschichte,main,F,ordinal,6,,,,Der sechste Kreuzzug 1227–1229 war ein deutsches,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02081,sh-1871-essen-handbuechlein,main,F,ordinal,6,,,,Der sechste Kreuzzug fand Statt im Jahre 1228,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02082,sh-1880-corvin-held-weltgeschichte,main,F,ordinal,6,,,,Der sechste Kreuzzug. Noch vor Ablauf ...,archive.org fts snippet (Frederick II context),claim,snippet,2026-12-12,Claude,
+c02083,sh-1868-alzog-grundriss,main,L2,ordinal,7,last,,,unternimmt 1270 den siebenten und letzten Kreuzzug nach Tunis,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02084,sh-1889-absolutorialaufgaben-bayern-2,main,L1,ordinal,7,last,,,im Jahre 1248 den siebenten und letzten Kreuzzug unternommen,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02085,sh-1890-welter-hechelmann-auszug,main,L1,ordinal,6,,,,der sechste Kreuzzug (1248),archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02086,sh-1890-welter-hechelmann-auszug,main,L2,ordinal,7,,,,der siebente Kreuzzug (1270),archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02087,sh-1793-dialogen-vater-sohn,main,L1,ordinal,7,,,,dieser gottselige Monarch den siebenten und achten Kreuzzug,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02088,sh-1793-dialogen-vater-sohn,main,L2,ordinal,8,,,,dieser gottselige Monarch den siebenten und achten Kreuzzug,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
+c02089,sh-1792-raff-geschichte,main,L2,ordinal,6,last,,,Im Jahr 1270 unternahm er den sechsten und letzten Kreuzzug,archive.org fts snippet,claim,snippet,2026-12-12,Claude,
