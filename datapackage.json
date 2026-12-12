@@ -194,6 +194,8 @@
        "strand_b_fr_1800_1842",
        "strand_b_de_1780_1860",
        "strand_c_sweep",
+       "strand_c_gallica",
+       "michaud_editions",
        "strand_d_en",
        "panel_1770_1930",
        "school_series",
@@ -438,7 +440,8 @@
        "panel",
        "strand_c",
        "strand_e",
-       "strand_f"
+       "strand_f",
+       "michaud_editions"
       ]
      },
      {

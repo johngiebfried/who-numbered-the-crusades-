@@ -2,6 +2,17 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-12 — Gallica sweep and Michaud's editions entered; warnings triaged
+
+`notes/findings/2026-12-12-gallica-sweep.md`, `notes/findings/2026-12-04-michaud-editions.md`. Scripts `scripts/add_gallica_michaud_2026_12_12.py` and `scripts/fix_warnings_2026_12_12.py`. 19 new works, 66 new claims; 536 works, 1,646 claims; 0 errors, 179 warnings (from 269).
+
+1. **Gallica (Strand C):** Grillet 1788, Condillac 1782, Ségur 1821–22 (Moréri type); Koch 1807 and 1814 (Koch seven); Sismondi 1807 (D 5 *reported*) and *Histoire des Français* VI (C 4, D 5; volume date 1823? unchecked); Goffaux 1807 (Hénault six); Méhégan 1766 and Masson 1804, the Albigensian-fifth seven (new; `other`). "Desmichels first" holds on Gallica too.
+2. **Strand E redates:** Hénault's six is in the 1744 first edition; Millot's C 4, L1 5 and the Fleury quotation are in the 1768 first edition; Gallica's Fleury t. XVIII is a 1720 Paris reissue (1716 Brussels stays earliest). Trévoux 1704 has the total of eight but not the list (added 1704–28). Furetière 1690 confirmed on the image: no total.
+3. **Jurieu 1685** (*Préjugés légitimes*): a bare total of eight, four years before Moréri's article. Coded `total` 8, main count, `[R:slots=none]`. The sweep note called it the original of the English Jurieu (1687); it is a different book, corrected.
+4. **Mamerot 1518** (Le Noir print): table of chapters on page images, no ordinals. Negative row; FS33 partial.
+5. **Michaud:** rows for the 1822 first edition (H6 4, C 5, D+F+B 6, L1 7, L2 8; leaf locators in vols. 4 and 7), the 1849 Furne–Jouvet apparatus (H6 4, C 5, CH+D 6, F+B 7, L1+L2+E 8; body text as `alt`) and the German translation of 1831 (H6 4, C 5). Locators added to the Robson 1852 and Mame 1886 claims. `1811-joseph-francois-michaud`'s F 7 is not supported by any Michaud text (noted on the row and claim; not deleted).
+6. **Warnings:** mechanical fixes only (title_page_checked blank → `no`, 74; off-vocabulary genres mapped, 11; highest_ordinal text, 3; tradition, 1; enumerates, 1). Left, needing judgement: `enumerates` blank (76), `genre` blank (62), `signature_match` 'yes'/'partial' (9), `enumerates` yes/partial with only a total (4: Trévoux 1740, Bouillet 1847, 1851, Hübner 1708), Dezobry n.d. `year_sort` (1); and two structural ones (reasons.expeditions_affected free text, 13; strand_b_frame.first_year free text, 14).
+
 ## 2026-12-09 (sixth part) — Strand F, Session 6 (medieval vocabulary lead)
 
 `notes/findings/2026-12-09-strand-f-session-6.md`. Script `scripts/add_strand_f_2026_12_09f.py` (logs and frame notes only). No new works or claims.

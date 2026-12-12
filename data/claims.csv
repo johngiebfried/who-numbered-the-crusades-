@@ -138,7 +138,7 @@ c00136,sb-de-1810-schneller-weltgeschichte,main,C,ordinal,5,,,,,,work,snippet,20
 c00137,1811-joseph-francois-michaud,main,H6,ordinal,4,,,,,,work,contents,,,
 c00138,1811-joseph-francois-michaud,main,C,ordinal,5,,,,,,work,contents,,,
 c00139,1811-joseph-francois-michaud,main,D,ordinal,6,,,,,,work,contents,,,
-c00140,1811-joseph-francois-michaud,main,F,ordinal,7,,,,,,work,contents,,,
+c00140,1811-joseph-francois-michaud,main,F,ordinal,7,,,,,,work,contents,,,[2026-12-12] Not supported: the 1822 text has Frederick II inside the Sixth (see 1822-michaud-histoire-croisades).
 c00141,1812-edward-gibbon-trans-guizot,main,C,ordinal,4,,,,,,work,contents,,,
 c00142,1812-edward-gibbon-trans-guizot,main,D,ordinal,5,,,,,,work,contents,,,
 c00143,sa-1815-eb5,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
@@ -488,11 +488,11 @@ c00486,sd-1851-greene-middle-ages,main,L1,ordinal,7,,,,Seventh crusade undertake
 c00487,sd-1851-greene-middle-ages,main,L2,ordinal,8,,,,Eighth crusade in Africa. — Death of St. Lewis under the walls of Tunis,chapter summary (archive.org historygeography00gree),claim,full_text,2026-12-02,Claude,
 c00488,sd2-1851-colquhoun-civil-law,main,E,absent,,,,,,,work,snippet,2026-11-28,,v1 strand_d2 edward_status=absent
 c00489,sd2-1851-colquhoun-civil-law,main,,ordinal,9,,,crusade projected at the Second Council of Lyons (1274),The ninth Crusade was determined on in the second Council at Lyons,,claim,snippet,2026-11-28,,
-c00490,1852-michaud-trans-william-robson,main,H6,ordinal,4,,,,,,work,contents,2026-11-28,,
+c00490,1852-michaud-trans-william-robson,main,H6,ordinal,4,,,,"The Fourth Crusade, a.d. 1195-1198","vol. 2 (historycrusades02michgoog), contents/index leaf 506",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00491,1852-michaud-trans-william-robson,main,C,ordinal,5,,,,,,work,contents,2026-11-28,,
-c00492,1852-michaud-trans-william-robson,main,D,ordinal,6,,,,,,work,contents,2026-11-28,,
-c00493,1852-michaud-trans-william-robson,main,L1,ordinal,7,,,,,,work,contents,2026-11-28,,
-c00494,1852-michaud-trans-william-robson,main,L2,ordinal,8,,E,,,,work,contents,2026-11-28,,
+c00492,1852-michaud-trans-william-robson,main,D,ordinal,6,,,,"Andrew II., king of Hungary, engages in the sixth crusade, ii. 217, 224","vol. 2, index leaf 496",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00493,1852-michaud-trans-william-robson,main,L1,ordinal,7,,,,"The Seventh Crusade, a.d. 1242-1245","vol. 2, contents/index leaf 507",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00494,1852-michaud-trans-william-robson,main,L2,ordinal,8,,E,,"The Eighth Crusade, a.d. 1255-1270","vol. 2, contents/index leaf 508",claim,contents,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00495,1852-michaud-trans-william-robson,main,E,ordinal,8,,L2,,,,work,contents,2026-11-28,,
 c00496,1853-fernando-de-castro,main,D,ordinal,5,,,,,,work,snippet,,,
 c00497,1853-georg-weber,main,C,ordinal,4,,,,,,work,full_text,,,
@@ -838,12 +838,12 @@ c00836,1886-carl-ploetz,main,L1,ordinal,6,,,,,,work,snippet,,,
 c00837,1886-jules-roland,main,L1,ordinal,7,,,,,,work,snippet,,,
 c00838,1886-jules-roland,main,L2,ordinal,8,,,,,,work,snippet,,,
 c00839,1886-konstantinos-paparrigopoulos,main,C,ordinal,4,,,,,,work,snippet,,,
-c00840,sb-1886-michaud-poujoulat-abrege,main,H6,ordinal,4,,,,,,work,full_text,2026-11-13,,
+c00840,sb-1886-michaud-poujoulat-abrege,main,H6,ordinal,4,,,,Chap. XVIII. — Quatrième croisade. — Prédication de la croisade en Allemagne,chapter head leaf 208; table leaf 432,claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00841,sb-1886-michaud-poujoulat-abrege,main,C,ordinal,5,,,,,,work,full_text,2026-11-13,,
-c00842,sb-1886-michaud-poujoulat-abrege,main,D,ordinal,6,,F;B,,,,work,full_text,2026-11-13,,
-c00843,sb-1886-michaud-poujoulat-abrege,main,F,ordinal,6,,D;B,,,,work,full_text,2026-11-13,,
-c00844,sb-1886-michaud-poujoulat-abrege,main,B,ordinal,6,,D;F,,,,work,full_text,2026-11-13,,
-c00845,sb-1886-michaud-poujoulat-abrege,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
+c00842,sb-1886-michaud-poujoulat-abrege,main,D,ordinal,6,,F;B,,"Commencement de la sixième croisade. — Expédition d'André II, roi de Hongrie","ch. XXIV, leaf 250; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00843,sb-1886-michaud-poujoulat-abrege,main,F,ordinal,6,,D;B,,Chap. XXVII. — Suite de la sixième croisade. — Préparatifs de Frédéric II,"ch. XXVII, leaf 271; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00844,sb-1886-michaud-poujoulat-abrege,main,B,ordinal,6,,D;F,,Chap. XXVIII. — Fin de la sixième croisade. — Expédition de Thibault,ch. XXVIII; table leaf 432,claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
+c00845,sb-1886-michaud-poujoulat-abrege,main,L1,ordinal,7,,,,CONCILE DE LYON ET DÉPOSITION DE FRÉDÉRIC II — SEPTIÈME CROISADE,"ch. XXIX, leaf 285; table leaf 432",claim,full_text,2026-12-12,Claude,[2026-12-12] locator from archive.org in-book search
 c00846,sb-1886-michaud-poujoulat-abrege,main,L2,ordinal,8,,,,Huitième croisade. — Seconde expédition de saint Louis.,,claim,full_text,2026-11-13,,v1 stated_count: 8 (headings)
 c00847,sd2-1886-stubbs-lectures,main,C,ordinal,4,,,,,,work,full_text,2026-11-28,,
 c00848,sd2-1886-stubbs-lectures,main,D,ordinal,5,,,,,,work,full_text,2026-11-28,,
@@ -1579,3 +1579,69 @@ c01578,sf-1578-lonicer-chronicorum-turcicorum,main,H6,ordinal,4,,,,"Fuitque haec
 c01579,sf-1578-lonicer-chronicorum-turcicorum,main,D,ordinal,5,,,,"Quinta expeditio incidit in annum Christi millesimum, ducentesimum decimum octauum",leaf 272,claim,full_text,2026-12-09,Claude,Ludwig of Bavaria and the Count Palatine; Frederick II (1229) and Louis IX (1249) follow unnumbered; no page number printed on leaf 272 (image)
 c01580,sf-1855-rhgf21-majus-chronicon-lemovicense,main,L1,ordinal,1,,,Louis IX's first crossing (1248),De PRIMO PASSAGIO. - M.CC.XLVIII.,p. 766 (leaf 858),claim,full_text,2026-12-09,Claude,"rubric; counts Louis's own passages; medieval layer, f_medieval"
 c01581,sf-1855-rhgf21-majus-chronicon-lemovicense,main,L2,ordinal,2,,,Louis IX's second crossing (1270),De SECUNDO PASSAGIO. - Anno Domini M.CC.LXX,p. 775 (leaf 867),claim,full_text,2026-12-09,Claude,"rubric, absent from codex D; the page image reads LXX where the OCR has LXIX"
+c01582,sc-1788-grillet-elements-chronologie,main,C,ordinal,5,,,,,Gallica texteBrut; phrase and page not transcribed,claim,full_text,2026-12-12,Claude,1202
+c01583,sc-1788-grillet-elements-chronologie,main,L1,ordinal,7,,,,,Gallica texteBrut; phrase and page not transcribed,claim,full_text,2026-12-12,Claude,
+c01584,sc-1788-grillet-elements-chronologie,main,L2,ordinal,8,,,,,Gallica texteBrut; phrase and page not transcribed,claim,full_text,2026-12-12,Claude,
+c01585,sc-1807-koch-tableau-t1,main,C,ordinal,4,,,,Quatrième grande croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01586,sc-1807-koch-tableau-t1,main,D,ordinal,5,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"1217, under Andrew II"
+c01587,sc-1807-koch-tableau-t1,main,F,ordinal,6,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,1228
+c01588,sc-1807-koch-tableau-t1,main,L1,ordinal,7,last,,,septième et dernière croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01589,sc-1807-koch-tableau-t1,main,L2,unnumbered,,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,Tunis not numbered
+c01590,sc-1814-koch-tableau-t1,main,C,ordinal,4,,,,,as the 1807 text,claim,full_text,2026-12-12,Claude,coded from the sweep note: 'the same' as 1807
+c01591,sc-1814-koch-tableau-t1,main,D,ordinal,5,,,,,as the 1807 text,claim,full_text,2026-12-12,Claude,coded from the sweep note: 'the same' as 1807
+c01592,sc-1814-koch-tableau-t1,main,F,ordinal,6,,,,,as the 1807 text,claim,full_text,2026-12-12,Claude,coded from the sweep note: 'the same' as 1807
+c01593,sc-1814-koch-tableau-t1,main,L1,ordinal,7,last,,,septième et dernière grande croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01594,sc-1807-sismondi-republiques-t2,main,C,ordinal,4,,,,quatrième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01595,sc-1807-sismondi-republiques-t2,reported,D,ordinal,5,,,,quelques historiens appellent cinquième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,attributed to others; Sismondi's own count gives D no number here
+c01596,sc-1823-sismondi-histoire-francais-t6,main,C,ordinal,4,,,,quatrième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01597,sc-1823-sismondi-histoire-francais-t6,main,D,ordinal,5,,,,cinquième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,1217-21
+c01598,sc-1807-goffaux-epoques,main,C,ordinal,4,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01599,sc-1807-goffaux-epoques,main,L1,ordinal,5,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01600,sc-1807-goffaux-epoques,main,L2,ordinal,6,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01601,sc-1782-condillac-cours-etude-t9,main,H6,ordinal,4,,,,quatrième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"1195, under Henry VI"
+c01602,sc-1782-condillac-cours-etude-t9,main,C,ordinal,5,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,1201/02
+c01603,sc-1821-segur-histoire-universelle-t9,main,C,ordinal,5,,,,dans l'année 1202 on vit se former la cinquième croisade,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,
+c01604,sc-1766-mehegan-tableau-t1,main,,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",CINQUIEME CROISADE,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:target=heretics] the crusade against heretics numbered in the eastern series
+c01605,sc-1766-mehegan-tableau-t1,main,D,ordinal,6,,,,SIXIEME CROISADE,"running head, page not recorded",claim,full_text,2026-12-12,Claude,Damietta under the cardinal legate
+c01606,sc-1766-mehegan-tableau-t1,main,L1,ordinal,7,last,L2,,SEPTIEME ET DERNIERE Croisade,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2] Tunis folded into the seventh
+c01607,sc-1766-mehegan-tableau-t1,main,L2,ordinal,7,last,L1,,SEPTIEME ET DERNIERE Croisade,"running head, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2]
+c01608,sc-1804-masson-encyclopedie-enfans,main,,ordinal,5,,,"Albigensian crusade (from 1209), against the Patarins / Cathars",,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,"[R:target=heretics] Méhégan's scheme in his words; the fourth (1202-04) is implied, not coded"
+c01609,sc-1804-masson-encyclopedie-enfans,main,D,ordinal,6,,,,,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,Andrew II and John of Brienne at Damietta
+c01610,sc-1804-masson-encyclopedie-enfans,main,L1,ordinal,7,last,L2,,la dernière ... la septième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2] both of Louis IX's expeditions together
+c01611,sc-1804-masson-encyclopedie-enfans,main,L2,ordinal,7,last,L1,,la dernière ... la septième,"Gallica texteBrut, page not recorded",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2]
+c01612,se-1744-henault-abrege-1st,main,E3,ordinal,3,,,,Philippe & Richard s'embarquent aussi pour la troisiéme Croisade,p. 104 (1189-90),claim,full_text,2026-12-12,Claude,
+c01613,se-1744-henault-abrege-1st,main,C,ordinal,4,,,,"Quatriéme Croisade; Thibaud Comte de Champagne, [Baudouin] Comte de Flandre ... vont à Constantinople",p. 106 (1204-05),claim,full_text,2026-12-12,Claude,
+c01614,se-1744-henault-abrege-1st,main,L1,ordinal,5,,,,Cinquiéme Croisade. S. Louis part pour la Terre sainte,p. 116 (1248),claim,full_text,2026-12-12,Claude,
+c01615,se-1744-henault-abrege-1st,main,L2,ordinal,6,last,,,Sixiéme & derniere Croisade,p. 118 (1269-70),claim,full_text,2026-12-12,Claude,
+c01616,se-1768-millot-elemens-france-1st,main,C,ordinal,4,,,,une quatrieme croisade,"t. I, 1202; margin 'Quatrième croisade. 1202'",claim,full_text,2026-12-12,Claude,
+c01617,se-1768-millot-elemens-france-1st,main,L1,ordinal,5,,,,Cinquieme croisade,"t. I, 1248",claim,full_text,2026-12-12,Claude,
+c01618,se-1768-millot-elemens-france-1st,main,L2,unnumbered,,,,,Ainsi finirent ces croisades,"t. I, 1270",claim,full_text,2026-12-12,Claude,
+c01619,se-1720-fleury-he-t18-paris,main,E1,ordinal,1,,,,la premiere Croisade,discourse on the crusades,claim,full_text,2026-12-12,Claude,
+c01620,se-1720-fleury-he-t18-paris,main,E2,ordinal,2,,,,la seconde Croisade,discourse on the crusades,claim,full_text,2026-12-12,Claude,
+c01621,se-1720-fleury-he-t18-paris,main,C,ordinal,4,,,,ce qui arriva cinquante ans après à la quatriéme Croisade ... celle où les François entraînez par les Venitiens allèrent d'abord attaquer Zara,discourse on the crusades,claim,full_text,2026-12-12,Claude,
+c01622,se-1720-fleury-he-t18-paris,main,L2,unnumbered,,last,,,La dernière Croisade qui eut son exécution fut celle où mourut S. Louis,discourse on the crusades,claim,full_text,2026-12-12,Claude,
+c01623,se-1704-trevoux,main,,total,8,,,,On compte 8. Croisades,"s.v. CROISADE, Gallica view f551",claim,full_text,2026-12-12,Claude,[R:slots=none] total without a list
+c01624,se-1704-trevoux,main,E1,ordinal,1,,,,La premiere Croisade fut concluë au Concile tenu à Clermont l'an 1095. sous le Pape Urbain II.,"s.v. CROISADE, Gallica view f551",claim,full_text,2026-12-12,Claude,
+c01625,se-1685-jurieu-prejuges,main,,total,8,,,,Dans l'espace de deux cens ans on fit huit Croisades,partie 2; page not recovered (texteBrut),claim,full_text,2026-12-12,Claude,"[R:slots=none] bare total in a polemic, no list. The sweep note suggested count 'reported'; coded main because Jurieu states it in his own voice"
+c01626,1822-michaud-histoire-croisades,main,H6,ordinal,4,,,,Quatrième Croisade.,"vol. 7 (Bibliographie), leaf 46; also leaf 351 note 'la quatrième croisade sous Henri VI'",claim,full_text,2026-12-12,Claude,
+c01627,1822-michaud-histoire-croisades,main,C,ordinal,5,,,,Cinquième Croisade.,"vol. 7 (Bibliographie), leaf 52",claim,full_text,2026-12-12,Claude,
+c01628,1822-michaud-histoire-croisades,main,D,ordinal,6,,F;B,,Sixième Croisade. — Expédition du roi de Hongrie. — Prise de Damiette.,"vol. 7 (Bibliographie), leaf 62",claim,full_text,2026-12-12,Claude,"[R:comprises=D+F+B] 'cette sixième croisade, qui renferme un espace de près de trente ans' (body text of later editions)"
+c01629,1822-michaud-histoire-croisades,main,F,ordinal,6,,D;B,,"Expédition de Frédéric II, ou suite de la sixième Croisade.","vol. 7 (Bibliographie), leaf 73",claim,full_text,2026-12-12,Claude,[R:comprises=D+F+B]
+c01630,1822-michaud-histoire-croisades,main,B,ordinal,6,,D;F,,"Suite de la sixième Croisade. — Expédition de Thibaut, roi de Navarre","vol. 7 (Bibliographie), leaf 83",claim,full_text,2026-12-12,Claude,[R:comprises=D+F+B]
+c01631,1822-michaud-histoire-croisades,main,L1,ordinal,7,,,,SEPTIÈME CROISADE.,"vol. 4, leaf 15 (book heading; running head 'SEPTIÈME CROISADE. LIVRE XIII')",claim,full_text,2026-12-12,Claude,
+c01632,1822-michaud-histoire-croisades,main,L2,ordinal,8,,,,HUITIÈME CROISADE.,"vol. 4, leaf 341 (book heading; running head 'HUITIÈME CROISADE. LIVRE XV')",claim,full_text,2026-12-12,Claude,
+c01633,1822-michaud-histoire-croisades,aside,C,ordinal,6,,,,"cet empire latin, fondé par la sixième croisade","vol. 4, leaf 58",claim,full_text,2026-12-12,Claude,slip: Michaud's own count makes 1202-04 the fifth; Robson keeps it ('the empire founded by the sixth crusade')
+c01634,1849-michaud-furne-jouvet,main,H6,ordinal,4,,,,"Quatrième croisade, prêchée par Célestin III, II, 181","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,
+c01635,1849-michaud-furne-jouvet,main,C,ordinal,5,,,,"Cinquième croisade, provoquée par le pape Innocent III, II, 209","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,
+c01636,1849-michaud-furne-jouvet,main,CH,ordinal,6,,D,,"Sixième croisade : réunion de cinquante mille enfants, II, 358","vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,[R:comprises=CH+D]
+c01637,1849-michaud-furne-jouvet,main,D,ordinal,6,,CH,,Sixième croisade : réunion de cinquante mille enfants ... Damiette,"vol. 4, index, leaf 477",claim,full_text,2026-12-12,Claude,[R:comprises=CH+D]
+c01638,1849-michaud-furne-jouvet,main,F,ordinal,7,,B,,"Septième croisade : Frédéric II, III, 1 et suiv.","vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=F+B]
+c01639,1849-michaud-furne-jouvet,main,B,ordinal,7,,F,,Septième croisade : Frédéric II ... Thibaut,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=F+B] Barons placed by the 4 Dec reading of the editor's summaries
+c01640,1849-michaud-furne-jouvet,main,L1,ordinal,8,,L2;E,,"Huitième CROISADE : concile de Lyon, III, 74 ... Louis IX prend la croix","vol. 4, index, leaf 478; vol. 3 leaf 61, Livre XIV heading 'Première croisade de saint Louis ... Huitième croisade'",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
+c01641,1849-michaud-furne-jouvet,main,L2,ordinal,8,,L1;E,,Huitième croisade : ... seconde croisade de saint Louis,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
+c01642,1849-michaud-furne-jouvet,main,E,ordinal,8,,L1;L2,,Huitième croisade : ... arrivée du prince Édouard,"vol. 4, index, leaf 478",claim,full_text,2026-12-12,Claude,[R:comprises=L1+L2+E]
+c01643,1849-michaud-furne-jouvet,alt,D,ordinal,6,,F;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,"Michaud's body text, contradicted by the editor's apparatus"
+c01644,1849-michaud-furne-jouvet,alt,F,ordinal,6,,D;B,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,
+c01645,1849-michaud-furne-jouvet,alt,B,ordinal,6,,D;F,,"cette sixième croisade, qui renferme un espace de près de trente ans","vol. 3, leaf 54",claim,full_text,2026-12-12,Claude,
+c01646,1831-michaud-ungewitter-de,main,H6,ordinal,4,,,,"Der vierte Kreuzzug, den wir eben berichten wollen","vol. 3, leaf 212",claim,full_text,2026-12-12,Claude,
+c01647,1831-michaud-ungewitter-de,main,C,ordinal,5,,,,,not recorded (seen 4 Dec),claim,full_text,2026-12-12,Claude,
