@@ -1,6 +1,6 @@
 # Who Numbered the Crusades? Interim conclusions
 
-28 November 2026. Status report on the project as of commit `86789f8` (branch `window-1820-23`, PR #5). It draws on the 2022 manuscript, every findings note in `notes/findings/` and the Claude project, the research and decisions logs, the earlier conversations in the project, and the data in `data/`. It replaces no earlier note; it is the place to start.
+28 November 2026. Status report on the project as of commit `86789f8` (branch `window-1820-23`, PR #5). It draws on the 2022 manuscript, every findings note in `notes/findings/` and the Claude project, the research and decisions logs, the earlier conversations in the project, and the data in `data/`. It replaces no earlier note; it is the place to start. Updated the evening of 28 November with the English pass, Strand D2 (`notes/findings/2026-11-strand-d2-english.md`, branch `strand-d2-english`, PR #6): sections 1, 2.2, 3.4, 4.2, 4.4, 6.1 (one note), 7.9, 7.13, 8.5, 8.7, 9.3, 9.4 and Appendix A. The counts in section 6 are otherwise those of the morning.
 
 **Evidence grades used throughout.** **Firm**: read at full text, wording quoted, edition identified, and where it matters more than one witness. **Probable**: the reading is sound but one link is inference or one document is unread. **Provisional**: read only in OCR search hits or snippets, or from one witness whose title page is unchecked. **Open**: not researched, or researched without result. Every claim of priority below means "attested in," never "invented by."
 
@@ -28,7 +28,7 @@ The modern one-to-eight sequence of crusades (1202–04 fourth, Damietta fifth, 
 
 The eight was not made from nothing. Its total, eight crusades with Tunis "huitième et dernière," is a dictionary convention reaching back to Moréri (by 1689) and Basnage's Furetière (1701). Its fourth to seventh slots are printed in Christoph Wilhelm Koch's *Tableau des révolutions de l'Europe* (1771), which counts "proprement sept." Desmichels's scheme is Koch's seven plus the dictionaries' numbered eighth.
 
-Outside France the eight was imported, late and unevenly. English had no count of its own and carried at least five imported ones side by side until Bréhier's *Catholic Encyclopedia* article (1908) and Barker's Britannica article (1911) fixed the French eight in English reference books. German schoolbooks kept a Frederick-fifth seven from 1834 to at least 1860, and German Wikipedia still does; that seven is itself attested first in Paris, in Desmichels's 1820 outline. Wikipedia's first English article (2001) carries Bréhier's dates.
+Outside France the eight was imported, late and unevenly. English carried at least five imported counts side by side, and combined their slots into two nines of its own, until Bréhier's *Catholic Encyclopedia* article (1908) and Barker's Britannica article (1911) fixed the French eight in English reference books. In English the 1202–04 fourth was always the majority; the Henry VI fourth was a counter-current in a few long-lived series that died out, and Barker ended it in the Britannica after its decline. German schoolbooks kept a Frederick-fifth seven from 1834 to at least 1860, and German Wikipedia still does; that seven is itself attested first in Paris, in Desmichels's 1820 outline. Wikipedia's first English article (2001) carries Bréhier's dates.
 
 The 2022 paper's answer (Mombert, 1894, perhaps a "simultaneous creation" of English popular historians) fails by seventy-two years and by a country. Its central moral survives in a sharper form: the numbers were made by people who wrote for students and general readers, not by crusade historians, who received the numbers and then spent a century disowning them.
 
@@ -50,12 +50,12 @@ There was no study of crusade numbering as such before this project, and a multi
 
 Scholars have complained about the numbers for as long as the modern eight has existed in English:
 
-- **W. B. Stevenson**, *The Crusaders in the East* (Cambridge, 1907), p. 3: the crusades "have been numbered as if they were a series, well-defined and easily counted," eight bands chosen "on no clear principle." He then put the numbers he used in quotation marks and stopped after the fifth.
+- **W. B. Stevenson**, *The Crusaders in the East* (Cambridge, 1907), p. 3: the crusades "have been numbered as if they were a series, well-defined and easily counted," eight bands chosen "on no clear principle." He then put the numbers he used, through the eighth, in quotation marks (Strand D2; the earlier reading that he stopped after the fifth was wrong).
 - **Louis Bréhier**, "Crusades," *Catholic Encyclopedia*, vol. 4 (New York, 1908): "It has been customary to describe the Crusades as eight in number … This division is arbitrary."
 - **Hans Eberhard Mayer**, *Geschichte der Kreuzzüge* (1965): the numbering "lacks all consistency" (as rendered in the English translation).
 - Further disowning phrases collected in `data/reasons/reasons.csv` run from the *New International Encyclopaedia* (1902, "unanimous consent" only for the first four) to Laiou and Mottahedeh (2001, the numbering "differs widely").
 
-The field's working convention since at least Runciman (vol. 3, 1954) is to number only the First to Fifth and to name the rest by leader, place or date. The paper describes that convention; the project has confirmed it as a specialists' habit (section 7.10).
+The field's working convention since at least Runciman (vol. 3, 1954) is to number only the First to Fifth and to name the rest by leader, place or date. The paper describes that convention; the project has confirmed it as a specialists' habit and dated it in English to the 1890s (section 7.13).
 
 ### 2.3 Claims in circulation
 
@@ -110,8 +110,8 @@ The paper surveyed English-language histories of the crusades, found through a u
 The fact-check of 8 November 2026 (`findings-2026-11-review.md`) and the conclusions audit of 14 November (`conclusions-audit-2026-11.md`, section 2) scored twenty-two of the paper's claims: **4 stand, 9 stand in part or with correction, 7 fail, 2 untested.** The failures are the paper's answer to its title (Mombert), its geography (England), its mechanism (popular histories), and its chronology (1894). Later sessions moved three verdicts further:
 
 - **Claim 11 (Mombert first).** The complete scheme is attested seventy-two years earlier, in Paris (Desmichels, registered December 1822).
-- **Claims 7 and 13 (English popular histories).** English had no count of its own; the modern eight entered English in 1851 as a translated French schoolbook. The "popular" moral survives only if "popular" means school and reference books, not narrative histories.
-- **Claim 10 (Edward as Ninth).** Edward alone as "Ninth Crusade" is attested before Wikipedia, in Scott-Giles (1979) and Toropov (2002); earlier English ninths are Tunis, or Tunis and Edward together (Russell 1831, Perry 1840, Milner 1847).
+- **Claims 7 and 13 (English popular histories).** English made no count from scratch: it imported five and combined their slots into two nines; the modern eight entered English in 1851 as a translated French schoolbook. The "popular" moral survives only if "popular" means school and reference books, not narrative histories.
+- **Claim 10 (Edward as Ninth).** Edward's crusade alone as "the ninth" is attested from Masonic lore (1857), English national histories (G. W. Cox 1887), the EETS *Godeffroy* (1893) and Parry (1920), then Scott-Giles (1979) and Toropov (2002); the commoner English ninth holds Tunis and Edward together (Russell 1831 to the county atlases of 1936). The modern split, Tunis eighth and Edward ninth, was not found before 1945 (Strand D2).
 
 What stands from the paper: its table, where checked; Stevenson as the first complaint; the observation that popular narrative histories are the least standardized genre of all; Barker's article as the canonizing English text; the shape of the moral. The paper's observation that none of Mombert, Ludlow and Barker cites a source with the scheme is correct and becomes evidence: the scheme lived in books gentleman historians did not cite.
 
@@ -137,7 +137,7 @@ Every count in the corpus has to answer the same handful of questions. The answe
 | **Is Frederick II counted on his own?** | Sixth on his own: Koch, the modern eight. Inside a long sixth (1213–44) with Damietta and the Barons: Moréri. Unnumbered: Gibbon. Refused as no crusade: Lévi Alvarès (1835). Seventh: Michaud, Rees (c. 1808). | Wikipedia's German editors made Damietta and Frederick one Fifth in 2007; Polish Wikipedia leaves Frederick out. |
 | **Is the Barons' Crusade (1239–41) numbered?** | Sixth: Proctor (printed 1854), the *American Cyclopaedia* (1873), Swinton (1874), Larousse (1869, as Gregory IX's crusade). Seventh: Mills. Folded into another number: Moréri, Bréhier (1908, "1239 under the sixth"). Unnumbered: the modern eight. | English Wikipedia had no article on it until 2016; no edition has ever numbered it. |
 | **Are Louis IX's two crusades seventh and eighth, or sixth and seventh?** | Seventh and eighth: Moréri, the modern eight. Sixth and seventh: Gibbon, the German seven. Seventh "and last" (Tunis unnumbered): Koch, Schöll, Saigey, Lamp. | Tunis as "huitième et dernière" is the French dictionary tradition's contribution to the modern eight. |
-| **Is Edward (1271–72) part of the eighth, or a ninth?** | Inside the last: Mills ("the Last Crusade"), Barker (probably; flagged). A ninth for Tunis, with or without Edward: Rees (c. 1808), Russell (1831, "Louis IX. and Edward I."), Perry (1840), Milner (1847), Cox (1874), EB9 (1877). Alone as Ninth: Scott-Giles (1979), Toropov (2002), English Wikipedia 2003–19. | English Wikipedia renamed "Ninth Crusade" to "Lord Edward's crusade" on 17 November 2019. |
+| **Is Edward (1271–72) part of the eighth, or a ninth?** | Inside the last: Mills ("the Last Crusade"), Myers (1885), Langer (1940). Named and excluded: Barker (1911). A ninth for Tunis, with or without Edward: Rees (c. 1808), Russell (1831, "Louis IX. and Edward I."), Perry (1865), Milner (1847), Cox (1874), EB9 (1877), the county atlases to 1936. Edward alone as the ninth: Masonic lore (1857), G. W. Cox (1887), the EETS *Godeffroy* (1893), Parry (1920), Outhwaite (1935), Scott-Giles (1979), Toropov (2002), English Wikipedia 2003–19. | English Wikipedia renamed "Ninth Crusade" to "Lord Edward's crusade" on 17 November 2019. |
 | **How many in all?** | Six (Pasquier; German encyclopedias), seven (Koch, Gibbon, German schoolbooks, German Wikipedia), eight (Moréri, the modern eight, Larousse's own eight), nine (Rees, Mills, Michaud's English followers, Cox, Wikipedia 2003–19), more (Fuller's thirteen voyages; Carion and Bullinger's twelve). | A stated total is not a scheme: "On compte huit croisades" described the Moréri eight for 140 years before it described the modern one. |
 | **What comes before and after?** | The People's Crusade and the Crusade of 1101 (Orderic Vitalis calls the 1107 expedition the "third"); the Children's Crusade (Schneller's sixth, 1810); Alexandria 1365 (Spanish Wikipedia's "Décima cruzada"); Nicopolis ("the last crusade"); the Hussite crusades (numbered four in Czech). | Wikipedia numbers the Swedish crusades First to Third while refusing numbers to the Levant's unnumbered expeditions. |
 
@@ -159,12 +159,14 @@ The codebook names fifteen scheme families. The ones that matter:
 |---|---|---|---|
 | `moreri_eight` | H6 4, C 5, D+F(+B) 6, L1 7, L2 8 | Moréri, by 1689 | Haydn, 1910 (Henry VI fourth to 1915) |
 | Koch's seven (not a separate code; coded `near_modern`) | C 4, D 5, F 6, L1 7 "et dernière" | Koch, 1771 | Lamp, 1839 |
-| `gibbon_seven` | C 4, D 5, L1 6, L2 7; F unnumbered | Gibbon, 1788 | Tout, 1899 |
-| `nine_F7` | H6 4, C 5, D 6, F 7, L1 8, L2 9 | Rees, c. 1808 | Michaud's English followers |
+| `gibbon_seven` | C 4, D 5, L1 6, L2 7; F unnumbered | Gibbon, 1788 | Tout, 1898 |
+| `nine_F7` | H6 4, C 5, D 6, F 7, L1 8, L2 9 | Rees, c. 1808 | Parker, 1915 |
+| `nine_H6` | H6 4, C 5, D+F 6, B 7, L1 8, L2(+E) 9 | Perry, 1865 (the ninth itself: Russell, 1831) | Historians' History, 1904–09 |
+| `nine_B7` | C 4, D 5, F 6, B 7, L1 8, L2 9 | Universal Self-Instructor, 1882 | Gay's, 1891 (the chronology chain to 1936) |
 | `frederick_fifth_seven` | C 4, F 5, L1 6, L2 7 | Desmichels and Trognon's Paris programme, 1820 | Americana 1953; Schaff reprint 1967; German Wikipedia today |
 | `modern_eight` | C 4, D 5, F 6, L1 7, L2 8 | Desmichels, registered Dec. 1822 | current |
 | `german_six` | D 4, F 5, L1 6 (C not counted) | Encyclopaedia Americana 1830 (from Brockhaus) | Schaefer's memorization tables, 1851–54 |
-| `barons_sixth` | C 4, D 5, B 6, L1 7, L2 8 | Proctor (d. 1842; printed 1854) | Swinton 1874 |
+| `barons_sixth` | C 4, D 5, B 6, L1 7, L2 8 | Proctor (1842) | Adams, 1883 (variant: Johnson's, 1893–99) |
 | `larousse_eight` | D 4, F 5, B 6, L1 7, L2 8 | Larousse, 1869 | — |
 
 `german_seven` was renamed `frederick_fifth_seven` on 27 November 2026 because the scheme is attested in Paris fourteen years before any German witness.
@@ -214,7 +216,7 @@ Reading was done in the built-in browser, because the workspace's shell reaches 
 
 ### 6.1 Print works (`data/works.csv`)
 
-**224 rows**, one per edition, translation or catalog read. 148 were read under the protocol (strands A, B, D and the panel) and 76 are legacy rows from the November review that no later strand re-read.
+**224 rows**, one per edition, translation or catalog read. 148 were read under the protocol (strands A, B, D and the panel) and 76 are legacy rows from the November review that no later strand re-read. (After Strand D2 that evening: 347 rows, 124 of them new English rows; 184 English rows of 1788–1945 carry D2 attributes in `data/strand_d2/attributes.csv`.)
 
 | Measure | Count |
 |---|---|
@@ -330,18 +332,25 @@ The French chain runs: Koch (1771) and the dictionary tradition → Desmichels (
 
 One flagged pattern: Bouchitté's manual (1836), the fourth edition of Desmichels's *Précis* (1834), Saigey's Koch-type chronology (1834), Bouillet's dictionary (1842) and Duruy's *Histoire du moyen âge* (1861) are all Hachette books. The modern eight was in Hachette's school list by 1834–36, and the *Complément*'s first director was a professor at Bouillet's collège. The route from the textbooks to Bouillet is short, but it is not documented.
 
-### 7.9 English had no count of its own and imported five. **Firm** for the pattern; individual rows mostly provisional.
+### 7.9 English imported five counts and combined them into two nines of its own. **Firm** for the pattern (Strand D2 full-text pass); individual rows mixed.
 
 Until about 1910 English books carried, side by side:
 - the **Moréri eight** from the French dictionaries (Chambers 1728; Britannica 1st–8th eds. to 1854; Haydn's *Dictionary of Dates* to 1910; W. F. Collier's Nelson school text c. 1860, copied into an American home-study course in 1909);
-- the **Michaud/Mills nine** (Mills 1820, with Henry VI fourth and "the Last Crusade" for Tunis and Edward; Mackay 1841; Milner 1847; Perry; Cox 1874; Britannica 9th ed. 1877);
-- **Gibbon's seven** (in the universities: Tout 1899);
-- the **German seven** by way of Brockhaus and translated German manuals (Encyclopaedia Americana 1830s–1953; Chambers's 1868–1926; Weber 1853; Ploetz 1883; Schaff 1907–67);
+- the **Michaud/Mills line** (Mills 1820, with Henry VI fourth and "the Last Crusade" for Tunis and Edward, an eight; then the nine of Townsend 1862, Perry 1865, Cox 1874 and the Britannica 9th ed. 1877, whose ninth holds Tunis and Edward and is first attested in Russell's *Palestine*, 1831; Mackay 1841 counts ten; Milner 1847 has Rees's nine with Frederick seventh);
+- **Gibbon's seven** (Chepmell 1857, the Student's Gibbon 1868, Gilbert's *The World* 1882, Tout 1898);
+- the **German counts**: the six of Brockhaus (Americana 1830, Collier's 1921) and the Frederick-fifth seven, first in English in Stebbing (Edinburgh, 1830), then the Penny Cyclopaedia 1837, Chambers's 1868–1926, Ploetz in translation 1883–1905 and Fisher 1885, the Americana from 1918, Schaff 1907–67;
 - the **modern eight**, entering through French schoolbooks in translation.
 
-The earliest English modern eight found is Greene's *History and Geography of the Middle Ages* (New York: Appleton, 1851), whose preface says it is taken from "a popular French work" with the sanction of the University; the text is Ambroise Rendu's part of Ansart and Rendu, translated ("The fifth and sixth crusades began in Germany"). The earliest British one is Beale's *Student's Textbook* (London, 1858), source unknown. Tainsh (1875), Gazeau (1878, a French Catholic textbook in translation), Steele (1883), Myers (1885, noting that counting Henry VI makes nine), the 1891 translation of Duruy, Mombert (1894) and Ludlow (1896) follow.
+The earliest English modern eight found is Greene's *History and Geography of the Middle Ages* (New York: Appleton, 1851), whose preface says it is taken from "a popular French work" with the sanction of the University; the text is Ambroise Rendu's part of Ansart and Rendu, translated ("The fifth and sixth crusades began in Germany"). The earliest British ones are Beale's *Student's Textbook* (London, 1858) and James White's *Eighteen Christian Centuries* (Edinburgh, 1858), sources unknown. Tainsh (1875), Gazeau (1878, a French Catholic textbook in translation), Steele (1883), Myers (1885, noting that counting Henry VI makes nine), the 1891 translation of Duruy, Mombert (1894) and Ludlow (1896) follow.
 
 Schools led and reference works lagged. American and British school texts had the eight from the 1850s; the major encyclopedias kept older schemes until Bréhier's *Catholic Encyclopedia* article (1908) and Barker's Britannica article (1911, reprinted to 1962). The *New International Encyclopaedia* (1917) still says only "the first four Crusades" carry numbers "by unanimous consent." The last Henry VI fourth found in English is an anti-Catholic tract of 1915; the German-derived seven outlasted it by half a century (Americana to 1953; Schaff's reprints to 1967).
+
+**Strand D2 (evening of 28 November)** read 184 English rows of 1788–1945 at full text or derived them from their slots, with full-text counts beside them. What it adds:
+
+- *The Fourth did not move; its rival died out.* In archive.org full text the 1202–04 fourth is the large majority in every decade; the Henry VI share of decided items peaks at 0.25 (1810s) and 0.19 (1850s, 1870s) and is 0.05 or less from the 1890s. The Henry VI fourth lived in a few series (Britannica 2nd–9th eds. and US reprints to 1902; Haydn 1866–1910; Mills and the Historians' History 1904–09; Robson's Michaud to 1900; Cox to 1901; Nelson's Collier; American Catholic schoolbooks). Only two series changed their fourth: the Britannica toward 1202–04 with Barker (1910–11), and Swinton toward Henry VI in his Canadian revision (1883), copied from EB9. Scholars (Hallam, Procter, Pears, Stubbs, Archer, Munro) and most schoolbooks wrote 1202–04 throughout. Barker canonized the outcome; he did not cause it.
+- *Gibbon was cited, not followed.* Of 42 rows that name him where it counts, 16 agree on every shared slot, mostly C 4 and D 5, which the modern eight shares. His sixth and seventh survive in a handful (Chepmell, the Student's Gibbon, Murray's 1869 printing of the chapters, Gilbert, Turner, Mosheim in Reid's edition).
+- *The Ninth had six referents before 1945*: Tunis with Edward (Russell 1831 to county atlases of 1936 and Newman's *Manual* to 1937), Tunis alone, Louis IX's first crusade (Mackay, W. C. Taylor, G. A. Smith, Blyth, the *Daily Express Encyclopaedia* 1934), Thibaut (the Americana table), Gregory X's projected crusade of 1274, and Edward alone. The Edward-alone ninth is attested from Masonic lore (1857, 1872), Lupton (1883), G. W. Cox's *Concise History of England* (1887), the EETS *Godeffroy* (1893) and Parry (1920): English writers telling Edward's story kept the ninth after the count that produced it had gone. The modern split (Tunis eighth, Edward ninth) was not found before 1945.
+- *National differences.* American reference works had the 1202–04 fourth by 1873, a generation before the Britannica; Canadian printings (Haydn, Collier, Swinton revised) kept the Henry VI fourth longest; Edinburgh firms printed both the old reference counts and three of the new ones early.
 
 ### 7.10 Germany kept a Frederick-fifth seven, which is not German in origin. **Firm** for the German schoolbooks; **probable** for the origin.
 
@@ -361,7 +370,7 @@ Of 28 explicit statements collected, those before 1900 report custom ("on compte
 
 ### 7.13 Specialists stopped at five; general usage did not. **Probable.**
 
-The stop after the Fifth is a specialists' habit, visible in descriptive chapter titles (Setton's *History*, vol. 2, 1962: "The Crusade of Frederick II," "The Crusades of Louis IX") and in Mayer's verdict. In general print there is no fall: in archive.org document counts, "Sixth Crusade" per "Fifth Crusade" drifts from 0.88 in the 1840s to 0.56 in the 2010s, while "Seventh Crusade" per "Fifth" rises from 0.32 to 0.81. The paper's "consensus since Runciman" holds for monographs and is the wrong description of usage at large.
+The stop after the Fifth is a specialists' habit, older than the paper thought: Oman (1898), Myers's *General History* (1889), Previté-Orton (1916; also 1937), Paetow (1917) and the *Cambridge Medieval History* (1926) number to the Fifth and then name by leader (Strand D2). It is visible later in descriptive chapter titles (Setton's *History*, vol. 2, 1962: "The Crusade of Frederick II," "The Crusades of Louis IX") and in Mayer's verdict. In general print there is no fall: in archive.org document counts, "Sixth Crusade" per "Fifth Crusade" drifts from 0.88 in the 1840s to 0.56 in the 2010s, while "Seventh Crusade" per "Fifth" rises from 0.32 to 0.81. The paper's "consensus since Runciman" holds for monographs and is the wrong description of usage at large.
 
 ### 7.14 Wikipedia inherited Bréhier's French eight and then went to nine and back. **Firm.**
 
@@ -407,10 +416,10 @@ Nothing read explains it. Candidate explanations, none tested: the 1821 split of
 - 71 rows are snippet-level, among them the whole Italian, Spanish, Greek and Dutch evidence and many legacy rows. 184 of 224 rows have no title-page check.
 - No second coder has checked any row; the protocol requires one on the bracket rows and a 10% sample of the panel.
 - Some quotations from the 13 November agent run passed through a summarizer (the *Petit Larousse* "quote" is a paraphrase of noisy OCR); the *Grande encyclopédie* year is recalled.
-- Two Edward cells are in conflict: EB9 (1877; the full-text read leaves Edward out of the ninth, the paper's table put him in) and Barker (1911; kept in the eighth, unconfirmed). See `data/reconciliation/conflicts.csv`.
+- The two Edward conflicts are resolved (Strand D2): EB9 (1877) puts Edward in the ninth with Tunis; Barker (1911; the 1923 book reprints the article) names Edward's expedition and excludes it from the numbering (`r29`). See `data/reconciliation/conflicts.csv`.
 - Kurts's sixth (1860) rests on OCR broken across columns.
 - Several rows are coded from translations (Koch via Crichton 1839; Duruy 1891) and are not evidence for the original's numbering.
-- 65 rows have no genre code and 18 enumerating rows have no slots.
+- 65 rows have no genre code and 22 enumerating rows have no slots (four of them Strand D2 rows whose ninth names no slot).
 - Legacy rows carry slots but no family code, so family counts in section 6 cover only protocol rows.
 
 ### 8.6 What the corpus can and cannot support
@@ -421,7 +430,7 @@ The early review rows came from string searches, which find only books that numb
 
 - Whether Saigey of Bouchitté's team is the J.-F. Saigey of the Koch-type *Traité de métrologie* (1834).
 - The source of the Stein atlas's five-count.
-- The Crimean War as a trigger for English reprinting: untested, and it cannot explain the origin (Bouillet is 1842, the war 1853–56).
+- The Crimean War as a trigger for English reprinting: tested in Strand D2. A cluster of English crusade titles falls in 1852–56 and the war was called "a sort of ninth Crusade" in 1855, but the books reprinted carry older counts. It explains reprinting, not numbering, and cannot explain the origin (Bouillet is 1842, the war 1853–56).
 - Barker as Smail's doctoral supervisor: unconfirmed.
 - Wikipedia coding: whether navigation boxes or main articles are authoritative, and whether asides ("sometimes counted as the Ninth") count. Both await the author's decision. The Library of Congress subject headings are unread, and the deleted English "Tenth Crusade" text cannot be checked without an administrator.
 
@@ -453,7 +462,7 @@ The early review rows came from string searches, which find only books that numb
 - **The Hachette hypothesis**: test whether Bouillet took the eight from his publisher's school list.
 - **Germany**: Strand A German (Brockhaus, Pierer, Meyer, Ersch-Gruber) at full text; a systematic schoolbook frame from GEI-Digital; the Catholic-before-Protestant prediction by confession.
 - **Italy**: Cantù's Turin editions of 1847–51 to date his switch.
-- **English**: Beale's source; British school texts 1859–1911; Chambers's 1950s and the Americana after 1953; LCSH by hand.
+- **English**: Beale's and White's sources; the Strand D2 leftovers (reference volumes missed by the headword search, the December 1917 "ninth crusade" cluster, Irish school books, EB 1938/1944 lending copies; `notes/findings/2026-11-strand-d2-english.md`, sections 10–11); Chambers's 1950s and the Americana after 1953; LCSH by hand.
 - **The fall**: Runciman vol. 3, Setton vol. 2, Grousset and Mayer read directly; current French usage, where Balard and Richard still number to eight.
 - **Tier 3 and 4 languages** (Portuguese, Scandinavian, Polish, Czech, Hungarian, Russian, Catalan, Latin school texts; then Romanian, Croatian and Serbian, Ottoman Turkish and Arabic) as a check on whether the western numbers were adopted wholesale, as Wikipedia suggests.
 - **Text reuse**: detection across the collected entries, to replace inferred stemma links with documented ones.
@@ -462,7 +471,7 @@ The early review rows came from string searches, which find only books that numb
 
 - `status` values for named, unnumbered, explicitly excluded and aside, so the ledger can be generated from `works.csv` rather than hand-coded.
 - `evidence.csv` with quotation, page, URL and verification for every numbering.
-- Genre for 65 rows and slots for 18; the two Edward conflicts resolved.
+- Genre for 65 rows and slots for 22 (the two Edward conflicts were resolved in Strand D2).
 - A second coder on the bracket rows and a 10% panel sample.
 - A versioned data release with a DOI on Zenodo; the repository renamed to drop its trailing hyphen.
 
@@ -507,16 +516,23 @@ The early review rows came from string searches, which find only books that numb
 | 1842 | Bouillet; Le Bas; *Complément de l'Académie* | Modern eight in reference works; "l'usage le plus général" | full text, title pages |
 | 1851 | Greene, *History and Geography of the Middle Ages* | First English modern eight (Rendu translated) | full text |
 | 1851 | Cantù, *Storia universale* | Re-split to Bouillet's list | snippet |
-| 1858 | Beale, *Student's Textbook* | First British modern eight | full text |
+| 1831 | Russell, *Palestine* (Edinburgh) | First ninth found: Tunis and Edward together | full text |
+| 1857 | Masonic degree history (*Indian Freemason's Friend*) | Edward's crusade alone "the ninth crusade, A.D. 1272" | snippet |
+| 1858 | Beale, *Student's Textbook*; White, *Eighteen Christian Centuries* (Edinburgh) | First British modern eights | full text |
 | 1861 | Duruy, *Histoire du moyen âge* (Hachette) | Modern eight | full text |
 | 1869 | Larousse, *Grand dictionnaire* | Its own eight (Andrew fourth) | full text |
 | 1877 | Britannica 9th ed. (Cox) | Nine with Henry VI | full text |
 | 1885 | Myers, *Outlines* | Modern eight; Henry VI would make nine | full text |
+| 1893 | EETS *Godeffroy of Boloyne* (ed. Colvin) | "the prowesses of Prince Edward ... and of the events of the Ninth Crusade" | snippet |
 | 1894 | Mombert, *A Short History* | The 2022 paper's answer | contents |
+| 1898 | Oman, *Art of War* | Numbers only to the Fifth (read in the 1924 text) | full text |
 | 1907 | Stevenson | The first complaint; numbers in quotation marks | contents |
 | 1908 | Bréhier, *Catholic Encyclopedia* | Modern eight, "arbitrary"; source of Wikipedia's dates | full text |
-| 1911 | Barker, Britannica 11th ed. | Modern eight in English reference, to 1962 | full text |
+| 1910 | Haydn's *Dictionary of Dates*, 25th ed. | Last edition; Henry VI fourth to the end | full text |
+| 1911 | Barker, Britannica 11th ed. | Modern eight in English reference, to 1962; ends the Britannica's Henry VI fourth | full text |
 | 1915 | Parker, *Bloody Trail of Romanism* | Last Henry VI fourth found | full text |
+| 1920 | Parry, *The Pilgrim in Jerusalem* | "Ninth Crusade: Edward I of England" in a chronology | full text |
+| 1940 | Langer, *Encyclopedia of World History* | Modern eight replaces Ploetz's seven | full text |
 | 1953 | Encyclopedia Americana | German seven still printed | full text |
 | 1965 | Mayer | "Lacks all consistency" | reasons table |
 | 1979 | Scott-Giles, *The Wimsey Family* | Edward alone as "the Ninth Crusade" | snippet |
