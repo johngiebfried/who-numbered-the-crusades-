@@ -528,7 +528,7 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-12,zeno.org,"Pierer-1857 Kreuzzüge (stored copy); Meyers-1905, Brockhaus-1809 Kreuzzüge",,1 of 3,1,robots.txt unreachable for the other two,Claude
 2026-12-12,Google Books API,"""fünfte Kreuzzug""",,,0,quota exhausted (HTTP 429); not reached,Claude
 2026-12-12,de.wikisource.org,MKL1888:Kreuzzüge,,,0,not reachable through the fetch tool,Claude
-2026-12-12,"archive.org full-text search (fts), browser console","""quinta e sesta crociata""",year 1800-1914,7,7,si-1863-cantu-ix-t3; si-1887-cantu-x; si-1834-teatro-universale; 1851-cesare-cantu,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""quinta e sesta crociata""",year 1800-1914,7,7,si-1863-cantu-ix-t3; si-1887-cantu-x; si-1845-teatro-universale; 1851-cesare-cantu,Claude
 2026-12-12,"archive.org full-text search (fts), browser console","""quinta crociata""",year 1800-1860,220,100 (first page),"see findings, Strand I",Claude
 2026-12-12,"archive.org full-text search (fts), browser console","""ottava crociata""",year 1800-1860,25,25,si-1853-henrion-sommi-pontefici; si-1845-salzano-storia-ecclesiastica; si-1858-saggio-scolastico,Claude
 2026-12-12,"archive.org full-text search (fts), browser console","""sesta crociata""",year 1800-1839,37,37,si-1807-hardion-storia-universale; si-1826-rossi-crociato-in-egitto; si-1827-relazioni-europa-asia; si-1823-gibbon-it-indice,Claude

@@ -55,8 +55,8 @@ NEWREF = {
     "innocent1213": ("event", "Innocent III's projected crusade of 1213-1216 (Quia maior, Lateran IV)", "1213", "1216", "levant", "muslims", "",
                      "Projected; Cantù 1842 tells the Children's Crusade (1212) and Innocent's preparations as the second half of his 'Quarta e quinta Crociata' chapter", []),
     "vers5": ("author_defined", "fifth crusade = D + F + B (Versailles list)", "1217", "1241", "", "", "si-1850-cantu-vii-t3-versailles", "", ["D", "F", "B"]),
-    "teatro5": ("author_defined", "fifth crusade = D + F", "1217", "1229", "", "", "si-1834-teatro-universale", "", ["D", "F"]),
-    "teatro6": ("author_defined", "sixth crusade = L1 + L2", "1248", "1270", "", "", "si-1834-teatro-universale", "", ["L1", "L2"]),
+    "teatro5": ("author_defined", "fifth crusade = D + F", "1217", "1229", "", "", "si-1845-teatro-universale", "", ["D", "F"]),
+    "teatro6": ("author_defined", "sixth crusade = L1 + L2", "1248", "1270", "", "", "si-1845-teatro-universale", "", ["L1", "L2"]),
 }
 
 # ---------------------------------------------------------------- works
@@ -85,18 +85,18 @@ WORKS = [
       enumerates="partial", numbering_shorthand="C 4 (cap. LXXXVII 'Innocenzo III. Quarta crociata'), D 5 (running head 'Giovanni di Brienne. Quinta crociata'), L1 7, L2 8 (cap. XCIII 'Settima e ottava crociata')",
       highest_ordinal="8", organized_by="chapter headings and running heads", scheme_family="modern_eight", signature_match="modern", how_verified=TXT, url=IA("bub_gb_cV30JRFVJ8YC"),
       verification_level="full_text", notes="Cantù's national history uses the modern slots of his 1851 universal history. F 6 not found in the OCR. Later editions (1857, 1874) on archive.org not read."),
-    W("si-1834-teatro-universale", label="Teatro universale, raccolta enciclopedica e scenografica (Turin: Balbino, 1834), 'Brevissima istoria delle crociate'",
-      author="[anonymous; weekly in the manner of the Penny Magazine]", work="Teatro universale: raccolta enciclopedica e scenografica", year_label="1834", year_sort="1834",
+    W("si-1845-teatro-universale", label="Teatro universale, raccolta enciclopedica e scenografica, vol. 12 (Turin: Balbino, 1845), 'Brevissima istoria delle crociate'",
+      author="[anonymous; weekly in the manner of the Penny Magazine]", work="Teatro universale: raccolta enciclopedica e scenografica", year_label="1845 (vol. 12; running heads dated 1845, e.g. p. 67)", year_sort="1845", volume="12",
       place_publisher="Torino: Gaetano Balbino", pages="leaves 31-77 (several numbers)", genre="Reference", census_frame="i_ref", enumerates="yes",
-      numbering_shorthand="C 4, D+F 5 ('per secondar l'uso'), L1+L2 6", highest_ordinal="6", organized_by="numbered sections in a serialized article", scheme_family="frederick_fifth_seven_variant",
+      numbering_shorthand="C 4, D+F 5 ('per secondar l'uso'), L1+L2 6, E 7 'settima ed ultima'", highest_ordinal="7", organized_by="numbered sections in a serialized article", scheme_family="frederick_fifth_seven_variant",
       signature_match="no", differing_slots="fifth;sixth;seventh;eighth", how_verified=TXT, url=IA("teatrouniversale12unse"), verification_level="full_text",
-      notes="Serial 'Brevissima istoria delle crociate': Prima, Seconda, Terza, 'Quarta Crociata' (Isaac Angelos, Constantinople), 'Quinta Crociata. - Andrea, re di Ungheria' and a closing note: 'Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II, imprese che tuttavia non ebbero colleganza tra loro'; 'Sesta Crociata' for Louis IX (1248), and Louis 'muore dinanzi a Tunisi, nella sesta Crociata'. A footnote reports other counts: the French 'non ammettono che sei grandi Crociate' with everything 1202-1248 in the fourth and Louis IX's two as fifth and sixth; 'Alcuni dividono le Crociate in otto'. It also says the division is 'del tutto moderna, e non presso tutti gli autori la stessa'. The shape (D+F fifth, L1+L2 sixth) is the Penny Cyclopaedia's of 1837 (sa-1837-penny), three years earlier; Teatro universale imitated the London Penny Magazine. Source not named."),
+      notes="Serial 'Brevissima istoria delle crociate': Prima, Seconda, Terza, 'Quarta Crociata' (Isaac Angelos, Constantinople), 'Quinta Crociata. - Andrea, re di Ungheria' and a closing note: 'Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II, imprese che tuttavia non ebbero colleganza tra loro'; 'Sesta Crociata' for Louis IX (1248), and Louis 'muore dinanzi a Tunisi, nella sesta Crociata'. A footnote reports other counts: the French 'non ammettono che sei grandi Crociate' with everything 1202-1248 in the fourth and Louis IX's two as fifth and sixth; 'Alcuni dividono le Crociate in otto'. It also says the division is 'del tutto moderna, e non presso tutti gli autori la stessa'. 'Settima Crociata. - All'Inghilterra appartiene la settima ed ultima crociata' (Edward, 1270-72; leaf 69). DATE CORRECTED 13 Dec 2026: archive.org's item date is the series start (1834); the volume is v. 12 (1845) and running heads read 1845 (page image). The D+F fifth and L1+L2 sixth match the Penny Cyclopaedia of 1837 (sa-1837-penny), eight years earlier. The text shares its sentences with Pomba's Nuova enciclopedia popolare (1844 printing onward) and Boccardo's Nuova enciclopedia italiana (1878); its German forms ('Gualtieri Habenichts', 'Emiko di Leiningen') suggest a translated German or Anglo-German encyclopedia article. Source not named."),
     W("si-1848-pomba-nuova-enciclopedia-4", label="Nuova enciclopedia popolare, t. 4 (Turin: Pomba, 1848), art. Crociate", author="Giuseppe Pomba (publisher-editor)",
       work="Nuova enciclopedia popolare, ovvero Dizionario generale di scienze, lettere, arti, storia, geografia ... compilata sulle migliori opere ... inglesi, tedesche e francesi",
       year_label="1848 (archive.org date; vol. 4)", year_sort="1848", place_publisher="Torino: Pomba", volume="4", pages="644-647", headword="Crociate", genre="Reference", census_frame="i_ref",
-      enumerates="yes", numbering_shorthand="C 4, F 5, L1 6, L2 7 'settima ed ultima' (sections I-VII)", highest_ordinal="7", organized_by="numbered sections I-VII",
-      scheme_family="frederick_fifth_seven", signature_match="no", differing_slots="fifth;sixth;seventh;eighth", how_verified=WF, url=IA("bub_gb_q9OrIMuvTKEC"), verification_level="full_text",
-      notes="Sections 'I. Prima Crociata' ... 'Quarta Crociata' (Isaac Angelos), 'V. Quinta Crociata. Federico II degli Hohenstaufen', 'VI. Sesta Crociata. - Luigi IX', 'VII. Settima Crociata. Questa settima od [ed] ultima crociata fu intrapresa'. Whether Andrew II and Damietta are told inside the fifth was not seen. The section 'Condizione dell'Oriente dopo la quinta crociata - I Turchi del Khowaresm' repeats Teatro universale 1834's wording, so the Pomba article reworks that text (Pomba's title page claims English, German and French sources). An 1844 printing (TO00599836_TO0324_35496_000004) shows the same 'VII. Settima Crociata ... settima ed ultima' (fts snippet). The prior row 1858-pomba-nuova-enciclopedia-popolare ('Seven') is the later edition."),
+      enumerates="yes", numbering_shorthand="C 4, F 5, L1 6, E 7 'settima ed ultima' (sections I-VII)", highest_ordinal="7", organized_by="numbered sections I-VII",
+      scheme_family="frederick_fifth_seven_variant", signature_match="no", differing_slots="fifth;sixth;seventh;eighth", how_verified=WF, url=IA("bub_gb_q9OrIMuvTKEC"), verification_level="full_text",
+      notes="Sections 'I. Prima Crociata' ... 'Quarta Crociata' (Isaac Angelos), 'V. Quinta Crociata. Federico II degli Hohenstaufen', 'VI. Sesta Crociata. - Luigi IX', 'VII. Settima Crociata. Questa settima od [ed] ultima crociata fu intrapresa dall'Inghilterra. Mentre Luigi era ancora a Tunisi, Edoardo ...' (in-book search, 13 Dec 2026): the seventh is Edward's crusade, not Tunis (recoded from L2 to E). Whether Andrew II and Damietta are told inside the fifth was not seen. The section 'Condizione dell'Oriente dopo la quinta crociata - I Turchi del Khowaresm' repeats Teatro universale's wording (vol. 12, 1845, after Pomba's 1844 printing), so the two share one text; direction not established (Pomba's title page claims English, German and French sources). An 1844 printing (TO00599836_TO0324_35496_000004) shows the same 'VII. Settima Crociata ... settima ed ultima' (fts snippet). The prior row 1858-pomba-nuova-enciclopedia-popolare ('Seven') is the later edition."),
     W("si-1854-odescalchi-prospetto", label="Odescalchi, Prospetto di storia universale con tavole cronologiche (Milan: Tipografia Arcivescovile, 1854)", author="Antonio Odescalchi",
       work="Prospetto di storia universale con tavole cronologiche e carte geografiche", year_label="1854", year_sort="1854", place_publisher="Milano: Tipografia Arcivescovile ditta Boniardi-Pogliani di E. Besozzi",
       pages="leaves 133-138", genre="School", census_frame="i_school", enumerates="yes", numbering_shorthand="C 4 ('4 Quarta Crociata', 1204), F 5 ('28 Quinta crociata', 1228), L1 6, L2 7 'settima ed ultima'",
@@ -108,8 +108,8 @@ WORKS = [
       numbering_shorthand="F 5 ('An. 1228 Quinta Crociata'), L1 6 ('An. 1248 Sesta Crociata'), L2 7 ('An. 1270 Settima Crociata')", highest_ordinal="7", organized_by="chronological list",
       scheme_family="frederick_fifth_seven", signature_match="no", differing_slots="fifth;sixth;seventh;eighth", how_verified=FTS + " (in-book search returned a server error)", url=IA("bub_gb_aCAzSiyKXS8C"), verification_level="snippet",
       notes="Neapolitan catechism with Frederick fifth, Louis IX sixth and seventh. C not seen (snippet). Placed in frederick_fifth_seven on F 5 + L1 6 + L2 7."),
-    W("si-1845-levi-alvares-elementi-it", label="Lévi Alvarès, Elementi di storia moderna generale, vol. 2 (Milan: Ricordi e Jouhaud, 1845)", author="David Lévi Alvarès (Italian translation; translator not recorded)",
-      work="Elementi di storia moderna generale compilati con un nuovo metodo. Storia del Medio Evo e moderna", year_label="1845", year_sort="1845", place_publisher="Milano: Ricordi e Jouhaud", volume="2",
+    W("si-1845-levi-alvares-elementi-it", label="Lévi Alvarès, Elementi di storia generale, vol. 2, trans. Della Latta (Florence: Ricordi e Jouhaud, 1845)", author="David Lévi Alvarès; Eustachio Della Latta, Sch. P. ('libera traduzione italiana con note ed aggiunte')",
+      work="Elementi di storia moderna generale compilati con un nuovo metodo. Storia del Medio Evo e moderna", year_label="1845", year_sort="1845", place_publisher="Firenze: Ricordi e Jouhaud", volume="2",
       pages="leaves 130-145", genre="School", census_frame="i_transl;i_school", enumerates="yes", numbering_shorthand="C 4, D 5, F 6, L1 7, L2 8 'ottava ed ultima' (section headings with dates)",
       highest_ordinal="8", organized_by="section headings ('PROMOTORI', 'CAPI')", scheme_family="modern_eight", signature_match="modern", how_verified=TXT, url=IA("bub_gb_5Q8anruAld0C"), verification_level="full_text",
       notes="Headings: 'QUARTA CROCIATA (1202-1204)', 'QUINTA CROCIATA (1217-1221)' ('erasi risoluta, per opera d'Innocenzo III, nel concilio generale di Laterano'), 'SESTA CROCIATA (1228-1229)', 'SETTIMA CROCIATA (1248-1254)', 'OTTAVA ED ULTIMA CROCIATA (1270)'. The French Nouveaux élémens of 1835 (1835-david-levi-alvares) has a seven (D 5, L1 6) and refuses to count Frederick's voyage; the Italian has the full eight. Either the translator used a later French edition or recast the count; not checked. A translation that brings the modern eight."),
@@ -230,13 +230,14 @@ CL = [
     ("si-1854-cantu-storia-italiani-t3", "main", "D", "ordinal", "5", "running head GIOVANNI DI BRIENNE. QUINTA CROCIATA", T + "p. 579", {}),
     ("si-1854-cantu-storia-italiani-t3", "main", "L1", "ordinal", "7", "CAP. XCIII. - SETTIMA E OTTAVA CROCIATA", T + "p. 634", {}),
     ("si-1854-cantu-storia-italiani-t3", "main", "L2", "ordinal", "8", "CAP. XCIII. - SETTIMA E OTTAVA CROCIATA", T + "p. 634", {}),
-    ("si-1834-teatro-universale", "main", "C", "ordinal", "4", "Quarta Crociata. - Isacco Angelo, imperatore di Grecia, fu sbalzato dal trono", T + "leaf 60", {}),
-    ("si-1834-teatro-universale", "main", "teatro5", "ordinal", "5", "Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II", T + "leaves 61 ('Quinta Crociata. - Andrea, re di Ungheria'), 77", {}),
-    ("si-1834-teatro-universale", "main", "teatro6", "ordinal", "6", "Sesta Crociata. - Luigi IX, re di Francia ... crociatosi nel 1246; San Luigi ... muore dinanzi a Tunisi, nella sesta Crociata", T + "leaves 67, 11", {}),
+    ("si-1845-teatro-universale", "main", "C", "ordinal", "4", "Quarta Crociata. - Isacco Angelo, imperatore di Grecia, fu sbalzato dal trono", T + "leaf 60", {}),
+    ("si-1845-teatro-universale", "main", "teatro5", "ordinal", "5", "Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II", T + "leaves 61 ('Quinta Crociata. - Andrea, re di Ungheria'), 77", {}),
+    ("si-1845-teatro-universale", "main", "teatro6", "ordinal", "6", "Sesta Crociata. - Luigi IX, re di Francia ... crociatosi nel 1246; San Luigi ... muore dinanzi a Tunisi, nella sesta Crociata", T + "leaves 67, 11", {}),
+    ("si-1845-teatro-universale", "main", "E", "ordinal", "7", "Settima Crociata. - All'Inghilterra appartiene la settima ed ultima crociata. Mentre Luigi di Francia era tuttora a Tunisi, Edoardo", T + "leaf 69", {"label": "last"}),
     ("si-1848-pomba-nuova-enciclopedia-4", "main", "C", "ordinal", "4", "Quarta Crociata. - Isacco Angelo, imperatore greco", "in-book search, p. 646", {}),
     ("si-1848-pomba-nuova-enciclopedia-4", "main", "F", "ordinal", "5", "V. Quinta Crociata. Federico II degli Hohenstaufen, il più grande", "in-book search, p. 646", {}),
     ("si-1848-pomba-nuova-enciclopedia-4", "main", "L1", "ordinal", "6", "VI. Sesta Crociata. - Luigi IX re di Francia, chiamato S. Luigi", "in-book search, p. 646", {}),
-    ("si-1848-pomba-nuova-enciclopedia-4", "main", "L2", "ordinal", "7", "VII. Settima Crociata. Questa settima od ultima crociata fu intrapresa", "in-book search, p. 646", {"label": "last"}),
+    ("si-1848-pomba-nuova-enciclopedia-4", "main", "E", "ordinal", "7", "VII. Settima Crociata. Questa settima od ultima crociata fu intrapresa dall'Inghilterra. Mentre Luigi era ancora a Tunisi, Edoardo", "in-book search, p. 646", {"label": "last"}),
     ("si-1854-odescalchi-prospetto", "main", "C", "ordinal", "4", "4 Quarta Crociata (table, 13th century)", T + "leaf 138", {}),
     ("si-1854-odescalchi-prospetto", "main", "F", "ordinal", "5", "28 Quinta crociata (table, 13th century)", T + "leaf 138", {}),
     ("si-1854-odescalchi-prospetto", "main", "L1", "ordinal", "6", "Il Santo Re Luigi IX di Francia intraprende la sesta Crociata, ed è fatto prigioniero dai Saraceni", T + "leaf 133", {}),
@@ -301,17 +302,17 @@ CL = [
 
 # corrections to prior rows (work_id -> dict of field updates) and claim rewrites
 REASONS = [
-    ("si-1834-teatro-universale", "statement_of_custom", "fifth", "D;F", "Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II", "full_text",
+    ("si-1845-teatro-universale", "statement_of_custom", "fifth", "D;F", "Per secondar l'uso, abbiam messo nella quinta Crociata la spedizione contro l'Egitto ... e il passaggio dell'imperatore Federico II", "full_text",
      "Bundles D and F as one fifth 'to follow usage', while saying the two had nothing to do with each other."),
-    ("si-1834-teatro-universale", "alternative_reckoning", "count", "", "Generalmente i Francesi non ammettono che sei grandi Crociate ... Alcuni dividono le Crociate in otto spedizioni principali", "full_text",
+    ("si-1845-teatro-universale", "alternative_reckoning", "count", "", "Generalmente i Francesi non ammettono che sei grandi Crociate ... Alcuni dividono le Crociate in otto spedizioni principali", "full_text",
      "Reports a French six (1202-1248 in the fourth, Louis IX fifth and sixth) and an eight; also calls the numbering 'del tutto moderna, e non presso tutti gli autori la stessa'."),
-    ("si-1848-pomba-nuova-enciclopedia-4", "statement_of_custom", "seventh", "L2", "Questa settima od ultima crociata", "full_text", "Tunis as the seventh and last."),
+    ("si-1848-pomba-nuova-enciclopedia-4", "statement_of_custom", "seventh", "E", "Questa settima od ultima crociata fu intrapresa dall'Inghilterra", "full_text", "Edward's crusade as the seventh and last."),
     ("si-1817-sismondi-repubbliche-it", "alternative_reckoning", "fifth", "D", "alcuni storici chiamano la presente la quinta crociata", "snippet", "Translator's note reporting some historians' D-fifth, 1817."),
 ]
 
 STEMMA = [
     ("si-1845-levi-alvares-elementi-it", "1835-david-levi-alvares", "", "", "documented", "Italian translation of Lévi Alvarès's Élémens (title and author on the Italian title); the count differs from the 1835 French row (seven, Frederick refused), so the French edition translated is probably later; not identified."),
-    ("si-1848-pomba-nuova-enciclopedia-4", "si-1834-teatro-universale", "", "", "inferred", "Shared section 'Condizione dell'Oriente dopo la quinta crociata - I Turchi del Khowaresm/Karismi' and the same numbered plan; the fifth is narrowed to Frederick II in Pomba. Not compared line by line."),
+    ("si-1845-teatro-universale", "", "", "Pomba, Nuova enciclopedia popolare, art. Crociate (1844 printing and later)", "inferred", "Shared section 'Condizione dell'Oriente dopo la quinta crociata - I Turchi del Khowaresm/Karismi' and the same numbered plan; the fifth is narrowed to Frederick II in Pomba. Not compared line by line."),
     ("1858-pomba-nuova-enciclopedia-popolare", "si-1848-pomba-nuova-enciclopedia-4", "", "", "inferred", "Later edition of the same encyclopedia; prior row's 'Seven' agrees."),
     ("si-1863-cantu-ix-t3", "1851-cesare-cantu", "", "", "inferred", "Next Turin edition, same chapter headings."),
     ("si-1887-cantu-x", "si-1863-cantu-ix-t3", "", "", "inferred", "Next edition, same chapter heading."),
@@ -327,7 +328,7 @@ FR = [
      "1842-cesare-cantu;1851-cesare-cantu;si-1850-cantu-vii-t3-versailles;si-1863-cantu-ix-t3;si-1887-cantu-x", "partial", "1842 (1st), 1851 (7th), 1863 (9th) read; 1887-90 (10th) snippet. The 3rd ed. Epoca XII parte 1 (1843-44) and the 8th ed. crusade volume (1856-57) not located; the switch falls between 1844 and 1851", "1", "full"),
     ("IK02", "i_scholar", "Cesare Cantù", "Storia degli Italiani", "1854-56; 1857; 1874", "Italian", "high_narrative", "archive.org", "si-1854-cantu-storia-italiani-t3", "partial", "1854 t. III read; 1857 and 1874 not", "1", "full"),
     ("IR01", "i_ref", "Pomba", "Nuova enciclopedia popolare", "1841-51; 1844 printing; 1848; 1856-64", "Italian", "reference", "archive.org (BNCR, Turin scans)", "si-1848-pomba-nuova-enciclopedia-4;1858-pomba-nuova-enciclopedia-popolare", "partial", "1848 vol. 4 read (web fetch); 1844 snippet", "1", "full"),
-    ("IR02", "i_ref", "Teatro universale", "Teatro universale (Turin weekly)", "1834-", "Italian", "reference", "archive.org", "si-1834-teatro-universale", "read", "", "2", "sample"),
+    ("IR02", "i_ref", "Teatro universale", "Teatro universale (Turin weekly)", "1834-", "Italian", "reference", "archive.org", "si-1845-teatro-universale", "read", "", "2", "sample"),
     ("IR03", "i_ref", "Gaetano Moroni", "Dizionario di erudizione storico-ecclesiastica", "1840-61", "Italian", "reference", "archive.org", "si-1840-moroni-dizionario-cro", "partial", "Snippets only; the Crociate article volume not opened", "1", "full"),
     ("IR04", "i_ref", "De Sanctis; Corso di geografia universale", "geography dictionaries with chronological tables", "1842-52", "Italian", "reference", "archive.org", "si-1852-de-sanctis-dizionario-geografia;si-1843-corso-geografia-universale", "partial", "Snippets", "2", "sample"),
     ("IR05", "i_ref", "Enciclopedia italiana; Nuova enciclopedia italiana (Boccardo); Enciclopedia popolare later editions", "", "1875-1914", "Italian", "reference", "archive.org", "", "not_reached", "Not searched: the 1870-1914 sweep windows were lost when the browser went offline", "1", "check"),
@@ -342,7 +343,7 @@ WA = [
     ("si-1863-cantu-ix-t3", "IK01", "lecture_compendium", "general", "catholic", "Unione tipografico-editrice", "Cantù", ""),
     ("si-1887-cantu-x", "IK01", "lecture_compendium", "general", "catholic", "Unione tipografico-editrice", "Cantù", "Snippet"),
     ("si-1854-cantu-storia-italiani-t3", "IK02", "high_narrative", "general", "catholic", "Pomba", "Cantù", ""),
-    ("si-1834-teatro-universale", "IR02", "popular", "general", "unknown", "Balbino", "", "Weekly"),
+    ("si-1845-teatro-universale", "IR02", "popular", "general", "unknown", "Balbino", "", "Weekly"),
     ("si-1848-pomba-nuova-enciclopedia-4", "IR01", "reference", "general", "none_stated", "Pomba", "Nuova enciclopedia popolare", ""),
     ("si-1840-moroni-dizionario-cro", "IR03", "reference", "general", "catholic", "Tipografia Emiliana", "", "Papal court reference work"),
     ("si-1852-de-sanctis-dizionario-geografia", "IR04", "reference", "school", "unknown", "Nobile", "", "Snippet"),
@@ -370,7 +371,7 @@ WA = [
 
 FC = "archive.org full-text search (fts), browser console"
 LOG = [
-    (FC, '"quinta e sesta crociata"', "year 1800-1914", "7", "7", "si-1863-cantu-ix-t3; si-1887-cantu-x; si-1834-teatro-universale; 1851-cesare-cantu"),
+    (FC, '"quinta e sesta crociata"', "year 1800-1914", "7", "7", "si-1863-cantu-ix-t3; si-1887-cantu-x; si-1845-teatro-universale; 1851-cesare-cantu"),
     (FC, '"quinta crociata"', "year 1800-1860", "220", "100 (first page)", "see findings, Strand I"),
     (FC, '"ottava crociata"', "year 1800-1860", "25", "25", "si-1853-henrion-sommi-pontefici; si-1845-salzano-storia-ecclesiastica; si-1858-saggio-scolastico"),
     (FC, '"sesta crociata"', "year 1800-1839", "37", "37", "si-1807-hardion-storia-universale; si-1826-rossi-crociato-in-egitto; si-1827-relazioni-europa-asia; si-1823-gibbon-it-indice"),
@@ -431,9 +432,9 @@ for w in works:
                  how_verified=TXT, url=IA("bub_gb_97BLNLkwOZcC"), verification_level="full_text", census_frame="i_scholar")
         add_note(w, "notes", "Upgraded from snippet to full text. Between the 3rd ed. (1843-44) and this 7th Turin ed. Cantù dropped Innocent III's projected crusade as a fifth, made the Children's Crusade its own unnumbered section ('CROCIATA DEI FANCIULLI'), and split the next chapter into fifth (Damietta) and sixth (Frederick II). Same volume set's t. III (1850) reprints the Versailles list with another count (si-1850-cantu-vii-t3-versailles).")
     if w["work_id"] == "1858-pomba-nuova-enciclopedia-popolare":
-        add_note(w, "notes", "Strand I: the 1848 printing (si-1848-pomba-nuova-enciclopedia-4) has C 4, F 5, L1 6, L2 7 'settima ed ultima'.")
+        add_note(w, "notes", "Strand I: the 1848 printing (si-1848-pomba-nuova-enciclopedia-4) has C 4, F 5, L1 6, and Edward's crusade (E) 7 'settima ed ultima'.")
     if w["work_id"] == "1835-david-levi-alvares":
-        add_note(w, "notes", "Strand I: the Italian translation (Milan 1845, si-1845-levi-alvares-elementi-it) has the full modern eight.")
+        add_note(w, "notes", "Strand I: the Italian translation (Florence 1845, si-1845-levi-alvares-elementi-it, free translation with additions by the Piarist Eustachio Della Latta) has the full modern eight.")
     if w["work_id"] == "sc-1821-prezziner-storia-chiesa":
         add_note(w, "notes", "Strand I: still the closest Italian approach to the modern eight before Desmichels (C 4, D 5, F 6, L1 7; 1270 'the last', unnumbered). The Italian sweep found no complete eight before 1823.")
 write(DATA / "works.csv", wcols, works)
