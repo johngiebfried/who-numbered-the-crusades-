@@ -68,6 +68,8 @@ None. The ordinal sweep finds only books that number, the post-1869 windows were
 4. **Translations as Italian rows** with stemma lines (same as Strand H). Alternative: code under the source language.
 5. **Session 2** for 1870–1914 and the school programmes. Needs John's computer online for the built-in browser.
 
+**Decided 13 Dec 2026** (John deferred the calls; recorded in `docs/DECISIONS.md`): 1 accepted; 2 own row; 3 `frederick_fifth_seven_variant`; 4 Italian rows marked as translations with the source in `stemma.parent_text`; 5 session 2 run.
+
 ## 9. Next session
 
 1. Re-run the lost full-text windows (1840–69 *quinta/sesta*; 1870–1914 all ordinals).
