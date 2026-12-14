@@ -1,6 +1,6 @@
 # Strand J session 2: numbering 1960–2001 (EN, FR, DE, IT, ES)
 
-14 December 2026. Branch `strand-j-session-2`, stacked on `strand-j-1910-1960` (PR #16). Script `scripts/add_strand_j_session2_2026_12_14.py` (rerunnable; run after the session 1 script). Result: 721 works, 2,107 claims, 0 errors / 174 warnings (session 1: 682 / 1,966). 39 new rows (`sj-`), claims c04134–c04274, reasons r324–r337, referents R0123–R0125, frames JR02, JK02, JS02.
+14 December 2026. Branch `strand-j-session-2`, stacked on `strand-j-1910-1960` (PR #16). Script `scripts/add_strand_j_session2_2026_12_14.py` (rerunnable; run after the session 1 script). Result: 721 works, 2,110 claims, 0 errors / 174 warnings (session 1: 682 / 1,966). 39 new rows (`sj-`), claims c04134–c04277, reasons r324–r337, referents R0123–R0125, frames JR02, JK02, JS02.
 
 Scope came from John's ask to carry the strand "up to 9/11". Endpoint context: `knowledge/claude/findings-2026-11-wikipedia-2001-and-911.md`.
 
@@ -62,7 +62,13 @@ Nothing in this period bears on it.
 
 ## Coverage and method
 
-The built-in browser went offline mid-session. The FR/DE/IT/ES item reads were then done with WebFetch to archive.org fts filtered to one identifier, with two-word queries (long URLs are refused). Those rows are `verification_level=snippet`, and some are coded from WebFetch summaries of snippets: they need a check against the page before citation (Brockhaus 1970, Grand Larousse 1960, Mayer 1965).
+The built-in browser went offline mid-session, and the FR/DE/IT/ES item reads were first done with WebFetch summaries. When it came back the same day, every FR/DE/IT/ES snippet row of this session was re-run in the signed-in browser as raw item fts. The wording was confirmed for all of them (Brockhaus 1970 four ordinals, Grand Larousse map key and text, Propyläen, Kühner, Wisniewski, Ohler, Archäologie, Zanichelli, Barsa, Encyclopédie de la jeunesse, Le Moyen Âge, Robert, Micro-Robert). Three corrections followed:
+
+- Robert 1974 and Micro-Robert 1988 state L2 8 outright ('huitième croisade ... devant Tunis'), so it is no longer coded as implied. Two claims were added.
+- Mayer 1965's note on other counts begins '... den fünften Kreuzzug und rechnen Friedrich II. den sechsten, Ludwig d. Hl. den siebten Kreuzzug zu'. A reported D 5 was added. The words before it fall outside every snippet window.
+- The Grand Larousse map key's OCR has 'Ve croisade 1202-1204', which is read as IVe (noted on the row).
+
+These are lending copies, so the rows stay `snippet`. The 1960–64 FR/DE rows in PR #16 were read in the browser in session 1 and were not re-checked.
 
 Not reached: Americana, the EB15 Micropaedia and 1985 Macropaedia, Universalis, Meyers Enzyklopädisches Lexikon, Brockhaus 19th ed., Lexikon des Mittelalters, Dictionary of the Middle Ages, the Setton volumes, plus session 1 leftovers (Larousse XXe, Herder, Brockhaus 16th, Enciclopedia cattolica vol. 4, Grousset, Chambers's). No school programmes or textbooks 1960–2001.
 
