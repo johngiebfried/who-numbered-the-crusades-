@@ -115,3 +115,17 @@ Der Neue Herder 1968 (same map key in Herder-Lexikon Geschichte 1977) prints bot
 Still not reached: the Americana Crusades volume after 1953 (none in full text), the Lexikon des Mittelalters Kreuzzüge volume (vol. 5 is not on archive.org; cross-references use sections "B. IV" and "B. VI", not ordinals), the EB Micropaedia, Universalis and Meyers Enzyklopädisches Lexikon (no hits), and official programmes.
 
 Calls made: Der Neue Herder coded like World Book (FF7 main, modern alt); Chambers's recoded `nine_B7`; Wisniewski recoded FF7 from her chapter headings; Knowles–Obolensky German kept as a German row (translation, noted).
+
+## Austria pass (14 Dec, afternoon)
+
+Asked: how do Austrian school books and encyclopedias count, compared with Germany and France? Script `scripts/add_strand_j_austria_2026_12_14.py` (run after 2b). New tradition value `Austria`. Frames JS04, JR04.
+
+- **Austrian Gymnasium textbooks use the German Frederick-fifth seven.** Gindely, *Lehrbuch* vol. 2 (Prague: Tempsky, 1871): headings "Der fünfte Kreuzzug 1228—1229", "Der sechste Kreuzzug 1248", "Der siebente Kreuzzug 1270", and the same in the Zeittafel. Hannak, *Lehrbuch der Geschichte des Mittelalters* (Vienna: Hölder, 1879): "IV. Der vierte Kreuzzug (1202—1204)", "V. Der fünfte Kreuzzug (1228—1229)". These two were the main Austrian series. Read in GEI-Digital's whole-book OCR text, so verification_level is full_text, but no page images were viewed.
+- **Rebhann (Vienna, 1912)** says that one "hebt ... meist sieben" crusades "wegen ihrer größeren Bedeutung hervor". It also has a heading "Der fünfte Kreuzzug" close to "1215 Herzog Leopold der Glorreiche". That fifth may be Damietta, which would make it an Austrian seven that numbers the Austrian duke's crusade. This is not settled, so I coded only the total (reported, 7) and left the warning "enumerates partial, no ordinal" open. **Check it on the page.**
+- **Oesterreichische National-Encyklopädie (1835–38)** has no ordinals in any of its six volumes. Leopold VI's 1217 crusade appears there unnumbered. National histories (F. M. Mayer 1900, Hantsch 1959) name the crusades by year or by place and do not number them; I made no rows for them.
+- **Weiß, Weltgeschichte (Graz: Styria; 1903 row)** is retagged from Germany to Austria and its coding is unchanged. It is FF7 and rejects 6-7-8. That gives three Austrian FF7 sources across 1871–1903.
+- **Gaps.**
+  - The browser went offline after 3 of the 65 GEI-Digital Austrian hits had been read. The rest are listed in frame JS04: Gindely 1867, Hannak 1885, Mayer 1902, Zeehe, Weyrich, Woynar, Villgrattner, Raithel, Rusch, Slanar, and the Vormärz k.k. Gymnasien books, 1825–45.
+  - GEI-Digital cannot be reached from the container: the proxy refuses it and Anubis blocks WebFetch.
+  - No post-1945 Austrian school book or lexicon was found in full text. *Das Werden Österreichs* (1995, archive.org daswerdenosterre0000zoll) is unread.
+- **Call.** Rows from before 1910 go into Strand J as comparison rows, with sj- ids, rather than into Strand H. The retag of Weiß touches a Strand H row. If Austria should instead be a sub-tradition of German, revert the tradition value.
