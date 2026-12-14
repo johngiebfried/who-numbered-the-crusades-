@@ -528,3 +528,18 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-12,zeno.org,"Pierer-1857 Kreuzzüge (stored copy); Meyers-1905, Brockhaus-1809 Kreuzzüge",,1 of 3,1,robots.txt unreachable for the other two,Claude
 2026-12-12,Google Books API,"""fünfte Kreuzzug""",,,0,quota exhausted (HTTP 429); not reached,Claude
 2026-12-12,de.wikisource.org,MKL1888:Kreuzzüge,,,0,not reachable through the fetch tool,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""quinta e sesta crociata""",year 1800-1914,7,7,si-1863-cantu-ix-t3; si-1887-cantu-x; si-1845-teatro-universale; 1851-cesare-cantu,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""quinta crociata""",year 1800-1860,220,100 (first page),"see findings, Strand I",Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""ottava crociata""",year 1800-1860,25,25,si-1853-henrion-sommi-pontefici; si-1845-salzano-storia-ecclesiastica; si-1858-saggio-scolastico,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""sesta crociata""",year 1800-1839,37,37,si-1807-hardion-storia-universale; si-1826-rossi-crociato-in-egitto; si-1827-relazioni-europa-asia; si-1823-gibbon-it-indice,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""settima crociata""",year 1800-1839,21,21,si-1824-bertolotti-storia-crociate,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""ottava ed ultima crociata""",year 1800-1839,3,3,"Le Beau Italian trans. 1827, Fasti della Chiesa 1833, Bibbia di Vence 1835 (not coded)",Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""sette crociate""",year 1800-1839,2,2,si-1823-gibbon-it-indice,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""settima crociata""",year 1840-1869,40,40,si-1843-corso-geografia-universale; si-1852-de-sanctis-dizionario-geografia; si-1840-moroni-dizionario-cro; si-1848-pomba-nuova-enciclopedia-4,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""sesta crociata""",year 1840-1869,84,0,result held in the browser and lost when the device went offline,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""quinta crociata""",year 1840-1869,177,0,result held in the browser and lost when the device went offline,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""otto crociate""",year 1840-1869,8,8,si-1840-moroni-dizionario-cro,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","""ottava ed ultima crociata""",year 1840-1869,4,4,si-1843-corso-geografia-universale; si-1845-levi-alvares-elementi-it; si-1852-de-sanctis-dizionario-geografia,Claude
+2026-12-12,"archive.org full-text search (fts), browser console","ordinal phrases (""sesta"", ""settima"", ""ottava"", ""quinta crociata"", ""otto/sette crociate"")",year 1870-1914,,0,not run: the user's computer went offline; fts not reachable through the web-fetch tool (server error),Claude
+2026-12-12,archive.org advanced search,creator Cantù AND title storia universale,,135 items,26,edition list for IK01,Claude
+2026-12-12,archive.org in-book search (fulltext/inside.php),crociata in 16 items,,,16,the full_text rows of this script,Claude

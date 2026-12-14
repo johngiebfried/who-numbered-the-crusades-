@@ -62,7 +62,7 @@ The master table since 28 November 2026: one row per edition, translation or cat
 | `verification_level` | `full_text`, `contents`, `snippet`, `paper_table`, `secondary`, `unverified` |
 | `title_page_checked` | `yes` (page image viewed), `yes_ocr` (read in the text layer), `partly` (imprint or title only), `no` |
 | `title_page_note` | What was seen, or where imprint and date come from instead |
-| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, strand_d2, panel, strand_c, strand_e, strand_f, michaud_editions) |
+| `research_pass` | Which pass added the row (review, citation, german, four-language, origin, strand_a, strand_b, strand_d, strand_d2, panel, strand_c, strand_e, strand_f, michaud_editions, strand_g, strand_h, strand_i) |
 | `pub_country` | Country of the imprint read: England, Scotland, Ireland, Wales, US, Canada; `Britain` when the imprint does not say which. Replaces `country` (ISO-style) and `strand_d2/attributes.country_pub` |
 | `channel` | Strand D: channel of transmission into English |
 | `notes` | Free text. Merged rows prefix each source's note with its table, e.g. `[works]` |

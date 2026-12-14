@@ -2,6 +2,13 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-13 — Strand I session 1 calls (the author deferred them to Claude)
+
+- **Cantù 1842.** Accepted: the fifth is Innocent III's projected crusade of 1213–16 (event referent R0118), not Andrew II. Page images pp. 121, 123.
+- **Versailles list in Cantù 1850.** Kept as its own work row (`si-1850-cantu-vii-t3-versailles`), because it is a reprinted list with its own count, not Cantù's narrative.
+- **Teatro universale (vol. 12, 1845; first dated 1834 in error).** `frederick_fifth_seven_variant` (D+F 5, L1+L2 6, Edward 7). Pomba 1848 recoded to the same family (C 4, F 5, L1 6, Edward 7).
+- **Translations.** Italian rows, marked as translations (frame IT01 or work_attrs notes), source work named in `stemma.parent_text` (same as Strand H).
+
 ## 2026-12-12 — Referents layer built (schema option 2; the author's decision, option A: full build before the article)
 
 - **Claims point at referents.** `claims.expedition_id` is renamed `referent_id`; new tables `referents.csv` and `referent_links.csv`. Spec: `notes/schema-rework-scope.md`, option 2. Script: `scripts/migrate_referents_2026_12_12.py`.

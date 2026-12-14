@@ -1,0 +1,29 @@
+work_id,frame_id,register,audience,confession,publisher,series,notes
+si-1850-cantu-vii-t3-versailles,IK01,lecture_compendium,general,catholic,Pomba,Cantù,Cantù is a Catholic liberal; coded catholic as in the prior Cantù rows' context
+si-1863-cantu-ix-t3,IK01,lecture_compendium,general,catholic,Unione tipografico-editrice,Cantù,
+si-1887-cantu-x,IK01,lecture_compendium,general,catholic,Unione tipografico-editrice,Cantù,Snippet
+si-1854-cantu-storia-italiani-t3,IK02,high_narrative,general,catholic,Pomba,Cantù,
+si-1845-teatro-universale,IR02,popular,general,unknown,Balbino,,Weekly
+si-1848-pomba-nuova-enciclopedia-4,IR01,reference,general,none_stated,Pomba,Nuova enciclopedia popolare,
+si-1840-moroni-dizionario-cro,IR03,reference,general,catholic,Tipografia Emiliana,,Papal court reference work
+si-1852-de-sanctis-dizionario-geografia,IR04,reference,school,unknown,Nobile,,Snippet
+si-1843-corso-geografia-universale,IR04,reference,general,unknown,,,Snippet
+si-1854-odescalchi-prospetto,IS01,school,school,catholic,Tipografia Arcivescovile (Milan),,Archbishop's press
+si-1844-rucca-catechismo,IS01,school,school,unknown,Fibreno,,Snippet
+si-1851-corso-storia-geografia-2,IS01,school,school,unknown,,,
+si-1860-metodo-compitare,IS01,school,school,unknown,,,Snippet
+si-1858-saggio-scolastico,IS01,school,school,unknown,,,Snippet
+si-1845-salzano-storia-ecclesiastica,IC01,church_manual,school,catholic,Giordano,,Dominican author
+si-1859-rohrbacher-it-indice,IC01,church_manual,general,catholic,Biblioteca Ecclesiastica Editrice,Rohrbacher,Translation
+si-1853-henrion-sommi-pontefici,IC01,church_manual,general,catholic,Società editrice,,Translation; snippet
+si-1823-gibbon-it-indice,IT01,high_narrative,general,unknown,,,Translation; snippet
+si-1831-koch-quadro-it,IT01,high_narrative,general,unknown,G. Truffi,,Translation; snippet
+si-1817-sismondi-repubbliche-it,IT01,high_narrative,general,unknown,,,Translation; snippet
+si-1807-hardion-storia-universale,IT01,high_narrative,general,unknown,,,Translation; snippet
+si-1845-levi-alvares-elementi-it,IT01,school,school,none_stated,Ricordi e Jouhaud,,Translation
+si-1822-orelli-cronichette,,chronology_table,general,protestant,,,Orelli was a Zurich Protestant philologist; snippet
+si-1824-bertolotti-storia-crociate,,popular,general,unknown,,,Snippet
+si-1826-rossi-crociato-in-egitto,,popular,general,unknown,,,Opera libretto; snippet
+si-1836-annali-del-mondo,,chronology_table,general,unknown,,,Snippet
+si-1827-relazioni-europa-asia,,high_narrative,general,unknown,,,Snippet
+si-1857-storia-di-gerusalemme,,popular,general,unknown,,,Snippet
