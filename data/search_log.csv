@@ -543,3 +543,19 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-12,"archive.org full-text search (fts), browser console","ordinal phrases (""sesta"", ""settima"", ""ottava"", ""quinta crociata"", ""otto/sette crociate"")",year 1870-1914,,0,not run: the user's computer went offline; fts not reachable through the web-fetch tool (server error),Claude
 2026-12-12,archive.org advanced search,creator Cantù AND title storia universale,,135 items,26,edition list for IK01,Claude
 2026-12-12,archive.org in-book search (fulltext/inside.php),crociata in 16 items,,,16,the full_text rows of this script,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""quinta crociata""",year 1870-1889,67,67,si-1878-boccardo-nuova-enciclopedia-italiana-6; si-1888-casagrandi-storia-cronologia; si-1873-rovighi-arte-militare; si-1896-almanacco-italiano,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""quinta crociata""",year 1890-1914,43,43,,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""sesta crociata""",year 1870-1889,52,52,si-1872-joinville-sesta-crociata,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""sesta crociata""",year 1890-1914,26,26,1894-giovanni-bragagnolo,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""settima crociata""",year 1870-1889,22,22,,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""settima crociata""",year 1890-1914,35,35,si-1890-zalla-storia-medio-evo; si-1906-benigni-storia-sociale-chiesa; si-1903-petrocchi-lingua-storia-letteraria,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""ottava crociata""",year 1870-1889,8,8,si-1873-bocci-dizionario-dantesco,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""ottava crociata""",year 1890-1914,16,16,si-1897-ceccaroni-dizionario-ecclesiastico; si-1901-fumagalli-piccolo-dizionario,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""quarta crociata""",year 1870-1889,228,0,not read (too common),Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""quarta crociata""",year 1890-1914,291,0,not read (too common),Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""ottava ed ultima""",year 1870-1889,23,23,si-1888-thouar-racconti-storici,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""ottava ed ultima""",year 1890-1914,32,32,si-1900-dancona-bacci-manuale,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""otto crociate""",year 1823-1869,13,13,already coded rows (Moroni) and non-crusade uses,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""otto crociate""",year 1870-1914,10,10,si-1896-programma-accademia-navale; si-1888-thouar-racconti-storici,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""sette crociate""",year 1823-1914,12,12,si-1861-programma-istruzione-tecnica; si-1861-pepe-corso-istoria-moderna,Claude
+2026-12-13,"archive.org full-text search (fts), browser console","""le crociate furono otto"" / ""le crociate furono sette""",year 1800-1914,0,0,,Claude

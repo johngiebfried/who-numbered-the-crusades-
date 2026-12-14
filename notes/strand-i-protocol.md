@@ -34,4 +34,4 @@ archive.org advanced search, full-text search and in-book search (`fulltext/insi
 
 ## Amendments
 
-(none yet)
+- 13 Dec 2026 (session 2): frames `IS03` (official programmes), `IS04` (school manuals 1870–1914) and `IR06` (Boccardo, Ceccaroni) added. Page images through archive.org IIIF (`iiif.archive.org/iiif/<id>$<leaf>/<region>/<size>/0/default.jpg`; note the jp2 index can differ by one from the BookReader `n` leaf) and MDZ IIIF. Totals sweeps ("otto/sette crociate") added to find programmes. archive.org item dates for serials give the series start; check the volume.
