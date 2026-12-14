@@ -145,3 +145,51 @@ Sources and method. GEI-Digital's Austria collection (Georg Eckert Institute) ha
   - Brand 1826 is coded `other` (six with D+F fifth), not `german_six`, because the fifth bundles D and F.
   - The 1822 book is coded `other` (F = 4).
   - Zeehe 1915, Kraft and Rothaug 1904, Raithel's *Fragen* 1914 and Gindely 1878 are folded into their companion rows as notes.
+
+## Austria 1918–2001 (14 Dec, afternoon)
+
+The script is `scripts/add_strand_j_austria2_2026_12_14.py`, run after the Austria script. It adds frame JR05 and 6 rows, bringing the totals to 762 works and 2,241 claims, with 0 errors and 174 warnings.
+
+- **Sources are thin after 1918.**
+  - GEI-Digital's Austria collection stops at 1918.
+  - On archive.org, a global full-text search of 1918–2001 for crusade ordinals and Austrian terms returned 420 items. Only 32 have Austrian imprints, and none of them is a Gymnasium history textbook.
+  - ÖNB ANNO (Austrian newspapers) lists about 40 ordinal hits for 1918–55, but its pages sit behind a Cloudflare Turnstile check, so I did not read them.
+- **Austrian national histories number only the crusades the Babenbergers took part in.**
+  - Gsteu, *Geschichte Österreichs* (Tyrolia, 1947) numbers the 1st and 2nd.
+  - Zöllner, *Das Werden Österreichs* (a school Arbeitsbuch, 1995) numbers the 2nd and 3rd.
+  - Csendes, *So wurde Österreich* (1996) numbers the 1st to 4th in its timeline.
+  - Hantsch, *Geschichte Österreichs* (Styria, 1959) has no ordinals at all.
+  - In every one of them Leopold VI's Damietta crusade is told and left unnumbered: "vor Damiette" (Hantsch, Zöllner), "die Stadt Damiette zu erobern" (Gsteu). This is the pre-1918 pattern from the school books, now without any count beyond the 3rd or 4th.
+- **Österreich-Lexikon (2004; AEIOU online), article "Kreuzzüge."**
+  - It numbers the 1st, 2nd and 3rd, and calls Henry VI's crusade "6. Kreuzzug" ("Herzog Friedrich I. starb 1198 bei der Vorhut des 6. Kreuzzugs"). This is unexplained and possibly an error.
+  - Damietta is "einem Kreuzzug nach Ägypten" (1217–19), unnumbered.
+  - The 2004 date is just outside the window, and I have not checked the 1995 first edition.
+- **The only full Austrian-imprint count after 1918 is a translation.** Bruce, *Lexikon der Schlachten* (Graz: Styria, 1984), counts Damietta as the 5th, leaves Frederick unnumbered ("im Anschluß an den fünften Kreuzzug"), and makes Louis's crusades the 6th and 7th (Tunis 1270–75). That is the English original's count. It is coded `other` and marked as a translation.
+- **Result.** I found no Austrian source from 1918 to 2001 that uses the French modern eight. Austrian national history keeps its counts short and Babenberger-centred, and Leopold VI's crusade is never numbered, from 1835 to 2004. For general reference, Austrians used the German lexica (Brockhaus, Meyers, Herder; Herder and Meyers imprints include Vienna), which are FF7 to 1990. That last point is inference from imprints, not a reading of Austrian usage.
+- **ANNO hits to read with a human tick** (one tick per page):
+  - Die katholische Lehrerin 1931 (fünften).
+  - Arbeiter-Zeitung 1918 (achte) and 1947 (fünften).
+  - Salzburger Wacht 1918 (achte).
+  - Reichspost 1920 (siebenten).
+  - Neues Wiener Journal 1920 (acht Kreuzzüge) and 1926 (siebenten).
+  - Der Tag 1924 (sechsten).
+  - Salzburger Chronik 1925 (sieben) and 1936 (sechste).
+  - Allgemeiner Tiroler Anzeiger 1925 (sieben).
+  - Tagblatt Linz 1926 (sechsten).
+  - Bettauers Wochenschrift 1926 (siebenten).
+  - Arbeiterwille 1929 (sechsten).
+  - Grazer Tagblatt 1930 (sechsten).
+  - Ostdeutsche Rundschau 1932 (sieben).
+  - Salzburger Kirchenblatt 1933 (siebenten).
+  - Neues Wiener Tagblatt 1942 (siebente) and 1944 (sieben).
+  - Oberösterreichische Nachrichten 1948 (sechsten; sieben).
+  - Klagenfurter Zeitung 1950 (achte).
+  - Die neue Zeit 1950 (achte; fünften).
+  - Die Weltpresse 1950 (sechsten).
+  - Das kleine Volksblatt 1952 (fünften).
+  - Linzer Volksblatt and Innviertler Volkszeitung 1952 (achten).
+  - Der Aufbau 1953 (sieben).
+  - Tiroler Nachrichten 1955 (achte and neunte).
+  - Neues Österreich 1955 (sieben).
+  - Burgenländische Freiheit 1979 (fünften).
+  - Note that "achte" and "neunte" appear only from 1950. That could be the first sign of the modern eight in the Austrian press, and is worth reading.
