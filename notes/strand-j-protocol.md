@@ -33,3 +33,11 @@ archive.org, read in the Claude desktop app's built-in browser with John's accou
 - Statements of custom ("il est d'usage", "man zählt üblicherweise", "conventional number") are reasons of kind `statement_of_custom`; outright rejections are `rejection`.
 
 ## Amendments
+
+### 14 December 2026, session 2 (1960–2001)
+
+- Scope extended to 2001 at John's request ("up to 9/11"). Same frames (`JR02`, `JK02`, `JS02` added), same id series; Spanish rows allowed as cheap extras.
+- New family `nine_E9` (modern eight + Edward 1271–72 ninth). Per-work bundle referents R0123–R0124 and event referent R0125.
+- After the browser went offline, item reads use WebFetch to archive.org fts filtered to one identifier with short queries. Rows read that way are `snippet`, and the notes say when the coding rests on a summarized result.
+- "1 + 7" phrasings ("sept croisades suivantes") are not coded as totals.
+- Metaphorical ninth/tenth crusades (Napoleon, Gulf War) are not coded.
