@@ -80,3 +80,38 @@ Not reached: Americana, the EB15 Micropaedia and 1985 Macropaedia, Universalis, 
 4. The Columbia 1950 row (session 1, snippet) is upgraded to `full_text` from a different copy of the same edition, and recoded `nine_E9`.
 5. Brockhaus 1970: vol. 10 is main (FF7), vol. 6's L1 7 is alt.
 6. Attributions to check before citing: Layman's Guide (author), Christian Pagan, Historical Dictionary (Ramirez?), Kühner, Archäologie 1993, Pictorial History (publisher), Handy History (editor).
+
+## Second pass, 1950–2000 (14 December, afternoon)
+
+John asked for one more pass through the second half of the century. The script is `scripts/add_strand_j_session2b_2026_12_14.py`; run it after the session 2 script. Counts afterwards: 739 works and 2,165 claims, 0 errors / 174 warnings. That is 18 new rows plus 3 amended. New frames JR03 and JS03. About 130 reference volumes were searched item by item, plus ordinal sweeps for 1950–2000 and samples of textbooks.
+
+**German general reference keeps the Frederick-fifth seven to 1990.** Brockhaus Enzyklopädie 19th ed. (1990, vol. 12) has 4 = 1202–04, 5 = 1228–29, 6 = 1248–54 and 7 = 1270, the same as 1931 and 1970. So do these:
+
+- Duden-Lexikon 1962
+- Neue Weltgeschichte 1966
+- dtv-Brockhaus 1982
+- Meyers großes Taschenlexikon 1983, 1987 and 1992
+- the Westermann school atlas 1957
+- Fröhlich 1980 and Lexikon der Kirchengeschichte 1998
+- Zentner's Bildatlas 1982
+- Wisniewski 1984, whose own chapter headings are FF7 while her text says "sieben oder acht"
+
+Der Neue Herder 1968 (same map key in Herder-Lexikon Geschichte 1977) prints both counts: "5. (oder nicht gezählter)", "5. bzw. 6.", "6. bzw. 7.". The modern eight in German is found in scholarship and in some translations, not in the standard lexica. That revises the session 1 hypothesis J2 ("to 1960") to "to 1990 at least".
+
+**A German school book names the difference.** Arbeitsbuch Geschichte (1998) counts seven in its table. It says of the Damietta crusade that it is the reason why "man in Frankreich von insgesamt 8 Kreuzzügen spricht". This is the first source in the dataset that treats the seven/eight split as a French–German difference. It is worth a sentence in the article.
+
+**Knowles–Obolensky in German (1971)** makes Louis and Lord Edward's crusade "den letzten, 7. Kreuzzug" (L1 6). Whether the English original (1969) numbers that way is not checked.
+
+**Chambers's Encyclopaedia (1950 text, 1966 printing)** is the Barons'-seventh nine. The article heading is "The Second to Ninth Crusades", and Theobald's crusade is "sometimes known as the seventh crusade", followed by L1 8 and L2 9. The row was recoded from `near_modern` to `nine_B7`. So the British general encyclopedia of the 1950s–60s had its own nine, separate from the Columbia nine.
+
+**Dictionary of the Middle Ages (1982–89)** is modern eight with distancing: "what historians would ultimately call the Fifth Crusade", "what became the Eighth Crusade". Setton vol. 2 (1962/69) names the crusades after the Fifth ("The Crusade of Louis IX").
+
+**Textbooks**
+- French primary and juvenile books (CM1 1995, cycle 3 1999, Chez nous au Moyen Âge 1998, Encyclopédie des jeunes 1999) use the modern eight. The sweep found only a few French outliers, all in guidebooks: France 1994 "sixième croisade" for 1248, and Provence 1982 "Septième Croisade" for 1270. They were not coded.
+- Of 18 US world-history textbooks sampled (1964–99), most number only the first four, sometimes the Fifth on a map. Jantzen et al. 1988 is the only full modern list found.
+- The Spanish textbooks sampled (6) also stop at the fourth.
+- No Italian textbooks of the period were found on archive.org.
+
+Still not reached: the Americana Crusades volume after 1953 (none in full text), the Lexikon des Mittelalters Kreuzzüge volume (vol. 5 is not on archive.org; cross-references use sections "B. IV" and "B. VI", not ordinals), the EB Micropaedia, Universalis and Meyers Enzyklopädisches Lexikon (no hits), and official programmes.
+
+Calls made: Der Neue Herder coded like World Book (FF7 main, modern alt); Chambers's recoded `nine_B7`; Wisniewski recoded FF7 from her chapter headings; Knowles–Obolensky German kept as a German row (translation, noted).

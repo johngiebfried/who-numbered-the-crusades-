@@ -41,3 +41,4 @@ archive.org, read in the Claude desktop app's built-in browser with John's accou
 - After the browser went offline, item reads use WebFetch to archive.org fts filtered to one identifier with short queries. Rows read that way are `snippet`, and the notes say when the coding rests on a summarized result.
 - "1 + 7" phrasings ("sept croisades suivantes") are not coded as totals.
 - Metaphorical ninth/tenth crusades (Napoleon, Gulf War) are not coded.
+- Second pass (same day): German lexica, school books and the remaining reference works, script `add_strand_j_session2b_2026_12_14.py`, frames JR03 and JS03. Rows are added only where an ordinal was found; textbooks that number only the first four are noted in the frame, not coded.
