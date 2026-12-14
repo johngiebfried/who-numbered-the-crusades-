@@ -118,14 +118,30 @@ Calls made: Der Neue Herder coded like World Book (FF7 main, modern alt); Chambe
 
 ## Austria pass (14 Dec, afternoon)
 
-Asked: how do Austrian school books and encyclopedias count, compared with Germany and France? Script `scripts/add_strand_j_austria_2026_12_14.py` (run after 2b). New tradition value `Austria`. Frames JS04, JR04.
+The question was how Austrian school books and encyclopedias count the crusades, compared with Germany and France. The script is `scripts/add_strand_j_austria_2026_12_14.py`, run after 2b. It adds a new tradition value, `Austria`; frames JS04 (school books) and JR04 (reference); and referent R0126. The result is 756 works and 2,220 claims, with 0 errors and 174 warnings.
 
-- **Austrian Gymnasium textbooks use the German Frederick-fifth seven.** Gindely, *Lehrbuch* vol. 2 (Prague: Tempsky, 1871): headings "Der fünfte Kreuzzug 1228—1229", "Der sechste Kreuzzug 1248", "Der siebente Kreuzzug 1270", and the same in the Zeittafel. Hannak, *Lehrbuch der Geschichte des Mittelalters* (Vienna: Hölder, 1879): "IV. Der vierte Kreuzzug (1202—1204)", "V. Der fünfte Kreuzzug (1228—1229)". These two were the main Austrian series. Read in GEI-Digital's whole-book OCR text, so verification_level is full_text, but no page images were viewed.
-- **Rebhann (Vienna, 1912)** says that one "hebt ... meist sieben" crusades "wegen ihrer größeren Bedeutung hervor". It also has a heading "Der fünfte Kreuzzug" close to "1215 Herzog Leopold der Glorreiche". That fifth may be Damietta, which would make it an Austrian seven that numbers the Austrian duke's crusade. This is not settled, so I coded only the total (reported, 7) and left the warning "enumerates partial, no ordinal" open. **Check it on the page.**
-- **Oesterreichische National-Encyklopädie (1835–38)** has no ordinals in any of its six volumes. Leopold VI's 1217 crusade appears there unnumbered. National histories (F. M. Mayer 1900, Hantsch 1959) name the crusades by year or by place and do not number them; I made no rows for them.
-- **Weiß, Weltgeschichte (Graz: Styria; 1903 row)** is retagged from Germany to Austria and its coding is unchanged. It is FF7 and rejects 6-7-8. That gives three Austrian FF7 sources across 1871–1903.
-- **Gaps.**
-  - The browser went offline after 3 of the 65 GEI-Digital Austrian hits had been read. The rest are listed in frame JS04: Gindely 1867, Hannak 1885, Mayer 1902, Zeehe, Weyrich, Woynar, Villgrattner, Raithel, Rusch, Slanar, and the Vormärz k.k. Gymnasien books, 1825–45.
-  - GEI-Digital cannot be reached from the container: the proxy refuses it and Anubis blocks WebFetch.
-  - No post-1945 Austrian school book or lexicon was found in full text. *Das Werden Österreichs* (1995, archive.org daswerdenosterre0000zoll) is unread.
-- **Call.** Rows from before 1910 go into Strand J as comparison rows, with sj- ids, rather than into Strand H. The retag of Weiß touches a Strand H row. If Austria should instead be a sub-tradition of German, revert the tradition value.
+Sources and method. GEI-Digital's Austria collection (Georg Eckert Institute) has 65 records with "Kreuzzug". I searched the whole OCR text of 38 of them (all the history books) through the viewer's plaintext API in the built-in browser, using a regex for ordinals and counts. 16 of those books number the crusades, and each has a row. The rows are verification_level full_text, read from OCR; no page images were viewed.
+
+- **From the 1860s to 1918 Austrian school books use the German Frederick-fifth seven, without exception.** This holds across the Gymnasium series (Gindely 1867 and 1871, Hannak 1879, F. M. Mayer 1902, Zeehe 1906 and 1915, Rebhann 1912, Woynar 1913, Raithel 1915, Slanar 1918), the teacher-training book (Hannak 1885), the army schools (Seidel 1895), and the Bürgerschule and Volksschule books (Gindely 1876, Amon, Kraft and Rothaug 1904/06, Schreier 1914). The pattern is C 4 (often "sogenannte"), F 5 = Frederick II 1228–29, L1 6, and L2 7 = Tunis. Weiß (Graz, 1903; now retagged to Austria) is the same. None of these books uses the modern eight or mentions the French count.
+- **The Austrian twist is that the Damietta crusade is "Leopold's" and is never numbered.**
+  - The army book has a section on the crusade "des Herzogs Leopold VI. von Österreich und des Königs Andreas II." for 1217–19, unnumbered, followed by "Der (fünfte) Kreuzzug Friedrich's II.", with the fifth in brackets.
+  - Woynar 1913 calls it "Dieser sogenannte sechste Kreuzzug ward wie jener Leopolds VI. ... gegen Ägypten unternommen".
+  - Raithel 1915 puts 1217 in a footnote to the fifth.
+  - The national hero's crusade is present in all these books but sits outside the count. This answers the question raised in the first read: Rebhann's "fünfte" near "1215 Leopold" is Frederick's crusade in the Zeittafel.
+- **The count is framed as a convention.**
+  - Zeehe 1906: "Man unterscheidet sieben Kreuzzüge, doch fanden auch in den Zwischenzeiten fortwährend Zuzüge ... statt".
+  - Amon, Kraft and Rothaug: "ein beständiger Kreuzzug ... von der Geschichte als neuer und besonderer Kreuzzug bezeichnet ... Man zählt im ganzen sieben".
+  - Rebhann: "hebt man meist sieben wegen ihrer größeren Bedeutung hervor".
+  - Schreier 1914: "sieben Kreuzzüge nebst einem Kinderkreuzzuge".
+- **Before Gindely the count is unstable.**
+  - The state school-book office's Gymnasium text of 1822 (*Geschichte Deutschlands, Frankreichs, Rußlands und der Türkey*) counts Frederick II's crusade as the **fourth** ("Er unternahm auch den vierten Kreuzzug") and leaves Constantinople unnumbered.
+  - Brand, *Allgemeine Weltgeschichte* (Vienna 1826), has **six**: C 4, a fifth covering 1217–29 (Damiette 1220 and Frederick 1228, referent R0126), and "der sechste, und der letzte" under Louis IX in 1249. Tunis is not counted.
+  - The Vormärz class books of 1825–45 do not number the crusades. Neither does the *Oesterreichische National-Encyklopädie* (1835–38), whose Leopold VI "unternahm 1217 einen Kreuzzug".
+- **Comparison.** Austria follows the German count from the start of its modern textbook series in the 1860s (Gindely, at Tempsky in Prague), not the French count. The Habsburg Catholic setting made no difference: the Frederick-fifth seven is the imperial and German narrative, whatever the confession. Austrian books depart from the German ones in what they leave out: they tell the Austrian duke's crusade and then deliberately do not number it.
+- **Gaps.** The GEI-Digital Austria collection ends in 1918. I found no Austrian school book or lexicon from 1918–2001 in full text: *Das Werden Österreichs* (1995) is unread, and Hantsch 1959 does not number the crusades. So the post-1945 Austrian comparison is still open. The best routes would be Austrian Schulbuch lists or a library's holdings, such as ÖNB ANNO for older books, which can only be reached from John's browser.
+- **Calls** (coordinator style):
+  - Rows from 1822–1909 go into Strand J as comparison rows with sj- ids, rather than reopening Strand H.
+  - Weiß 1903 is retagged from Germany to Austria.
+  - Brand 1826 is coded `other` (six with D+F fifth), not `german_six`, because the fifth bundles D and F.
+  - The 1822 book is coded `other` (F = 4).
+  - Zeehe 1915, Kraft and Rothaug 1904, Raithel's *Fragen* 1914 and Gindely 1878 are folded into their companion rows as notes.
