@@ -38,3 +38,57 @@ sj-1912-mason-missionary-history,JC01,church_manual,clergy,protestant,Doran,,Sni
 sj-1915-lagarde-latin-church,JC01,church_manual,clergy,catholic,Scribner,International Theological Library,Author a (modernist) French priest
 sj-1962-pernoud-crusades,JT01,high_narrative,general,none_stated,,,Translation; snippet
 sj-1953-hurlbut-historia-iglesia,JT01,church_manual,general,protestant,,,Translation; snippet
+sj-1953-columbia-viking-desk,JR02,reference,general,none_stated,Viking,Columbia,Snippet
+sj-1975-new-columbia-encyclopedia,JR02,reference,general,none_stated,Columbia University Press,Columbia,Snippet
+sj-1974-eb15-macropaedia-5,JR02,reference,general,none_stated,Encyclopaedia Britannica,Britannica 15th ed.,Snippet
+sj-1964-world-book-4,JR02,reference,school,none_stated,Field Enterprises,World Book,Snippet
+sj-1965-colliers-7,JR02,reference,general,none_stated,Crowell-Collier,Collier's,Snippet
+sj-1972-funk-wagnalls-new-encyclopedia-7,JR02,reference,general,none_stated,Funk & Wagnalls,,Snippet
+sj-1960-guinness-book-records,JR02,reference,general,none_stated,Guinness Superlatives,Guinness,Snippet; sentence to 1992
+sj-1970-brockhaus-enzyklopaedie-10,JR02,reference,general,none_stated,Brockhaus,Brockhaus Enzyklopädie,Snippet (browser item fts)
+sj-1960-grand-larousse-encyclopedique-3,JR02,reference,general,none_stated,Larousse,Grand Larousse encyclopédique,Snippet via web-fetch
+sj-1974-robert-dictionnaire-noms-propres,JR02,reference,general,none_stated,Le Robert,Petit Robert 2,Snippet
+sj-1988-micro-robert,JR02,reference,school,none_stated,Le Robert,Micro-Robert,Snippet
+sj-2001-knight-middle-ages-uxl,JS02,school,school,none_stated,UXL/Gale,UXL Middle Ages Reference Library,Snippet
+sj-2001-constable-historiography,JK02,high_narrative,scholarly,none_stated,Dumbarton Oaks,,
+sj-1962-duden-lexikon,JR03,reference,general,none_stated,Bibliographisches Institut,Duden,Snippet
+sj-1968-der-neue-herder-4,JR03,reference,general,catholic,Herder,Der Neue Herder,Snippet
+sj-1982-dtv-brockhaus-lexikon-10,JR03,reference,general,none_stated,Brockhaus/dtv,dtv-Brockhaus,Snippet
+sj-1983-meyers-grosses-taschenlexikon-12,JR03,reference,general,none_stated,Bibliographisches Institut,Meyers,Snippet
+sj-1990-brockhaus-enzyklopaedie-19-12,JR03,reference,general,none_stated,Brockhaus,Brockhaus Enzyklopädie,Snippet
+sj-1983-dictionary-middle-ages-4,JR03,reference,scholarly,none_stated,Scribner,Dictionary of the Middle Ages,Snippet
+sj-1957-westermanns-atlas-weltgeschichte,JS03,school,school,none_stated,Westermann,,Snippet
+sj-1998-arbeitsbuch-geschichte,JS03,school,school,none_stated,,,Snippet
+sj-1980-froehlich-grundkurs-kirchengeschichte,JS03,church_manual,general,catholic,Herder,,Snippet
+sj-1998-lexikon-der-kirchengeschichte,JS03,church_manual,general,none_stated,,,Snippet
+sj-1971-knowles-obolensky-frueh-und-hochmittelalter,JS03,church_manual,general,catholic,Benziger,Geschichte der Kirche,Snippet; translation
+sj-1982-zentner-grosser-bildatlas,JS03,popular,general,none_stated,,,Snippet
+sj-1966-neue-weltgeschichte-2,JS03,popular,general,none_stated,,,Snippet
+sj-1988-jantzen-world-history-perspectives,JS03,school,school,none_stated,D. C. Heath,,Snippet
+sj-1995-histoire-cm1,JS03,school,school,none_stated,,,Snippet
+sj-1999-histoire-cycle-3,JS03,school,school,none_stated,,,Snippet
+sj-1998-chez-nous-au-moyen-age,JS03,school,school,none_stated,,,Snippet
+sj-1999-encyclopedie-des-jeunes-histoire-de-france,JS03,school,school,none_stated,Larousse,Encyclopédie des jeunes,Snippet
+sj-1835-oesterreichische-national-encyklopaedie,JR04,reference,general,none_stated,,,Snippet
+sj-1822-kk-geschichte-deutschlands-frankreichs,JS04,school,school,catholic,k. k. Schulbücher-Verschleiß-Administration,k.k. Gymnasien,Full OCR text; state school-book office
+sj-1826-brand-allgemeine-weltgeschichte,JS04,school,school,none_stated,Geistinger,,Full OCR text
+sj-1867-gindely-mittelalter,JS04,school,school,none_stated,Tempsky,Gindely,Full OCR text
+sj-1871-gindely-lehrbuch-2,JS04,school,school,none_stated,Tempsky,Gindely,Full OCR text
+sj-1876-gindely-erzaehlungen,JS04,school,school,none_stated,Tempsky,Gindely,Full OCR text; Volks- und Bürgerschulen
+sj-1879-hannak-lehrbuch-mittelalter,JS04,school,school,none_stated,Hölder,Hannak,Full OCR text
+sj-1885-hannak-lehrbuch-lehrerbildung,JS04,school,school,none_stated,Hölder,Hannak,Full OCR text; teacher training
+sj-1895-seidel-militaer-realschulen-2,JS04,school,school,none_stated,Seidel,k.u.k. Militär-Realschulen,Full OCR text; army schools
+sj-1902-mayer-mittelalter,JS04,school,school,none_stated,Tempsky,Gindely,Full OCR text
+sj-1906-zeehe-mittelalter,JS04,school,school,none_stated,Kleinmayr & Bamberg,,Full OCR text; Laibach
+sj-1906-amon-kraft-rothaug-buergerschulen,JS04,school,school,none_stated,Tempsky,,Full OCR text; Bürgerschulen
+sj-1912-rebhann-geschichte-mittelalter,JS04,school,school,none_stated,Hölder,,Full OCR text
+sj-1913-woynar-altertum-mittelalter,JS04,school,school,none_stated,Tempsky,,Full OCR text
+sj-1914-schreier-lernbuechlein,JS04,school,school,none_stated,Hitschfeld,,Full OCR text; Volks- und Bürgerschulen
+sj-1915-raithel-mittelalter,JS04,school,school,none_stated,Braumüller,,Full OCR text
+sj-1918-slanar-geschichte-deutsch,JS04,school,school,none_stated,Fromme,,Full OCR text
+sj-1947-gsteu-geschichte-oesterreichs,JR05,high_narrative,general,catholic,Tyrolia,,Snippet
+sj-1959-hantsch-geschichte-oesterreichs,JR05,high_narrative,general,catholic,Styria,,Snippet
+sj-1984-bruce-lexikon-der-schlachten,JR05,reference,general,none_stated,Styria,,Snippet; translation
+sj-1995-zoellner-werden-oesterreichs,JR05,school,school,none_stated,Tosa,,Snippet; Arbeitsbuch
+sj-1996-csendes-so-wurde-oesterreich,JR05,popular,general,none_stated,Brandstätter,,Snippet
+sj-2004-oesterreich-lexikon,JR05,reference,general,none_stated,Verlagsgemeinschaft Österreich-Lexikon,Österreich-Lexikon,Online text

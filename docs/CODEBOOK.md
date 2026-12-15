@@ -189,6 +189,7 @@ Modern eight = fourth 1202–04; fifth 1217–21 (Andrew of Hungary and/or Damie
 | `nine_F7` | H6 4, C 5, D 6, F 7, L1 8, L2 9 | Rees c. 1808 |
 | `nine_H6` | Henry VI fourth, running to nine | Cox 1874, EB9 |
 | `nine_B7` | C 4, D 5, F 6, B 7, L1 8, L2 9 (the modern eight with the Barons' crusade seventh) | Universal Self-Instructor 1882, Gay's 1891 |
+| `nine_E9` | C 4, D 5, F 6, L1 7, L2 8, E 9 (the modern eight with Lord Edward's crusade ninth on its own) | Columbia Encyclopedia 2nd ed. 1950, New Columbia 1975 (added 14 December 2026, Strand J session 2) |
 | `barons_sixth` | C 4, D 5, B 6, L1 7, L2 8 | Proctor, American Cyclopaedia |
 | `larousse_eight` | D 4, F 5, B 6, L1 7, L2 8 (C unnumbered) | Larousse 1869 |
 | `german_six` | D 4, F 5, L1 6 | Brockhaus 1837, Americana 1830 |
