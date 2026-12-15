@@ -30,7 +30,7 @@ Ten working demos of the views the finished site could offer, plus an overview p
 python3 scripts/build_viz_data.py            # reads ./data, writes site/viz/data/viz-data.js
 ```
 
-The committed `viz-data.js` was built from **main (76fd114) plus the open PRs 19, 20 and 21**, merged locally without committing, so that Anquetil 1805, Choiseul-Daillecourt 1809 and the Desmichels page check appear in the demos (809 works, 2,378 claims). After those PRs are merged, rerun the script on main and commit the result.
+The committed `viz-data.js` was built from main after PRs 19–22 were merged (15 Dec 2026): 813 works, 2,397 claims. Rerun the script whenever data/ changes and commit the result.
 
 ## Display rules (all in `scripts/build_viz_data.py`)
 

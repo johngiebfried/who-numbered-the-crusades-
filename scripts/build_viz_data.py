@@ -71,7 +71,7 @@ BEATS = [  # (work_id, short title, one line). Ordered by year.
     ('se-1685-jurieu-prejuges', 'Jurieu 1685', 'A Protestant polemicist states a total of eight crusades, with no slots.'),
     ('sa-1689-moreri', 'Moréri 1689', 'The dictionary eight: Henry VI fourth, a long sixth, Tunis eighth.'),
     ('se-1744-henault-abrege-1st', 'Hénault 1744', 'The French royal six: three crusades, then 1204, then Louis IX twice.'),
-    ('sc-1790-koch-tableau-t2-tablettes', 'Koch 1790', 'Strasbourg tables number C 4, D 5, F 6, L1 7: the modern middle, seven in all.'),
+    ('sb-1771-koch-tableau', 'Koch 1771', 'Strasbourg: Koch numbers C 4, D 5, F 6, L1 7 and stops: the modern middle, seven in all.'),
     ('sc-1809-choiseul-daillecourt-influence', 'Choiseul-Daillecourt 1809', 'A prize essay note prints the full modern eight, first known in print.'),
     ('sb-1823-desmichels-tableau-chronologique', 'Desmichels 1823', 'The first school text with the modern eight, for the Paris collèges.'),
     ('1842-marie-nicolas-bouillet', 'Bouillet 1842', "Hachette's dictionary carries the eight into reference books."),
