@@ -38,6 +38,8 @@ So: translation first (1847), independent German adoption by 1851–59, scholarl
 
 ## 4. Desmichels and the Koch question (no threat; one sharpening)
 
+> **Correction, 15 December 2026.** The Koch paragraph below is withdrawn. The corpus already had Koch's seven in his own French text from 1771 (`sb-1771-koch-tableau`: C 4, D 5, F 6, L1 7) and 1807 (`sc-1807-koch-tableau-t1`), so the November question was already settled and the German 1807 translation adds nothing. Decision 2 in section 7 is moot. See `notes/findings/2026-12-15-strand-h-session-2.md`.
+
 Nothing found threatens "Desmichels first" for the complete modern eight. No German book before 1823 has the eight. The 1793 *Dialogen zwischen Vater und Sohn* has Louis IX's "siebenten und achten Kreuzzug" (snippet), but with a sixth under Innocent III: the Moréri eight.
 
 **It sharpens the Koch–Schöll result.** In November the open question was whether Koch's seven (C 4, D 5, F 6, L1 7 "last") was Koch's or Schöll's 1823 revision. The German translation of 1807 already has D 5 and L1 "den siebenten und letzten". Unless the translator rewrote the count, it is Koch's, by 1807. Together with Strand G's Anquetil tables (1817: C 4 and Tunis "huitième et dernière"), both halves of the modern eight are in print before Desmichels. His step was to join them. The claim "Desmichels first" should be worded as the first complete eight, not the first use of its slots. Check the French 1807 Koch before relying on this.
