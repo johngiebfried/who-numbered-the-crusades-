@@ -108,3 +108,5 @@ sj-1902-mayer-mittelalter,sj-1871-gindely-lehrbuch-2,,,documented,"GEI record na
 sh-1819-brockhaus-4-5,sh-1817-conversationslexicon-kreuzzuege,,,inferred,"Same sentences for E3, D 4, F 5 and L1 6; the 1817 item is an earlier Brockhaus edition or a reprint of its text."
 sh-1853-brockhaus-10-9,sh-1819-brockhaus-4-5,,,inferred,"Same work, later edition; D-fourth and F-fifth kept, wording revised ('gewöhnlich', 'sogenannten')."
 sh-1807-koch-gemaehlde-de,sc-1807-koch-tableau-t1,,,documented,"German translation of Koch's Tableau; the French 1807 t. 1 is already in the corpus (Strand C). fts snippet of the French 1807 (tableaudesrvolu08kochgoog): 'la septième et dernière croisade en Orient, en 1248'."
+sg-1805-anquetil-histoire-de-france,se-1744-henault-abrege-1st,,,inferred,inferred: same six slots (E1 E2 E3 C L1 L2) and the same 'sixième et dernière' for Tunis; Hénault the standard French chronology
+sg-1817-anquetil-histoire-de-france,sg-1805-anquetil-histoire-de-france,,,documented,documented: later issue of the same work; 1817 tables renumber Tunis 'huitième et dernière' against 1805 'sixième'
