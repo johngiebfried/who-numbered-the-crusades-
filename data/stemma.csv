@@ -105,3 +105,5 @@ sj-1982-dtv-brockhaus-lexikon-10,sj-1970-brockhaus-enzyklopaedie-10,,,inferred,S
 sj-1990-brockhaus-enzyklopaedie-19-12,sj-1970-brockhaus-enzyklopaedie-10,,,documented,Next edition of the same encyclopedia; same numbering.
 sj-1871-gindely-lehrbuch-2,sj-1867-gindely-mittelalter,,,documented,Same author and publisher; same headings and Zeittafel wording.
 sj-1902-mayer-mittelalter,sj-1871-gindely-lehrbuch-2,,,documented,"GEI record names Gindely with Mayer; same Zeittafel wording ('Der fünfte Kreuzzug, unternommen von Friedrich II.')."
+sg-1805-anquetil-histoire-de-france,se-1744-henault-abrege-1st,,,inferred,inferred: same six slots (E1 E2 E3 C L1 L2) and the same 'sixième et dernière' for Tunis; Hénault the standard French chronology
+sg-1817-anquetil-histoire-de-france,sg-1805-anquetil-histoire-de-france,,,documented,documented: later issue of the same work; 1817 tables renumber Tunis 'huitième et dernière' against 1805 'sixième'
