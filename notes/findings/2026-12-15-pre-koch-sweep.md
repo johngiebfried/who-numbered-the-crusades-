@@ -5,7 +5,7 @@
 ## Result
 
 - **Koch's sequence starts in 1771, not 1790.** Koch's first edition (*Tableau des révolutions de l'Europe*, 1771; `sb-1771-koch-tableau`, coded 5 Dec) already has C 4, D 5 (Andrew of Hungary), F 6 (Frederick II) and L1 7 "la septième enfin". The editions of 1790, 1807 and 1814 repeat it. Choiseul 1809 is this sequence with Tunis added as 8th.
-- **Only one earlier source has D 5.** That is Maclaine's English Mosheim (1765), in its tables only. It has C 4 and D 5, but L1 is also 5 (`se-1765-maclaine-mosheim`). Whether those tables are Mosheim's (Latin, 1755) or Maclaine's own is still open: the Latin *Institutiones* is not on archive.org.
+- **Only one earlier source has D 5.** That is Maclaine's English Mosheim (1765), in its tables only. It has C 4 and D 5, but L1 is also 5 (`se-1765-maclaine-mosheim`). The tables are Maclaine's own, not Mosheim's. The 1765 title page says the translation is "accompanied with notes and chronological tables, by Archibald Maclaine". The Latin *Institutiones* is therefore not the source.
 - **Nothing else before Koch numbers Damietta 5th or Frederick II 6th:**
   - French spelled ordinals on archive.org, 1700–1811: D 5 appears only in Koch, and F 6 nowhere.
   - English "fifth crusade" before 1790 gives C 5 (Butler 1756, Keysler 1758), L1 5 (Nugent's Hénault 1762) and Maclaine.
@@ -18,7 +18,7 @@ So the modern slots 4–7 have one identifiable origin in print: Koch, Strasbour
 
 ## Still open
 
-- Mosheim, Latin *Institutiones* (1755), and von Einem's German Mosheim (1769–78): is Maclaine's C 4 / D 5 table Mosheim's?
+- Maclaine's source for his tables (if any): his preface was not searched.
 - Schöpflin's Strasbourg teaching, Koch's immediate source. No printed course was found.
 - Gatterer's *Handbuch* (1764–65) and *Synopsis* (1766). Strand E read Gatterer 1764 and found no numbering. The *Synopsis* is unread.
 - Lemoine, *Discours* (Paris 1808): on Google Books without preview. Try Gallica.

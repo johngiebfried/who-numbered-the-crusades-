@@ -56,6 +56,10 @@ for w in W:
         row.update(w)
         row["checked_on"] = TODAY
         works.append(row)
+TAG = "[2026-12-15 K]"
+for w in works:
+    if w["work_id"] == "se-1765-maclaine-mosheim" and TAG not in w["notes"]:
+        w["notes"] += f" | {TAG} The tables are Maclaine's own, not Mosheim's: the 1765 title page reads 'Translated from the original, and accompanied with notes and chronological tables, by Archibald Maclaine' (archive.org vol. 1 OCR). So the C 4 / D 5 is an English translator's apparatus of 1765, six years before Koch."
 write(DATA / "works.csv", wcols, works)
 WV = {w["work_id"]: w for w in works}
 ccols, claims = read(DATA / "claims.csv")
