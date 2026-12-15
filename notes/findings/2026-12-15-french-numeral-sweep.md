@@ -76,3 +76,39 @@ John's brief (15 Dec, evening): Choiseul's essay belongs to the Institut prize s
 - **Erudite works number nothing.** *L'Art de vérifier les dates* (1750, 1770, 1783), Mailly, *L'Esprit des croisades* (1780, t. 1–3; t. 4 not located) and Heeren's prize essay in Villers's French (1808, whole volume: only the 2nd and 3rd numbered) have no slot ordinals.
 - **Result.** No modern eight in French before Choiseul 1809. Koch's table is the closest antecedent, and the "d'autres en comptent huit" in note 12 stays unidentified. Who printed the "seven without Andrew" Choiseul reports is also open.
 - **Still to search:** *Encyclopédie méthodique, Histoire* (Gaillard), art. "Croisades" (not on archive.org in fts); the French Gibbon (1777–95); Bérault-Bercastel; the Egypt circle (Savary, Volney, *Description de l'Égypte*); Dacier's 1810 *Rapport historique* on the prize; reviews of Choiseul in the *Annales des voyages* and elsewhere, 1809; Mailly t. 4. Gallica and Google Books date-limited search both stopped at bot checks (Cloudflare; Google "unusual traffic"), which only John may pass.
+
+## 6. Second pass with Google Books and Gallica (15 Dec, evening)
+
+John passed the bot checks, so this pass could search Google Books by date and Gallica by phrase. The script is `scripts/add_pre1809_prize_2026_12_15.py`, run after the §5 script. It adds 2 works and 17 claims (c06088–c06104). Totals are now 808 works and 2,366 claims, with 0 errors and 174 warnings.
+
+- **An earlier prize essay, with a count.** The Brussels Academy set this question in 1776: the main expeditions of the Belgians "jusques & compris celle des Croisades", and their influence on customs and national character. The marquis du Chasteler won the prize in 1778 (*Mémoires sur les questions proposées par l'Académie … de Bruxelles*, vol. 2; Google Books RVwTAAAAQAAJ). His section headings run from PREMIERE to SIXIEME CROISADE:
+  - the fourth is the German crusade of 1195–97;
+  - the fifth is the Fourth Crusade (C);
+  - the sixth is Damietta, "décidée au 4me. Concile de Latran", with Frederick II as its chief;
+  - Louis IX's two crusades follow, unnumbered, under DERNIERES CROISADES.
+
+  These are Moréri's slots 4–6. For the article this matters more than the count. A crowned academy essay on the crusades' effects, with numbered crusades, predates the Institut's 1806 question by thirty years. That bears on Ellenblum's starting point.
+- ***Encyclopédie méthodique, Histoire* t. 2 (1786), art. "Croisades".** The article is signed "Article fourni", so Gaillard did not write it. It has Hénault's six, headed by French kings:
+  - Première (1092, Philip I), Seconde, Troisième and Quatrième (1205) under Philip II;
+  - Cinquième (1245) and Sixième (1269) under Saint Louis.
+
+  The Barons' crusade of 1238 is a "Croisade particulière" and has no number. Damietta and Frederick II are not told as crusades. So the main learned French reference of the 1780s still used the six.
+- **Google Books ordinal phrases, 1700–1808** ("huitième", "septième" and "cinquième croisade"). Besides the two rows above, these found only works already coded: Lenfant 1724/1731, the Fleury tables, Moréri, Velly, Condillac, Lacroix, Domairon and Panckoucke 1803. Google then returned 403 again.
+- **Gallica phrase search, results sorted by date.**
+  - "huitième croisade": before 1809 the hits are Corneille 1732, Moréri 1759 and Grillet 1788, all already coded. The next hit is from 1821.
+  - "septième croisade": the hits are Corneille 1732 and Torchet de Boismêlé 1744, both coded. Later rows on that page did not load.
+  - Document pages hit Cloudflare. Gallica OCR does not see numeral forms like "8e.", so this does not rule out tables.
+- **Result.** There is still no modern eight before Choiseul 1809. The French learned record before 1809 is Moréri eights, Hénault sixes, Koch's 1790 seven (C4 D5 F6 L1 7) and du Chasteler's Moréri-slot six. Choiseul's eight looks like Koch's table with Tunis added. His "d'autres en comptent huit" fits the Moréri eight, which was common in dictionaries, but this is an inference.
+- **Leads not reached.** From the Ellenblum notes (`notes/ellenblum-2007-historiography-notes.md` §7):
+  - the Institut programme of 11 Apr 1806 and the report of 1 Jul 1808;
+  - Dacier's 1810 *Rapport*;
+  - Regenbogen's Latin entry (1809);
+  - Heeren's German original (1808);
+  - Schoepflin 1726;
+  - Ameilhon's continuation of Le Beau, t. XXI–XXVII;
+  - Jauna 1747;
+  - the *Mémoires* of the Académie des inscriptions;
+  - the Egypt circle;
+  - Suard's French Robertson (1771).
+
+  Mailly t. 4 is also unread. All of these need Google Books or Gallica document pages, and those need bot checks that only John can pass.
