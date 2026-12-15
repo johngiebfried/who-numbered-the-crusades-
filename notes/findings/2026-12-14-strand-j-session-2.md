@@ -193,3 +193,26 @@ The script is `scripts/add_strand_j_austria2_2026_12_14.py`, run after the Austr
   - Neues Österreich 1955 (sieben).
   - Burgenländische Freiheit 1979 (fünften).
   - Note that "achte" and "neunte" appear only from 1950. That could be the first sign of the modern eight in the Austrian press, and is worth reading.
+
+## Austrian press 1918–1979 (ÖNB ANNO, 15 Dec)
+
+Script `scripts/add_strand_j_austria_press_2026_12_15.py` (run after austria2). It adds 19 newspaper rows (genre Other), referents R0127 and R0128, and one reason. Totals: 781 works, 2,261 claims, 0 errors.
+
+**Method.** ANNO pages sit behind a Cloudflare check that never clears in the in-app browser. They load in John's Chrome, so I read them there through the Claude in Chrome extension. I ran the ANNO REST search for every ordinal and count phrase from 1918 to 2001, which gave 38 hits, then pulled the OCR text of each hit page (annoshow). 35 of the 38 were read. The three not read are ANNO-plus magazine pages whose text view I could not reach: Die katholische Lehrerin 1931, Bettauers Wochenschrift 1926 and Der Aufbau 1953.
+
+- **Seven is the Austrian press's number, 1918–1955.**
+  - Stated totals of seven: the k.u.k. army's Karnisch-Julische Kriegszeitung 1918 ("sieben Kreuzzüge (1096—1291)"); the Catholic Tiroler Anzeiger and Salzburger Chronik 1925 (same text); Ostdeutsche Rundschau and Der Kampfruf 1932 (Nazi press); Oberösterreichische Nachrichten 1948; Neues Österreich 1955.
+  - Neues Wiener Tagblatt 1944 calls it "die historische Zählung von sieben Kreuzzügen", a historians' count of high points, which is the school-book wording again.
+  - Modern wars are numbered as the **eighth**, so seven medieval crusades are taken for granted. The Arbeiter-Zeitung and Salzburger Wacht in 1918 call the British Palestine campaign "der achte Kreuzzug"; Die neue Zeit and the Klagenfurter Zeitung say the same in 1950. The Linzer Volksblatt in 1952 reports an Italian call for "einen achten Kreuzzug".
+- **Slots follow the Frederick-fifth seven (FF7):**
+  - F 5: Arbeiter-Zeitung 1947, Kleines Volksblatt 1952, and a 1979 speech by the Burgenland Landeshauptmann.
+  - L1 6, Louis's 1248–54 crusade as the sixth: Grazer Tagblatt 1930 and Weltpresse 1950.
+  - L2 7, Tunis as the seventh: Neues Wiener Tagblatt 1942.
+- **Exceptions:**
+  - The modern eight's Louis-seventh (L1 7) appears only in travel pieces about Aigues-Mortes, which carry the French local count: Arbeiter-Zeitung 1926 and Salzburger Kirchenblatt 1933.
+  - Oberösterreichische Nachrichten 1948 mixes the counts: a total of seven, but Frederick as the sixth.
+  - Salzburger Chronik 1936 makes the Damietta crusade the sixth, in a Roman relic story.
+  - The only "acht Kreuzzüge" is Neues Wiener Journal 1920, which reads like a translated French essay.
+- **No "neunte Kreuzzug" for a historical crusade.** The single 1955 hit is Abbé Pierre's campaign for the homeless.
+
+**Result.** Austrian schools, press and national histories kept the German seven from the 1860s at least into the 1950s, and in the press into 1979. The French eight reached Austria only in travel writing about France.
