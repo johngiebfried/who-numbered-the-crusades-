@@ -34,4 +34,9 @@ archive.org full-text search and in-book search (BSB/MDZ scans and Google scans)
 
 ## Amendments
 
-(none yet)
+**15 December 2026 (session 2; the author deferred the open calls to Claude).**
+1. Brockhaus 1866 (D 4, F 5, L1 6, L2 7) stays `other` with `[R:family=german_six+L2 7]`. One row does not justify a new family; revisit if Brockhaus 12th–14th editions keep the Tunis seventh.
+2. Koch: moot. Koch's seven is in the corpus from the French 1771 edition (`sb-1771-koch-tableau`) and 1807 (`sc-1807-koch-tableau-t1`). The German 1807 translation is coded as a translation row and adds nothing on Koch versus Schöll. Session-1 findings §4 ("sharpens the Koch–Schöll result") and decision 2 are withdrawn.
+3. Translations stay German rows with a translation tag and a stemma line to the original (as in Strands I and J).
+4. Merge order: done (PR 12, then PR 13, 12 December).
+5. Session-2 ids: claims from `c06001`; no new reasons. Rows from 1910 onward stay in Strand J; Strand H keeps 1780–1914.
