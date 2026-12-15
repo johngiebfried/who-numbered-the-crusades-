@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who assembled the eight?</title>
+<meta name="claude:search" content="A dot chart that takes the modern count of eight crusades apart into its pieces (a total of eight, 1202–04 as the Fourth, Damietta as the Fifth, Frederick II as the Sixth and so on) and shows every printed work that has each piece, with the first attestation of each marked. It shows the pieces existing long before they were combined.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+</head><body>
+<main>
+<h1>Who assembled the eight?</h1>
+<p class="dek">The modern count is a kit of parts, and <b>every part is older than the kit</b>. Each row is one piece of the modern eight; each dot is a work that has that piece. The rubric ring marks the earliest. The rows only line up in one book in <b id="first-all">…</b>.</p>
+<div class="controls">
+  <span class="seg" role="group" aria-label="Years">
+    <button data-r="1660,1880" aria-pressed="true">1660–1880</button><button data-r="1450,2030" aria-pressed="false">All years</button>
+  </span>
+  <label>Tradition <select id="trad"><option value="">All</option></select></label>
+  <label>Colour by <select id="colour"><option value="group">Counting scheme</option><option value="trad">Tradition</option></select></label>
+</div>
+<div class="legend" id="legend"></div>
+<div class="layout with-card">
+  <div class="chart" id="chart"><svg></svg></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">A piece counts only when the work's main count gives that expedition that number on its own (a merged "D+F 5" is not "Damietta fifth"). Making 1202–04 the Fourth implies dropping Henry VI's crusade of 1197, which the dictionary eights counted fourth. Totals are stated totals or a "last" at eight.</p>
+</main>
+<script src="lib/d3.min.js"></script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, GROUPS, gcol, byId, esc } = VZ;
+  VZ.top('assembly.html');
+  const one = (w, n, code) => (w.slots[n] || []).length === 1 && w.slots[n][0] === code;
+  const anyH6 = w => Object.values(w.slots).some(v => v.includes('H6'));
+  const ROWS = [
+    { k: 'total', label: 'Eight crusades in all', test: w => w.total === 8 || (w.last === 8) },
+    { k: 'c4', label: 'Constantinople 1202–04 is the 4th', test: w => one(w, 4, 'C') },
+    { k: 'd5', label: 'Damietta 1217–21 is the 5th', test: w => one(w, 5, 'D') },
+    { k: 'f6', label: 'Frederick II 1228 is the 6th', test: w => one(w, 6, 'F') },
+    { k: 'l7', label: 'Louis IX, Egypt 1248 is the 7th', test: w => one(w, 7, 'L1') },
+    { k: 'l8', label: 'Tunis 1270 is the 8th', test: w => one(w, 8, 'L2') },
+    { k: 'last', label: 'Tunis is the last', test: w => w.last && (w.slots[w.last] || []).includes('L2') },
+    { k: 'all', label: 'All of it: the modern eight', test: w => ['c4', 'd5', 'f6', 'l7', 'l8'].every(k => ROWS.find(r => r.k === k).test(w)), strong: true },
+  ];
+  const TRADS = ['France', 'Germany', 'Austria', 'Italy', 'Britain', 'US', 'Low Countries', 'Other', 'Before 1700'];
+  const TCOL = { France: 'var(--g-modern)', Germany: 'var(--g-ff7)', Austria: 'var(--g-six)', Italy: 'var(--g-near)', Britain: 'var(--g-moreri)', US: 'var(--g-nine)', 'Low Countries': 'var(--g-gibbon)', Other: 'var(--g-other)', 'Before 1700': 'var(--g-other)' };
+  document.getElementById('trad').innerHTML += TRADS.slice(0, 7).map(t => `<option>${t}</option>`).join('');
+  let range = [1660, 1880], selected = null;
+  document.querySelector('.seg').onclick = e => { const b = e.target.closest('button'); if (!b) return; range = b.dataset.r.split(',').map(Number); document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); };
+  ['trad', 'colour'].forEach(id => document.getElementById(id).onchange = draw);
+  const cardEl = document.getElementById('card');
+  const host = document.getElementById('chart'), svg = d3.select(host).select('svg');
+  const allFirst = W.filter(ROWS.at(-1).test).sort((a, b) => a.year - b.year)[0];
+  document.getElementById('first-all').textContent = allFirst ? `${allFirst.year} (${allFirst.label.split(',')[0]})` : '—';
+  VZ.card(cardEl, allFirst); selected = allFirst && allFirst.id;
+
+  function legend(mode) {
+    const el = document.getElementById('legend');
+    el.innerHTML = mode === 'group'
+      ? GROUPS.filter(g => g.id !== 'none').map(g => `<span class="k"><i style="background:${gcol(g.id)}"></i>${esc(g.label)}</span>`).join('') + `<span class="k"><i style="background:var(--bg);border:1px solid var(--g-none)"></i>No full count</span>`
+      : TRADS.slice(0, 7).map(t => `<span class="k"><i style="background:${TCOL[t]}"></i>${t}</span>`).join('');
+  }
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const trad = document.getElementById('trad').value, mode = document.getElementById('colour').value;
+    legend(mode);
+    const narrow = width < 640, m = { t: 24, r: 16, b: 30, l: narrow ? 8 : 230 }, r = narrow ? 3 : 3.5;
+    const x = d3.scaleLinear().domain(range).range([m.l, width - m.r]).clamp(true);
+    const data = W.filter(w => (!trad || w.trad === trad) && w.year >= range[0] && w.year <= range[1]);
+    let y0 = m.t; const rows = [];
+    for (const row of ROWS) {
+      const pts = data.filter(row.test).sort((a, b) => a.year - b.year).map(w => ({ w, x: x(w.year), y: 0 }));
+      const placed = [];
+      for (const p of pts) {
+        const near = placed.filter(q => Math.abs(q.x - p.x) < 2 * r + 1);
+        for (let k = 0; ; k++) { const y = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * (2 * r + 0.5); if (near.every(q => Math.hypot(q.x - p.x, q.y - y) >= 2 * r + 0.5)) { p.y = y; break; } }
+        placed.push(p);
+      }
+      const ext = placed.length ? d3.extent(placed, p => p.y) : [0, 0];
+      const h = Math.max(30, ext[1] - ext[0] + 2 * r + 16) + (narrow ? 18 : 0);
+      const mid = y0 + (narrow ? 18 : 0) + (h - (narrow ? 18 : 0)) / 2 - (ext[0] + ext[1]) / 2;
+      placed.forEach(p => p.y += mid);
+      rows.push({ ...row, y0, h, pts: placed, first: placed[0] }); y0 += h;
+    }
+    const height = y0 + m.b;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('g').selectAll('rect').data(rows.filter((d, i) => i % 2 === 0 || d.strong)).join('rect').attr('x', 0).attr('width', width).attr('y', d => d.y0).attr('height', d => d.h)
+      .style('fill', d => d.strong ? 'var(--hi)' : 'var(--panel)');
+    svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl')
+      .attr('x', narrow ? 6 : m.l - 12).attr('y', d => narrow ? d.y0 + 14 : d.y0 + d.h / 2).attr('text-anchor', narrow ? 'start' : 'end').attr('dominant-baseline', 'middle')
+      .style('fill', 'var(--ink)').style('font-weight', d => d.strong ? 600 : 400).style('font-size', '13px').text(d => `${d.label} (${d.pts.length})`);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${y0})`).call(d3.axisBottom(x).ticks(narrow ? 5 : 10).tickFormat(d3.format('d')).tickSizeOuter(0));
+    // marker lines for the two hinge books
+    for (const [id, t] of [['sc-1809-choiseul-daillecourt-influence', 'Choiseul 1809'], ['sb-1823-desmichels-tableau-chronologique', 'Desmichels 1823']]) {
+      const w = byId.get(id); if (!w || w.year < range[0] || w.year > range[1]) continue;
+      svg.append('line').attr('class', 'beat-line').attr('x1', x(w.year)).attr('x2', x(w.year)).attr('y1', m.t - 6).attr('y2', y0);
+      svg.append('text').attr('class', 'beat-lbl').attr('x', x(w.year) + (id.includes('desm') ? 4 : -4)).attr('y', m.t - 10).attr('text-anchor', id.includes('desm') ? 'start' : 'end').text(t);
+    }
+    const col = w => mode === 'trad' ? (TCOL[w.trad] || 'var(--g-other)') : (w.group === 'none' ? 'var(--bg)' : gcol(w.group));
+    const pts = rows.flatMap(rw => rw.pts.map(p => ({ ...p, row: rw })));
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', d => d.x).attr('cy', d => d.y).attr('r', r)
+      .style('fill', d => col(d.w)).style('stroke', d => d.w.id === selected ? 'var(--ink)' : (d.w.group === 'none' && mode === 'group' ? 'var(--g-none)' : 'var(--bg)'))
+      .style('stroke-width', d => d.w.id === selected ? 2 : 1).style('cursor', 'pointer')
+      .on('mousemove', (ev, d) => VZ.tip.show(ev, VZ.workTip(d.w))).on('mouseleave', VZ.tip.hide)
+      .on('click', (ev, d) => { selected = d.w.id; VZ.card(cardEl, d.w); draw(); });
+    const firsts = rows.filter(rw => rw.first);
+    svg.append('g').selectAll('circle').data(firsts).join('circle').attr('cx', d => d.first.x).attr('cy', d => d.first.y).attr('r', r + 4)
+      .style('fill', 'none').style('stroke', 'var(--rubric)').style('stroke-width', 1.5).style('pointer-events', 'none');
+    for (const d of firsts) {
+      const t = svg.append('text').attr('class', 'beat-lbl').attr('y', d.y0 + (narrow ? 30 : 12)).text(VZ.short(d.first.w));
+      const tw = t.node().getComputedTextLength(), right = d.first.x + r + 8 + tw > width - 4;
+      t.attr('x', right ? d.first.x - r - 8 : d.first.x + r + 8).attr('text-anchor', right ? 'end' : 'start');
+    }
+  }
+  VZ.resize(host, draw);
+}
+</script>
+</body></html>

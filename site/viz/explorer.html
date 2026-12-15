@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ledger</title>
+<meta name="claude:search" content="A searchable, sortable table of every work in the crusade-numbering dataset: year, title, tradition, genre, counting scheme and the number each gives to Henry VI's crusade, 1202–04, Damietta, Frederick II, the Barons, Louis IX's two crusades and Lord Edward. Click a row for its claims, quotations, page images and source link.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+table.lg{border-collapse:collapse;width:100%;font-size:13.5px}
+.lg th{position:sticky;top:0;background:var(--bg);text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:6px 6px;cursor:pointer;white-space:nowrap;user-select:none}
+.lg th[aria-sort=ascending]::after{content:" ▲";font-size:10px}.lg th[aria-sort=descending]::after{content:" ▼";font-size:10px}
+.lg td{border-bottom:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.lg tr.r{cursor:pointer}.lg tr.r:hover td{background:var(--panel)}.lg tr.sel td{background:var(--hi)}
+.lg td.wk{min-width:15em}
+table.lg{min-width:860px}
+.lg td.o{text-align:center;font-variant-numeric:tabular-nums;width:2.6em}
+.lg td.o.mod{color:var(--g-modern);font-weight:600}
+.lg td.o.oth{font-weight:600}
+.tw{max-height:72vh;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.count{font-size:14px;color:var(--muted)}
+@media(max-width:700px){.lg .hide-s{display:none}}
+</style>
+</head><body>
+<main>
+<h1>The ledger</h1>
+<p class="dek">Every edition read, with the number it gives each disputed expedition. <b>Search, sort, filter, and click a row for the evidence</b>: the claims, the words on the page, and where we read it. Link to a row with its id after #.</p>
+<div class="controls">
+  <input type="search" id="q" placeholder="Search title, author, quotation" aria-label="Search" style="flex:1 1 240px">
+  <label>Tradition <select id="trad"><option value="">All</option></select></label>
+  <label>Scheme <select id="grp"><option value="">All</option></select></label>
+  <label>Evidence <select id="ver"><option value="">Any</option></select></label>
+  <label>From <input type="number" id="y0" value="1100" min="1100" max="2030" style="width:5.5em"></label>
+  <label>to <input type="number" id="y1" value="2030" min="1100" max="2030" style="width:5.5em"></label>
+  <button id="copy">Copy rows as CSV</button>
+</div>
+<p class="count" id="count"></p>
+<div class="layout with-card">
+  <div class="tw"><table class="lg"><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Numbers are the main count only; "5/6" means the work gives that expedition two numbers, and a number in blue is the modern one. Blank means no ordinal claim in the main count: the expedition may be unnumbered, absent, or not read (the claims say which). The full tables are works.csv and claims.csv in the repository.</p>
+</main>
+<script src="lib/d3.min.js"></script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, GROUPS, G, EXP, ordOf, esc, byId } = VZ;
+  VZ.top('explorer.html');
+  const $ = id => document.getElementById(id);
+  const MOD = { C: 4, D: 5, F: 6, L1: 7, L2: 8 };
+  const rows = W.map(w => { const o = ordOf(w); return { w, o, text: (w.label + ' ' + w.author + ' ' + w.quote + ' ' + w.id + ' ' + w.place).toLowerCase() }; });
+  $('trad').innerHTML += [...new Set(W.map(w => w.trad_raw).filter(Boolean))].sort().map(t => `<option>${esc(t)}</option>`).join('');
+  $('grp').innerHTML += GROUPS.map(g => `<option value="${g.id}">${esc(g.label)}</option>`).join('');
+  $('ver').innerHTML += [...new Set(W.map(w => w.ver).filter(Boolean))].map(v => `<option>${esc(v)}</option>`).join('');
+  const COLS = [['year', 'Year'], ['label', 'Work'], ['trad', 'Tradition', 'hide-s'], ['genre', 'Genre', 'hide-s'], ['group', 'Scheme'], ...EXP.map(k => [k, k, 'o']), ['total', 'Total', 'hide-s'], ['ver', 'Evidence', 'hide-s']];
+  let sortKey = 'year', dir = 1, limit = 150, selected = null;
+  $('head').innerHTML = COLS.map(([k, l, c]) => `<th data-k="${k}" class="${c || ''}" title="${k in VZ.EXPL ? esc(VZ.EXPL[k]) : ''}">${l}</th>`).join('');
+  $('head').onclick = e => { const th = e.target.closest('th'); if (!th) return; const k = th.dataset.k; dir = sortKey === k ? -dir : 1; sortKey = k; render(); };
+  ['q', 'trad', 'grp', 'ver', 'y0', 'y1'].forEach(id => $(id).addEventListener('input', () => { limit = 150; render(); }));
+  const val = (r, k) => k === 'year' ? r.w.year : k === 'label' ? r.w.label : k === 'trad' ? r.w.trad_raw : k === 'genre' ? r.w.genre : k === 'group' ? GROUPS.findIndex(g => g.id === r.w.group) : k === 'total' ? (r.w.total || 0) : k === 'ver' ? r.w.ver : (r.o[k] ? r.o[k][0] : 99);
+  let current = [];
+  function filtered() {
+    const q = $('q').value.trim().toLowerCase(), t = $('trad').value, g = $('grp').value, v = $('ver').value, y0 = +$('y0').value || 0, y1 = +$('y1').value || 3000;
+    return rows.filter(r => (!q || r.text.includes(q)) && (!t || r.w.trad_raw === t) && (!g || r.w.group === g) && (!v || r.w.ver === v) && r.w.year >= y0 && r.w.year <= y1)
+      .sort((a, b) => { const x = val(a, sortKey), y = val(b, sortKey); return (x < y ? -1 : x > y ? 1 : 0) * dir || a.w.year - b.w.year; });
+  }
+  function render() {
+    current = filtered();
+    document.querySelectorAll('#head th').forEach(th => th.setAttribute('aria-sort', th.dataset.k === sortKey ? (dir > 0 ? 'ascending' : 'descending') : 'none'));
+    $('count').textContent = `${current.length} of ${W.length} works${current.length > limit ? `, showing the first ${limit}` : ''}`;
+    $('body').innerHTML = current.slice(0, limit).map(r => `<tr class="r${r.w.id === selected ? ' sel' : ''}" data-id="${esc(r.w.id)}"><td title="${esc(r.w.yl)}">${r.w.year}</td><td class="wk">${esc(r.w.label)}</td><td class="hide-s">${esc(r.w.trad_raw)}</td><td class="hide-s">${esc(r.w.genre)}</td><td>${VZ.chip(r.w.group)}</td>${EXP.map(k => { const v = r.o[k]; return `<td class="o ${v ? (v.length === 1 && v[0] === MOD[k] ? 'mod' : 'oth') : ''}">${v ? v.join('/') : ''}</td>`; }).join('')}<td class="hide-s">${r.w.total || ''}</td><td class="hide-s">${esc(r.w.ver)}</td></tr>`).join('')
+      + (current.length > limit ? `<tr><td colspan="${COLS.length}"><button id="more">Show ${Math.min(150, current.length - limit)} more</button></td></tr>` : '');
+    const more = $('more'); if (more) more.onclick = ev => { ev.stopPropagation(); limit += 150; render(); };
+  }
+  $('body').onclick = e => { const tr = e.target.closest('tr.r'); if (!tr) return; open(tr.dataset.id, true); };
+  function open(id, push) {
+    const w = byId.get(id); if (!w) return;
+    selected = id; VZ.card($('card'), w); render();
+    if (push) try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+  $('copy').onclick = async () => {
+    const head = ['work_id', 'year', 'label', 'tradition', 'genre', 'scheme_family', ...EXP, 'total', 'verification'];
+    const q = s => `"${String(s == null ? '' : s).replace(/"/g, '""')}"`;
+    const csv = [head.join(','), ...current.map(r => [r.w.id, r.w.year, r.w.label, r.w.trad_raw, r.w.genre, r.w.family, ...EXP.map(k => r.o[k] ? r.o[k].join('/') : ''), r.w.total || '', r.w.ver].map(q).join(','))].join('\n');
+    try { await navigator.clipboard.writeText(csv); $('copy').textContent = `Copied ${current.length} rows`; } catch (e) { $('copy').textContent = 'Copy was blocked'; }
+    setTimeout(() => $('copy').textContent = 'Copy rows as CSV', 2500);
+  };
+  VZ.card($('card'), null);
+  render();
+  const fromHash = () => { const id = decodeURIComponent(location.hash.slice(1)); if (id && byId.has(id)) { const r = rows.find(x => x.w.id === id); const i = filtered().indexOf(r); if (i >= limit) limit = i + 10; open(id, false); const tr = document.querySelector(`tr[data-id="${CSS.escape(id)}"]`); if (tr) tr.scrollIntoView({ block: 'center' }); } };
+  addEventListener('hashchange', fromHash); fromHash();
+}
+</script>
+</body></html>

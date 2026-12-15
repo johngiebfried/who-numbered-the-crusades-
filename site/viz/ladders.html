@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One title, many editions</title>
+<meta name="claude:search" content="A timeline of long-running reference works and textbooks (Moréri, the Britannica, Brockhaus, Meyers, Haydn, Chambers, Bouillet, Cantù, Michaud, Columbia and others), one row per title and one marker per edition read, coloured by the crusade count that edition prints, with the total inside each marker and every change of count labelled.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+</head><body>
+<main>
+<h1>One title, many editions</h1>
+<p class="dek">Counts were not argued off the page; they were reprinted until a new editor changed them. <b>Follow one title across its editions</b> and see when, and how rarely, a count changed. The figure in each marker is the highest number the edition uses.</p>
+<div class="legend" id="legend"></div>
+<div class="layout with-card">
+  <div class="chart" id="chart"><svg></svg></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Only editions actually read are plotted; a gap between markers is a gap in the record, not in the publishing history. A rubric label marks the first edition read with a different counting family from the one before. Grey-ringed markers have no full count (the entry states a total only, or was read only in part).</p>
+</main>
+<script src="lib/d3.min.js"></script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, D, GROUPS, G, gcol, esc } = VZ;
+  VZ.top('ladders.html');
+  document.getElementById('legend').innerHTML = GROUPS.map(g => `<span class="k" title="${esc(g.desc)}"><i style="background:${g.id === 'none' ? 'var(--bg);border:1px solid var(--g-none)' : gcol(g.id)}"></i>${esc(g.label)}</span>`).join('');
+  const series = D.series.map(s => ({ ...s, ws: W.filter(w => w.series === s.id).sort((a, b) => a.year - b.year) })).filter(s => s.ws.length >= 3).sort((a, b) => a.ws[0].year - b.ws[0].year);
+  const cardEl = document.getElementById('card'); VZ.card(cardEl, null);
+  const host = document.getElementById('chart'), svg = d3.select(host).select('svg');
+  let selected = null;
+  const high = w => { const o = Object.keys(w.slots).map(Number); return Math.max(w.total || 0, o.length ? Math.max(...o) : 0) || ''; };
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const narrow = width < 640, m = { t: 10, r: 18, b: 28, l: narrow ? 8 : 210 }, rowH = narrow ? 64 : 50, r = 9;
+    const x = d3.scaleLinear().domain([1670, 2030]).range([m.l + r, width - m.r - r]);
+    const height = m.t + series.length * rowH + m.b;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('g').attr('class', 'grid').selectAll('line').data(d3.range(1700, 2001, 50)).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', height - m.b);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${height - m.b})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 8).tickFormat(d3.format('d')).tickSizeOuter(0));
+    series.forEach((s, i) => {
+      const cy = m.t + i * rowH + rowH / 2 + (narrow ? 8 : 4);
+      const g = svg.append('g');
+      if (i % 2 === 0) g.append('rect').attr('x', 0).attr('y', m.t + i * rowH).attr('width', width).attr('height', rowH).style('fill', 'var(--panel)');
+      g.append('text').attr('class', 'lbl').attr('x', narrow ? 6 : m.l - 14).attr('y', narrow ? m.t + i * rowH + 13 : cy).attr('text-anchor', narrow ? 'start' : 'end').attr('dominant-baseline', 'middle').style('fill', 'var(--ink)').style('font-size', '13px').text(s.label);
+      g.append('line').attr('x1', x(s.ws[0].year)).attr('x2', x(s.ws.at(-1).year)).attr('y1', cy).attr('y2', cy).style('stroke', 'var(--muted)').style('stroke-width', 1.5);
+      // switch labels (skip 'other' and labels that would collide)
+      let prev = null, lastLbl = -1e9;
+      s.ws.forEach(w => {
+        if (w.group !== 'none' && w.group !== 'other' && prev && w.group !== prev && x(w.year) - lastLbl > 70) {
+          lastLbl = x(w.year);
+          g.append('text').attr('class', 'beat-lbl').attr('x', x(w.year)).attr('y', cy - r - 5).attr('text-anchor', x(w.year) > width - 120 ? 'end' : 'middle').style('font-size', '11.5px').text(`→ ${G[w.group].label.toLowerCase()}`);
+        }
+        if (w.group !== 'none' && w.group !== 'other') prev = w.group;
+      });
+      // markers, pushed right when editions crowd
+      let lastCx = -1e9;
+      s.ws.forEach(w => {
+        const cx = Math.max(x(w.year), lastCx + 2 * r - 3); lastCx = cx;
+        const mk = g.append('g').attr('transform', `translate(${cx},${cy})`).style('cursor', 'pointer')
+          .on('mousemove', ev => VZ.tip.show(ev, VZ.workTip(w))).on('mouseleave', VZ.tip.hide)
+          .on('click', () => { selected = w.id; VZ.card(cardEl, w); draw(); });
+        mk.append('circle').attr('r', r).style('fill', w.group === 'none' ? 'var(--bg)' : gcol(w.group)).style('stroke', w.id === selected ? 'var(--ink)' : (w.group === 'none' ? 'var(--muted)' : 'var(--bg)')).style('stroke-width', w.id === selected ? 2.5 : 1.5);
+        mk.append('text').attr('text-anchor', 'middle').attr('dominant-baseline', 'central').style('font', '600 10.5px var(--sans)').style('pointer-events', 'none')
+          .style('fill', w.group === 'none' ? 'var(--ink)' : (['gibbon', 'nine', 'ff7', 'moreri', 'other'].includes(w.group) ? '#111' : '#fff')).text(high(w));
+      });
+    });
+  }
+  VZ.resize(host, draw);
+}
+</script>
+</body></html>

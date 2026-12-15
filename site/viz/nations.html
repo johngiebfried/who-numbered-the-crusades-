@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National chains</title>
+<meta name="claude:search" content="Small multiples, one per country (France, Germany, Austria, Italy, Britain, the United States), showing which crusade count printed books used in each 20-year period, as stacked columns coloured by counting scheme, with each country's turning points labelled. Switch between share and number of works.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:22px 28px}
+@media(min-width:900px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.panel h2{font:400 26px/1.1 var(--title);margin:0}
+.panel p{margin:2px 0 6px;font-size:14px;color:var(--muted);min-height:3em}
+</style>
+</head><body>
+<main>
+<h1>National chains</h1>
+<p class="dek">There was never one history of the numbers, but several, each passed down its own chain of school books and reference works. <b>France made the modern eight; Germany and Austria kept a seven for 150 years; Italy switched; America added a ninth.</b></p>
+<div class="controls">
+  <span class="seg" role="group" aria-label="Scale"><button data-m="share" aria-pressed="true">Share of works</button><button data-m="n" aria-pressed="false">Number of works</button></span>
+  <label><input type="checkbox" id="none"> Include works with no full count</label>
+</div>
+<div class="legend" id="legend"></div>
+<div class="grid2" id="panels"></div>
+<p class="note">Columns are 20-year periods of works whose tradition is that country (translations sit in the receiving tradition). Share mode leaves out works with no full count unless the box is ticked; the small figure under each column is the number of works. Rubric marks are the books that carry each chain.</p>
+</main>
+<script src="lib/d3.min.js"></script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, GROUPS, gcol, byId, esc } = VZ;
+  VZ.top('nations.html');
+  const P = [
+    { t: 'France', h: 'Moréri’s dictionary eight, Hénault’s royal six, then the modern eight: Choiseul-Daillecourt in 1809, the Paris school texts from 1823, Bouillet in 1842.', k: ['sa-1689-moreri', 'se-1744-henault-abrege-1st', 'sc-1809-choiseul-daillecourt-influence', 'sb-1823-desmichels-tableau-chronologique', '1842-marie-nicolas-bouillet'] },
+    { t: 'Germany', h: 'Brockhaus counts six (Damietta fourth, Frederick fifth) by 1817; Fiedler’s tables of 1834 start the Frederick-fifth seven, still in Brockhaus in 1990.', k: ['sh-1819-brockhaus-4-5', 'sb-de-1834-fiedler-tafeln', 'sh-1890-meyers-4-10', 'sj-1990-brockhaus-enzyklopaedie-19-12'] },
+    { t: 'Austria', h: 'From Gindely’s school books of 1867 to the press of the 1950s, every Austrian school type counts seven. Leopold’s Damietta crusade is told but not numbered.', k: ['sj-1867-gindely-mittelalter'] },
+    { t: 'Italy', h: 'Cantù moves from his own count to the modern eight between 1844 and 1851; school programmes say seven in 1860–61 and eight by 1896.', k: ['1842-cesare-cantu', '1851-cesare-cantu', 'sj-1931-cognasso-enciclopedia-italiana'] },
+    { t: 'Britain', h: 'The Britannica keeps Moréri’s eight from 1778 to 1854; Gibbon’s seven runs beside it; the modern eight wins only in the twentieth century.', k: ['sa-1778-eb2', '1788-edward-gibbon', 'sa-1854-eb8', 'sd2-1929-eb14-crusades'] },
+    { t: 'US', h: 'Popular histories mix every scheme; the Columbia Encyclopedia of 1950 makes Tunis eighth and Edward ninth, the nine that reaches Wikipedia.', k: ['1894-j-i-mombert', 'sj-1950-columbia-encyclopedia-2', 'sj-1975-new-columbia-encyclopedia'] },
+  ];
+  const $ = id => document.getElementById(id);
+  let mode = 'share';
+  document.querySelector('.seg').onclick = e => { const b = e.target.closest('button'); if (!b) return; mode = b.dataset.m; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawAll(); };
+  $('none').onchange = drawAll;
+  $('legend').innerHTML = GROUPS.map(g => `<span class="k" title="${esc(g.desc)}"><i style="background:${gcol(g.id)}"></i>${esc(g.label)}</span>`).join('');
+  $('panels').innerHTML = P.map((p, i) => `<section class="panel"><h2>${p.t === 'US' ? 'United States' : p.t}</h2><p>${esc(p.h)}</p><div class="chart" id="c${i}"><svg></svg></div></section>`).join('');
+  const LBL = { 'sa-1778-eb2': 'EB 1778', 'sa-1854-eb8': 'EB 1854', 'sd2-1929-eb14-crusades': 'EB 1929', 'sh-1819-brockhaus-4-5': 'Brockhaus 1819', 'sh-1890-meyers-4-10': 'Meyers 1890', 'sj-1975-new-columbia-encyclopedia': 'Columbia 1975', 'sj-1931-cognasso-enciclopedia-italiana': 'Treccani 1931', '1842-cesare-cantu': 'Cantù 1842', 'sc-1809-choiseul-daillecourt-influence': 'Choiseul 1809' };
+  const bins = d3.range(1680, 2021, 20);
+  const ORDER = GROUPS.map(g => g.id);
+  function draw(i) {
+    const p = P[i], host = $('c' + i), width = host.clientWidth; if (!width) return;
+    const svg = d3.select(host).select('svg'), incNone = $('none').checked;
+    const m = { t: 44, r: 6, b: 34, l: 30 }, height = 250;
+    const x = d3.scaleBand().domain(bins).range([m.l, width - m.r]).paddingInner(0.14);
+    const cols = bins.map(b => {
+      const ws = W.filter(w => w.trad === p.t && w.year >= b && w.year < b + 20 && (incNone || w.group !== 'none'));
+      const cnt = d3.rollup(ws, v => v.length, w => w.group);
+      return { b, n: ws.length, cnt, ws };
+    });
+    const ymax = mode === 'share' ? 1 : d3.max(cols, c => c.n) || 1;
+    const y = d3.scaleLinear().domain([0, ymax]).range([height - m.b, m.t]);
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(mode === 'share' ? 2 : 3).tickFormat(mode === 'share' ? d3.format('.0%') : d3.format('d')).tickSize(-(width - m.l - m.r))).call(g => g.select('.domain').remove()).call(g => g.selectAll('line').style('stroke', 'var(--grid)'));
+    for (const c of cols) {
+      if (!c.n) continue;
+      let acc = 0;
+      for (const gid of ORDER) {
+        const v = c.cnt.get(gid); if (!v) continue;
+        const a = mode === 'share' ? acc / c.n : acc, bb = mode === 'share' ? (acc + v) / c.n : acc + v; acc += v;
+        svg.append('rect').attr('x', x(c.b)).attr('width', x.bandwidth()).attr('y', y(bb) + 1).attr('height', Math.max(0, y(a) - y(bb) - 2)).attr('rx', 2)
+          .style('fill', gid === 'none' ? 'var(--g-none)' : gcol(gid)).style('opacity', c.n < 3 ? 0.45 : 1)
+          .on('mousemove', ev => VZ.tip.show(ev, `<b>${esc(p.t)}, ${c.b}–${c.b + 19}</b><br>${esc(VZ.G[gid].label)}: ${v} of ${c.n} works<br><span class="m">${esc(c.ws.filter(w => w.group === gid).slice(0, 4).map(VZ.short).join(', '))}</span>`))
+          .on('mouseleave', VZ.tip.hide);
+      }
+      if (mode === 'share' && width > 420) svg.append('text').attr('class', 'lbl').attr('x', x(c.b) + x.bandwidth() / 2).attr('y', height - m.b + 11).attr('text-anchor', 'middle').style('font-size', '10px').text(c.n);
+    }
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${height - m.b + (mode === 'share' ? 14 : 2)})`).call(d3.axisBottom(x).tickValues(bins.filter((b, j) => j % (width < 500 ? 4 : 2) === 0)).tickFormat(d => d).tickSize(0)).call(g => g.select('.domain').remove());
+    // key works
+    const ks = p.k.map(id => byId.get(id)).filter(Boolean);
+    const xs = d3.scaleLinear().domain([1680, 2020]).range([x(1680), x(2000) + x.bandwidth()]);
+    const rows = [];
+    ks.forEach(w => {
+      const px = xs(w.year);
+      const tx = svg.append('text').attr('class', 'beat-lbl').style('font-size', '12px').text(LBL[w.id] || VZ.short(w));
+      const tw = tx.node().getComputedTextLength(), right = px + tw + 4 > width;
+      const x0 = right ? px - tw - 3 : px + 3, x1 = x0 + tw;
+      let row = rows.findIndex(rr => rr.every(([a, b]) => x1 + 6 < a || x0 - 6 > b)); if (row < 0) { row = rows.length; rows.push([]); }
+      rows[row].push([x0, x1]);
+      tx.attr('x', right ? px - 3 : px + 3).attr('text-anchor', right ? 'end' : 'start').attr('y', 10 + row * 13);
+      svg.insert('line', 'text.beat-lbl').attr('class', 'beat-line').attr('x1', px).attr('x2', px).attr('y1', 13 + row * 13).attr('y2', height - m.b);
+    });
+  }
+  function drawAll() { P.forEach((_, i) => draw(i)); }
+  const ro = new ResizeObserver(drawAll); ro.observe($('panels'));
+}
+</script>
+</body></html>

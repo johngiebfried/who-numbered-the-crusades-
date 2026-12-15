@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Numbered the Crusades? Ten visualizations</title>
+<meta name="claude:search" content="Overview of ten interactive visualization demos for a digital humanities dataset on how the crusades got their numbers: a timeline, a decoder for ordinals, a count builder, national small multiples, edition ladders, a copying network, a map and a searchable ledger. Each card says what question it answers and who it is for, with a live embed and a map of how they fit into one site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+@media(min-width:1000px){.hero{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr)}}
+.hero h1{font-size:clamp(38px,5.2vw,58px)}
+.kick{font:italic 400 22px/1.3 var(--title);color:var(--rubric);margin:0 0 6px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 30px;margin:16px 0}
+.figs div{font-size:14px;color:var(--muted)}.figs b{display:block;font:400 38px/1 var(--title);color:var(--ink)}
+.frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.frame iframe{display:block;width:100%;height:760px;border:0}
+.frame .cap{font-size:13px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line)}
+h2.sec{font:400 34px/1.1 var(--title);margin:52px 0 6px}
+.lead{max-width:70ch;color:var(--muted);margin:0 0 18px}
+.paths{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:800px){.paths{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.path{border-top:3px solid var(--ink);padding-top:10px}
+.path h3{font:400 24px/1.1 var(--title);margin:0 0 4px}
+.path p{margin:0 0 8px;color:var(--muted);font-size:15px}
+.path ol{margin:0;padding-left:1.3em}.path li{margin:3px 0}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+@media(min-width:800px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.vc img{display:block;width:100%;aspect-ratio:800/475;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:var(--panel)}
+.vc .b{padding:12px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vc h3{font:400 26px/1.1 var(--title);margin:0}
+.vc .n{font:italic 400 16px var(--title);color:var(--rubric)}
+.vc dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 10px;margin:4px 0 0;font-size:14.5px}
+.vc dt{color:var(--muted)}.vc dd{margin:0}
+.vc a.open{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+table.cov{border-collapse:collapse;font-size:14px;min-width:720px;width:100%}
+.cov th,.cov td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:center}
+.cov th:first-child,.cov td:first-child{text-align:left}
+.cov thead th{font-weight:600;font-size:13px;vertical-align:bottom}
+.cov .p{color:var(--rubric);font-size:18px}.cov .s{color:var(--muted)}
+.notes{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 28px}
+@media(min-width:800px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.notes h3{font:400 22px/1.15 var(--title);margin:0 0 4px}.notes p,.notes li{font-size:15px}
+footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head><body>
+<main>
+<section class="hero">
+  <div>
+    <p class="kick">A digital humanities site in ten views</p>
+    <h1>Who Numbered the Crusades?</h1>
+    <p class="dek" style="font-size:18px">The earliest modern count of eight we have found sits in a footnote of 1809. <b>Every piece of it is older; the combination is not.</b> These ten demos run on the project's real data and show how the finished site could let readers see that, check it, and use it.</p>
+    <div class="figs" id="figs"></div>
+    <p style="font-size:15px;color:var(--muted)">Right: the thesis figure, live. Hover any dot; click for the work, its claims and its page images.</p>
+  </div>
+  <div class="frame"><iframe src="assembly.html?embed=1" title="Who assembled the eight? (live demo)" loading="eager"></iframe><div class="cap">Demo 2 of 10, embedded as it would be in the article page.</div></div>
+</section>
+
+<h2 class="sec">How the site fits together</h2>
+<p class="lead">Three ways in, for three kinds of visitor. Every view shares one colour code for counting schemes and one evidence card, so a reader who clicks a dot anywhere lands on the same claims, quotations and page images.</p>
+<div class="paths">
+  <div class="path"><h3>Read the story</h3><p>For the general reader and the article. A scroll essay that stops at each beat and uses these views as its figures.</p><ol><li><a href="timeline.html">Five centuries of counting</a></li><li><a href="assembly.html">Who assembled the eight?</a></li><li><a href="nations.html">National chains</a></li><li><a href="ladders.html">One title, many editions</a></li></ol></div>
+  <div class="path"><h3>Look something up</h3><p>For students, teachers, translators, Wikipedia editors: a question in, an answer with its evidence out.</p><ol start="5"><li><a href="decoder.html">What does “the Fifth” mean?</a></li><li><a href="builder.html">Count them yourself</a></li><li><a href="explorer.html">The ledger</a></li></ol></div>
+  <div class="path"><h3>Look closer</h3><p>For scholars and DH reviewers: the patterns behind the argument (frame and fill, transmission, geography).</p><ol start="8"><li><a href="genome.html">Many ways to make eight</a></li><li><a href="network.html">Who copied whom</a></li><li><a href="map.html">Where the counts were printed</a></li></ol></div>
+</div>
+
+<h2 class="sec">The ten views</h2>
+<p class="lead">Ordered as a visitor would meet them on the home page. Each card says what question the view answers, who it serves, and what it still needs before launch; the table after the cards shows which story beats each one carries.</p>
+<div class="cards" id="cards"></div>
+
+<h2 class="sec">Which view carries which beat</h2>
+<p class="lead">The story beats against the ten views. A filled mark is where the beat is the point of the view; an open mark is where it shows up on the way.</p>
+<div class="scroll"><table class="cov" id="cov"></table></div>
+
+<h2 class="sec">Notes and next steps</h2>
+<div class="notes">
+  <div><h3>What I'd build first</h3><ol><li><b>For the article:</b> Who assembled the eight (thesis), the decoder's ordinal grid (slot ambiguity), Many ways to make eight (frame and fill) and Who copied whom (transmission). All four export to static figures.</li><li><b>For the site launch:</b> the timeline as the front door, the decoder and the ledger as tools, the builder for classrooms.</li><li><b>Later:</b> map and edition ladders, once imprints and series are filled in.</li></ol></div>
+  <div><h3>About the data in these demos</h3><ul><li id="built"></li><li>"No full count" (about half the works) means a total only, a partial reading, or no ordinals past the Third. Those works are hollow or hidden, never guessed.</li><li>Display families fold the codebook's 18 scheme codes into nine colours; the folding lives in <code>scripts/build_viz_data.py</code>.</li><li>Rows whose main count is C 4, L1 5, L2 6 join the sixes for display (Hénault, Pasquier, Anquetil 1805); the codebook still has them as <code>other</code>.</li></ul></div>
+  <div><h3>How it's built</h3><p>Static HTML, one page per view, D3 7.9 shipped with the site, no build step. One script turns the CSVs into a single data file (about 900 KB), so the pages open from GitHub Pages or straight from disk. Every page has a light and a dark theme, keyboard focus, and hover plus click on every mark.</p></div>
+  <div><h3>Known rough edges</h3><ul><li>The map places 579 of 809 works; the rest have no imprint recorded.</li><li>The ledger has no claim-level view yet, and the network uses only the 196 recorded links.</li><li>Labels can still collide on narrow phones in the timeline and network.</li></ul></div>
+</div>
+<footer>Data CC BY 4.0, code MIT. Page images: Gallica (BnF) and Google Books scans of public-domain editions, shown for verification. Built 15 December 2026.</footer>
+</main>
+<script src="data/viz-data.js"></script>
+<script>
+{
+  const D = window.VIZ_DATA, W = D.works;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const langs = new Set(W.map(w => (w.lang || '').split('/')[0]).filter(Boolean));
+  const years = W.map(w => w.year);
+  document.getElementById('figs').innerHTML = `<div><b>${W.length}</b>editions read</div><div><b>${D.meta.claims.toLocaleString('en')}</b>numbering claims</div><div><b>${Math.min(...years.filter(y => y > 1400))}–${Math.max(...years)}</b>years covered</div><div><b>${langs.size}</b>languages</div>`;
+  document.getElementById('built').textContent = `Built from ${D.meta.built_from || 'the repository data'}: ${D.meta.works} works, ${D.meta.claims} claims. Rebuild with python3 scripts/build_viz_data.py after merging.`;
+  const V = [
+    ['timeline', 'Five centuries of counting', 'What is in the record, and how did the counts change across five centuries and nine traditions?', 'Everyone. The front door of the site and the article\'s first figure.', 'Beeswarm timeline in lanes by tradition, coloured by counting scheme; story beats annotated.', 'Add a guided mode that steps through the beats and zooms; switch between editions and titles.'],
+    ['assembly', 'Who assembled the eight?', 'The title question: when did each piece of the modern count appear, and when did someone first put them together?', 'Article readers and reviewers. The thesis figure.', 'Dot rows, one per component of the modern eight, earliest attestation ringed; Choiseul 1809 and Desmichels 1823 marked.', 'Mark the first school text and first reference work in each row; link each first to its page image.'],
+    ['decoder', 'What does “the Fifth” mean?', 'My source says “the Fifth Crusade”. Which expedition does it mean, given where and when it was printed?', 'Students, translators, Wikipedia editors, anyone reading an old book.', 'A question you fill in, an answer with shares and the nearest works, and a grid of every ordinal by period.', 'Choose by language of text as well as tradition; search ordinal phrases (fünfte, cinquième, quinta).'],
+    ['builder', 'Count them yourself', 'Why is every count a choice, and who in the record made the same choices I just did?', 'Classrooms and general readers. The most hands-on view.', 'Toggle each expedition (counted, joined, left out); your line over every count in the record; exact and nearest matches.', 'Shareable links to a count; options for 1101 and the Children\'s Crusade; your count\'s life over time.'],
+    ['genome', 'Many ways to make eight', 'How many distinct counts exist, and is the total of eight steadier than what it contains?', 'Scholars; the frame-and-fill argument in the article.', 'Barcode matrix: one row per distinct complete scheme, cells coloured by expedition, row height by number of works.', 'Order rows by similarity; mark the insert, merge and split operations between neighbouring schemes.'],
+    ['nations', 'National chains', 'Which count won in each country, and when?', 'Article figure; readers interested in national historiography.', 'Six small multiples of stacked columns by 20-year period, with the books that carry each chain marked.', 'Panels for the Low Countries, Spain and Greece as data grows; split school books from reference works.'],
+    ['ladders', 'One title, many editions', 'How did one long-running book change its count from edition to edition, and how rarely?', 'Book historians and reference-work specialists.', 'One row per series, a marker per edition read, coloured by scheme, with the total inside and each switch labelled.', 'Fill gaps in the Britannica, Meyers, Larousse and Ploetz series; draw stemma links between editions.'],
+    ['network', 'Who copied whom', 'Do the numbers travel by citation or by copying?', 'Article (transmission argument) and DH methods readers.', 'Arc diagram on a date-ordered line: copying above, citation below; solid where the numbers agree, dashed where not.', 'Agreement slot by slot; weight links by confidence; a lineage view for a single work.'],
+    ['map', 'Where the counts were printed', 'Where were the counts printed, and how did the modern eight spread out of Paris?', 'General audience and teaching; a good animated hook.', 'Animated map, Europe and North America, one pie per city for a moving 40-year window.', 'Geocode the remaining imprints; draw translation flows between cities.'],
+    ['explorer', 'The ledger', 'Show me the evidence for any work.', 'Reviewers, researchers, and the dataset release. Linkable rows for the article\'s citations.', 'Searchable, sortable table with the number each work gives every disputed expedition; evidence card with page images.', 'A claims-level view; CSV download on GitHub Pages; more page images for verified rows.'],
+  ];
+  document.getElementById('cards').innerHTML = V.map(([f, t, q, who, form, next], i) => `<article class="vc"><a href="${f}.html" tabindex="-1"><img src="thumbs/${f}.jpg" alt="Screenshot of ${esc(t)}" loading="lazy"></a><div class="b"><span class="n">${i + 1}</span><h3>${esc(t)}</h3><dl><dt>Question</dt><dd>${esc(q)}</dd><dt>For</dt><dd>${esc(who)}</dd><dt>Form</dt><dd>${esc(form)}</dd><dt>Still needs</dt><dd>${esc(next)}</dd></dl><a class="open" href="${f}.html">Open the demo</a></div></article>`).join('');
+  const B = [
+    ['Jurieu 1685 and Moréri 1689: a total of eight, the dictionary eight', '●●·○●·●○·○'],
+    ['Hénault 1744: the French royal six', '●··●○●···○'],
+    ['Koch 1790: the modern middle, seven in all', '●●·●··●··○'],
+    ['Choiseul-Daillecourt 1809: the first modern eight', '●●·○·●·○·●'],
+    ['Desmichels 1823: the first school text', '●●···●●·○●'],
+    ['Germany: the Frederick-fifth seven, 1834 to 1990', '●·●●·●●·●·'],
+    ['Austria: a seven in every school type', '●·○··●●·○·'],
+    ['Italy: Cantù and the programmes switch from 7 to 8', '●····●●·○·'],
+    ['Columbia 1950: Edward ninth, on to Wikipedia', '●·●●○●●··○'],
+    ['The slot ambiguity: what “fifth” means', '·○●●●·····'],
+    ['Copying, not citation, carries the numbers', '······○●··'],
+  ];
+  const cell = c => c === '●' ? '<span class="p" title="the point of the view">●</span>' : c === '○' ? '<span class="s" title="shows on the way">○</span>' : '';
+  document.getElementById('cov').innerHTML = `<thead><tr><th>Story beat</th>${V.map((v, i) => `<th title="${esc(v[1])}"><a href="${v[0]}.html">${i + 1}</a></th>`).join('')}</tr></thead><tbody>${B.map(([b, s]) => `<tr><td>${esc(b)}</td>${[...s].map(c => `<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+}
+</script>
+</body></html>
