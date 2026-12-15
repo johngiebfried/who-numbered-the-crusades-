@@ -1,0 +1,68 @@
+# French numeral and count-phrase sweep, 1800–1822
+
+15 December 2026, gap item 2. One session in Claude in Chrome, John's browser: archive.org full-text search, djvu text and IIIF page images. Gallica got one phrase check; its Cloudflare check interrupted form searches (see §4). The script is `scripts/add_french_numeral_sweep_2026_12_15.py`. It adds 7 works and 48 claims (c04430–c04477; numbered after the current maximum, so a parallel branch that also adds claims needs a rerun after merge), plus reason r401, one stemma row, 10 search-log rows and two Strand B frame updates (F26 and F30, both `not_reached` until now). Counts are now 789 works and 2,310 claims, with 0 errors and 174 warnings (unchanged).
+
+## 1. Result: Desmichels is not the first modern eight
+
+**Choiseul-Daillecourt, *De l'influence des croisades sur l'état des peuples de l'Europe* (Paris: Tilliard frères, 1809).** This essay shared the Institut's prize of 1 July 1808 with Heeren. Note 12 of its "Preuves et éclaircissemens" (pp. 224–225) reads:
+
+> Il y a des auteurs qui ne comptent que sept Croisades, ne faisant pas mention de celle d'André II, roi de Hongrie; d'autres en comptent huit:
+
+The list follows, numbered in figures:
+
+- 1e: 1095
+- 2e: Conrad III and Louis VII, 1147
+- 3e: Barbarossa, Philip Augustus and Richard, 1189
+- **4e: 1202**, Innocent III, Boniface, Constantinople
+- **5e: Andrew of Hungary takes the cross in 1217**, after Lateran IV
+- **6e: Frederick II, 1228**, with the treaty that restores Jerusalem
+- **7e: 1248**, Saint Louis in Asia, captured in 1250
+- **8e: "et dernière Croisade, qui se termine par la mort de saint Louis"**
+
+These are Desmichels's slots, C 4, D 5, F 6, L1 7 and L2 8, thirteen years earlier. **Verified on the page images:** title page (leaf 13) and pp. 224–225 (leaves 246–247) of the John Carter Brown copy, `delinfluencedesc00choi_0`. Four other archive.org copies exist.
+
+Three points about it:
+
+1. **Choiseul does not claim the eight as his own.** He reports two existing counts, a seven without Andrew and an eight with him, and names no authority for either. Someone before 1809 therefore already counted Andrew's expedition, which is the step that turns the dictionaries' eight into the modern one. Koch's 1771 slots (C 4, D 5, F 6, L1 7) plus a numbered Tunis eighth would give exactly this list. That is an inference; Choiseul names nobody.
+2. **The list was read.** Peignot's *Précis historique … des pragmatiques* (Paris: Renouard, 1817), p. 5 n. 2 (page image viewed), quotes Choiseul by name, "Voici comment il les énumère", and copies all eight with glosses. That makes two French printings of the modern eight before Desmichels.
+3. **Why the earlier sweeps missed it.** The ordinals are figures ("5e.", "6e."), the total is "en comptent huit" rather than "huit croisades", and the eight is in a note. This is the "numerals in a table or note" limit that Strand C's findings named.
+
+**What changes in the argument.** The record no longer supports "Desmichels is the earliest complete modern eight" or "Desmichels invented the modern eight". What survives, as far as the record goes:
+
+- Desmichels's *Tableau* (registered 21 December 1822) is the earliest **school or course** text with the eight.
+- It is the first to set the eight out as the **headings of a course**.
+- It is the channel through which the eight reached the answer books and the Université's teaching.
+
+The question "what did Desmichels change?" becomes "did Desmichels take the eight from Choiseul (or Peignot), or from Choiseul's unnamed source?" Nothing yet links Desmichels to Choiseul: no shared wording ("Chefs" against "prit la croix"), and no citation found. Choiseul's wording also has no later copy on archive.org, 1809–1900, outside Peignot. The `sb-1823-desmichels-tableau-chronologique` note now says this.
+
+## 2. The rest of the window: no other modern eight, but many counts
+
+| Work | Count | Slots | Family |
+|---|---|---|---|
+| Gin, *Discours sur l'histoire universelle* (1802), contents | 7 | E3 3; "quatrième et cinquième croisades" on the Latin empire; L1 6, L2 7 "et dernière" | other (contents only) |
+| Burel, *Élémens de géographie et d'histoire* (1804) | 8 | H6 4 ("Henri V"), C 5, D 6, L1 7, L2 8 | moreri_eight |
+| Le Sage [Las Cases], *Atlas historique* (1808; 1814 the same) | 7 | C 4, D 5 (1218, with the Children's Crusade), L1 6, L2 7 last; F not listed | other |
+| Choiseul-Daillecourt (1809) | 8; reports 7 | C 4, D 5, F 6, L1 7, L2 8 | **modern_eight** |
+| Imer, *Introduction à l'étude de l'histoire universelle* (1811) | 6 | C 4, L1 5, L2 6 "et dernière" | other |
+| Peignot (1817), copying Choiseul | 8 | as Choiseul | **modern_eight** |
+| Nougaret, *Beautés et merveilles du christianisme* (1820) | 6 | L2 6 "et dernière" | other |
+
+French usage 1800–1822 had at least four live counts: Moréri's eight (Burel), Choiseul's modern eight, two sevens (Le Sage drops F; Choiseul's "some authors" drop D), and a six that drops both D and F (Imer, Nougaret). Desmichels's choice in 1822 was a choice among these, not a first numbering.
+
+**Incidental, not coded.** The *Biographie universelle* (Michaud, 1811) uses "5e. croisade" twice, in different articles by different hands. In one it is Jean de Brienne's crusade (D 5); in the other it is the crusade "sous Philippe-Auguste et Richard" (E3). Chantreau's *Science de l'histoire* (1803) numbers the Albigensian crusades. Marchangy's eight note (`sc-1817-marchangy-gaule-poetique`) is also in a volume archive.org dates 1813 and in an 1819 issue; that row's note now says so.
+
+## 3. Searches (archive.org fts, 1800–1822 unless stated)
+
+- **Numeral ordinals:** "4e … 8e croisade", "IVe … VIIIe croisade", "4me … 8me", "4.e", "8.e", "IV/V/VI/VIII croisade", "croisade IV/VIII", "1re/1ère/2e/3e croisade". These gave the Michaud 1822 and *Biographie universelle* 1811 incidentals and index noise. Nothing else.
+- **Count phrases:** "8 / huit / sept / six / cinq croisades", "en comptent huit / sept", "croisades on en compte", "on distingue huit", "on compte ordinairement" (too broad to work through). These gave Choiseul, Peignot, Burel and Le Sage.
+- **Slot phrases:** "et dernière croisade" (24 hits, all read as snippets) gave Imer, Gin and Nougaret, beside the known Anquetil and Koch. "5e André", "6e Frédéric", "5 André roi de Hongrie" and "6 Frédéric II" gave Choiseul copies only.
+- **Diffusion of Choiseul's wording, 1800–1900:** "présence d'aucun souverain" and "ne faisant pas mention de celle d'André" found Choiseul and Peignot only.
+- **Method notes:** the Chrome extension's output filter blocks some OCR snippets ("Cookie/query string data"). When it does, read that item through `fulltext/inside.php` or the page image rather than reshaping the output. IIIF images work as `iiif.archive.org/iiif/<id>%24<leaf>/<region>/<w>,/0/default.jpg`, with `$` encoded; inside.php's `page` is the leaf.
+
+## 4. Not done
+
+- **Gallica.** Direct sru URLs are blocked. The homepage form works, but the second search hit a Cloudflare verification page, which only John may pass. One phrase check ("ne faisant pas mention de celle d'Andre") returned 0. A Gallica pass for figures in tables ("5e. croisade", "8e. et dernière") still needs John to tick the checks in a batch.
+- **Choiseul's source.** Read the essay text around note 12's call, and the other Institut entries of 1806–08 (Heeren's French translation, `sb-1808-heeren-villers`, codes no enumeration). Check whether Michaud's *Histoire des croisades* t. 1 (1812) or the *Biographie universelle* cites Choiseul's count.
+- **Desmichels → Choiseul link.** Does the 1820 programme, the 1823 *Tableau* or the *Précis* cite Choiseul or Peignot? (Strand B read the *Tableau*: no authority cited.)
+- **Page images** for Burel, Le Sage, Imer, Gin and Nougaret (OCR only).
+- **Google Books and MDZ** numeral searches for 1800–1822 (archive.org only here).
