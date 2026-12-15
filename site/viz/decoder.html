@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What does “the Fifth” mean?</title>
+<meta name="claude:search" content="A decoder for crusade ordinals: choose a tradition, a year and an ordinal such as 'the Fifth Crusade', and it reports which expedition books of that time and place meant, with the share of works and examples. Below, stacked columns show what each ordinal from the Fourth to the Ninth referred to, decade by decade.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+.ask{font:400 clamp(20px,2.4vw,26px)/1.5 var(--title);margin:4px 0 14px}
+.ask select,.ask input{font:inherit;font-size:.85em;padding:2px 8px;min-height:40px;border-radius:8px;vertical-align:baseline}
+.ask input{width:4.6em}
+.answer{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:22px;background:var(--panel)}
+@media(min-width:900px){.answer{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.answer .big{font:400 clamp(26px,3.2vw,38px)/1.1 var(--title);margin:2px 0 6px}
+.bars div{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px;margin:4px 0}
+.bars span.b{height:14px;border-radius:0 4px 4px 0}
+.ex{font-size:13.5px;margin:0;padding-left:1.1em}
+.ex li{margin:2px 0;cursor:pointer}.ex li:hover{text-decoration:underline}
+</style>
+</head><body>
+<main>
+<h1>What does “the Fifth” mean?</h1>
+<p class="dek">The same ordinal names different expeditions in different books. <b>Ask the corpus</b>: pick where and when your source was printed, and the number it uses.</p>
+<p class="ask">A <select id="trad"></select> book from <input id="year" type="number" min="1600" max="2026" step="1" value="1880" aria-label="Year"> calls something <select id="ord"></select>.</p>
+<section class="answer" aria-live="polite">
+  <div><div class="m" id="a-pre" style="color:var(--muted)"></div><div class="big" id="a-big"></div><div class="bars" id="a-bars"></div><p class="note" id="a-basis"></p></div>
+  <div><div style="font-size:14px;color:var(--muted);margin-bottom:4px">Nearest works in the record (click for the evidence)</div><ul class="ex" id="a-ex"></ul><div class="card" id="card" style="margin-top:10px;display:none"></div></div>
+</section>
+<h2 style="font:400 26px/1.2 var(--title);margin:0 0 4px">Every ordinal, decade by decade</h2>
+<p class="note" style="margin-top:0">Each column is 20 years of works in the chosen tradition that number that ordinal; segments are the share pointing at each expedition. Faded columns rest on fewer than four works.</p>
+<div class="legend" id="legend"></div>
+<div class="chart" id="chart"><svg></svg></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, EXPS, xcol, slotKey, esc } = VZ;
+  VZ.top('decoder.html');
+  const ORD = [[4, 'the Fourth'], [5, 'the Fifth'], [6, 'the Sixth'], [7, 'the Seventh'], [8, 'the Eighth'], [9, 'the Ninth']];
+  const TR = [['', 'any'], ['France', 'French'], ['Germany', 'German'], ['Austria', 'Austrian'], ['Italy', 'Italian'], ['Britain', 'British'], ['US', 'American'], ['Low Countries', 'Dutch or Belgian']];
+  const KEYS = ['H6', 'C', 'D', 'D+F', 'F', 'B', 'L1', 'L2', 'E', 'other'];
+  const FULL = { H6: "Henry VI's crusade, 1197", C: 'the expedition to Constantinople, 1202–04', D: 'the Damietta crusade, 1217–21', 'D+F': 'Damietta and Frederick II together, 1217–29', F: "Frederick II's crusade, 1228–29", B: "the Barons' Crusade, 1239–41", L1: "Louis IX's first crusade (Egypt), 1248–54", L2: "Louis IX's crusade to Tunis, 1270", E: "Lord Edward's crusade, 1271–72", other: 'something else (an event or bundle with no standard code)' };
+  const $ = id => document.getElementById(id);
+  $('trad').innerHTML = TR.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
+  $('trad').value = 'Germany';
+  $('ord').innerHTML = ORD.map(([n, l]) => `<option value="${n}">${l} Crusade</option>`).join('');
+  $('ord').value = '5';
+  $('legend').innerHTML = KEYS.map(k => `<span class="k"><i style="background:${xcol(k)}"></i>${esc(k === 'other' ? 'Other' : EXPS[k])}</span>`).join('');
+  try { const s = JSON.parse(localStorage.getItem('vz-decoder') || 'null'); if (s) { $('trad').value = s.t; $('year').value = s.y; $('ord').value = s.o; } } catch (e) {}
+  ['trad', 'year', 'ord'].forEach(id => $(id).addEventListener('input', () => { answer(); draw(); }));
+
+  const inTrad = (w, t) => !t || w.trad === t;
+  function answer() {
+    const t = $('trad').value, y = +$('year').value || 1880, n = +$('ord').value;
+    try { localStorage.setItem('vz-decoder', JSON.stringify({ t, y, o: n })); } catch (e) {}
+    const pool = W.filter(w => inTrad(w, t) && slotKey(w, n));
+    let span = 25, hits = [];
+    while (span <= 100) { hits = pool.filter(w => Math.abs(w.year - y) <= span); if (hits.length >= 6) break; span += 25; }
+    const tl = TR.find(x => x[0] === t)[1], ol = ORD.find(x => x[0] === n)[1];
+    if (!hits.length) { $('a-pre').textContent = ''; $('a-big').textContent = 'No evidence yet'; $('a-bars').innerHTML = ''; $('a-basis').textContent = `No ${tl === 'any' ? '' : tl + ' '}work in the record numbers ${ol} within a century of ${y}.`; $('a-ex').innerHTML = ''; return; }
+    const cnt = d3.rollups(hits, v => v.length, w => slotKey(w, n)).sort((a, b) => b[1] - a[1]);
+    const top = cnt[0], share = top[1] / hits.length;
+    $('a-pre').textContent = share >= 0.75 ? 'Almost certainly' : share >= 0.5 ? 'Most likely' : 'Uncertain. The likeliest reading is';
+    $('a-big').textContent = FULL[top[0]];
+    $('a-bars').innerHTML = cnt.map(([k, c]) => `<div><span>${esc(k === 'other' ? 'Other' : EXPS[k])}</span><span class="b" style="width:${(100 * c / hits.length).toFixed(1)}%;background:${xcol(k)}"></span><span>${c} of ${hits.length}</span></div>`).join('');
+    $('a-basis').textContent = `Based on ${hits.length} ${tl === 'any' ? '' : tl + ' '}works printed ${y - span}–${y + span} that number ${ol}. ${span > 25 ? 'The window was widened to find enough works.' : ''}`;
+    const ex = hits.slice().sort((a, b) => Math.abs(a.year - y) - Math.abs(b.year - y)).slice(0, 8);
+    $('a-ex').innerHTML = ex.map(w => `<li data-id="${esc(w.id)}"><span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:${xcol(slotKey(w, n))}"></span> ${esc(w.label)} <span style="color:var(--muted)">(${w.year})</span></li>`).join('');
+  }
+  $('a-ex').onclick = e => { const li = e.target.closest('li'); if (!li) return; const c = $('card'); c.style.display = 'block'; VZ.card(c, VZ.byId.get(li.dataset.id)); };
+
+  const host = $('chart'), svg = d3.select(host).select('svg');
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const t = $('trad').value, y = +$('year').value, sel = +$('ord').value;
+    const narrow = width < 640, m = { t: 8, r: 10, b: 26, l: narrow ? 64 : 96 }, rowH = narrow ? 70 : 84, gap = 12;
+    const bins = d3.range(1680, 2021, 20);
+    const x = d3.scaleBand().domain(bins).range([m.l, width - m.r]).paddingInner(0.12);
+    const height = m.t + ORD.length * (rowH + gap) + m.b;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    ORD.forEach(([n, label], i) => {
+      const top = m.t + i * (rowH + gap);
+      const g = svg.append('g');
+      if (n === sel) g.append('rect').attr('x', 0).attr('y', top - 5).attr('width', width).attr('height', rowH + 10).attr('rx', 8).style('fill', 'var(--hi)');
+      g.append('text').attr('class', 'lbl').attr('x', m.l - 10).attr('y', top + rowH / 2).attr('text-anchor', 'end').attr('dominant-baseline', 'middle')
+        .style('fill', 'var(--ink)').style('font', '400 17px var(--title)').text(label.replace('the ', ''));
+      for (const b of bins) {
+        const ws = W.filter(w => inTrad(w, t) && w.year >= b && w.year < b + 20 && slotKey(w, n));
+        if (!ws.length) { g.append('line').attr('x1', x(b)).attr('x2', x(b) + x.bandwidth()).attr('y1', top + rowH).attr('y2', top + rowH).style('stroke', 'var(--line)'); continue; }
+        const cnt = d3.rollup(ws, v => v.length, w => slotKey(w, n));
+        let acc = 0;
+        for (const k of KEYS) {
+          const c = cnt.get(k); if (!c) continue;
+          const h = rowH * c / ws.length, yy = top + rowH * acc / ws.length; acc += c;
+          g.append('rect').attr('x', x(b)).attr('width', x.bandwidth()).attr('y', yy + 1).attr('height', Math.max(0, h - 2)).attr('rx', 2)
+            .style('fill', xcol(k)).style('opacity', ws.length < 4 ? 0.4 : 1)
+            .on('mousemove', ev => VZ.tip.show(ev, `<b>${label} Crusade, ${b}–${b + 19}</b><br>${esc(FULL[k])}: ${c} of ${ws.length} works<br><span class="m">${esc(ws.filter(w => slotKey(w, n) === k).slice(0, 5).map(w => VZ.short(w)).join(', '))}${c > 5 ? ', …' : ''}</span>`))
+            .on('mouseleave', VZ.tip.hide);
+          if (h > 16 && x.bandwidth() > 22) g.append('text').attr('x', x(b) + x.bandwidth() / 2).attr('y', yy + h / 2).attr('text-anchor', 'middle').attr('dominant-baseline', 'middle')
+            .style('font', '600 11px var(--sans)').style('fill', ws.length < 4 ? 'var(--ink)' : (['L1', 'B', 'F', 'D+F', 'other'].includes(k) ? '#111' : '#fff')).style('pointer-events', 'none').text(k === 'other' ? '…' : k);
+        }
+        if (!narrow) g.append('text').attr('class', 'lbl').attr('x', x(b) + x.bandwidth() / 2).attr('y', top + rowH + 10).attr('text-anchor', 'middle').style('font-size', '10px').text(ws.length);
+      }
+    });
+    const ax = svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${height - m.b + 6})`).call(d3.axisBottom(x).tickValues(bins.filter((_, i) => !narrow || i % 3 === 0)).tickFormat(d => `${d}s`).tickSizeOuter(0));
+    ax.select('.domain').remove();
+    const bx = bins.find(b => y >= b && y < b + 20);
+    if (bx !== undefined) svg.append('rect').attr('x', x(bx) - 3).attr('width', x.bandwidth() + 6).attr('y', 2).attr('height', height - m.b + 2).attr('rx', 6)
+      .style('fill', 'none').style('stroke', 'var(--rubric)').style('stroke-width', 1.5).style('pointer-events', 'none');
+  }
+  answer(); VZ.resize(host, draw);
+}
+</script>
+</body></html>

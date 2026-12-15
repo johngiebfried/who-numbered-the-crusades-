@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five centuries of counting</title>
+<meta name="claude:search" content="A beeswarm timeline of every printed work in the crusade-numbering dataset, one dot per edition, in lanes by national tradition and coloured by counting scheme. Hover a dot for its numbering, click for its claims and evidence; story beats from Moréri 1689 to Wikipedia are marked.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+</head><body>
+<main>
+<h1>Five centuries of counting</h1>
+<p class="dek">Every edition we read is a dot: <b id="n-works">…</b> works, one lane per tradition, coloured by the count it uses. France settles on the modern eight in the 1820s–40s; German and Austrian books keep a seven, and English books run to nine, well into the twentieth century.</p>
+<div class="controls">
+  <label>Genre <select id="genre"><option value="">All genres</option></select></label>
+  <label>Evidence <select id="ver"><option value="">Any</option><option value="full_text">Full text only</option></select></label>
+  <label><input type="checkbox" id="hide-none"> Hide works with no full count</label>
+  <label><input type="checkbox" id="beats" checked> Story beats</label>
+</div>
+<div class="legend" id="legend"></div>
+<div class="layout with-card">
+  <div class="chart" id="chart"><svg></svg></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Before 1680 the axis is compressed. Dots are editions read, not titles: a dictionary with eight editions in the record is eight dots. Hollow grey dots number nothing past the Third, state only a total, or were read only in part. Data: works.csv and claims.csv (main plus open PRs 19–21).</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, GROUPS, G, gcol, D, byId, esc } = VZ;
+  VZ.top('timeline.html');
+  const LANES = ['France', 'Low Countries', 'Germany', 'Austria', 'Italy', 'Britain', 'US', 'Other', 'Before 1700'];
+  const LANE_LABEL = { 'Before 1700': 'Prehistory' };
+  const laneOf = w => (w.trad === 'Wikipedia' ? 'Other' : (LANES.includes(w.trad) ? w.trad : 'Other'));
+  const genres = [...new Set(W.map(w => w.genre).filter(Boolean))].sort();
+  document.getElementById('genre').innerHTML += genres.map(g => `<option>${esc(g)}</option>`).join('');
+  document.getElementById('n-works').textContent = W.length;
+  const off = new Set();
+  const legend = document.getElementById('legend');
+  legend.innerHTML = GROUPS.map(g => `<button class="k" data-g="${g.id}" title="${esc(g.desc)}"><i style="background:${gcol(g.id)}"></i>${esc(g.label)} <span>(${W.filter(w => w.group === g.id).length})</span></button>`).join('');
+  legend.onclick = e => { const b = e.target.closest('.k'); if (!b) return; const g = b.dataset.g; off.has(g) ? off.delete(g) : off.add(g); b.classList.toggle('off'); draw(); };
+  const cardEl = document.getElementById('card'); VZ.card(cardEl, byId.get('sc-1809-choiseul-daillecourt-influence'));
+  ['genre', 'ver', 'hide-none', 'beats'].forEach(id => document.getElementById(id).onchange = draw);
+  const host = document.getElementById('chart'), svg = d3.select(host).select('svg');
+  let selected = 'sc-1809-choiseul-daillecourt-influence';
+
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const genre = document.getElementById('genre').value, ver = document.getElementById('ver').value;
+    const hideNone = document.getElementById('hide-none').checked, showBeats = document.getElementById('beats').checked;
+    const data = W.filter(w => (!genre || w.genre === genre) && (!ver || w.ver === ver) && !(hideNone && w.group === 'none') && !off.has(w.group));
+    const r = width < 640 ? 3 : 4, m = { t: 16, r: 12, b: 28, l: width < 640 ? 70 : 96 };
+    const x = d3.scaleLinear().domain([1460, 1680, 2030]).range([m.l, m.l + (width - m.l - m.r) * 0.14, width - m.r]).clamp(true);
+    const estW = t => t.length * 6.6;
+    const beatPos = [];
+    if (showBeats) {
+      const rows = [];
+      for (const b of D.beats) {
+        const w = byId.get(b.id); if (!w) continue;
+        const bx = x(w.year), tw = estW(b.title), right = bx + tw + 6 > width - m.r;
+        const x0 = right ? bx - tw - 3 : bx + 3, x1 = x0 + tw;
+        let row = rows.findIndex(rr => rr.every(([a, c]) => x1 + 6 < a || x0 - 6 > c)); if (row < 0) { row = rows.length; rows.push([]); }
+        rows[row].push([x0, x1]); beatPos.push({ ...b, w, bx, right, row });
+      }
+      m.t = 24 + rows.length * 15;
+    }
+    // beeswarm per lane
+    let y0 = m.t; const lanes = [];
+    for (const lane of LANES) {
+      const pts = data.filter(w => laneOf(w) === lane).sort((a, b) => a.year - b.year).map(w => ({ w, x: x(w.year), y: 0 }));
+      const placed = [];
+      for (const p of pts) {
+        const near = placed.filter(q => Math.abs(q.x - p.x) < 2 * r + 1);
+        for (let k = 0; ; k++) {
+          const y = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * (2 * r + 1);
+          if (near.every(q => Math.hypot(q.x - p.x, q.y - y) >= 2 * r + 0.8)) { p.y = y; break; }
+        }
+        placed.push(p);
+      }
+      const ext = d3.extent(placed, p => p.y); const h = placed.length ? Math.max(28, ext[1] - ext[0] + 2 * r + 14) : 28;
+      const mid = y0 + h / 2 - (placed.length ? (ext[0] + ext[1]) / 2 : 0);
+      placed.forEach(p => p.y += mid);
+      lanes.push({ lane, y0, h, pts: placed, n: placed.length }); y0 += h;
+    }
+    const height = y0 + m.b;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('g').selectAll('rect').data(lanes.filter((_, i) => i % 2)).join('rect')
+      .attr('x', m.l).attr('width', width - m.l - m.r).attr('y', d => d.y0).attr('height', d => d.h).style('fill', 'var(--panel)');
+    svg.append('g').selectAll('text').data(lanes).join('text').attr('class', 'lbl').attr('x', m.l - 8).attr('y', d => d.y0 + d.h / 2)
+      .attr('text-anchor', 'end').attr('dominant-baseline', 'middle').style('fill', 'var(--ink)').text(d => LANE_LABEL[d.lane] || d.lane)
+      .append('tspan').attr('x', m.l - 8).attr('dy', 14).style('fill', 'var(--muted)').style('font-size', '11px').text(d => d.n + ' works');
+    const ticks = [1500, 1600, 1700, 1750, 1800, 1850, 1900, 1950, 2000];
+    const ax = svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${y0})`).call(d3.axisBottom(x).tickValues(width < 640 ? [1500, 1700, 1800, 1900, 2000] : ticks).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('class', 'grid').selectAll('line').data(ticks.filter(t => t >= 1700)).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', y0);
+    svg.append('path').attr('d', `M${x(1680)},${y0 - 4}l-4,8 M${x(1680) + 4},${y0 - 4}l-4,8`).style('stroke', 'var(--muted)');
+    if (showBeats) {
+      const bg = svg.append('g');
+      for (const b of beatPos) {
+        bg.append('line').attr('class', 'beat-line').attr('x1', b.bx).attr('x2', b.bx).attr('y1', 15 + b.row * 15).attr('y2', y0);
+        bg.append('text').attr('class', 'beat-lbl').attr('x', b.right ? b.bx - 3 : b.bx + 3).attr('text-anchor', b.right ? 'end' : 'start').attr('y', 12 + b.row * 15).text(b.title)
+          .style('cursor', 'pointer').on('click', () => select(b.w)).on('mousemove', ev => VZ.tip.show(ev, `<b>${esc(b.title)}</b><br>${esc(b.text)}`)).on('mouseleave', VZ.tip.hide);
+      }
+    }
+    const pts = lanes.flatMap(l => l.pts);
+    svg.append('g').selectAll('circle').data(pts).join('circle')
+      .attr('cx', d => d.x).attr('cy', d => d.y).attr('r', d => d.w.group === 'none' ? r - 0.5 : r)
+      .style('fill', d => d.w.group === 'none' ? 'var(--bg)' : gcol(d.w.group))
+      .style('stroke', d => d.w.id === selected ? 'var(--ink)' : (d.w.group === 'none' ? 'var(--g-none)' : 'var(--bg)'))
+      .style('stroke-width', d => d.w.id === selected ? 2 : 1).style('cursor', 'pointer')
+      .on('mousemove', (ev, d) => VZ.tip.show(ev, VZ.workTip(d.w))).on('mouseleave', VZ.tip.hide)
+      .on('click', (ev, d) => select(d.w));
+  }
+  function select(w) { selected = w.id; VZ.card(cardEl, w); draw(); }
+  VZ.resize(host, draw);
+}
+</script>
+</body></html>

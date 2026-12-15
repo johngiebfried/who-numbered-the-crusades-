@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who copied whom</title>
+<meta name="claude:search" content="A network of the crusade-numbering record drawn on a timeline: works are dots in lanes by tradition, and arcs join a work to the earlier work it copies, revises or cites. Solid arcs agree on the numbers they share, dashed ones disagree, and headline figures compare how often copying and citation pass the numbers on.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>.figs{display:flex;flex-wrap:wrap;gap:10px 40px;margin:0 0 14px}.figs div{font-size:14px;color:var(--muted);max-width:22em}.figs b{display:block;font:400 44px/1 var(--title);color:var(--ink)}</style>
+</head><body>
+<main>
+<h1>Who copied whom</h1>
+<p class="dek">Numbers travel by copying, not by citation. <b>A book that copies another keeps its numbers; a book that only cites another usually does not.</b> Gibbon was cited everywhere and followed almost nowhere.</p>
+<div class="figs" id="figs"></div>
+<div class="controls">
+  <span class="seg" role="group" aria-label="Links"><button data-k="all" aria-pressed="true">All links</button><button data-k="trans" aria-pressed="false">Copying and descent</button><button data-k="cite" aria-pressed="false">Citation only</button></span>
+</div>
+<div class="legend"><span class="k"><svg width="26" height="10"><path d="M1 5h24" stroke="var(--g-modern)" stroke-width="2.5"/></svg>Copying, revision or textual descent</span><span class="k"><svg width="26" height="10"><path d="M1 5h24" stroke="var(--g-moreri)" stroke-width="2.5"/></svg>Citation, naming, bibliography</span><span class="k"><svg width="26" height="10"><path d="M1 5h24" stroke="var(--muted)" stroke-width="2"/></svg>Solid: same numbers</span><span class="k"><svg width="26" height="10"><path d="M1 5h24" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 3"/></svg>Dashed: numbers differ</span><span class="k"><svg width="26" height="10"><path d="M1 5h24" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="1 3"/></svg>Dotted: nothing shared to compare</span></div>
+<div class="layout with-card">
+  <div class="chart" id="chart"><svg></svg></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Links come from citations.csv and stemma.csv. Where a link names only an author, it is drawn to that author's earliest work in the record (Gibbon 1788, Michaud 1811). "Same numbers" means every expedition after the Third that both works number gets the same number from both. Dots sit in date order, evenly spaced, and grow with the number of links; they are coloured by counting scheme, as on the other pages.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { D, byId, gcol, esc, ordOf, EXP } = VZ;
+  VZ.top('network.html');
+  const TRANS = new Set(['stemma', 'copies', 'follows', 'abridges', 'reprints', 'revises', 'same_series']);
+  const CITE = new Set(['cites', 'names', 'quotes', 'bibliography', 'reading_list']);
+  const edges = [];
+  for (const e of D.edges) {
+    const s = byId.get(e.s); if (!s) continue;
+    let t = e.t ? byId.get(e.t) : null;
+    if (!t && e.ta && D.agents[e.ta]) {
+      const ws = D.agents[e.ta].works.map(id => byId.get(id)).filter(w => w && w.id !== s.id).sort((a, b) => a.year - b.year);
+      t = ws.filter(w => w.year <= s.year)[0] || ws[0];
+    }
+    if (!t || t.id === s.id) continue;
+    const kind = TRANS.has(e.rel) ? 'trans' : CITE.has(e.rel) ? 'cite' : 'other';
+    if (kind === 'other') continue;
+    const a = ordOf(s), b = ordOf(t);
+    const shared = EXP.filter(k => a[k] && b[k]);
+    const agree = shared.length ? shared.every(k => a[k].join() === b[k].join()) : null;
+    edges.push({ s, t, rel: e.rel, kind, agree, note: e.note, viaAgent: !e.t });
+  }
+  const rate = k => { const xs = edges.filter(e => e.kind === k && e.agree !== null); return [xs.filter(e => e.agree).length, xs.length]; };
+  const [ta, tn] = rate('trans'), [ca, cn] = rate('cite');
+  document.getElementById('figs').innerHTML = `<div><b>${Math.round(100 * ta / tn)}%</b>of copying and descent links agree on every number they share (${ta} of ${tn})</div><div><b>${Math.round(100 * ca / cn)}%</b>of citation links do (${ca} of ${cn})</div>`;
+  const nodes = [...new Map(edges.flatMap(e => [e.s, e.t]).map(w => [w.id, w])).values()].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));
+  const deg = d3.rollup(edges.flatMap(e => [e.s.id, e.t.id]), v => v.length, d => d);
+  let kind = 'all', hover = null, selected = null;
+  document.querySelector('.seg').onclick = ev => { const b = ev.target.closest('button'); if (!b) return; kind = b.dataset.k; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); };
+  const cardEl = document.getElementById('card'); VZ.card(cardEl, null);
+  const host = document.getElementById('chart'), svg = d3.select(host).select('svg');
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const narrow = width < 640, m = { l: 12, r: 12 }, H = narrow ? 180 : 230, mid = H + 30, height = mid + H + 30;
+    const x = d3.scalePoint().domain(nodes.map(n => n.id)).range([m.l, width - m.r]).padding(0.5);
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('text').attr('class', 'lbl').attr('x', m.l).attr('y', 14).style('fill', 'var(--g-modern)').style('font-weight', 600).text('Above: copying, revision, descent');
+    svg.append('text').attr('class', 'lbl').attr('x', m.l).attr('y', height - 4).style('fill', 'var(--g-moreri)').style('font-weight', 600).text('Below: citation, naming, bibliography');
+    // year ticks at the first node of each 50-year block
+    const seenB = new Set(); let lastT = -1e9;
+    nodes.forEach(n => { const b = n.year < 1700 ? 1650 : Math.floor(n.year / 50) * 50; if (seenB.has(b) || x(n.id) - lastT < 44) return; seenB.add(b); lastT = x(n.id);
+      svg.append('line').attr('x1', x(n.id)).attr('x2', x(n.id)).attr('y1', mid - 10).attr('y2', mid + 10).style('stroke', 'var(--muted)');
+      svg.append('text').attr('class', 'lbl').attr('x', x(n.id) + 3).attr('y', mid + 22).text(b === 1650 ? 'earlier' : b); });
+    svg.append('line').attr('x1', m.l).attr('x2', width - m.r).attr('y1', mid).attr('y2', mid).style('stroke', 'var(--line)');
+    const shown = edges.filter(e => kind === 'all' || e.kind === kind);
+    const focus = hover || selected;
+    const on = e => !focus || e.s.id === focus || e.t.id === focus;
+    const span = width - m.l - m.r;
+    svg.append('g').selectAll('path').data(shown).join('path')
+      .attr('d', e => { const x1 = x(e.t.id), x2 = x(e.s.id), h = Math.min(H, 8 + Math.abs(x2 - x1) * (H * 1.6) / span) * (e.kind === 'trans' ? -1 : 1);
+        return `M${x1},${mid} C${x1},${mid + h * 1.33} ${x2},${mid + h * 1.33} ${x2},${mid}`; })
+      .style('fill', 'none').style('stroke', e => e.kind === 'trans' ? 'var(--g-modern)' : 'var(--g-moreri)')
+      .style('stroke-width', e => focus && on(e) ? 2.4 : 1.4).style('stroke-opacity', e => focus ? (on(e) ? 0.95 : 0.06) : 0.55)
+      .style('stroke-dasharray', e => e.agree === null ? '1 3' : e.agree ? null : '5 3')
+      .on('mousemove', (ev, e) => VZ.tip.show(ev, `<b>${esc(VZ.short(e.s))}</b> ${esc(e.rel.replace('_', ' '))} <b>${esc(VZ.short(e.t))}</b>${e.viaAgent ? ' <span class="m">(names the author)</span>' : ''}<br>${e.agree === null ? 'Nothing shared to compare' : e.agree ? 'Same numbers on every shared expedition' : 'Numbers differ'}<br><span class="m">${esc(e.note)}</span>`))
+      .on('mouseleave', VZ.tip.hide);
+    const rr = n => Math.min(9, 3 + Math.sqrt(deg.get(n.id) || 1) * 1.3);
+    svg.append('g').selectAll('circle').data(nodes).join('circle').attr('cx', n => x(n.id)).attr('cy', mid).attr('r', rr)
+      .style('fill', n => n.group === 'none' ? 'var(--bg)' : gcol(n.group)).style('stroke', n => n.id === selected ? 'var(--ink)' : (n.group === 'none' ? 'var(--muted)' : 'var(--bg)')).style('stroke-width', n => n.id === selected ? 2 : 1)
+      .style('cursor', 'pointer')
+      .on('mouseenter', (ev, n) => { hover = n.id; draw(); }).on('mousemove', (ev, n) => VZ.tip.show(ev, VZ.workTip(n) + `<br><span class="m">${deg.get(n.id)} links</span>`))
+      .on('mouseleave', () => { hover = null; VZ.tip.hide(); draw(); })
+      .on('click', (ev, n) => { selected = selected === n.id ? null : n.id; VZ.card(cardEl, byId.get(n.id)); draw(); });
+    // name the hubs
+    const hubs = nodes.filter(n => (deg.get(n.id) || 0) >= 6).sort((a, b) => deg.get(b.id) - deg.get(a.id)).slice(0, narrow ? 4 : 8);
+    const rows = [];
+    hubs.sort((a, b) => x(a.id) - x(b.id)).forEach(n => {
+      const px = x(n.id), t = svg.append('text').attr('class', 'beat-lbl').attr('text-anchor', 'middle').style('font-size', '12px').style('pointer-events', 'none').text(VZ.short(n));
+      const tw = t.node().getComputedTextLength(), x0 = px - tw / 2, x1 = px + tw / 2;
+      let row = rows.findIndex(rr => rr.every(([a, b]) => x1 + 6 < a || x0 - 6 > b)); if (row < 0) { row = rows.length; rows.push([]); }
+      rows[row].push([x0, x1]); t.attr('x', px).attr('y', mid + 40 + row * 15);
+    });
+  }
+  VZ.resize(host, draw);
+}
+</script>
+</body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count them yourself</title>
+<meta name="claude:search" content="An interactive builder for numbering the crusades: decide which expeditions after the Third count, and which merge, and the page numbers them, then finds every printed work from 1689 to today that counted the same way. Faint lines behind show all the counts in the record, your own in red.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+.exps{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:6px 0 14px}
+.exp{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg);text-align:left;min-height:84px;display:flex;flex-direction:column;gap:2px}
+.exp .o{font:400 30px/1 var(--title)}
+.exp .n{font-size:13px;line-height:1.2}
+.exp .s{font-size:12px;color:var(--muted)}
+.exp[data-s=skip]{opacity:.55;border-style:dashed}.exp[data-s=skip] .o{color:var(--muted)}
+.exp[data-s=join]{border-color:var(--rubric)}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.presets button{font-size:14px;min-height:36px;padding:4px 10px}
+.read{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:8px 0 18px}
+@media(min-width:900px){.read{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.big{font:400 clamp(26px,3vw,36px)/1.1 var(--title);margin:0 0 6px}
+.matches li{cursor:pointer;margin:2px 0;font-size:14px}.matches li:hover{text-decoration:underline}
+.matches{padding-left:1.1em;margin:4px 0}
+</style>
+</head><body>
+<main>
+<h1>Count them yourself</h1>
+<p class="dek">The First, Second and Third are not in dispute. After that, every count is a set of choices: <b>which expeditions are crusades in the series, and which belong together</b>. Click an expedition to cycle it through counted, joined to the one before, and left out. The page numbers your choice and finds who counted the same way.</p>
+<div class="presets" id="presets"></div>
+<div class="exps" id="exps"></div>
+<div class="read">
+  <div><div class="big" id="r-big"></div><div id="r-line" style="font-size:15px"></div><p class="note" id="r-switch"></p></div>
+  <div><div style="font-size:14px;color:var(--muted)" id="r-mh"></div><ul class="matches" id="r-match"></ul><div style="font-size:14px;color:var(--muted);margin-top:8px" id="r-ch"></div><ul class="matches" id="r-close"></ul></div>
+</div>
+<div class="layout with-card">
+  <div><div class="legend"><span class="k"><i style="background:var(--rubric)"></i>Your count</span><span class="k"><i style="background:var(--g-modern)"></i>Works that match it exactly</span><span class="k"><i style="background:var(--muted)"></i>Every other count in the record (darker = more works)</span></div>
+  <div class="chart" id="chart"><svg></svg></div></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Works enter the comparison when their main count numbers at least three expeditions after the Third. "Exactly" means every expedition numbered by either your count or the work gets the same number from both. The Children's Crusade and Las Navas (each numbered in one or two works) are left out.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, EXP, EXPL, byId, esc, ordOf } = VZ;
+  VZ.top('builder.html');
+  // state per expedition: 'count' | 'join' | 'skip'
+  const PRESETS = [
+    ['Modern eight', { H6: 'skip', C: 'count', D: 'count', F: 'count', B: 'skip', L1: 'count', L2: 'count', E: 'skip' }],
+    ['Moréri 1689', { H6: 'count', C: 'count', D: 'count', F: 'join', B: 'join', L1: 'count', L2: 'count', E: 'skip' }],
+    ['Hénault 1744', { H6: 'skip', C: 'count', D: 'skip', F: 'skip', B: 'skip', L1: 'count', L2: 'count', E: 'skip' }],
+    ['Koch 1771', { H6: 'skip', C: 'count', D: 'count', F: 'count', B: 'skip', L1: 'count', L2: 'skip', E: 'skip' }],
+    ["Gibbon's seven", { H6: 'skip', C: 'count', D: 'count', F: 'skip', B: 'skip', L1: 'count', L2: 'count', E: 'skip' }],
+    ['German seven', { H6: 'skip', C: 'count', D: 'skip', F: 'count', B: 'skip', L1: 'count', L2: 'count', E: 'skip' }],
+    ['Columbia nine', { H6: 'skip', C: 'count', D: 'count', F: 'count', B: 'skip', L1: 'count', L2: 'count', E: 'count' }],
+    ["Barons' sixth", { H6: 'skip', C: 'count', D: 'count', F: 'skip', B: 'count', L1: 'count', L2: 'count', E: 'skip' }],
+  ];
+  let state = { ...PRESETS[0][1] };
+  try { const s = JSON.parse(localStorage.getItem('vz-builder') || 'null'); if (s && EXP.every(k => s[k])) state = s; } catch (e) {}
+  const $ = id => document.getElementById(id);
+  $('presets').innerHTML = PRESETS.map((p, i) => `<button data-i="${i}">${esc(p[0])}</button>`).join('');
+  $('presets').onclick = e => { const b = e.target.closest('button'); if (!b) return; state = { ...PRESETS[+b.dataset.i][1] }; update(); };
+  $('exps').onclick = e => {
+    const b = e.target.closest('.exp'); if (!b) return; const k = b.dataset.k;
+    const cyc = ['count', 'join', 'skip']; let s = cyc[(cyc.indexOf(state[k]) + 1) % 3];
+    if (s === 'join' && !EXP.slice(0, EXP.indexOf(k)).some(j => state[j] !== 'skip')) s = 'skip';
+    state[k] = s; update();
+  };
+  function numbering(st) {
+    const out = {}; let n = 3, any = false;
+    for (const k of EXP) {
+      if (st[k] === 'skip') continue;
+      if (st[k] === 'join' && any) { out[k] = n; continue; }
+      n += 1; out[k] = n; any = true;
+    }
+    return out;
+  }
+  const ORDW = ['', 'First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh'];
+  const pool = W.map(w => { const m = ordOf(w); const v = {}; for (const k of EXP) if (m[k] && m[k].length === 1) v[k] = m[k][0]; return { w, v }; }).filter(d => Object.keys(d.v).length >= 3);
+  function compare(mine) {
+    return pool.map(d => {
+      const keys = new Set([...Object.keys(d.v), ...Object.keys(mine)]);
+      let agree = 0, both = 0;
+      for (const k of keys) { if (d.v[k] != null && mine[k] != null) { both++; if (d.v[k] === mine[k]) agree++; } }
+      const covered = Object.keys(d.v).every(k => d.v[k] === mine[k]) && Object.keys(mine).filter(k => d.v[k] == null).length === 0;
+      return { ...d, agree, both, score: agree / keys.size, exact: covered };
+    });
+  }
+  let selected = null;
+  function update() {
+    try { localStorage.setItem('vz-builder', JSON.stringify(state)); } catch (e) {}
+    const mine = numbering(state);
+    const max = Math.max(3, ...Object.values(mine));
+    $('exps').innerHTML = EXP.map(k => `<button class="exp" data-k="${k}" data-s="${state[k]}" aria-label="${esc(EXPL[k])}: ${state[k]}"><span class="o">${mine[k] ? mine[k] : '–'}</span><span class="n">${esc(EXPL[k])}</span><span class="s">${state[k] === 'count' ? 'counted' : state[k] === 'join' ? 'joined to the one before' : 'left out'}</span></button>`).join('');
+    $('r-big').textContent = `${max} crusades in all`;
+    const parts = []; for (let n = 4; n <= max; n++) parts.push(`<b>${ORDW[n]}</b> ${EXP.filter(k => mine[k] === n).map(k => esc(VZ.EXPS[k])).join(' + ')}`);
+    $('r-line').innerHTML = parts.join(' · ');
+    const modern = numbering(PRESETS[0][1]);
+    const shifted = ['C', 'D', 'F', 'L1', 'L2'].filter(k => mine[k] && mine[k] !== modern[k]);
+    $('r-switch').textContent = shifted.length ? `Against the modern eight, ${shifted.length} of the five shared expeditions carry a different number: ${shifted.map(k => VZ.EXPS[k]).join(', ')}. One insertion or merge early in the series renumbers everything after it.` : 'Every expedition you count has its modern number.';
+    const cmp = compare(mine), exact = cmp.filter(d => d.exact).sort((a, b) => a.w.year - b.w.year);
+    const trads = d3.rollups(exact, v => v.length, d => d.w.trad).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ');
+    $('r-mh').innerHTML = exact.length ? `<b style="color:var(--ink)">${exact.length} works count exactly like you</b>, ${exact[0].w.year}–${exact.at(-1).w.year} (${esc(trads)}). Earliest:` : '<b style="color:var(--ink)">Nobody in the record counts exactly like you.</b>';
+    $('r-match').innerHTML = exact.slice(0, 5).map(d => `<li data-id="${esc(d.w.id)}">${esc(d.w.label)} <span style="color:var(--muted)">(${d.w.year}, ${esc(d.w.trad)})</span></li>`).join('');
+    const close = cmp.filter(d => !d.exact).sort((a, b) => b.score - a.score || a.w.year - b.w.year).slice(0, 5);
+    $('r-ch').textContent = 'Closest of the rest:';
+    $('r-close').innerHTML = close.map(d => `<li data-id="${esc(d.w.id)}">${esc(d.w.label)} <span style="color:var(--muted)">(${d.w.year}; ${Math.round(100 * d.score)}% agree)</span></li>`).join('');
+    draw(mine, new Set(exact.map(d => d.w.id)));
+  }
+  [$('r-match'), $('r-close')].forEach(el => el.onclick = e => { const li = e.target.closest('li'); if (!li) return; selected = li.dataset.id; VZ.card($('card'), byId.get(selected)); update(); });
+  VZ.card($('card'), null);
+  const host = $('chart'), svg = d3.select(host).select('svg');
+  let last = null;
+  function draw(mine, exactIds) {
+    if (mine) last = [mine, exactIds]; else [mine, exactIds] = last || [];
+    const width = host.clientWidth; if (!width || !mine) return;
+    const m = { t: 16, r: 18, b: 44, l: 40 }, height = 380;
+    const x = d3.scalePoint().domain(EXP).range([m.l, width - m.r]).padding(0.3);
+    const y = d3.scaleLinear().domain([3.5, 10.5]).range([height - m.b, m.t]);
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    svg.append('clipPath').attr('id', 'clip').append('rect').attr('x', 0).attr('y', m.t - 6).attr('width', width).attr('height', height - m.b - m.t + 12);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(d3.range(4, 11)).join('line').attr('x1', m.l).attr('x2', width - m.r).attr('y1', y).attr('y2', y);
+    svg.append('g').selectAll('text').data(d3.range(4, 11)).join('text').attr('class', 'lbl').attr('x', m.l - 8).attr('y', y).attr('text-anchor', 'end').attr('dominant-baseline', 'middle').text(d => d);
+    svg.append('g').selectAll('line').data(EXP).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', height - m.b).style('stroke', 'var(--line)');
+    svg.append('g').selectAll('text').data(EXP).join('text').attr('class', 'lbl').attr('x', x).attr('y', height - m.b + 18).attr('text-anchor', 'middle').style('fill', 'var(--ink)').text(d => d)
+      .append('tspan').attr('x', x).attr('dy', 14).style('fill', 'var(--muted)').style('font-size', '10.5px').text(d => width > 700 ? VZ.EXPS[d] : '');
+    const line = d3.line().defined(d => d[1] != null).x(d => x(d[0])).y(d => y(d[1]));
+    const seq = v => EXP.map(k => [k, v[k] != null ? v[k] : null]);
+    const others = pool.filter(d => !exactIds.has(d.w.id));
+    svg.append('g').attr('clip-path', 'url(#clip)').selectAll('path').data(others).join('path').attr('d', d => line(seq(d.v))).style('fill', 'none').style('stroke', 'var(--muted)').style('stroke-opacity', 0.07).style('stroke-width', 2);
+    svg.append('g').selectAll('path').data(pool.filter(d => exactIds.has(d.w.id))).join('path').attr('d', d => line(seq(d.v))).style('fill', 'none').style('stroke', 'var(--g-modern)').style('stroke-opacity', 0.25).style('stroke-width', 3);
+    if (selected) { const d = pool.find(p => p.w.id === selected); if (d) svg.append('path').attr('d', line(seq(d.v))).style('fill', 'none').style('stroke', 'var(--ink)').style('stroke-width', 2).style('stroke-dasharray', '5 3'); }
+    svg.append('path').attr('d', line(seq(mine))).style('fill', 'none').style('stroke', 'var(--rubric)').style('stroke-width', 3);
+    svg.append('g').selectAll('circle').data(seq(mine).filter(d => d[1] != null)).join('circle').attr('cx', d => x(d[0])).attr('cy', d => y(d[1])).attr('r', 5).style('fill', 'var(--rubric)').style('stroke', 'var(--bg)').style('stroke-width', 2);
+  }
+  update(); VZ.resize(host, () => draw());
+}
+</script>
+</body></html>

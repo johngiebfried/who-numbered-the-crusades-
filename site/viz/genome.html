@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many ways to make eight</title>
+<meta name="claude:search" content="A barcode chart of every distinct complete way of numbering the crusades found in print: one row per scheme, one cell per ordinal from the Fourth on, coloured by the expedition that fills it, row height by how many works use it. It shows the total of eight held steady while the expeditions inside it changed.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>.figs{display:flex;flex-wrap:wrap;gap:10px 36px;margin:0 0 16px}.figs div{font-size:14px;color:var(--muted)}.figs b{display:block;font:400 40px/1 var(--title);color:var(--ink)}</style>
+</head><body>
+<main>
+<h1>Many ways to make eight</h1>
+<p class="dek">Each row is one complete way of numbering the crusades after the Third, as printed. The colours are the expeditions; the length is the total. <b>The frame held while the fill changed</b>: most schemes end at eight, but the eight are not the same eight.</p>
+<div class="figs" id="figs"></div>
+<div class="controls">
+  <span class="seg" role="group" aria-label="Sort"><button data-s="first" aria-pressed="true">Oldest first</button><button data-s="n" aria-pressed="false">Most works first</button><button data-s="len" aria-pressed="false">By total</button></span>
+  <label>Tradition <select id="trad"><option value="">All</option></select></label>
+</div>
+<div class="legend" id="legend"></div>
+<div class="layout with-card">
+  <div class="chart" id="chart"><svg></svg></div>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+<p class="note">Complete = the main count numbers every ordinal from the Fourth to its last without a gap, reaches at least the Sixth, and places both of Louis IX's crusades. Merged cells are split into the expeditions they join. Row height grows with the number of works (square root).</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script><script src="data/viz-data.js"></script><script src="lib/common.js"></script>
+<script>
+{
+  const { W, EXP, EXPS, xcol, esc } = VZ;
+  VZ.top('genome.html');
+  const $ = id => document.getElementById(id);
+  const TR = ['France', 'Germany', 'Austria', 'Italy', 'Britain', 'US', 'Low Countries'];
+  $('trad').innerHTML += TR.map(t => `<option>${t}</option>`).join('');
+  $('legend').innerHTML = [...EXP, 'other'].map(k => `<span class="k"><i style="background:${xcol(k)}"></i>${esc(k === 'other' ? 'Other or unidentified' : EXPS[k])}</span>`).join('');
+  let sort = 'first';
+  document.querySelector('.seg').onclick = e => { const b = e.target.closest('button'); if (!b) return; sort = b.dataset.s; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); };
+  $('trad').onchange = draw;
+  function cfg(w) {
+    const ords = Object.keys(w.slots).map(Number).filter(n => n >= 4);
+    if (!ords.length) return null;
+    const max = Math.max(...ords); if (max < 6) return null;
+    const cells = [];
+    for (let n = 4; n <= max; n++) { const v = w.slots[n]; if (!v || !v.length) return null; cells.push(v.map(c => EXP.includes(c) ? c : 'other').sort((a, b) => EXP.indexOf(a) - EXP.indexOf(b))); }
+    const flat = cells.flat(); if (!flat.includes('L1') || !flat.includes('L2')) return null;
+    return cells;
+  }
+  const all = W.map(w => ({ w, c: cfg(w) })).filter(d => d.c);
+  const cardEl = $('card'); VZ.card(cardEl, null);
+  const host = $('chart'), svg = d3.select(host).select('svg');
+  let picked = null;
+  function draw() {
+    const width = host.clientWidth; if (!width) return;
+    const t = $('trad').value;
+    const sub = all.filter(d => !t || d.w.trad === t);
+    const rows = d3.groups(sub, d => d.c.map(x => x.join('+')).join(' ')).map(([key, ds]) => {
+      ds.sort((a, b) => a.w.year - b.w.year);
+      return { key, cells: ds[0].c, ws: ds.map(d => d.w), first: ds[0].w.year, last: ds.at(-1).w.year, len: ds[0].c.length + 3 };
+    });
+    rows.sort(sort === 'n' ? (a, b) => b.ws.length - a.ws.length || a.first - b.first : sort === 'len' ? (a, b) => a.len - b.len || b.ws.length - a.ws.length : (a, b) => a.first - b.first || b.ws.length - a.ws.length);
+    const eight = rows.filter(r => r.len === 8);
+    $('figs').innerHTML = `<div><b>${rows.length}</b>distinct complete schemes</div><div><b>${eight.length}</b>of them end at eight</div><div><b>${d3.sum(eight, r => r.ws.length)} of ${sub.length}</b>complete works end at eight</div>`;
+    const narrow = width < 640, cellW = narrow ? 22 : 34, m = { t: 26, l: 8, r: 8 };
+    const maxLen = d3.max(rows, r => r.cells.length) || 6;
+    const hOf = r => Math.max(9, Math.round(7 * Math.sqrt(r.ws.length)));
+    const height = m.t + d3.sum(rows, r => hOf(r) + 3) + 10;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('height', height).selectAll('*').remove();
+    for (let i = 0; i < maxLen; i++) svg.append('text').attr('class', 'lbl').attr('x', m.l + i * cellW + cellW / 2).attr('y', 14).attr('text-anchor', 'middle').style('font-weight', i + 4 === 8 ? 600 : 400).style('fill', i + 4 === 8 ? 'var(--rubric)' : 'var(--muted)').text(i + 4);
+    svg.append('line').attr('x1', m.l + 5 * cellW).attr('x2', m.l + 5 * cellW).attr('y1', 18).attr('y2', height).style('stroke', 'var(--rubric)').style('stroke-dasharray', '2 3');
+    let y = m.t;
+    for (const r of rows) {
+      const h = hOf(r), g = svg.append('g').style('cursor', 'pointer');
+      if (picked === r.key) g.append('rect').attr('x', 0).attr('y', y - 2).attr('width', width).attr('height', h + 4).attr('rx', 4).style('fill', 'var(--hi)');
+      r.cells.forEach((codes, i) => codes.forEach((c, j) => g.append('rect').attr('x', m.l + i * cellW + 1).attr('y', y + j * h / codes.length).attr('width', cellW - 2).attr('height', h / codes.length - (j < codes.length - 1 ? 1 : 0)).attr('rx', 2).style('fill', xcol(c))));
+      const lx = m.l + Math.max(maxLen, 7) * cellW + 10;
+      if (width - lx > 120) {
+        const trads = d3.rollups(r.ws, v => v.length, w => w.trad).sort((a, b) => b[1] - a[1]).slice(0, 3).map(d => d[0]).join(', ');
+        g.append('text').attr('class', 'lbl').attr('x', lx).attr('y', y + h / 2).attr('dominant-baseline', 'middle').style('font-size', h >= 12 ? '12px' : '10.5px')
+          .style('fill', r.ws.length >= 5 ? 'var(--ink)' : 'var(--muted)')
+          .text(`${r.ws.length} ${r.ws.length === 1 ? 'work' : 'works'} · ${r.first}${r.last > r.first ? '–' + r.last : ''}${width - lx > 300 ? ' · ' + trads : ''}${width - lx > 420 ? ' · e.g. ' + VZ.short(r.ws[0]) : ''}`);
+      }
+      g.append('rect').attr('x', 0).attr('y', y - 1).attr('width', width).attr('height', h + 2).style('fill', 'transparent')
+        .on('mousemove', ev => VZ.tip.show(ev, `<b>${r.len} in all</b>: ${r.cells.map((c, i) => `${i + 4} ${c.map(k => EXPS[k] || 'other').join(' + ')}`).join(' · ')}<br><span class="m">${r.ws.length} works, ${r.first}–${r.last}</span>`))
+        .on('mouseleave', VZ.tip.hide)
+        .on('click', () => { picked = r.key; showRow(r); draw(); });
+      y += h + 3;
+    }
+  }
+  function showRow(r) {
+    cardEl.innerHTML = `<h3>${r.len} crusades</h3><div class="m">${r.cells.map((c, i) => `${i + 4}: ${c.map(k => EXPS[k] || 'other').join(' + ')}`).join('<br>')}</div>
+      <p style="margin:10px 0 4px"><b>${r.ws.length}</b> works, ${r.first}–${r.last}</p><ul style="padding-left:1.1em;margin:0;font-size:13px">${r.ws.map(w => `<li><a href="#" data-id="${esc(w.id)}">${esc(w.label)}</a> <span class="m">(${w.year}, ${esc(w.trad)})</span></li>`).join('')}</ul>`;
+  }
+  cardEl.onclick = e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); VZ.card(cardEl, VZ.byId.get(a.dataset.id)); };
+  VZ.resize(host, draw);
+}
+</script>
+</body></html>
