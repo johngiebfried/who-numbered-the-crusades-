@@ -1,6 +1,6 @@
 # French numeral and count-phrase sweep, 1800–1822
 
-15 December 2026, gap item 2. One session in Claude in Chrome, John's browser: archive.org full-text search, djvu text and IIIF page images. Gallica got one phrase check; its Cloudflare check interrupted form searches (see §4). The script is `scripts/add_french_numeral_sweep_2026_12_15.py`. It adds 7 works and 48 claims (c04430–c04477; numbered after the current maximum, so a parallel branch that also adds claims needs a rerun after merge), plus reason r401, one stemma row, 10 search-log rows and two Strand B frame updates (F26 and F30, both `not_reached` until now). Counts are now 789 works and 2,310 claims, with 0 errors and 174 warnings (unchanged).
+15 December 2026, gap item 2. One session in Claude in Chrome, John's browser: archive.org full-text search, djvu text and IIIF page images. Gallica got one phrase check; its Cloudflare check interrupted form searches (see §4). The script is `scripts/add_french_numeral_sweep_2026_12_15.py`. It adds 7 works and 48 claims (c06024–c06071 after the rerun on main at 76fd114; numbered after the current maximum, so a parallel branch that also adds claims needs a rerun after merge), plus reason r401, one stemma row, 10 search-log rows and two Strand B frame updates (F26 and F30, both `not_reached` until now). Counts after both scripts (see §5) are 806 works and 2,349 claims, with 0 errors and 174 warnings (unchanged).
 
 ## 1. Result: Desmichels is not the first modern eight
 
@@ -66,3 +66,67 @@ French usage 1800–1822 had at least four live counts: Moréri's eight (Burel),
 - **Desmichels → Choiseul link.** Does the 1820 programme, the 1823 *Tableau* or the *Précis* cite Choiseul or Peignot? (Strand B read the *Tableau*: no authority cited.)
 - **Page images** for Burel, Le Sage, Imer, Gin and Nougaret (OCR only).
 - **Google Books and MDZ** numeral searches for 1800–1822 (archive.org only here).
+
+## 5. Follow-up: learned French work before 1809
+
+John's brief (15 Dec, evening): Choiseul's essay belongs to the Institut prize set that Ellenblum (*Crusader Castles and Modern Histories*) treats as the start of modern crusade historiography, so look for the numbering before it, in learned rather than school circles (historians, philosophes, the Revolution, the Egypt expedition). Script `scripts/add_pre1809_learned_2026_12_15.py` (run after the sweep script): 5 works, 16 claims (c06072–c06087), one inferred stemma row, 3 search-log rows, notes on two existing rows.
+
+- **Likely model for Choiseul: Koch 1790.** C.-G. Koch, *Tableau des révolutions de l'Europe* (Lausanne/Strasbourg 1790), t. 2, chronological tables pp. 552–554 (second pagination; Google Books VFRcAAAAcAAJ, text layer): "1096 Premiere croisade … 1202 Quatrieme croisade, sous Boniface … 1217 Cinquieme croisade d'André II … 1228 Sixieme croisade de l'Empereur Frederic II … 1248 Septieme croisade de Louis IX". No 1270 row. That is Choiseul's 1–7, slot for slot, with the same leaders named; Choiseul adds Tunis as an 8th "et dernière". Row `sc-1790-koch-tableau-t2-tablettes`, family near_modern; stemma Choiseul → Koch 1790 marked **inferred** (no citation found). Koch's German 1771 and 1807 counts are already in Strand H; this is the French table, and it moves the C4 D5 F6 L1 7 sequence to 1790 in French print. Not read: Koch 1790 t. 1 narrative.
+- **Reference works 1750–1808 are Moréri eights or Hénault sixes.** Moréri eight: Lacroix, *Dictionnaire historique des cultes religieux* (1772, "ordinairement" 8; H6 4, C 5, D 6), Berlié, *Essai chronologique* (1766, snippet: C 5, D 6), plus Burel 1804 (§2), Brézillac 1772 and Trévoux (already coded). Hénault six: Blair, *Tables chronologiques* French ed. (1795, snippet: L1 5), *Catéchisme sur la papauté* (1791: L2 "sixième et dernière"), plus Imer 1811, Fantin-Desodoards 1803 and Domairon 1801.
+- **Erudite works number nothing.** *L'Art de vérifier les dates* (1750, 1770, 1783), Mailly, *L'Esprit des croisades* (1780, t. 1–3; t. 4 not located) and Heeren's prize essay in Villers's French (1808, whole volume: only the 2nd and 3rd numbered) have no slot ordinals.
+- **Result.** No modern eight in French before Choiseul 1809. Koch's table is the closest antecedent, and the "d'autres en comptent huit" in note 12 stays unidentified. Who printed the "seven without Andrew" Choiseul reports is also open.
+- **Still to search:** *Encyclopédie méthodique, Histoire* (Gaillard), art. "Croisades" (not on archive.org in fts); the French Gibbon (1777–95); Bérault-Bercastel; the Egypt circle (Savary, Volney, *Description de l'Égypte*); Dacier's 1810 *Rapport historique* on the prize; reviews of Choiseul in the *Annales des voyages* and elsewhere, 1809; Mailly t. 4. Gallica and Google Books date-limited search both stopped at bot checks (Cloudflare; Google "unusual traffic"), which only John may pass.
+
+## 6. Second pass with Google Books and Gallica (15 Dec, evening)
+
+John passed the bot checks, so this pass could search Google Books by date and Gallica by phrase. The script is `scripts/add_pre1809_prize_2026_12_15.py`, run after the §5 script. It adds 2 works and 17 claims (c06088–c06104). Totals are now 808 works and 2,366 claims, with 0 errors and 174 warnings.
+
+- **An earlier prize essay, with a count.** The Brussels Academy set this question in 1776: the main expeditions of the Belgians "jusques & compris celle des Croisades", and their influence on customs and national character. The marquis du Chasteler won the prize in 1778 (*Mémoires sur les questions proposées par l'Académie … de Bruxelles*, vol. 2; Google Books RVwTAAAAQAAJ). His section headings run from PREMIERE to SIXIEME CROISADE:
+  - the fourth is the German crusade of 1195–97;
+  - the fifth is the Fourth Crusade (C);
+  - the sixth is Damietta, "décidée au 4me. Concile de Latran", with Frederick II as its chief;
+  - Louis IX's two crusades follow, unnumbered, under DERNIERES CROISADES.
+
+  These are Moréri's slots 4–6. For the article this matters more than the count. A crowned academy essay on the crusades' effects, with numbered crusades, predates the Institut's 1806 question by thirty years. That bears on Ellenblum's starting point.
+- ***Encyclopédie méthodique, Histoire* t. 2 (1786), art. "Croisades".** The article is signed "Article fourni", so Gaillard did not write it. It has Hénault's six, headed by French kings:
+  - Première (1092, Philip I), Seconde, Troisième and Quatrième (1205) under Philip II;
+  - Cinquième (1245) and Sixième (1269) under Saint Louis.
+
+  The Barons' crusade of 1238 is a "Croisade particulière" and has no number. Damietta and Frederick II are not told as crusades. So the main learned French reference of the 1780s still used the six.
+- **Google Books ordinal phrases, 1700–1808** ("huitième", "septième" and "cinquième croisade"). Besides the two rows above, these found only works already coded: Lenfant 1724/1731, the Fleury tables, Moréri, Velly, Condillac, Lacroix, Domairon and Panckoucke 1803. Google then returned 403 again.
+- **Gallica phrase search, results sorted by date.**
+  - "huitième croisade": before 1809 the hits are Corneille 1732, Moréri 1759 and Grillet 1788, all already coded. The next hit is from 1821.
+  - "septième croisade": the hits are Corneille 1732 and Torchet de Boismêlé 1744, both coded. Later rows on that page did not load.
+  - Document pages hit Cloudflare. Gallica OCR does not see numeral forms like "8e.", so this does not rule out tables.
+- **Result.** There is still no modern eight before Choiseul 1809. The French learned record before 1809 is Moréri eights, Hénault sixes, Koch's 1790 seven (C4 D5 F6 L1 7) and du Chasteler's Moréri-slot six. Choiseul's eight looks like Koch's table with Tunis added. His "d'autres en comptent huit" fits the Moréri eight, which was common in dictionaries, but this is an inference.
+- **Leads not reached.** From the Ellenblum notes (`notes/ellenblum-2007-historiography-notes.md` §7):
+  - the Institut programme of 11 Apr 1806 and the report of 1 Jul 1808;
+  - Dacier's 1810 *Rapport*;
+  - Regenbogen's Latin entry (1809);
+  - Heeren's German original (1808);
+  - Schoepflin 1726;
+  - Ameilhon's continuation of Le Beau, t. XXI–XXVII;
+  - Jauna 1747;
+  - the *Mémoires* of the Académie des inscriptions;
+  - the Egypt circle;
+  - Suard's French Robertson (1771).
+
+  Mailly t. 4 is also unread. All of these need Google Books or Gallica document pages, and those need bot checks that only John can pass.
+
+## 7. Third pass: academies, the French Pufendorf, the Consulate's lycée tables (15 Dec, night)
+
+Script `scripts/add_pre1809_academies_2026_12_15.py` (run after the §6 script): 4 works, 19 claims (c06105–c06123). 812 works, 2,385 claims, 0 errors / 174 warnings.
+
+- **Besançon Academy, 1767.** The question asked which princes and lords of Franche-Comté distinguished themselves in the crusades. Perreciot and Dom Sornet shared the first prize. Both texts are printed in *Mémoires et documents inédits … Franche-Comté* vol. 4 (1867), Google Books cpIEAAAAQAAJ. The lead came from the Ellenblum notes thread.
+  - Perreciot numbers in his running text: E3 3; H6 4 ("presque composée que d'Allemands"); C 5; D 6 (1217); L1 7 ("presque composée que de Français"). These are Moréri's slots. No eighth was seen.
+  - Sornet's extract has C 5 and a heading "Sixième, septième et huitième croisades". The heading may be the 1867 editors' work, and the slots under it were not read.
+  - So two crowned academy essays, of 1767 and 1778, both number crusades with Moréri's slots. The prize-essay genre was counting crusades forty years before the Institut.
+- **The French Pufendorf, t. 7 (Paris 1753).** Its index lists "Première" to "Septième Croisade". The fifth is Innocent III's crusade (C), the fourth is the German crusade, and the 6th and 7th are unidentified because the margin OCR is poor. These too are Moréri's slots.
+- **Sérieys 1803.** His *Tables chronologiques … à l'usage du Prytanée français, adopté par le gouvernement pour l'enseignement des lycées* follows Hénault's six: C 4, L1 5, L2 6. The Barons' crusade of 1238 is unnumbered, and D and F have no row. This was the Consulate's official lycée chronology, 17 years before the 1820 programme's eight. archive.org fts for "cinquième/sixième croisade" (1700–1811) finds the same six in tables and geographies of 1797–1809 (not coded, listed in the row note).
+- **Le Beau/Ameilhon.** No archive.org fts hit for a spelled-out ordinal in any *Bas-Empire* volume. A direct scan of the volumes stalled after 12 of 39. Still open.
+- **Not found on archive.org:** Lemoine's 1808 *Discours* and Regenbogen's 1809 *Commentatio*.
+- **Picture so far.** Before 1809 there were two learned French counts, and the modern eight is neither:
+  - **Moréri slots** (H6 4, C 5, D 6, L1 7, L2 8): dictionaries, Pufendorf, the Besançon and Brussels prize essays, Condillac, Lacroix.
+  - **Hénault's six** (C 4, L1 5, L2 6): Hénault, the *Encyclopédie méthodique* 1786, Revolutionary and Consulate school tables.
+
+  Koch's sequence (C 4, D 5, F 6, L1 7 'septième et dernière') is not new in 1790: the corpus already has it in his first edition of 1771 (`sb-1771-koch-tableau`), and in 1807 and 1814. Before Koch, the only C 4 + D 5 found is the table of Maclaine's English Mosheim (1765), which also makes L1 a fifth. Late-18th-century followers of Koch's slots are Krause 1796 (Halle; C 4, D 5, F 6, L1 7) and Gibbon 1788 (C 4, D 5, L1 6, L2 7). Choiseul 1809 is Koch's sequence with Tunis added as the 8th. **Correction (15 Dec, late):** §5 and the summary above call the 1790 table Koch's; the sequence is Koch's from 1771.

@@ -192,7 +192,7 @@ Modern eight = fourth 1202–04; fifth 1217–21 (Andrew of Hungary and/or Damie
 | `nine_E9` | C 4, D 5, F 6, L1 7, L2 8, E 9 (the modern eight with Lord Edward's crusade ninth on its own) | Columbia Encyclopedia 2nd ed. 1950, New Columbia 1975 (added 14 December 2026, Strand J session 2) |
 | `barons_sixth` | C 4, D 5, B 6, L1 7, L2 8 | Proctor, American Cyclopaedia |
 | `larousse_eight` | D 4, F 5, B 6, L1 7, L2 8 (C unnumbered) | Larousse 1869 |
-| `german_six` | D 4, F 5, L1 6 | Brockhaus 1837, Americana 1830 |
+| `german_six` | D 4, F 5, L1 6 | Brockhaus 1817/1819 (4th ed.), Americana 1830, Brockhaus 1837 |
 | `gibbon_seven` | C 4, D 5, L1 6, L2 7 (F unnumbered) | Gibbon 1788, German Gibbon 1791, Herder 1792, Collin 1818 |
 | `frederick_fifth_seven` | C 4, F 5, L1 6, L2 7; Andrew/Damietta named but unnumbered, or merged into the fifth (D+F 5) | Paris programme 1820, Fiedler 1834 (base form); *Handbuch für Schule und Haus* 1835 (merged form) |
 | `frederick_fifth_seven_variant` | Frederick-fifth seven with other merges | Penny Cyclopaedia 1837 |
@@ -201,7 +201,7 @@ Modern eight = fourth 1202–04; fifth 1217–21 (Andrew of Hungary and/or Damie
 | `stated_only` | a total, no slots | Basnage's Furetière 1701, EB1 1771 |
 | `none` | no ordinals beyond the first | Encyclopédie 1754, Haydn 1844 |
 
-`frederick_fifth_seven` was `german_seven` until 27 November 2026. It was renamed because the scheme is attested in the official Paris programme of 1820, fourteen years before the earliest German witness found (Fiedler 1834). A partial row is placed here by C 4 with F 5 only when the work is not read further; Gregory 1790 (C 4, F 5, L1 6 in a chapter argument, Damietta absent from the text, Tunis unnumbered) was read in full and is coded `other`. It is named for its defining slot, as `nine_F7` is. The Wikipedia `count_family` labels `german_seven` and `german_seven_bracketed` are unchanged: they name the count German Wikipedia uses, not the print family.
+`frederick_fifth_seven` was `german_seven` until 27 November 2026. It was renamed because the scheme is attested in the official Paris programme of 1820, fourteen years before the earliest German witness found (Fiedler 1834). (Strand H, 15 December 2026: Frederick II as the fifth is older in German print, but inside `german_six`, with the 1217 expedition fourth and 1202–04 not counted: Brockhaus 1817–19, and a D-fourth already in 1813. The C-fourth form, `frederick_fifth_seven` proper, is still first in German at Fiedler 1834.) A partial row is placed here by C 4 with F 5 only when the work is not read further; Gregory 1790 (C 4, F 5, L1 6 in a chapter argument, Damietta absent from the text, Tunis unnumbered) was read in full and is coded `other`. It is named for its defining slot, as `nine_F7` is. The Wikipedia `count_family` labels `german_seven` and `german_seven_bracketed` are unchanged: they name the count German Wikipedia uses, not the print family.
 
 A row that stops short of the full scheme takes a family code only when its numbered slots are diagnostic. F 5 with C 4 places a row in `frederick_fifth_seven` (Weber 1847–49, which stops at five). L1 6 alone does not, because `gibbon_seven` and `frederick_fifth_seven` share it.
 

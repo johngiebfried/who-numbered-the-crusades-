@@ -59,3 +59,5 @@ Not done: body of chs. xxxvi and xliii (to confirm what the first and second *gr
 - **Anquetil 1805 (PR #19).** Independent second copy agrees: Google Books VkNAAAAAcAAJ (BSB), t. II, Garnery, An XIII-1805. Table des
   sommaires pp. 482-486: "Troisième croisade" (1187-89), "Quatrième croisade" (1205), "Cinquième croisade" (1248, p. 243, also the margin
   note), "Sixième croisade" (1269, Tunis, p. 300). Hénault six. No "huitième" for a crusade in the volume.
+
+Claim ids after merging PR #20 and main (15 Dec): Desmichels E1 = c06124; Mamerot fr. 5594 = c06125 (E2 'tierce') and c06126-c06129 (unnumbered F, B, L1, L2).
