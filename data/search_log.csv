@@ -626,3 +626,9 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-15,archive.org full text (fts),"""5 André roi de Hongrie"" / ""6 Frédéric II"" / ""5e André"" / ""6e Frédéric""",1800-1822,4 / 11 / 4 / 1,all,Choiseul copies only,Claude
 2026-12-15,archive.org full text (fts),"""présence d'aucun souverain"" / ""ne faisant pas mention de celle d'André""",1800-1900,5 / 4,all,Choiseul and Peignot copies only; no later copy of the note's wording,Claude
 2026-12-15,"Gallica (Claude in Chrome, site search)","""ne faisant pas mention de celle d'Andre""",,0,0,Choiseul's text not found on Gallica by this phrase,Claude
+2026-12-15,"Google Books (Claude in Chrome, page viewer)",Desmichels 1823 ZcweZNLzfukC pp. 61-66 and title page,,1,1,sb-1823-desmichels-tableau-chronologique (page check),Claude
+2026-12-15,"Gallica (Claude in Chrome, site search)","""Questions sur l'histoire ancienne"" Brunot-Labbe",,1,1,none (Bibliographie de la France only; G-31078 not digitized),Claude
+2026-12-15,Google Books (Claude in Chrome),Brunot-Labbe Questions 1822/1823,,3,3,"none (gKCqngEACAAJ, PK7RQwAACAAJ, ZFUHPwAACAAJ: metadata only)",Claude
+2026-12-15,"Gallica (Claude in Chrome, IIIF)",BnF fr. 5594 btv1b72000271 views f11-f16 (table of rubrics),,1,1,sf-1474-mamerot-passages-fr5594,Claude
+2026-12-15,"Gallica (Claude in Chrome, site search)","""VIIIe croisade"" / ""8e croisade"" / ""8me croisade"", sorted by date",1800-1900,4 / 34 / 1 (19th c.),all,none (earliest 1848 / 1848-51 / 1872),Claude
+2026-12-15,archive.org full text (fts),"""huitième croisade"" (1800-1822 rerun)",1800-1822,8,all,"none (Anquetil 1817/18, Giroud 1820, Michaud 1822, Journal des savants 1816 known; Muséum de la jeunesse 1809 p. 418 'Saint-Louis, ou la huitième croisade' snippet, not coded)",Claude
