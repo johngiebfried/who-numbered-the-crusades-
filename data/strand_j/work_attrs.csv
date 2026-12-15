@@ -1,0 +1,40 @@
+work_id,frame_id,register,audience,confession,publisher,series,notes
+sj-1907-andrae-grundriss,JS01,school,school,none_stated,,,Snippet
+sj-1910-ducoudray-lecons-18,JS01,school,school,none_stated,Hachette,,
+sj-1924-malet-nouvelle-histoire-universelle,JS01,school,school,none_stated,Hachette,Malet,Snippet
+sj-1928-malet-histoire-de-france,JS01,school,school,none_stated,Hachette,Malet,Snippet
+sj-1964-isaac-histoire-5e,JS01,school,school,none_stated,Hachette,Collection Jules Isaac,Snippet
+sj-1912-gordy-american-beginnings,JS01,school,school,none_stated,Scribner,,Snippet
+sj-1928-scuola-di-guerra-programma,JS01,programme,military,none_stated,Scuola di guerra,,Snippet
+sj-1931-grosser-brockhaus-15-10,JR01,reference,general,none_stated,Brockhaus,Der Große Brockhaus,Snippet
+sj-1939-meyers-lexikon-8-6,JR01,reference,general,none_stated,Bibliographisches Institut,Meyers Lexikon,
+sj-1927-rgg2,JR01,reference,clergy,protestant,Mohr,RGG,Snippet
+sj-1931-cognasso-enciclopedia-italiana,JR01,reference,general,none_stated,Istituto Giovanni Treccani,Enciclopedia Italiana,
+sj-1933-enciclopedia-militare,JR01,reference,military,none_stated,,,Snippet
+sj-1944-enciclopedia-ecclesiastica-2,JR01,reference,clergy,catholic,,,
+sj-1948-enciclopedia-cattolica-7,JR01,reference,clergy,catholic,,,Snippet
+sj-1952-nouveau-petit-larousse,JR01,reference,general,none_stated,Larousse,Petit Larousse,Snippet
+sj-1959-larousse-jeunesse,JR01,reference,school,none_stated,Larousse,,Snippet
+sj-1947-histoire-generale-religions-4,JR01,reference,general,none_stated,Quillet,,Snippet
+sj-1938-eb14-printing,JR01,reference,general,none_stated,Encyclopaedia Britannica,Britannica,Snippet
+sj-1950-eb14-printing,JR01,reference,general,none_stated,Encyclopaedia Britannica,Britannica,Snippet
+sj-1935-columbia-encyclopedia-1,JR01,reference,general,none_stated,Columbia University Press,Columbia Encyclopedia,Snippet
+sj-1950-columbia-encyclopedia-2,JR01,reference,general,none_stated,Columbia University Press,Columbia Encyclopedia,Snippet
+sj-1913-funk-wagnalls-standard,JR01,reference,general,none_stated,Funk & Wagnalls,,Snippet
+sj-1912-book-of-knowledge,JR01,popular,children,none_stated,Grolier,Book of Knowledge,Snippet
+sj-1920-espasa-41,JR01,reference,general,none_stated,Espasa,Enciclopedia universal ilustrada,Snippet
+sj-1949-kleine-wp-encyclopaedie,JR01,reference,general,none_stated,Elsevier,Winkler Prins,Snippet
+sj-1909-hampe-kaisergeschichte,JK01,high_narrative,general,none_stated,Quelle & Meyer,,
+sj-1932-propylaeen-weltgeschichte-3,JK01,high_narrative,general,none_stated,Propyläen,Propyläen-Weltgeschichte,Snippet
+sj-1923-greven-frankreich-fuenfter-kreuzzug,JK01,erudite,scholars,catholic,Görres-Gesellschaft,Historisches Jahrbuch,Catholic learned society's journal
+sj-1926-steinacker-historia-peregrinorum,JK01,erudite,scholars,none_stated,Wagner,MIÖG,
+sj-1960-mayer-bibliographie,JK01,erudite,scholars,none_stated,Hahn,,Snippet
+sj-1939-grousset-epopee,JK01,high_narrative,general,none_stated,Plon,,Snippet
+sj-1954-runciman-history-crusades-3,JK01,high_narrative,general,none_stated,Cambridge University Press,,Snippet
+sj-1920-albers-hedde-manuel,JC01,church_manual,clergy,catholic,,,Snippet
+sj-1934-boulenger-histoire-abregee-eglise,JC01,church_manual,school,catholic,Vitte,,Snippet
+sj-1918-hurlbut-story-christian-church,JC01,church_manual,general,protestant,Winston,,Snippet
+sj-1912-mason-missionary-history,JC01,church_manual,clergy,protestant,Doran,,Snippet
+sj-1915-lagarde-latin-church,JC01,church_manual,clergy,catholic,Scribner,International Theological Library,Author a (modernist) French priest
+sj-1962-pernoud-crusades,JT01,high_narrative,general,none_stated,,,Translation; snippet
+sj-1953-hurlbut-historia-iglesia,JT01,church_manual,general,protestant,,,Translation; snippet
