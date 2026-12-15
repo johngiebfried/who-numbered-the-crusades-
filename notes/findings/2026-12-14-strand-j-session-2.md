@@ -196,9 +196,9 @@ The script is `scripts/add_strand_j_austria2_2026_12_14.py`, run after the Austr
 
 ## Austrian press 1918–1979 (ÖNB ANNO, 15 Dec)
 
-Script `scripts/add_strand_j_austria_press_2026_12_15.py` (run after austria2). It adds 19 newspaper rows (genre Other), referents R0127 and R0128, and one reason. Totals: 781 works, 2,261 claims, 0 errors.
+Script `scripts/add_strand_j_austria_press_2026_12_15.py` (run after austria2). It adds 20 press and magazine rows (genre Other), referents R0127 and R0128, and one reason. Totals: 782 works, 2,262 claims, 0 errors.
 
-**Method.** ANNO pages sit behind a Cloudflare check that never clears in the in-app browser. They load in John's Chrome, so I read them there through the Claude in Chrome extension. I ran the ANNO REST search for every ordinal and count phrase from 1918 to 2001, which gave 38 hits, then pulled the OCR text of each hit page (annoshow). 35 of the 38 were read. The three not read are ANNO-plus magazine pages whose text view I could not reach: Die katholische Lehrerin 1931, Bettauers Wochenschrift 1926 and Der Aufbau 1953.
+**Method.** ANNO pages sit behind a Cloudflare check that never clears in the in-app browser. They load in John's Chrome, so I read them there through the Claude in Chrome extension. I ran the ANNO REST search for every ordinal and count phrase from 1918 to 2001, which gave 38 hits, then pulled the OCR text of each hit page (annoshow). 36 of the 38 were read. Die katholische Lehrerin 1931 was read from the page image after a second tick by John. Bettauers Wochenschrift 1926 and Der Aufbau 1953 are ANNO-plus magazines and were not read.
 
 - **Seven is the Austrian press's number, 1918–1955.**
   - Stated totals of seven: the k.u.k. army's Karnisch-Julische Kriegszeitung 1918 ("sieben Kreuzzüge (1096—1291)"); the Catholic Tiroler Anzeiger and Salzburger Chronik 1925 (same text); Ostdeutsche Rundschau and Der Kampfruf 1932 (Nazi press); Oberösterreichische Nachrichten 1948; Neues Österreich 1955.
@@ -213,6 +213,7 @@ Script `scripts/add_strand_j_austria_press_2026_12_15.py` (run after austria2). 
   - Oberösterreichische Nachrichten 1948 mixes the counts: a total of seven, but Frederick as the sixth.
   - Salzburger Chronik 1936 makes the Damietta crusade the sixth, in a Roman relic story.
   - The only "acht Kreuzzüge" is Neues Wiener Journal 1920, which reads like a translated French essay.
+- **One Austrian source numbers Leopold's crusade.** *Die katholische Lehrerin* (1931, Nr. 2, p. 2) says, in an article on St Elisabeth, that Andreas II "den fünften Kreuzzug, an dem auch Herzog Leopold VI. von Babenberg teilnahm, nach Ägypten angeführt hat". So the Catholic women teachers' journal makes Damietta the fifth. This is the only Austrian text found, 1835–2004, that gives Leopold's crusade a number. It may come from a Catholic or Hungarian source, given the article's subject. Coded D 5, with the family left blank.
 - **No "neunte Kreuzzug" for a historical crusade.** The single 1955 hit is Abbé Pierre's campaign for the homeless.
 
 **Result.** Austrian schools, press and national histories kept the German seven from the 1860s at least into the 1950s, and in the press into 1979. The French eight reached Austria only in travel writing about France.

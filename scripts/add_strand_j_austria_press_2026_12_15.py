@@ -89,6 +89,13 @@ WORKS = [
       notes="OCR (travel piece on Aigues-Mortes): 'Im Juni 1245 rief Papst Innozenz IV. auf dem Konzil von Lyon zum siebenten Kreuzzug auf.' French local count carried into Austrian travel writing."),
     N("sj-1930-grazer-tagblatt", "Grazer Tagblatt", "Graz", "gtb", "19300709", "11", enumerates="partial", numbering_shorthand="L1 6 (1248-54)", highest_ordinal="6", **FF7,
       notes="OCR (note on Mansura): 'Im sechsten Kreuzzug (1248—1254) hatte der König Ludwig [IX.] Damiette erobert'."),
+    W("sj-1931-katholische-lehrerin", "at", label="Die katholische Lehrerin, 1931, Nr. 2, p. 2 (article on St Elisabeth of Hungary)", author="[unsigned in the page read]",
+      work="Die katholische Lehrerin", year_label="1931", year_sort="1931", place_publisher="Vienna", genre="Other", census_frame="strand_j_sweep",
+      url="https://anno.onb.ac.at/cgi-content/anno-plus?aid=dkl&datum=1931&page=10&size=45", organized_by="magazine article", enumerates="partial",
+      numbering_shorthand="D 5 (Andreas II and Leopold VI, Egypt)", highest_ordinal="5", scheme_family="", signature_match="no",
+      verification_level="full_text", how_verified="ÖNB ANNO-plus page image viewed at full size in Chrome (15 Dec 2026), after John passed the check",
+      title_page_note="Issue and page from ANNO-plus",
+      notes="Page image: 'Elisabeths Vater, Andreas II., war von 1205 bis 1235 König von Ungarn. Die Geschichte erzählt, daß er den fünften Kreuzzug, an dem auch Herzog Leopold VI. von Babenberg teilnahm, nach Ägypten angeführt hat.' The journal of Austria's Catholic women teachers makes the Damietta crusade, Leopold VI's, the fifth: the one Austrian source found that numbers it. Fits the modern eight or the scholarly Damietta-fifth; other slots not given."),
     N("sj-1932-ostdeutsche-rundschau", "Ostdeutsche Rundschau", "Vienna", "odr", "19320103", "6", numbering_shorthand="total 7 plus Children's Crusade", **SO,
       notes="OCR: 'Die sieben Kreuzzüge und insbesondere der Kinderkreuzzug bedeuten eine systematische Ausrottung des nordischen Blutes' (German-nationalist/antisemitic article). Same text in Der Kampfruf, 16 Jan 1932, p. 7 (kmr), Vienna/Munich Nazi paper."),
     N("sj-1933-salzburger-kirchenblatt", "Salzburger Kirchenblatt", "Salzburg", "skb", "19331116", "2", enumerates="partial", numbering_shorthand="L1 7 (1248)", highest_ordinal="7", **MOD,
@@ -129,6 +136,7 @@ CL = [
     ("sj-1925-tiroler-anzeiger-sieben", "main", "", "total", "7", "den Helden der sieben Kreuzzüge", "OCR p. 3", X),
     ("sj-1926-arbeiter-zeitung-aigues-mortes", "main", "L1", "ordinal", "7", "rief Papst Innozenz IV. auf dem Konzil von Lyon zum siebenten Kreuzzug auf", "OCR p. 9", X),
     ("sj-1930-grazer-tagblatt", "main", "L1", "ordinal", "6", "Im sechsten Kreuzzug (1248—1254) hatte der König Ludwig", "OCR p. 11", X),
+    ("sj-1931-katholische-lehrerin", "main", "D", "ordinal", "5", "daß er den fünften Kreuzzug, an dem auch Herzog Leopold VI. von Babenberg teilnahm, nach Ägypten angeführt hat", "Nr. 2, p. 2, page image", X),
     ("sj-1932-ostdeutsche-rundschau", "main", "", "total", "7", "Die sieben Kreuzzüge und insbesondere der Kinderkreuzzug", "OCR p. 6", X),
     ("sj-1933-salzburger-kirchenblatt", "main", "L1", "ordinal", "7", "1248 Ludwig der Heilige ... zum siebenten Kreuzzug von Aigues-mortes aufbrach", "OCR p. 2", X),
     ("sj-1936-salzburger-chronik-reliquie", "main", "D", "ordinal", "6", "Der sechste Kreuzzug gegen die Türken, den Innozenz III. begonnen hatte, wurde durch Honorius III.", "OCR p. 5", X),
@@ -158,8 +166,8 @@ STEMMA = []
 FRAME = []
 WA = []
 LOG = [
-    ("ÖNB ANNO full-text search (REST) + annoshow OCR pages, Chrome (Claude in Chrome)", '"fünfte(n|r) Kreuzzug(e)" / "sechste(n)" / "siebente(n|r)" / "achte(n|r)" / "neunte" / "sieben|acht|sechs|neun Kreuzzüge(n)"', "1918-2001", "38", "35",
-     "19 sj- press rows; not coded: Berger story 1924/26/29 (fiction, same text), Frisian crusade (Neue Zeit 1950-12-31), Abbé Pierre (Tiroler Nachrichten 1955), America as 'achter Kreuzzug' (Wiener Morgenzeitung 1920), rhetorical 'siebenten' (NWJ 1926), Innviertler 1952 and Reichspost 1920 and Salzburger Volksblatt 1918 (hit not found on OCR page); ANNO-plus magazines not read: Die katholische Lehrerin 1931, Bettauers Wochenschrift 1926, Der Aufbau 1953"),
+    ("ÖNB ANNO full-text search (REST) + annoshow OCR pages, Chrome (Claude in Chrome)", '"fünfte(n|r) Kreuzzug(e)" / "sechste(n)" / "siebente(n|r)" / "achte(n|r)" / "neunte" / "sieben|acht|sechs|neun Kreuzzüge(n)"', "1918-2001", "38", "36",
+     "19 sj- press rows; not coded: Berger story 1924/26/29 (fiction, same text), Frisian crusade (Neue Zeit 1950-12-31), Abbé Pierre (Tiroler Nachrichten 1955), America as 'achter Kreuzzug' (Wiener Morgenzeitung 1920), rhetorical 'siebenten' (NWJ 1926), Innviertler 1952 and Reichspost 1920 and Salzburger Volksblatt 1918 (hit not found on OCR page); ANNO-plus magazines not read: Bettauers Wochenschrift 1926, Der Aufbau 1953"),
 ]
 
 # ---------------------------------------------------------------- apply
