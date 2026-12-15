@@ -640,3 +640,9 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-15,Google Books (Claude in Chrome),Mémoires et documents inédits ... Franche-Comté vol. 4 (cpIEAAAAQAAJ) pp. 333-392,,,pp. 333-392,sc-1767-perreciot-besancon-croisades; sc-1767-sornet-besancon-croisades,Claude
 2026-12-15,"HathiTrust full-text search, in-volume (hvd.hwhivl, Anquetil 1805 t. II), Chrome",croisade / troisième / quatrième / huitième,1805,36 / 7 / 7 / 3,all,sg-1805-anquetil-histoire-de-france; no crusade 'huitième',Claude
 2026-12-15,"Google Books (KU Leuven copy exIftE1d3uMC), page images, Chrome","Table des sommaires du tome II pp. 479-487; text pp. 155, 156, 243, 300",1805,,,sg-1805-anquetil-histoire-de-france,Claude
+2026-12-15,"Google Books (Claude in Chrome, page viewer)",Desmichels 1823 ZcweZNLzfukC pp. 61-66 and title page,,1,1,sb-1823-desmichels-tableau-chronologique (page check),Claude
+2026-12-15,"Gallica (Claude in Chrome, site search)","""Questions sur l'histoire ancienne"" Brunot-Labbe",,1,1,none (Bibliographie de la France only; G-31078 not digitized),Claude
+2026-12-15,Google Books (Claude in Chrome),Brunot-Labbe Questions 1822/1823,,3,3,"none (gKCqngEACAAJ, PK7RQwAACAAJ, ZFUHPwAACAAJ: metadata only)",Claude
+2026-12-15,"Gallica (Claude in Chrome, IIIF)",BnF fr. 5594 btv1b72000271 views f11-f16 (table of rubrics),,1,1,sf-1474-mamerot-passages-fr5594,Claude
+2026-12-15,"Gallica (Claude in Chrome, site search)","""VIIIe croisade"" / ""8e croisade"" / ""8me croisade"", sorted by date",1800-1900,4 / 34 / 1 (19th c.),all,none (earliest 1848 / 1848-51 / 1872),Claude
+2026-12-15,archive.org full text (fts),"""huitième croisade"" (1800-1822 rerun)",1800-1822,8,all,"none (Anquetil 1817/18, Giroud 1820, Michaud 1822, Journal des savants 1816 known; Muséum de la jeunesse 1809 p. 418 'Saint-Louis, ou la huitième croisade' snippet, not coded)",Claude

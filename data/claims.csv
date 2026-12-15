@@ -161,11 +161,11 @@ c00181,sa-1823-eb6,main,R0027,ordinal,6,,D;F;B,,,,work,full_text,2026-11-13,,
 c00184,sa-1823-eb6,main,L1,ordinal,7,,,,,,work,full_text,2026-11-13,,
 c00185,sa-1823-eb6,main,L2,ordinal,8,,,,,,work,full_text,2026-11-13,,
 c00186,sa-1823-eb6,main,,total,8,,,,"eight different croisades were set on foot, one after another",,claim,full_text,2026-11-13,,v1 stated_count
-c00187,sb-1823-desmichels-tableau-chronologique,main,C,ordinal,4,,,,"Cuat ième croisade. [1202-1204]. - Chefs: Baudouin IX, de Flandre; Boniface II, de Montferrat","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,OCR 'Cuat ième' for 'Quatrième'
-c00188,sb-1823-desmichels-tableau-chronologique,main,D,ordinal,5,,,,"Cinquième croisade. [1217-1221]. - Chefs : André II, de Hongrie, et Jean de Brienne","pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
-c00189,sb-1823-desmichels-tableau-chronologique,main,F,ordinal,6,,,,Sixième croisade. [1228-1229]. - Chef: Frédéric II,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
-c00190,sb-1823-desmichels-tableau-chronologique,main,L1,ordinal,7,,,,Septième croisade. [1248-1254]. - Chefs Saint-Louis et les princes français,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
-c00191,sb-1823-desmichels-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade. [1270]. - C'est la seconde de Saint-Louis,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,
+c00187,sb-1823-desmichels-tableau-chronologique,main,C,ordinal,4,,,,"Quatrième croisade. [1202-1204]. — Chefs: Baudouin IX, de Flandre; Boniface II, de Montferrat","p. 64, ch. XXIII (page image)",claim,full_text,2026-12-15,Claude,
+c00188,sb-1823-desmichels-tableau-chronologique,main,D,ordinal,5,,,,"Cinquième croisade. [1217-1221]. - Chefs : André II, de Hongrie, et Jean de Brienne",p. 65 (page image),claim,full_text,2026-12-15,Claude,
+c00189,sb-1823-desmichels-tableau-chronologique,main,F,ordinal,6,,,,Sixième croisade. [1228-1229]. - Chef: Frédéric II,p. 65 (page image),claim,full_text,2026-12-15,Claude,
+c00190,sb-1823-desmichels-tableau-chronologique,main,L1,ordinal,7,,,,Septième croisade. [1248-1254]. - Chefs Saint-Louis et les princes français,p. 66 (page image),claim,full_text,2026-12-15,Claude,
+c00191,sb-1823-desmichels-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade. [1270]. - C'est la seconde de Saint-Louis,p. 66 (page image),claim,full_text,2026-12-15,Claude,
 c00192,sb-1823-loriquet-tableau-chronologique,main,L2,ordinal,8,last,,,Huitième et dernière croisade,,claim,snippet,2026-11-23,,
 c00193,sa-1824-courtin,main,H6,ordinal,4,,,,"La 4e croisade. Au bruit de ces dissensions, le successeur de Grégoire VIII, Célestin III",p. 423 (Google Books o0FnAAAAcAAJ text view from PA423),claim,full_text,2026-12-02,Claude,
 c00194,sa-1824-courtin,main,C,ordinal,5,,,,,,work,full_text,2026-11-10,,
@@ -1061,11 +1061,11 @@ c01171,2026-german-wikipedia,main,L1,ordinal,6,,,,,,work,full_text,,,
 c01172,2026-german-wikipedia,main,L2,ordinal,7,,,,,,work,full_text,,,
 c01173,2026-library-of-congress,main,F,ordinal,6,,,,,,work,full_text,,,
 c01174,2026-library-of-congress,main,L1,ordinal,7,,,,,,work,full_text,,,
-c01175,sb-1823-desmichels-tableau-chronologique,main,E2,ordinal,2,,,,Seconde croisade. [1147-1149] - Chefs : Conrad III et Louis-le-Jeune,"p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,
-c01176,sb-1823-desmichels-tableau-chronologique,main,E3,ordinal,3,,,,"Troisième croisade. [1189-1193]. - Chefs : Frédéric Barberousse, Philippe-Auguste et Richard-Cœur-de-Lion","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,
-c01177,sb-1823-desmichels-tableau-chronologique,main,H6,absent,,,,,"1193-1200. Mort de Saladin … Malek-Adhel (Saphadin), son frère, s'empare de Damas, 1196, et de l'Égypte, 1200","p. 63 (Google Books PA63, text view)",claim,full_text,2026-12-02,Claude,the 1193-1200 paragraph does not mention Henry VI's expedition; the next heading is the fourth
-c01178,sb-1823-desmichels-tableau-chronologique,main,B,unnumbered,,,,,L'arrivée de Thibaut de Champagne n'est d'aucun secours aux chrétiens,"pp. 64-66 (Google Books PA66-IA1, text view), paragraph 1230-1245",claim,full_text,2026-12-02,Claude,
-c01179,sb-1823-desmichels-tableau-chronologique,main,E,unnumbered,,,,,1270-1291. Le prince Édouard d'Angleterre se rend en Syrie et obtient une trêve de Bibars,"pp. 64-66 (Google Books PA66-IA1, text view)",claim,full_text,2026-12-02,Claude,"after the 'dernière', unnumbered"
+c01175,sb-1823-desmichels-tableau-chronologique,main,E2,ordinal,2,,,,Seconde croisade. [1147-1149] - Chefs : Conrad III et Louis-le-Jeune,p. 63 (page image),claim,full_text,2026-12-15,Claude,
+c01176,sb-1823-desmichels-tableau-chronologique,main,E3,ordinal,3,,,,"Troisième croisade. [1189-1193]. - Chefs : Frédéric Barberousse, Philippe-Auguste et Richard-Cœur-de-Lion",p. 64 (page image),claim,full_text,2026-12-15,Claude,
+c01177,sb-1823-desmichels-tableau-chronologique,main,H6,absent,,,,,"1193-1200. Mort de Saladin … Malek-Adhel (Saphadin), son frère, s'empare de Damas, 1196, et de l'Égypte, 1200",p. 64 (page image),claim,full_text,2026-12-15,Claude,the 1193-1200 paragraph does not mention Henry VI's expedition; the next heading is the fourth
+c01178,sb-1823-desmichels-tableau-chronologique,main,B,unnumbered,,,,,L'arrivée de Thibaut de Champagne n'est d'aucun secours aux chrétiens,"pp. 65-66 (page image), paragraph 1230-1245",claim,full_text,2026-12-15,Claude,
+c01179,sb-1823-desmichels-tableau-chronologique,main,E,unnumbered,,,,,1270-1291. Le prince Édouard d'Angleterre se rend en Syrie et obtient une trêve de Bibars,p. 66 (page image),claim,full_text,2026-12-15,Claude,"after the 'dernière', unnumbered"
 c01180,sb-1771-koch-tableau,main,E3,ordinal,3,,,,"La troifieme en 1189, par l'Empereur Frédéric I, dit Barberouffe, Philippe Augufte, Roi de France, & Richard cœur de Lion","pp. 64-65 (archive.org tableaudesrvolu07kochgoog, djvu text)",claim,full_text,2026-12-02,Claude,
 c01181,sa-1689-moreri,main,H6,ordinal,4,,,,La quatrième Croifade fut entreprife en 1195. après la mort de Saladin. Le Pape Celeftin III. … envoya un Légat à l'Empereur Henry VI.,"archive.org bub_gb_6qg-AAAAcAAJ, djvu text, art. CROISADE",claim,full_text,2026-12-02,Claude,
 c01182,sa-1689-moreri,main,C,ordinal,5,,,,La cinquième Croifade fut publiée par ordre du Pape Innocent III. en 1198 … reprendre Zara,"archive.org bub_gb_6qg-AAAAcAAJ, djvu text, art. CROISADE",claim,full_text,2026-12-02,Claude,
@@ -2390,3 +2390,9 @@ c04503,sg-1805-anquetil-histoire-de-france,main,E3,ordinal,3,,,,Troisième crois
 c04504,sg-1805-anquetil-histoire-de-france,main,C,ordinal,4,,,,Quatrième croisade. 1205,"t. II p. 155 (margin; text p. 156 'en former une troisième ... en provoquer une quatrième') and table p. 483, page images",claim,full_text,2026-12-15,Claude,
 c04505,sg-1805-anquetil-histoire-de-france,main,L1,ordinal,5,,,,Cinquième croisade. 1248,"t. II p. 243 (margin) and table p. 485, page images",claim,full_text,2026-12-15,Claude,
 c04506,sg-1805-anquetil-histoire-de-france,main,L2,ordinal,6,last,,,"dans la seconde croisade de Saint Louis, la sixième et la dernière de toutes","t. II p. 300 (text and margin 'Sixième croisade'; table p. 486 '1269. Sixième croisade, 300'), page images",claim,full_text,2026-12-15,Claude,
+c06124,sb-1823-desmichels-tableau-chronologique,main,E1,ordinal,1,,,,Première croisade. [1096-1100],p. 62 (page image),claim,full_text,2026-12-15,Claude,
+c06125,sf-1474-mamerot-passages-fr5594,main,E2,ordinal,3,,,,La tierce grant croisee qui fut faicte par Conrad empereur,"table of rubrics, ch. xliii (Gallica f13, page image)",claim,contents,2026-12-15,Claude,
+c06126,sf-1474-mamerot-passages-fr5594,main,F,unnumbered,,,,,Du passaige fait oultremer par le desloyal empereur Frederic estant excommunié,"table of rubrics, ch. lxx (page image)",claim,contents,2026-12-15,Claude,
+c06127,sf-1474-mamerot-passages-fr5594,main,B,unnumbered,,,,,Autre croisee faicte en France dont Thiebault conte de Champaigne et Roy de Navarre fut chief,"table of rubrics, ch. lxxi (page image)",claim,contents,2026-12-15,Claude,
+c06128,sf-1474-mamerot-passages-fr5594,main,L1,unnumbered,,,,,[Louis IX] la premiere fois,"table of rubrics, ch. lxxiii (page image)",claim,contents,2026-12-15,Claude,"person-relative ('the first time'), not a crusade ordinal"
+c06129,sf-1474-mamerot-passages-fr5594,main,L2,unnumbered,,,,,[Louis IX] la seconde fois,"table of rubrics, ch. lxxviii (page image)",claim,contents,2026-12-15,Claude,"person-relative ('the second time'), not a crusade ordinal"
