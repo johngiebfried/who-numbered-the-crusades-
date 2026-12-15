@@ -129,4 +129,4 @@ Script `scripts/add_pre1809_academies_2026_12_15.py` (run after the §6 script):
   - **Moréri slots** (H6 4, C 5, D 6, L1 7, L2 8): dictionaries, Pufendorf, the Besançon and Brussels prize essays, Condillac, Lacroix.
   - **Hénault's six** (C 4, L1 5, L2 6): Hénault, the *Encyclopédie méthodique* 1786, Revolutionary and Consulate school tables.
 
-  Koch's 1790 Strasbourg tables are the one source with C 4, D 5, F 6, L1 7. Choiseul 1809 is Koch's sequence with Tunis added as the 8th.
+  Koch's sequence (C 4, D 5, F 6, L1 7 'septième et dernière') is not new in 1790: the corpus already has it in his first edition of 1771 (`sb-1771-koch-tableau`), and in 1807 and 1814. Before Koch, the only C 4 + D 5 found is the table of Maclaine's English Mosheim (1765), which also makes L1 a fifth. Late-18th-century followers of Koch's slots are Krause 1796 (Halle; C 4, D 5, F 6, L1 7) and Gibbon 1788 (C 4, D 5, L1 6, L2 7). Choiseul 1809 is Koch's sequence with Tunis added as the 8th. **Correction (15 Dec, late):** §5 and the summary above call the 1790 table Koch's; the sequence is Koch's from 1771.
