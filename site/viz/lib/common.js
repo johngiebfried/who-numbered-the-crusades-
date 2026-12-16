@@ -83,7 +83,7 @@
     el.className = 'vz-top';
     const i = PAGES.findIndex(p => p[0] === current);
     el.innerHTML = `<a class="vz-home" href="index.html">Who Numbered the Crusades?</a>
-      <nav aria-label="Demos">${PAGES.map((p, j) => `<a href="${p[0]}" title="${esc(p[1])}" ${j === i ? 'aria-current="page"' : ''}>${j + 1}</a>`).join('')}</nav>`;
+      <nav aria-label="Demos"><a class="vz-story" href="history.html" ${current === 'history.html' ? 'aria-current="page"' : ''}>The story</a>${PAGES.map((p, j) => `<a href="${p[0]}" title="${esc(p[1])}" ${j === i ? 'aria-current="page"' : ''}>${j + 1}</a>`).join('')}</nav>`;
     document.body.prepend(el);
   }
 
