@@ -1,0 +1,117 @@
+series_id,language,series,decade,mid_year,edition_in_force,work_id,fill,notes
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1800,1805,,,blank_not_yet,First ed. 1842
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1810,1815,,,blank_not_yet,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1820,1825,,,blank_not_yet,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1830,1835,,,blank_not_yet,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1840,1845,1st ed. 1842,1842-marie-nicolas-bouillet,read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1850,1855,10th ed. 1854,sg-1854-bouillet-t1,read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1860,1865,1863 ed.,pn-fr-1863-bouillet,read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1870,1875,ed. of c. 1872-75 (not identified),,to_read,"Nearest read edition is 1867 (sg-1867-bouillet-t1), 8 years before mid-year: outside the 5-year proxy rule"
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1880,1885,ed. of c. 1880-85,,to_read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1890,1895,ed. of c. 1890-95,,to_read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1900,1905,ed. of c. 1900-05,,to_read,
+KR-FR-BOU,French,"Bouillet, Dictionnaire universel d'histoire et de géographie",1910,1912,ed. of 1908-14,,to_read,
+KR-FR-CONV,French,Dictionnaire de la conversation et de la lecture,1830,1835,1st ed. 1832-39,sa-1835-conversation,read,
+KR-FR-CONV,French,Dictionnaire de la conversation et de la lecture,1840,1845,1st ed. 1832-39,sa-1835-conversation,read,
+KR-FR-CONV,French,Dictionnaire de la conversation et de la lecture,1850,1855,2nd ed. 1851-58,,to_read,
+KR-FR-CONV,French,Dictionnaire de la conversation et de la lecture,1860,1865,2nd ed. 1851-58,,to_read,
+KR-FR-CONV,French,Dictionnaire de la conversation et de la lecture,1870,1875,2nd ed. 1851-58 (supplements to 1882),,to_read,
+KR-FR-GDM,French,Encyclopédie des gens du monde,1830,1835,1833-44 (vol. 7 1836),,to_read,Existing row sa-1836-gens-du-monde-t7 is a snippet and does not enter rates
+KR-FR-GDM,French,Encyclopédie des gens du monde,1840,1845,1833-44,,to_read,
+KR-FR-GDM,French,Encyclopédie des gens du monde,1850,1855,1833-44,,to_read,
+KR-FR-GDM,French,Encyclopédie des gens du monde,1860,1865,1833-44,,to_read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1820,1825,1st ed. 1824-32,sa-1824-courtin,read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1830,1835,1st ed. 1824-32,sa-1824-courtin,read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1840,1845,1st ed. 1824-32,sa-1824-courtin,read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1850,1855,Didot ed. 1846-51,,to_read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1860,1865,Didot ed. 1846-51,,to_read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1870,1875,Didot ed. 1846-51,,to_read,
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1850,1855,,,blank_not_yet,First ed. 1857
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1860,1865,1863 ed.,sa-1863-dezobry,read,
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1870,1875,ed. 1873,,to_read,
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1880,1885,ed. 1880,,to_read,
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1890,1895,ed. 1889,,to_read,
+KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1900,1905,ed. 1889,,to_read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1860,1865,,,blank_not_yet,GDU vol. 5 (Croisades) 1869
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1870,1875,GDU vol. 5 1869,sa-1869-larousse,read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1880,1885,GDU vol. 5 1869,sa-1869-larousse,read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1890,1895,GDU vol. 5 1869,sa-1869-larousse,read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1900,1905,Nouveau Larousse illustré vol. 3 (c. 1899),,to_read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1910,1912,Nouveau Larousse illustré,,to_read,
+KR-FR-PL,French,Petit Larousse illustré,1900,1905,1st ed. 1905 (dated 1906),pn-fr-1906-petit-larousse,proxy,Issued July 1905 with the 1906 date
+KR-FR-PL,French,Petit Larousse illustré,1910,1912,1906 printing,pn-fr-1906-petit-larousse,read,
+KR-FR-GE,French,La Grande Encyclopédie,1880,1885,,,blank_not_yet,Vol. 13 (Croisades) c. 1891
+KR-FR-GE,French,La Grande Encyclopédie,1890,1895,vol. 13 c. 1891-92,pn-fr-1892-grande-encyclopedie,read,
+KR-FR-GE,French,La Grande Encyclopédie,1900,1905,vol. 13 c. 1891-92,pn-fr-1892-grande-encyclopedie,read,
+KR-FR-GE,French,La Grande Encyclopédie,1910,1912,vol. 13 c. 1891-92,pn-fr-1892-grande-encyclopedie,read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1800,1805,1st ed. (Löbel) 1796-1808,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1810,1815,2nd/3rd ed. 1812-15,sh-1817-conversationslexicon-kreuzzuege,proxy,1817 printing of the same text (german_six); 2 years after mid-year
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1820,1825,6th ed. 1824,,to_read,1819-27 printings seen only as snippets with the 1819 sentences (Strand H); snippets do not enter rates
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1830,1835,8th ed. 1833-37,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1840,1845,9th ed. 1843-48,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1850,1855,10th ed. 1851-55 vol. 9,sh-1853-brockhaus-10-9,read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1860,1865,10th ed. 1851-55 vol. 9,sh-1853-brockhaus-10-9,read,11th ed. vol. 9 appeared 1866
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1870,1875,11th ed. vol. 9 1866,sh-1866-brockhaus-11-9,read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1880,1885,13th ed. 1882-87,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1890,1895,14th ed. 1892-95,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1900,1905,14th ed. rev. 1901-04,,to_read,
+KR-DE-BR,German,Brockhaus Conversations-Lexikon,1910,1912,14th ed. rev. 1901-04,,to_read,1911 Kleines Konversations-Lexikon is a different series
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1840,1845,Großes C.-L. 1840-55,,to_read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1850,1855,Großes C.-L. 1840-55,,to_read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1860,1865,Neues C.-L. 2nd ed. vol. 10 1865,sh-1865-meyer-neues-cl-10,read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1870,1875,3rd ed. 1874-78,,to_read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1880,1885,3rd ed. 1874-78,,to_read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1890,1895,4th ed. vol. 10 1890,sh-1890-meyers-4-10,read,
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1900,1905,5th ed. 1893-97,sh-1909-meyers-6-11,proxy,6th ed. 1909 read; 5th not; 4 years after mid-year
+KR-DE-MEY,German,Meyer (Großes Conversations-Lexicon; Neues/Meyers Konversations-Lexikon),1910,1912,6th ed. vol. 11 1909,sh-1909-meyers-6-11,read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1820,1825,1st ed. 1822-36 (K vol. not yet out),,blank_not_yet,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1830,1835,1st ed. 1822-36,,to_read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1840,1845,2nd ed. 1840-46,,to_read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1850,1855,3rd ed. 1849-52,1857-pierer-universal-lexikon-4th-ed,proxy,4th ed. 1857 read; 2 years after mid-year
+KR-DE-PIE,German,Pierer Universal-Lexikon,1860,1865,4th ed. 1857-65,1857-pierer-universal-lexikon-4th-ed,read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1870,1875,5th ed. 1867-73,,to_read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1880,1885,6th/7th ed. 1875-79/1888-93,,to_read,
+KR-DE-PIE,German,Pierer Universal-Lexikon,1890,1895,7th ed. 1888-93,,to_read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1850,1855,1st ed. 1854-57,1854-herder-conversations-lexikon,read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1860,1865,1st ed. 1854-57,1854-herder-conversations-lexikon,read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1870,1875,1st ed. 1854-57,1854-herder-conversations-lexikon,read,2nd ed. 1875-79 K vol. after mid-year
+KR-DE-HER,German,Herder Conversations-Lexikon,1880,1885,2nd ed. 1875-79,,to_read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1890,1895,2nd ed. 1875-79,,to_read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1900,1905,3rd ed. vol. 5 1905,sh-1905-herder-3-5,read,
+KR-DE-HER,German,Herder Conversations-Lexikon,1910,1912,3rd ed. vol. 5 1905,sh-1905-herder-3-5,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1800,1805,3rd ed. 1797,sa-1797-eb3,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1810,1815,5th ed. 1815-17,sa-1815-eb5,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1820,1825,6th ed. 1823,sa-1823-eb6,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1830,1835,7th ed. (vol. 7 c. 1832-36),sa-1842-eb7,proxy,Set dated 1842 in the record; volume date not checked
+KR-EN-EB,English,Encyclopaedia Britannica,1840,1845,7th ed.,sa-1842-eb7,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1850,1855,8th ed. vol. 7 1854,sa-1854-eb8,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1860,1865,8th ed. vol. 7 1854,sa-1854-eb8,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1870,1875,8th ed. vol. 7 1854,sa-1854-eb8,read,9th ed. vol. 6 appeared 1877
+KR-EN-EB,English,Encyclopaedia Britannica,1880,1885,9th ed. vol. 6 1877,1877-eb9-crusades,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1890,1895,9th ed. vol. 6 1877,1877-eb9-crusades,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1900,1905,10th ed. 1902 (9th text),1877-eb9-crusades,read,
+KR-EN-EB,English,Encyclopaedia Britannica,1910,1912,11th ed. 1910-11,1911-ernest-barker,read,
+KR-EN-REES,English,"Rees, Cyclopaedia",1800,1805,,,blank_not_yet,Crusade volume c. 1808
+KR-EN-REES,English,"Rees, Cyclopaedia",1810,1815,c. 1808,sa-1808-rees,read,
+KR-EN-REES,English,"Rees, Cyclopaedia",1820,1825,c. 1808,sa-1808-rees,read,
+KR-EN-REES,English,"Rees, Cyclopaedia",1830,1835,,,blank_closed,More than 25 years without a new edition
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1830,1835,,,blank_not_yet,Crusades vol. 8 1837
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1840,1845,Penny vol. 8 1837,sa-1837-penny,read,
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1850,1855,Penny vol. 8 1837,sa-1837-penny,read,
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1860,1865,English Cyclopaedia 1854-62,,to_read,
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1870,1875,English Cyclopaedia 1854-62,,to_read,
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1880,1885,English Cyclopaedia 1854-62,,to_read,
+KR-EN-CH,English,Chambers's Encyclopaedia,1860,1865,1st ed. 1859-68,sd-1868-chambers-enc,read,
+KR-EN-CH,English,Chambers's Encyclopaedia,1870,1875,1st ed. 1859-68,sd-1868-chambers-enc,read,
+KR-EN-CH,English,Chambers's Encyclopaedia,1880,1885,1st ed. 1859-68,sd-1868-chambers-enc,read,
+KR-EN-CH,English,Chambers's Encyclopaedia,1890,1895,new ed. 1888-92,sd-1901-chambers-enc,proxy,1901 printing of the 1888-92 edition
+KR-EN-CH,English,Chambers's Encyclopaedia,1900,1905,new ed. (1901 printing),sd-1901-chambers-enc,read,
+KR-EN-CH,English,Chambers's Encyclopaedia,1910,1912,new ed. 1908-12,,to_read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1840,1845,early ed. 1844,sa-1844-haydn,read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1850,1855,ed. of c. 1851-55,,to_read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1860,1865,ed. 1866 (Moxon),sd2-1866-haydn-moxon,proxy,1 year after mid-year
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1870,1875,ed. of c. 1871-75,,to_read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1880,1885,ed. of 1881-85,sd2-1883-haydn-harper,proxy,US reprint of the London text
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1890,1895,ed. of 1889-95,sd2-1898-haydn-toronto,proxy,Toronto reprint 1898 of the London text
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1900,1905,ed. of 1904,sd-1910-haydn-dates-25,proxy,25th ed. 1910 read
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1910,1912,25th ed. 1910,sd-1910-haydn-dates-25,read,

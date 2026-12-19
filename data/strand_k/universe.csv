@@ -1,0 +1,37 @@
+cell,language,decade,date_from,date_to,universe_n,queried_on,notes
+fr1800,French,1800,1800-01-01,1809-12-31,99,2026-12-19,
+fr1810,French,1810,1810-01-01,1819-12-31,224,2026-12-19,
+fr1820,French,1820,1820-01-01,1829-12-31,315,2026-12-19,
+fr1830,French,1830,1830-01-01,1839-12-31,323,2026-12-19,
+fr1840,French,1840,1840-01-01,1849-12-31,400,2026-12-19,
+fr1850,French,1850,1850-01-01,1859-12-31,678,2026-12-19,
+fr1860,French,1860,1860-01-01,1869-12-31,446,2026-12-19,
+fr1870,French,1870,1870-01-01,1879-12-31,344,2026-12-19,
+fr1880,French,1880,1880-01-01,1889-12-31,441,2026-12-19,
+fr1890,French,1890,1890-01-01,1899-12-31,292,2026-12-19,
+fr1900,French,1900,1900-01-01,1909-12-31,348,2026-12-19,
+fr1910,French,1910,1910-01-01,1914-12-31,147,2026-12-19,
+de1800,German,1800,1800-01-01,1809-12-31,334,2026-12-19,
+de1810,German,1810,1810-01-01,1819-12-31,280,2026-12-19,
+de1820,German,1820,1820-01-01,1829-12-31,375,2026-12-19,
+de1830,German,1830,1830-01-01,1839-12-31,541,2026-12-19,
+de1840,German,1840,1840-01-01,1849-12-31,528,2026-12-19,
+de1850,German,1850,1850-01-01,1859-12-31,806,2026-12-19,
+de1860,German,1860,1860-01-01,1869-12-31,718,2026-12-19,
+de1870,German,1870,1870-01-01,1879-12-31,720,2026-12-19,
+de1880,German,1880,1880-01-01,1889-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+de1890,German,1890,1890-01-01,1899-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+de1900,German,1900,1900-01-01,1909-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+de1910,German,1910,1910-01-01,1914-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1800,English,1800,1800-01-01,1809-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1810,English,1810,1810-01-01,1819-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1820,English,1820,1820-01-01,1829-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1830,English,1830,1830-01-01,1839-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1840,English,1840,1840-01-01,1849-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1850,English,1850,1850-01-01,1859-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1860,English,1860,1860-01-01,1869-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1870,English,1870,1870-01-01,1879-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1880,English,1880,1880-01-01,1889-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1890,English,1890,1890-01-01,1899-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1900,English,1900,1900-01-01,1909-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
+en1910,English,1910,1910-01-01,1914-12-31,,2026-12-19,size not captured before the browser session closed; rerun scripts/browser/strand_k_draw.js
