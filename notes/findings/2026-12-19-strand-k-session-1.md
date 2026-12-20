@@ -38,6 +38,8 @@ Readings, all provisional on the 46 unread cells:
 
 ## 3. Why the school draw is not filled
 
+*Superseded 20 December: the draw was rerun and coded. See `notes/findings/2026-12-20-strand-k-session-2.md`.*
+
 The draw ran in the desktop browser pane against archive.org (the cloud workspace cannot reach archive.org; the device shell has no network). Three versions of the draw rules were tried on 19 December before any book was coded (protocol amendments). Under the final rules the browser collected pre-screened items for all 36 cells, at about one archive.org item per second overall; the device connection closed before the draw finished, and the in-browser results were lost. Nothing from the draw is coded.
 
 What the partial run showed, usefully:

@@ -26,23 +26,38 @@ const ORD = {
  fr: /\b(quatri[eè]me|cinqui[eè]me|sixi[eè]me|septi[eè]me|huiti[eè]me|neuvi[eè]me|dixi[eè]me|derni[eè]re|[4-9]e|[4-9]me|IVe|Ve|VIe|VIIe|VIIIe|IXe)\s+croi[sfſ]ade|croi[sfſ]ade[s]?\s*\(?\s*(quatri[eè]me|cinqui[eè]me|sixi[eè]me|septi[eè]me|huiti[eè]me|neuvi[eè]me)|\b(six|sept|huit|neuf|dix)\s+croi[sfſ]ades/gi,
  de: /\b(vierte|f[üu]nfte|sechste|siebente|siebte|achte|neunte|zehnte|letzte)[nrsm]?\s+(gro[ßs]+e[nrs]?\s+|allgemeine[nr]?\s+)?kr[eu][un]z[zf]|\b[4-9]\.\s*kr[eu][un]z[zf]|\b(sechs|sieben|acht|neun|zehn)\s+(gro[ßs]+e\s+)?kr[eu][un]z[zf][uü]/gi,
  en: /\b(fourth|fifth|sixth|seventh|eighth|ninth|tenth|last)\s+(great\s+|general\s+)?cru[sfſ]ade|\b(six|seven|eight|nine|ten)\s+(great\s+|principal\s+|general\s+)?cru[sfſ]ades/gi };
-const LOW = {fr:/\b(premi[eè]re|seconde|deuxi[eè]me|troisi[eè]me)\s+croi[sfſ]ade/gi, de:/\b(erste|zweite|dritte)[nrsm]?\s+kr[eu][un]z[zf]/gi, en:/\b(first|second|third)\s+cru[sfſ]ade/gi};
 const norm = t => t.replace(/[-¬]\s*\n\s*/g,'').replace(/\s+/g,' ');
-// Drop the Google Books notice at the head of Google scans (its French text says "à l'usage des particuliers")
-const stripG = t => { const h = t.slice(0, 7000), i = h.lastIndexOf('books.google.'); if (i >= 0 && /Google/.test(h.slice(0, 600))) { const j = h.indexOf(' ', i + 15); return t.slice(j > 0 ? j : i + 30); } return t; };
+// Drop the Google Books notice(s) at the head of Google scans: everything up to the last "search the full text" sentence
+// (English, French or German notice) in the first 16,000 characters. The French notice says "à l'usage des particuliers"
+// and "Programme Google", which would otherwise pass rule 3, and the notices push the real title page past 3,000 characters.
+const stripG = t => { if (!/Google/.test(t.slice(0, 1500))) return t; const h = t.slice(0, 16000); let last = -1;
+  for (const m of h.matchAll(/full text of this book on the web|texte int[ée]gral de cet ouvrage|gesamten Buchtext/gi)) last = m.index;
+  return last >= 0 ? t.slice(last + 90) : t; };
 
 async function meta(id) {
-  const m = await fetch(`https://archive.org/metadata/${id}`).then(r => r.json());
+  const m = await fetch(`https://archive.org/metadata/${id}`, {cache: 'no-store'}).then(r => r.json());
   const f = (m.files || []).find(x => x.name.endsWith('_djvu.txt'));
   return {md: m.metadata || {}, url: f ? `https://${m.server}${m.dir}/${encodeURIComponent(f.name).replace(/%2F/g, '/')}` : null};
 }
 
+// Full text without the browser cache: a cached copy of the Range request above was returned for the whole file in
+// the third run (20 Dec), so texts were cut at 24,000 characters. Fetch with no-store and refetch once if the body is
+// shorter than Content-Length.
+async function fullText(url) {
+  for (let i = 0; i < 2; i++) {
+    const r = await fetch(url, {cache: 'no-store'}); const t = await r.text();
+    const n = +r.headers.get('content-length') || 0;
+    if (!n || new TextEncoder().encode(t).length >= n) return t;
+  }
+  throw new Error('short text');
+}
+
 window.R3 = {}; window.TXT = {};
-async function drawCell(l, d, K = 12, MAXEX = 150) {
+async function drawCell(l, d, K = 10, MAXEX = 150) {
   const key = `${l}${d}`, b = d == 1910 ? 1914 : d + 9;
   const q = `(${Q[l]}) AND date:[${d}-01-01 TO ${b}-12-31]`;
   const cell = R3[key] = {l, d, q, status: "running", examined: [], drawn: []};
-  // Pre-screen up to 12 per cell (coder screening keeps the first 4 that pass; protocol amendment 19 Dec)
+  // Pre-screen up to 10 per cell (coder screening keeps the first 4 that pass; protocol amendment 19 Dec)
   const r = await fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(q) + '&fl[]=identifier&fl[]=title&fl[]=date&fl[]=creator&fl[]=publisher&rows=10000&output=json').then(r => r.json());
   const docs = r.response.docs; cell.universe_n = docs.length;
   docs.forEach(x => x.h = fnv('rk2026|' + x.identifier));
@@ -57,7 +72,7 @@ async function drawCell(l, d, K = 12, MAXEX = 150) {
     let m; try { m = await meta(x.identifier); } catch (e) { ex.status = 'fetch_error'; continue; }
     if (!m.url) { ex.status = 'no_text'; continue; }
     ex.publisher = String(m.md.publisher || '');
-    let head; try { head = stripG(norm(await fetch(m.url, {headers: {Range: 'bytes=0-15999'}}).then(r => r.text()))); } catch (e) { ex.status = 'fetch_error'; continue; }
+    let head; try { head = stripG(norm(await fetch(m.url, {cache: 'no-store', headers: {Range: 'bytes=0-23999'}}).then(r => r.text()))); } catch (e) { ex.status = 'fetch_error'; continue; }
     const sm = (x.title + ' ' + head.slice(0, 3000)).match(SCHOOL[l]);
     if (!sm) { ex.status = 'no_school_marker'; continue; } ex.school = sm[0];
     if (l == 'en') {
@@ -65,13 +80,13 @@ async function drawCell(l, d, K = 12, MAXEX = 150) {
       if (mb < 0 && mu < 0) { ex.status = 'imprint_not_found'; continue; }
       if (mb < 0 || (mu >= 0 && mu < mb)) { ex.status = 'not_british'; continue; }
     }
-    let t; try { t = stripG(norm(await fetch(m.url).then(r => r.text()))); } catch (e) { ex.status = 'fetch_error'; continue; }
+    let t; try { t = stripG(norm(await fullText(m.url))); } catch (e) { ex.status = 'fetch_error'; continue; }
     ex.stem = (t.match(STEM[l]) || []).length;
     if (ex.stem < 3) { ex.status = 'crusades_lt3'; continue; }
-    seen.add(tk); ex.status = 'drawn';
+    seen.add(tk); ex.status = 'prescreened';
     const all = [...t.matchAll(ORD[l])];
-    cell.drawn.push({...ex, low: (t.match(LOW[l]) || []).length, nctx: all.length,
-      ctx: all.slice(0, 30).map(m => t.slice(Math.max(0, m.index - 230), m.index + 230))});
+    cell.drawn.push({...ex, head: head.slice(0, 3000), nctx: all.length,
+      ctx: all.slice(0, 40).map(m => t.slice(Math.max(0, m.index - 230), m.index + 230))});
     TXT[x.identifier] = t;
   }
   cell.status = 'done';
@@ -79,4 +94,4 @@ async function drawCell(l, d, K = 12, MAXEX = 150) {
 
 const QUEUE = []; for (const l of ['fr', 'de', 'en']) for (let d = 1800; d <= 1910; d += 10) QUEUE.push([l, d]);
 const worker = async () => { while (QUEUE.length) { const [l, d] = QUEUE.shift(); await drawCell(l, d); } };
-for (let i = 0; i < 12; i++) worker();
+for (let i = 0; i < 36; i++) worker();

@@ -247,7 +247,9 @@
        "j_church",
        "j_scholar",
        "j_transl",
-       "strand_j_sweep"
+       "strand_j_sweep",
+       "k_school",
+       "k_ref"
       ]
      },
      {
@@ -473,7 +475,8 @@
        "strand_g",
        "strand_h",
        "strand_i",
-       "strand_j"
+       "strand_j",
+       "strand_k"
       ]
      },
      {

@@ -11,8 +11,9 @@ Measures:
 
 Families (rate_family below) pool the codebook's scheme_family codes into the counts that matter for the
 question "which scheme dominated": modern_eight, frederick_fifth_seven, german_six, henry_vi_fourth (Moréri
-eights and nines with Henry VI fourth), other, stated_only. A row with no scheme_family is classed from its
-slot columns. Bins are decades and four pools (1800-29, 1830-59, 1860-89, 1890-1914). Wilson 95% intervals.
+eights and nines with Henry VI fourth), near_modern, other, stated_only. A row with no scheme_family (or `none`)
+is classed from its slot columns; if its numbered slots fit no family (C 4 alone, C 5 with L2 8) it is `partial`.
+k_school units are draw.csv rows with status `kept` (amendment of 20 December). Bins are decades and four pools (1800-29, 1830-59, 1860-89, 1890-1914). Wilson 95% intervals.
 Reference cells marked proxy count; to_read and blank cells do not. MIT License.
 """
 import csv
@@ -23,7 +24,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[1] / "data"
 K = DATA / "strand_k"
 POOLS = [(1800, 1829, "1800-1829"), (1830, 1859, "1830-1859"), (1860, 1889, "1860-1889"), (1890, 1914, "1890-1914")]
-FAMS = ["modern_eight", "frederick_fifth_seven", "german_six", "henry_vi_fourth", "other", "stated_only"]
+FAMS = ["modern_eight", "near_modern", "frederick_fifth_seven", "german_six", "henry_vi_fourth", "other", "partial", "stated_only"]
 
 
 def read(p):
@@ -54,6 +55,8 @@ def rate_family(w):
         return "german_six"
     if sf in ("moreri_eight", "moreri_eight_variant", "nine_H6"):
         return "henry_vi_fourth"
+    if sf == "near_modern":
+        return "near_modern"
     if sf == "stated_only":
         return "stated_only"
     if sf and sf != "none":
@@ -67,7 +70,7 @@ def rate_family(w):
         return "frederick_fifth_seven"
     if s["C"] == 4 and s["D"] == 5 and s["F"] == 6:
         return "modern_eight"
-    return "other"
+    return "partial"
 
 
 def wilson(k, n):
@@ -94,7 +97,7 @@ def main():
     works = {w["work_id"]: w for w in read(DATA / "works.csv")}
     units = []  # (frame, language, decade, work)
     for r in read(K / "draw.csv"):
-        if r["status"] == "drawn" and r["work_id"]:
+        if r["status"] == "kept" and r["work_id"]:
             units.append(("k_school", r["language"], r["decade"], works[r["work_id"]]))
     for r in read(K / "ref_panel.csv"):
         if r["fill"] in ("read", "proxy") and r["work_id"]:

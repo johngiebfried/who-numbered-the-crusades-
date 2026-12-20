@@ -2396,3 +2396,166 @@ c06126,sf-1474-mamerot-passages-fr5594,main,F,unnumbered,,,,,Du passaige fait ou
 c06127,sf-1474-mamerot-passages-fr5594,main,B,unnumbered,,,,,Autre croisee faicte en France dont Thiebault conte de Champaigne et Roy de Navarre fut chief,"table of rubrics, ch. lxxi (page image)",claim,contents,2026-12-15,Claude,
 c06128,sf-1474-mamerot-passages-fr5594,main,L1,unnumbered,,,,,[Louis IX] la premiere fois,"table of rubrics, ch. lxxiii (page image)",claim,contents,2026-12-15,Claude,"person-relative ('the first time'), not a crusade ordinal"
 c06129,sf-1474-mamerot-passages-fr5594,main,L2,unnumbered,,,,,[Louis IX] la seconde fois,"table of rubrics, ch. lxxviii (page image)",claim,contents,2026-12-15,Claude,"person-relative ('the second time'), not a crusade ordinal"
+c07001,rk-1806-genlis-annales-vertu,main,E2,ordinal,2,,,,"Seconde croisade prêchée par St. Bernard, 1145",chronological table at end of t. 2 (archive.org lesannalesdelav00genlgoog),claim,full_text,2026-12-20,Claude,
+c07002,rk-1806-genlis-annales-vertu,main,E3,ordinal,3,,,,troisième Croisade en 1188,chronological table at end of t. 2 (archive.org lesannalesdelav00genlgoog),claim,full_text,2026-12-20,Claude,
+c07003,rk-1823-segur-hdf-t8,main,E1,ordinal,1,,,,,t. 8 (Louis VII) (archive.org histoiredefranc22sggoog),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07004,rk-1823-segur-hdf-t8,main,E2,ordinal,2,,,,"la seconde croisade, projetée par Louis",t. 8 (Louis VII) (archive.org histoiredefranc22sggoog),claim,full_text,2026-12-20,Claude,
+c07005,rk-1834-lame-fleury-moyen-age,main,E1,ordinal,1,,,,depuis la première Croisade jusqu'à la prise de Grenade,Avertissement; chapter on Venice (archive.org lhistoiredumoye00fleugoog),claim,full_text,2026-12-20,Claude,
+c07006,rk-1850-bonnechose-hdf,main,E1,ordinal,1,,,,,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07007,rk-1850-bonnechose-hdf,main,E2,ordinal,2,,,,,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07008,rk-1850-bonnechose-hdf,main,E3,ordinal,3,,,,,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07009,rk-1850-bonnechose-hdf,main,C,ordinal,4,,,,1202-1204. Quatrième croisade,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,
+c07010,rk-1850-bonnechose-hdf,main,L1,ordinal,5,,,,Cinquième croisade. Premier départ de saint Louis,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,
+c07011,rk-1850-bonnechose-hdf,main,L2,unnumbered,,,,,se croiser une seconde fois,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,person-relative
+c07012,rk-1850-bonnechose-hdf,main,D,absent,,,,,,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,not told
+c07013,rk-1850-bonnechose-hdf,main,F,absent,,,,,,"t. 1, contents and chapters on Philippe Auguste and Louis IX (archive.org histoiredefranc03bonngoog)",claim,full_text,2026-12-20,Claude,not told
+c07014,rk-1860-magin-marrens-hdf-abregee,main,E2,ordinal,2,,,,,"§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07015,rk-1860-magin-marrens-hdf-abregee,main,E3,ordinal,3,,,,,"§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07016,rk-1860-magin-marrens-hdf-abregee,main,C,ordinal,4,,,,151. QUATRIÈME CROISADE,"§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,
+c07017,rk-1860-magin-marrens-hdf-abregee,main,D,ordinal,5,,,,"Cinquième et sixième croisade, 1217 et 1228","§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,
+c07018,rk-1860-magin-marrens-hdf-abregee,main,F,ordinal,6,,,,"Cinquième et sixième croisade, 1217 et 1228","§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,
+c07019,rk-1860-magin-marrens-hdf-abregee,main,L1,unnumbered,,,,,,"§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,Louis's first crusade told unnumbered
+c07020,rk-1860-magin-marrens-hdf-abregee,main,L2,unnumbered,,last,,,La croisade de Tunis fut la dernière,"§§145, 151, ch. IX summary, §§163-164 (archive.org MaginMarrensHistoireDeFranceAbregee1860)",claim,full_text,2026-12-20,Claude,
+c07021,rk-1863-trognon-hdf-t1,main,E1,ordinal,1,,,,,"t. 1, contents and chapter on Philippe Auguste (archive.org bub_gb_BAeGPrh5QEwC)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07022,rk-1863-trognon-hdf-t1,main,E2,ordinal,2,,,,,"t. 1, contents and chapter on Philippe Auguste (archive.org bub_gb_BAeGPrh5QEwC)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07023,rk-1863-trognon-hdf-t1,main,E3,ordinal,3,,,,,"t. 1, contents and chapter on Philippe Auguste (archive.org bub_gb_BAeGPrh5QEwC)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07024,rk-1863-trognon-hdf-t1,main,C,ordinal,4,,,,Prédication de la quatrième croisade,"t. 1, contents and chapter on Philippe Auguste (archive.org bub_gb_BAeGPrh5QEwC)",claim,full_text,2026-12-20,Claude,
+c07025,ss-fr-1876-duruy-hdf,main,D,ordinal,5,,,,La cinquième (1217) et la sixième (1228) furent sans importance,"t. 1, ch. XX, pp. 276-277 (archive.org histoiredefranc03durugoog)",claim,full_text,2026-12-20,Claude,
+c07026,ss-fr-1876-duruy-hdf,main,F,ordinal,6,,,,La cinquième (1217) et la sixième (1228) furent sans importance,"t. 1, ch. XX, pp. 276-277 (archive.org histoiredefranc03durugoog)",claim,full_text,2026-12-20,Claude,
+c07027,ss-fr-1876-duruy-hdf,main,L1,ordinal,7,,,,La septième (1248) et la huitième (1270) furent exclusivement françaises,"t. 1, ch. XX, pp. 276-277 (archive.org histoiredefranc03durugoog)",claim,full_text,2026-12-20,Claude,
+c07028,ss-fr-1876-duruy-hdf,main,L2,ordinal,8,,,,La septième (1248) et la huitième (1270) furent exclusivement françaises,"t. 1, ch. XX, pp. 276-277 (archive.org histoiredefranc03durugoog)",claim,full_text,2026-12-20,Claude,
+c07029,rk-1884-raffy-lectures,main,C,ordinal,5,,,,leur dernier assaut dans la cinquième croisade,vol. covering 1270-1610 (archive.org lecturesdhistoi01raff),claim,full_text,2026-12-20,Claude,
+c07030,rk-1884-raffy-lectures,main,L2,ordinal,8,,,,termina la 8e croisade,vol. covering 1270-1610 (archive.org lecturesdhistoi01raff),claim,full_text,2026-12-20,Claude,
+c07031,rk-1896-parmentier-album-moyen-age,main,C,ordinal,4,,,,enlevés lors de la quatrième croisade par les Vénitiens,plate captions (archive.org albumhistorique03lavigoog),claim,full_text,2026-12-20,Claude,
+c07032,rk-1896-parmentier-album-moyen-age,main,L2,unnumbered,,,,,la seconde croisade de saint Louis,plate captions (archive.org albumhistorique03lavigoog),claim,full_text,2026-12-20,Claude,person-relative
+c07033,rk-1895-debidour-chroniqueurs,main,E1,ordinal,1,,,,,Villehardouin introduction and notes (archive.org LesChroniqueursFrancaisMoyenAge),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07034,rk-1895-debidour-chroniqueurs,main,E3,ordinal,3,,,,chefs de la troisième croisade,Villehardouin introduction and notes (archive.org LesChroniqueursFrancaisMoyenAge),claim,full_text,2026-12-20,Claude,
+c07035,rk-1895-debidour-chroniqueurs,main,C,ordinal,4,,,,la quatrième croisade,Villehardouin introduction and notes (archive.org LesChroniqueursFrancaisMoyenAge),claim,full_text,2026-12-20,Claude,
+c07036,rk-1895-debidour-chroniqueurs,main,L1,unnumbered,,,,,,Villehardouin introduction and notes (archive.org LesChroniqueursFrancaisMoyenAge),claim,full_text,2026-12-20,Claude,person-relative; wording not transcribed
+c07037,rk-1895-debidour-chroniqueurs,main,L2,unnumbered,,last,,,,Villehardouin introduction and notes (archive.org LesChroniqueursFrancaisMoyenAge),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07038,rk-1806-politz-weltgeschichte,main,E,unnumbered,,,,,,"vol. 2, pp. c.436-450 (archive.org dieweltgeschicht02pluoft)",claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07039,sb-de-1804-becker-weltgeschichte,main,E2,ordinal,2,,,,,"Theil 4, contents and chs. 15-20 (archive.org dieweltgeschicht04beck)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07040,sb-de-1804-becker-weltgeschichte,main,R0004,ordinal,3,,,,17. Der dritte Kreuzzug. (1189 — 1190.),"Theil 4, contents and chs. 15-20 (archive.org dieweltgeschicht04beck)",claim,full_text,2026-12-20,Claude,
+c07041,sb-de-1804-becker-weltgeschichte,main,R0005,ordinal,4,,,,18. Der vierte Kreuzzug. (1190 — 1192.),"Theil 4, contents and chs. 15-20 (archive.org dieweltgeschicht04beck)",claim,full_text,2026-12-20,Claude,
+c07042,rk-1807-westenrieder-abriss,main,E,unnumbered,,,,,, (archive.org 11254438bsb),claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07043,rk-1806-bredow-umstaendlichere-erzaehlung,main,E1,ordinal,1,,,,,"§§41-42, pp. 415-417 (archive.org 11420229bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07044,rk-1806-bredow-umstaendlichere-erzaehlung,main,E3,ordinal,3,,,,,"§§41-42, pp. 415-417 (archive.org 11420229bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07045,rk-1806-bredow-umstaendlichere-erzaehlung,main,C,ordinal,4,,,,einem vierten Kreuzzuge,"§§41-42, pp. 415-417 (archive.org 11420229bsb)",claim,full_text,2026-12-20,Claude,
+c07046,rk-1806-bredow-umstaendlichere-erzaehlung,main,D,ordinal,5,,,,König Andreas von Ungarn und viele Deutsche zu einem fünften Kreuzzuge,"§§41-42, pp. 415-417 (archive.org 11420229bsb)",claim,full_text,2026-12-20,Claude,
+c07047,rk-1806-bredow-umstaendlichere-erzaehlung,main,F,unnumbered,,,,,Einen neuen Kreuzzug unternahm darauf Friedrich II,"§§41-42, pp. 415-417 (archive.org 11420229bsb)",claim,full_text,2026-12-20,Claude,
+c07048,rk-1814-becker-weltgeschichte,main,E2,ordinal,2,,,,,"Theil 4, contents and chs. 15-20 (archive.org 10034741bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07049,rk-1814-becker-weltgeschichte,main,R0004,ordinal,3,,,,Der dritte Kreuzzug. (1189 — 1190.),"Theil 4, contents and chs. 15-20 (archive.org 10034741bsb)",claim,full_text,2026-12-20,Claude,
+c07050,rk-1814-becker-weltgeschichte,main,R0005,ordinal,4,,,,18. Der vierte Kreuzzug. (1190 — 1192.),"Theil 4, contents and chs. 15-20 (archive.org 10034741bsb)",claim,full_text,2026-12-20,Claude,
+c07051,rk-1814-becker-weltgeschichte,main,C,ordinal,5,,,,20. Der fünfte Kreuzzug. (1204.),"Theil 4, contents and chs. 15-20 (archive.org 10034741bsb)",claim,full_text,2026-12-20,Claude,
+c07052,rk-1813-godicke-weltgeschichte,main,E3,ordinal,3,,,,den dritten Kreuzzug,vol. 1 (archive.org 10716535bsb),claim,full_text,2026-12-20,Claude,
+c07053,rk-1816-kohlrausch-teutsche-geschichte,main,E,unnumbered,,,,,,vol. 1 (archive.org 10016303bsb),claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07054,rk-1817-breyer-lehrbuch,main,E2,ordinal,2,,,,2. Der zweite Kreuzzug (1147-1149),"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,
+c07055,rk-1817-breyer-lehrbuch,main,E3,ordinal,3,,,,,"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07056,rk-1817-breyer-lehrbuch,main,C,ordinal,4,,,,4. Der vierte Kreuzzug (1202-04),"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,
+c07057,rk-1817-breyer-lehrbuch,main,F,unnumbered,,,,,,"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,
+c07058,rk-1817-breyer-lehrbuch,main,L1,unnumbered,,,,,,"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,
+c07059,rk-1817-breyer-lehrbuch,main,L2,unnumbered,,,,,zweiten Kreuzzug [Ludwigs],"vol. 2 (Mittlere Geschichte), pp. 466-490 (archive.org 10031322bsb)",claim,full_text,2026-12-20,Claude,person-relative
+c07060,sb-de-1828-cammerer-grundriss,main,R0002,ordinal,2,,,,1102 Zweiter Kreuzzug,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07061,sb-de-1828-cammerer-grundriss,main,E2,ordinal,3,,,,,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07062,sb-de-1828-cammerer-grundriss,main,E3,ordinal,4,,,,,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07063,sb-de-1828-cammerer-grundriss,main,C,ordinal,6,,,,1204 Sechster Kreuzzug,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07064,sb-de-1828-cammerer-grundriss,main,D,ordinal,7,,,,1217 Siebenter,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07065,sb-de-1828-cammerer-grundriss,main,F,ordinal,8,,,,1228 Achter,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07066,sb-de-1828-cammerer-grundriss,main,B,ordinal,9,,,,1240 Neunter Kreuzzug,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07067,sb-de-1828-cammerer-grundriss,main,L1,ordinal,10,,,,1248 Zehnter Kreuzzug,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,
+c07068,sb-de-1828-cammerer-grundriss,main,L2,absent,,,,,,"synchronistic table (Synchronistische Uebersicht), years 1102-1248 (archive.org 10031490bsb)",claim,full_text,2026-12-20,Claude,not in the table
+c07069,rk-1828-nosselt-geschichte-deutschen,main,E,unnumbered,,,,,1147. Kreuzzug ... 1189. Kreuzzug ... 1228. Kreuzzug,chronological table (archive.org bub_gb_HIgAAAAAcAAJ),claim,full_text,2026-12-20,Claude,
+c07070,rk-1825-menzel-geschichte-deutschen,main,E,unnumbered,,,,,237. Allgemeiner Kreuzzug. 238. Kreuzzug Conrads III.,contents (archive.org bub_gb_4olBAAAAYAAJ),claim,full_text,2026-12-20,Claude,
+c07071,rk-1822-kohlrausch-volksschulen,main,E,unnumbered,,,,,, (archive.org 11298891bsb),claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07072,rk-1834-politz-kleine-weltgeschichte,main,E,unnumbered,,,,,, (archive.org kleineweltgesch01plgoog),claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07073,rk-1833-kohlrausch-deutsche-geschichte,main,E2,ordinal,2,,,,zur Zeit des zweiten großen Kreuzzuges, (archive.org bub_gb_SWAIAAAAQAAJ),claim,full_text,2026-12-20,Claude,
+c07074,rk-1845-hofler-lehrbuch,main,E2,ordinal,2,,,,,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07075,rk-1845-hofler-lehrbuch,main,C,ordinal,4,,,,C. Der vierte große Kreuzzug. 1202 — 1204,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,
+c07076,rk-1845-hofler-lehrbuch,main,D,ordinal,5,,,,1. Der fünfte Kreuzzug,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,under Honorius III
+c07077,rk-1845-hofler-lehrbuch,main,F,unnumbered,,,,,,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,
+c07078,rk-1845-hofler-lehrbuch,main,L1,unnumbered,,,,,Erster Kreuzzug Ludwig's IX,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,person-relative
+c07079,rk-1845-hofler-lehrbuch,main,L2,unnumbered,,,,,Zweiter Kreuzzug Ludwig's IX,vol. 2 (archive.org 10032453bsb),claim,full_text,2026-12-20,Claude,person-relative
+c07080,rk-1841-dittmar-weltgeschichte,main,E2,ordinal,2,,,,,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07081,rk-1841-dittmar-weltgeschichte,main,E3,ordinal,3,,,,,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07082,rk-1841-dittmar-weltgeschichte,main,C,ordinal,4,,,,,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07083,rk-1841-dittmar-weltgeschichte,main,D,ordinal,5,,,,Durch den fünften Kreuzzug wurde nichts ausgerichtet,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,
+c07084,rk-1841-dittmar-weltgeschichte,main,F,ordinal,6,,,,im sechsten aber von dem Kaiser Friedrich II,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,
+c07085,rk-1841-dittmar-weltgeschichte,main,L1,ordinal,7,last,,,1248 der siebente und letzte Kreuzzug,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,
+c07086,rk-1841-dittmar-weltgeschichte,main,L2,unnumbered,,,,,erneuerten Zuge,"'Die Kreuzzüge', p. 197 (archive.org 10031695bsb)",claim,full_text,2026-12-20,Claude,
+c07087,rk-1844-kohlrausch-schule-haus,main,E2,ordinal,2,,,,zur Zeit des zweiten großen Kreuzzuges,vol. 1 (archive.org 11000647bsb),claim,full_text,2026-12-20,Claude,
+c07088,rk-1843-oeser-toechterschulen,main,E2,ordinal,2,,,,1147—49. Zweiter Kreuzzug,"vol. 3, chronological table (archive.org 10137536bsb)",claim,full_text,2026-12-20,Claude,
+c07089,rk-1843-oeser-toechterschulen,main,E3,ordinal,3,,,,1189—92. Dritter Kreuzzug,"vol. 3, chronological table (archive.org 10137536bsb)",claim,full_text,2026-12-20,Claude,
+c07090,rk-1850-nosselt-toechterschulen,main,E2,ordinal,2,,,,unternehmen den zweiten Kreuzzug,chronological table (archive.org 10137425bsb),claim,full_text,2026-12-20,Claude,
+c07091,rk-1850-nosselt-toechterschulen,main,L2,unnumbered,,last,,,1270 Letzter Kreuzzug,chronological table (archive.org 10137425bsb),claim,full_text,2026-12-20,Claude,
+c07092,rk-1865-zaranski-weltgeschichte,main,E1,ordinal,1,,,,,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07093,rk-1865-zaranski-weltgeschichte,main,E2,ordinal,2,,,,,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07094,rk-1865-zaranski-weltgeschichte,main,E3,ordinal,3,,,,,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07095,rk-1865-zaranski-weltgeschichte,main,D,ordinal,4,,,,Vierter Kreuzzug nach dem H. Lande. ... 1217 erobern Damiette,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,
+c07096,rk-1865-zaranski-weltgeschichte,main,F,ordinal,5,,,,auf dem fünften Kreuzzuge erworbene jerusalemische [Krone],"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,
+c07097,rk-1865-zaranski-weltgeschichte,main,L1,ordinal,6,,,,1248 Sechster Kreuzzug,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,
+c07098,rk-1865-zaranski-weltgeschichte,main,L2,ordinal,7,,,,7. Kreuzzug,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,
+c07099,rk-1865-zaranski-weltgeschichte,main,C,unnumbered,,,,,,"chronicle under 1217, 1248, 1270 (archive.org 10034385bsb)",claim,full_text,2026-12-20,Claude,
+c07100,rk-1868-weltgeschichte-biographien,main,E2,ordinal,2,,,,,course sections on Frederick II and Louis IX (archive.org 10137603bsb),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07101,rk-1868-weltgeschichte-biographien,main,E3,ordinal,3,,,,,course sections on Frederick II and Louis IX (archive.org 10137603bsb),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07102,rk-1868-weltgeschichte-biographien,main,F,ordinal,4,,,,Dies ist der vierte Kreuzzug 1228—1229,course sections on Frederick II and Louis IX (archive.org 10137603bsb),claim,full_text,2026-12-20,Claude,
+c07103,rk-1868-weltgeschichte-biographien,main,L1,ordinal,5,,,,(Der 5. und 6. Kreuzzug.),course sections on Frederick II and Louis IX (archive.org 10137603bsb),claim,full_text,2026-12-20,Claude,
+c07104,rk-1868-weltgeschichte-biographien,main,L2,ordinal,6,,,,(Der 5. und 6. Kreuzzug.),course sections on Frederick II and Louis IX (archive.org 10137603bsb),claim,full_text,2026-12-20,Claude,
+c07105,rk-1868-welter-lehrbuch,main,E2,ordinal,2,,,,,chapter on the Hohenstaufen (archive.org 10137625bsb),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07106,rk-1868-welter-lehrbuch,main,E3,ordinal,3,,,,,chapter on the Hohenstaufen (archive.org 10137625bsb),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07107,rk-1868-welter-lehrbuch,main,C,ordinal,4,,,,Vierter Kreuzzug (1202).,chapter on the Hohenstaufen (archive.org 10137625bsb),claim,full_text,2026-12-20,Claude,
+c07108,rk-1868-welter-lehrbuch,main,L1,unnumbered,,,,,Die letzten Kreuzzüge. — Ludwig IX.,chapter on the Hohenstaufen (archive.org 10137625bsb),claim,full_text,2026-12-20,Claude,
+c07109,rk-1868-welter-lehrbuch,main,L2,unnumbered,,,,,Die letzten Kreuzzüge. — Ludwig IX.,chapter on the Hohenstaufen (archive.org 10137625bsb),claim,full_text,2026-12-20,Claude,
+c07110,rk-1865-schoppner-charakterbilder,main,E2,ordinal,2,,,,der vornämlich durch ihn veranlaßte zweite Kreuzzug (1147 bis 1149),Middle Ages volume (archive.org 11690548bsb),claim,full_text,2026-12-20,Claude,
+c07111,rk-1879-weber-lehrbuch,main,E2,ordinal,2,,,,,"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07112,rk-1879-weber-lehrbuch,main,E3,ordinal,3,,,,,"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07113,rk-1879-weber-lehrbuch,main,C,ordinal,4,,,,§. 404 Vierter Kreuzzug,"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,
+c07114,rk-1879-weber-lehrbuch,main,F,ordinal,5,,,,§. 405 Fünfter Kreuzzug (Friedrich II.),"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,
+c07115,rk-1879-weber-lehrbuch,main,L1,unnumbered,,,,,§415 Ludwig IX. in Aegypten,"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,
+c07116,rk-1879-weber-lehrbuch,main,L2,unnumbered,,,,,Ludwig den zweiten Kreuzzug,"§§382, 390, 402-405, 415-416 (archive.org 11690057bsb)",claim,full_text,2026-12-20,Claude,person-relative
+c07117,rk-1870-valkus-leitfaden,main,E2,ordinal,2,,,,,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07118,rk-1870-valkus-leitfaden,main,E3,ordinal,3,,,,,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07119,rk-1870-valkus-leitfaden,main,C,ordinal,4,,,,,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07120,rk-1870-valkus-leitfaden,main,D,ordinal,5,,,,Der fünfte Kreuzzug unter König Andreas II.,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,
+c07121,rk-1870-valkus-leitfaden,main,F,ordinal,6,,,,"Der sechste Kreuzzug, den der deutsche Kaiser Friedrich II. unternahm","§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,
+c07122,rk-1870-valkus-leitfaden,main,L1,unnumbered,,,,,,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,
+c07123,rk-1870-valkus-leitfaden,main,L2,unnumbered,,,,,,"§117, pp. 311-312 (archive.org 11690035bsb)",claim,full_text,2026-12-20,Claude,
+c07124,rk-1888-weber-lehrbuch,main,E2,ordinal,2,,,,,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07125,rk-1888-weber-lehrbuch,main,E3,ordinal,3,,,,,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07126,rk-1888-weber-lehrbuch,main,C,ordinal,4,,,,§. 404. Vierter Kreuzzug,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,
+c07127,rk-1888-weber-lehrbuch,main,F,ordinal,5,,,,§. 405. Fünfter Kreuzzug,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,
+c07128,rk-1888-weber-lehrbuch,main,L1,unnumbered,,,,,,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,
+c07129,rk-1888-weber-lehrbuch,main,L2,unnumbered,,,,,zweiten Kreuzzug Ludwigs,"§§382, 390, 402-405, 415-416 (archive.org 11534113bsb)",claim,full_text,2026-12-20,Claude,person-relative
+c07130,rk-1882-seyfried-notigste,main,L2,unnumbered,,,,,rüstete er sich im hohen Alter noch zu einem zweiten Kreuzzuge,§21 (archive.org 11643933bsb),claim,full_text,2026-12-20,Claude,person-relative
+c07131,rk-1896-sattler-grundriss,main,E2,ordinal,2,,,,,"§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07132,rk-1896-sattler-grundriss,main,E3,ordinal,3,,,,,"§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07133,rk-1896-sattler-grundriss,main,C,ordinal,4,,,,"Der vierte sogenannte Kreuzzug, 1202— 1204","§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,
+c07134,rk-1896-sattler-grundriss,main,F,ordinal,5,,,,"Der fünfte Kreuzzug, 1228—1229","§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,
+c07135,rk-1896-sattler-grundriss,main,L1,ordinal,6,,,,"Der sechste Kreuzzug, 1248— 1254","§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,
+c07136,rk-1896-sattler-grundriss,main,L2,unnumbered,,,,,abermals einen Kreuzzug,"§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,
+c07137,rk-1896-sattler-grundriss,main,D,absent,,,,,,"§§31, 67-68 (archive.org 11808814bsb)",claim,full_text,2026-12-20,Claude,
+c07138,rk-1815-rundall-symbolic-illustrations,main,E1,ordinal,1,,,,The princes engaged in this first Crusade,p. 51 (archive.org in.ernet.dli.2015.41672),claim,full_text,2026-12-20,Claude,
+c07139,rk-1816-adam-summary-geography-history,main,E1,ordinal,1,,,,,"pp. c.253, c.540 (archive.org summaryofgeograp00adam_0)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07140,rk-1816-adam-summary-geography-history,main,L2,unnumbered,,last,,,"set out on the last crusade, with St. Lewis","pp. c.253, c.540 (archive.org summaryofgeograp00adam_0)",claim,full_text,2026-12-20,Claude,
+c07141,rk-1848-harding-epitome,main,E1,ordinal,1,,,,,chronological table (archive.org anepitomeuniver00hardgoog),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07142,rk-1848-harding-epitome,main,E2,ordinal,2,,,,1147. The Second Crusade undertaken,chronological table (archive.org anepitomeuniver00hardgoog),claim,full_text,2026-12-20,Claude,
+c07143,rk-1853-manning-outlines-middle-ages,main,E,unnumbered,,,,,, (archive.org outlineshistory00manngoog),claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07144,rk-1853-sinnett-childs-history,main,E1,ordinal,1,,,,,"synchronistic chart, p. c.404 (archive.org achildshistoryw00sinngoog)",claim,full_text,2026-12-20,Claude,wording not transcribed
+c07145,rk-1853-sinnett-childs-history,main,E3,ordinal,4,,,,Richard I. 1189 Fourth Crusade 1190,"synchronistic chart, p. c.404 (archive.org achildshistoryw00sinngoog)",claim,full_text,2026-12-20,Claude,chart; E3 = Richard's part
+c07146,rk-1864-ince-gilbert-english-history,main,,total,7,,,,There were seven crusades in all (1096 — 1291),"pp. c.22, 75-76 (archive.org englishhistorya00gilbgoog)",claim,full_text,2026-12-20,Claude,
+c07147,rk-1864-ince-gilbert-english-history,main,L2,ordinal,6,,,,"joined the sixth crusade, that of St. Louis (1269 — 1270)","pp. c.22, 75-76 (archive.org englishhistorya00gilbgoog)",claim,full_text,2026-12-20,Claude,
+c07148,rk-1864-ince-gilbert-english-history,main,E,unnumbered,,last,,,The last crusade was undertaken by Edward,"pp. c.22, 75-76 (archive.org englishhistorya00gilbgoog)",claim,full_text,2026-12-20,Claude,
+c07149,rk-1862-engelbach-epitome-verse,main,L1,ordinal,8,,,,Heading the eighth crusade,"§74 The Crusades, pp. 129-133 (archive.org anepitomeuniver00engegoog)",claim,full_text,2026-12-20,Claude,
+c07150,rk-1862-engelbach-epitome-verse,main,L2,ordinal,9,last,,,He led the ninth and last,"§74 The Crusades, pp. 129-133 (archive.org anepitomeuniver00engegoog)",claim,full_text,2026-12-20,Claude,
+c07151,rk-1866-budge-manual-english-history,main,E1,ordinal,1,,,,1096. First Crusade,chronological table (archive.org manualenglishhi00budggoog),claim,full_text,2026-12-20,Claude,
+c07152,rk-1879-green-readings,main,E,unnumbered,,,,,,"pt. 1, nos. XIX-XX (archive.org readingsfromeng01unkngoog)",claim,full_text,2026-12-20,Claude,crusades told without ordinals
+c07153,rk-1889-guizot-masson-history-france,main,E1,ordinal,1,,,,,c.15% into the text (archive.org historyfrancefr02fragoog),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07154,rk-1889-guizot-masson-history-france,main,E2,ordinal,2,,,,,c.15% into the text (archive.org historyfrancefr02fragoog),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07155,rk-1889-guizot-masson-history-france,main,E3,ordinal,3,,,,,c.15% into the text (archive.org historyfrancefr02fragoog),claim,full_text,2026-12-20,Claude,wording not transcribed
+c07156,rk-1889-guizot-masson-history-france,main,L1,ordinal,6,,,,The sixth crusade was the personal achievement of St. Louis,c.15% into the text (archive.org historyfrancefr02fragoog),claim,full_text,2026-12-20,Claude,
+c07157,rk-1889-guizot-masson-history-france,main,L2,unnumbered,,,,,,c.15% into the text (archive.org historyfrancefr02fragoog),claim,full_text,2026-12-20,Claude,person-relative
+c07158,rk-1880-yarnold-lessons,main,E1,ordinal,1,,,,The First Crusade,table of lessons (archive.org lessonsinenglis00yarngoog),claim,full_text,2026-12-20,Claude,
+c07159,rk-1889-creighton-epochs-english-history,main,E3,ordinal,3,,,,The third Crusade was expected to do great things,p. c.172 (archive.org epochsofenglishh00creiuoft),claim,full_text,2026-12-20,Claude,
+c07160,rk-1905-gardiner-outline-english-history,main,E1,ordinal,1,,,,Jerusalem captured by 1st crusade,summary and table (archive.org in.ernet.dli.2015.170684),claim,full_text,2026-12-20,Claude,
+c07161,rk-1905-gardiner-outline-english-history,main,E3,ordinal,3,,,,in 3rd crusade,summary and table (archive.org in.ernet.dli.2015.170684),claim,full_text,2026-12-20,Claude,
+c07162,rk-1914-church-beginning-middle-ages,main,E1,ordinal,1,,,,led the first crusade (1096),c.47% into the text (archive.org in.ernet.dli.2015.215760),claim,full_text,2026-12-20,Claude,
+c07163,rk-1914-church-beginning-middle-ages,main,C,ordinal,4,,,,"with the merchant princes of Venice, led the fourth",c.47% into the text (archive.org in.ernet.dli.2015.215760),claim,full_text,2026-12-20,Claude,
