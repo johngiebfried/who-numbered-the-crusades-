@@ -64,39 +64,39 @@ sc-1812-dippoldt-skizzen | ocr_text | yes | 6 | other | no | E1=1;E2=2;E3=3;C=4;
 sf-1608-mayerne-histoire-espagne | ocr_text | partial | 5 | | no | D=5 | MDZ hOCR canvases 460-463 (vol. 1 p. 436): Lateran IV crusade 'qui fut la cinquiesme expedition faite par decret public, & par Concile, auquel fut nommé chef ... le Roy André d'Hongrie'; nothing else numbered in window
 sb-1834-saigey-metrologie | ocr_text | yes | 7 | near_modern | near_modern | E1=1;E2=2;E3=3;C=4;D=5;F=6;L1=7;L2- | MDZ hOCR canvases 263-265 (pp. 255-257, précis de chronologie): '1096. Première croisade', '1147. Seconde croisade', '1189 ... Troisième croisade', '1202. Quatrième croisade, dirigée par Boniface', '1217. Cinquième croisade, dirigée par Andrée II', '1228. Sixième croisade, dirigée par Frédéric II', '1248. Septième croisade, dirigée par saint Louis'; 1270 only 'Mort de saint Louis en Afrique' (not called a crusade)
 2018-netzwerk-lernen-classroom-unit | not_reached | | | | | | no URL in record; source not located in time
-sg-1847-lebas-moyen-age-t2 | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check
-sj-1932-ostdeutsche-rundschau | not_reached | | | | | | ANNO blocked from container (Cloudflare); needs Chrome
-se-1720-fleury-he-t18-paris | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check
-sb-1835-delavigne-manuel | not_reached | | | | | | Google Books returns 403 to container
-1867-carl-ploetz | not_reached | | | | | | no URL in record; source not located in time
-1823-friedrich-von-raumer | not_reached | | | | | | no URL in record; source not located in time
-sj-1944-neues-wiener-tagblatt-zaehlung | not_reached | | | | | | ANNO blocked from container (Cloudflare); needs Chrome
-1834-damen-conversations-lexikon | not_reached | | | | | | no URL in record; source not located in time
+sg-1847-lebas-moyen-age-t2 | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1932-ostdeutsche-rundschau | not_reached | | | | | | ANNO blocked from container (Cloudflare); needs Chrome; John's browser went offline mid-session on 20 Dec before these could be read
+se-1720-fleury-he-t18-paris | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check; John's browser went offline mid-session on 20 Dec before these could be read
+sb-1835-delavigne-manuel | not_reached | | | | | | Google Books returns 403 to container; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1944-neues-wiener-tagblatt-zaehlung | not_reached | | | | | | ANNO blocked from container (Cloudflare); needs Chrome; John's browser went offline mid-session on 20 Dec before these could be read
 1883-carl-ploetz | not_reached | | | | | | no URL in record; source not located in time
-sa-1701-furetiere | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check
-sa-1771-trevoux | not_reached | | | | | | Wikisource returns 429 to container
-sd2-1940-langer-encyclopedia | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
+sa-1701-furetiere | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check; John's browser went offline mid-session on 20 Dec before these could be read
+sd2-1940-langer-encyclopedia | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
 1849-wilhelm-putz | not_reached | | | | | | no URL in record; source not located in time
-sf-1613-mennens-deliciae | not_reached | | | | | | MDZ hOCR reachable but no locator; Latin folio not searched in time
-sb-1826-ponelle-nouveau-manuel | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check
+sb-1826-ponelle-nouveau-manuel | not_reached | | | | | | Gallica blocked from container (Cloudflare); needs browser with bot check; John's browser went offline mid-session on 20 Dec before these could be read
 2026-english-wikipedia | not_reached | | | | | | no URL in record; source not located in time
 1838-michaud-poujoulat | not_reached | | | | | | no URL in record; source not located in time
 1550-carion-bullinger | not_reached | | | | | | no URL in record; source not located in time
-sj-1910-einhart-deutsche-geschichte | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sc-1795-blair-tables-chronologiques-fr | not_reached | | | | | | Google Books returns 403 to container
-sb-de-1795-puetter-grundriss | not_reached | | | | | | no URL in record; source not located in time
-sj-1955-sethe-epochen | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1965-colliers-7 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1947-gsteu-geschichte-oesterreichs | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1939-knaur-weltgeschichte | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sb-1827-desmichels-precis | not_reached | | | | | | Google Books returns 403 to container
+sj-1910-einhart-deutsche-geschichte | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sc-1795-blair-tables-chronologiques-fr | not_reached | | | | | | Google Books returns 403 to container; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1955-sethe-epochen | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1965-colliers-7 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1947-gsteu-geschichte-oesterreichs | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1939-knaur-weltgeschichte | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sb-1827-desmichels-precis | not_reached | | | | | | Google Books returns 403 to container; John's browser went offline mid-session on 20 Dec before these could be read
 1848-cesare-cantu | not_reached | | | | | | no URL in record; source not located in time
-sj-1974-eb15-macropaedia-5 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1952-nouveau-petit-larousse | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1956-pictorial-history-world | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1972-funk-wagnalls-new-encyclopedia-7 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1991-watt-muslim-christian-encounters | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1969-laymans-guide-christian-terms | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-1996-csendes-so-wurde-oesterreich | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
-sj-2001-le-moyen-age-juvenile | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser
+sj-1974-eb15-macropaedia-5 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1952-nouveau-petit-larousse | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1956-pictorial-history-world | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1972-funk-wagnalls-new-encyclopedia-7 | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1991-watt-muslim-christian-encounters | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1969-laymans-guide-christian-terms | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-1996-csendes-so-wurde-oesterreich | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
+sj-2001-le-moyen-age-juvenile | not_reached | | | | | | archive.org lending item: no public OCR text; needs signed-in browser; John's browser went offline mid-session on 20 Dec before these could be read
 1590-etienne-pasquier | not_reached | | | | | | no URL in record; source not located in time
+sa-1771-trevoux | transcription | yes | 8 | moreri_eight | no | T=8;E1=1;E2=2;E3=3;H6=4;C=5;D+F+B=6;L1=7;L2=8! | Wikisource proofread transcription (pages 35-36 of t. III, printed p. 27-28) art. CROISADE: 'On compte huit Croisades pour la conquête de la Terre Sainte. La première ... 1055 [sic] au Concile de Clermont. La seconde en 1144 sous Louis VII. La troisième en 1188 ... La quatrième en 1195 par le Pape Célestin III & l'Empereur Henri VI. La cinquième fut publiée en 1198 par ordre d'Innocent III ... La sixième, sous le même Pape, commença tumultuairement en 1213, & finit en 1244 par la victoire des Corasmins ... La septième ... 1245 ; c'est la première de S. Louis. La huitième, qui est la seconde de S. Louis, & la dernière de toutes ... 1268'; also Saxon crusade and Albigensian crusade unnumbered
+sf-1613-mennens-deliciae | ocr_text | no | | none | no |  | MDZ hOCR of all 302 canvases searched (ordinal + expeditio/cruciata/profectio/bellum sacrum, Hierosolyma/Syria/Saladin contexts): no numbered expedition found; crusades mentioned only generically ('Catholicorum Principum expeditionibus'). Latin OCR is fair; a numbered passage could still be missed
+1867-carl-ploetz | ocr_text | yes | 6 | german_six | no | E1=1;E2=2;E3=3;C=4;F=5;L1=6;D-;L2~ | identified as Ploetz, Auszug aus der alten, mittleren und neueren Geschichte (1867; archive.org 10034679bsb). Dritte Periode '1. KREUZZÜGE': '1096 Erster Kreuzzug', '1147-1149 Zweiter', '1189-1192 Dritter', '1202-1204 Vierter Kreuzzug. Lateinisches Kaiserthum', '1228-1229 Fünfter Kreuzzug ... Friedrich II', '1248 Sechster Kreuzzug ... Ludwig IX ... Damiette'; Tunis told unnumbered; 1217-21 not found. Work identified by me from author/year only (record has no title)
+sb-de-1795-puetter-grundriss | ocr_text | partial | 5 | | no | E1=1;E2=2;C=5 | archive.org 11709914bsb (1795): 'an diesem ersten Kreuzzuge', 'den zweyten Kreuzzug' (Conrad III), under Philip/Otto 'V) der fünfte Kreuzzug mit der Lateinischen Invasion des Griechischen Kaiserthums (1205-1259)'; Barbarossa's and Frederick II's crusades told unnumbered; no third/fourth found in OCR
+1834-damen-conversations-lexikon | ocr_text | yes | 5 | other | no | T=6;E2=2;E3=3;D=4;F=5;L1~;C- | identified as Damen-Conversations-Lexikon vol. 6 (1836; archive.org 11245471bsb) art. Kreuzzüge p. 216-217: 'Von da an bis 1291 zählen wir, außer vielen einzelnen, sechs Hauptkreuzzüge'; Godfrey's (first, not numbered in words); 'Den zweiten Kr.-Zug ... 1147'; '1189 den dritten Kr.-Zug'; '1217 führte König Andreas II. von Ungarn den vierten und 1228 Kaiser Friedrich II. den fünften Kreuzzug'; 'Die Reihe dieser Züge schließt König Ludwig IX' (one Louis expedition, the sixth by the total, unnumbered); 1202-04 absent
+1823-friedrich-von-raumer | ocr_text | partial | 2 | none | no | E1=1;E2=2 | identified as Raumer, Geschichte der Hohenstaufen (1823-25). Read vols 1-3 (archive.org OCR) and vol. 4 (MDZ hOCR bsb10720985): only 'der erste Kreuzzug' / 'der zweite Kreuzzug' as names, and Louis IX's 'ersten oder zweiten Kreuzzuge'; later crusades told unnumbered. Vols 5-6 not read

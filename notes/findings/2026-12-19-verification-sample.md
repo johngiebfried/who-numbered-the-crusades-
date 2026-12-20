@@ -14,52 +14,53 @@ Sampled from main at 86808cb (814 works, 2,397 claims). Nothing in `data/works.c
 
 | Route | Works |
 |---|---|
-| OCR text layer read in full or around the locator (archive.org, GEI-Digital, MDZ hOCR) | 62 |
+| OCR text layer read in full or around the locator (archive.org, GEI-Digital, MDZ hOCR) | 67 |
 | Page image viewed (MDZ IIIF) | 1 |
+| Proofread transcription (Wikisource) | 1 |
 | Passage not found in the text | 1 |
-| Not reached | 37 |
+| Not reached | 31 |
 
-64 of 101 works were recoded (63%). Reach is uneven by stratum: full_text 50 of 66, snippet 12 of 29, contents 1 of 3, and none of the paper_table, secondary and unverified rows. The 37 not reached are Gallica (Cloudflare), ANNO (Cloudflare), Google Books (403), Wikisource (429), archive.org lending items with no public text layer, and rows with no URL. Most need John's browser. **The agreement figures below therefore describe the open full-text part of the record much better than the snippet part.**
+70 of 101 works were recoded (69%). Reach is uneven by stratum: full_text 56 of 66, snippet 13 of 29, contents 1 of 3, and none of the paper_table, secondary and unverified rows. Four legacy rows with no title or URL (Ploetz 1867, Raumer 1823, Damen-Conversations-Lexikon, Pütter 1795) were identified from author and year and read on archive.org/MDZ. The 31 not reached are Gallica and ANNO (Cloudflare), Google Books (403), 13 archive.org lending items with no public text layer, and legacy rows that cannot be identified from the record (no title) or whose edition is not online. These need John's browser; it went offline on 20 December before they could be read. **The agreement figures below therefore describe the open full-text part of the record much better than the snippet part.**
 
-## Agreement (63 works compared)
+## Agreement (69 works compared)
 
 | Field | % agreement | Cohen's κ |
 |---|---|---|
-| H6 | 96.8 | 0.86 |
-| C | 81.0 | 0.68 |
-| D | 92.1 | 0.86 |
-| F | 95.2 | 0.92 |
-| B | 93.7 | 0.57 |
-| L1 | 85.7 | 0.77 |
-| L2 | 92.1 | 0.87 |
-| E | 95.2 | −0.02 |
-| total | 96.8 | 0.74 |
-| enumerates | 65.1 | 0.44 |
-| highest_ordinal | 87.3 | 0.84 |
-| scheme_family | 74.6 | 0.66 |
-| signature_match | 93.7 | 0.84 |
-| all eight slots identical (H6–E) | 61.9 | – |
+| H6 | 97.1 | 0.87 |
+| C | 82.6 | 0.71 |
+| D | 92.8 | 0.87 |
+| F | 95.7 | 0.93 |
+| B | 94.2 | 0.64 |
+| L1 | 85.5 | 0.76 |
+| L2 | 92.8 | 0.87 |
+| E | 95.7 | −0.02 |
+| total | 95.7 | 0.71 |
+| enumerates | 63.8 | 0.43 |
+| highest_ordinal | 85.5 | 0.82 |
+| scheme_family | 72.5 | 0.62 |
+| signature_match | 94.2 | 0.83 |
+| all eight slots identical (H6–E) | 63.8 | – |
 
-By stratum (full_text n=50 / snippet n=12): C 86.0 / 58.3, L1 88.0 / 83.3, scheme_family 80.0 / 50.0, enumerates 70.0 / 41.7, all eight slots identical 68.0 / 41.7. Full table: `agreement.csv`.
+By stratum (full_text n=55 / snippet n=13): C 87.3 / 61.5, L1 87.3 / 84.6, scheme_family 78.2 / 46.2, enumerates 67.3 / 46.2, all eight slots identical 69.1 / 46.2. Full table: `agreement.csv`.
 
-κ for E is near zero only because Edward is almost never numbered (prevalence problem); its raw agreement is 95%. E1–E3 are left out of the headline: the record codes the First to Third only sporadically (251 claims in all), while the recode coded them whenever printed, so 117 of their 122 differences are a coverage convention, not disagreements.
+κ for E is near zero only because Edward is almost never numbered (prevalence problem); its raw agreement is 95%. E1–E3 are left out of the headline: the record codes the First to Third only sporadically (251 claims in all), while the recode coded them whenever printed, so nearly all their differences are a coverage convention, not disagreements.
 
 ## What the differences are
 
-Of 149 slot cells where **both** coders recorded an ordinal, 146 agree (98.0%). Almost all the slot disagreement is about **what was captured**, not **what the source says**:
+Of 162 slot cells where **both** coders recorded an ordinal, 159 agree (98.1%). Almost all the slot disagreement is about **what was captured**, not **what the source says**:
 
 Every slot difference was adjudicated on 20 December (`adjudication.csv`, merged into `disagreements.csv`). Page images were read where a reading was in doubt (archive.org IIIF and MDZ; copies in the project files under `evidence/verification-2026-12-19/`).
 
 | Verdict | Cells | Works |
 |---|---|---|
-| Record incomplete: the source prints an ordinal the record lacks | 19 | 13 |
+| Record incomplete: the source prints an ordinal or total the record lacks | 20 | 14 |
 | Count assignment: same claims, different count chosen as `main` | 18 | 3 |
 | Record right, recode wrong | 4 | 4 |
-| Interpretive (both readings defensible) | 4 | 3 |
+| Interpretive (both readings defensible) | 5 | 4 |
 | Coding convention (codebook silent) | 3 | 2 |
 | Both right (different tables in one work) | 2 | 1 |
 
-**Headline for the article: no ordinal in the record was contradicted by its source.** The record's errors are omissions: in 13 of 63 checked works (21%) the source prints at least one ordinal the record does not capture, usually a C 4 or an L1/L2 next to a captured D 5/F 6 (Sargent 1849 C 5, Coulton 1930 L1 7/L2 8, Malet 1928 C 4, Gindely 1871 C 4, Corso 1851 D in the sixth). This is the record's evidence scope: many rows were coded from the passage that answered a strand's question. It is also why `enumerates` is `partial` in the record and `yes` in the recode in 18 works. Counts and family codes built on these rows are lower bounds, not wrong values.
+**Headline for the article: no ordinal in the record was contradicted by its source.** The record's errors are omissions: in 14 of 69 checked works (20%) the source prints at least one ordinal the record does not capture, usually a C 4 or an L1/L2 next to a captured D 5/F 6 (Sargent 1849 C 5, Coulton 1930 L1 7/L2 8, Malet 1928 C 4, Gindely 1871 C 4, Corso 1851 D in the sixth). This is the record's evidence scope: many rows were coded from the passage that answered a strand's question. It is also why `enumerates` is `partial` in the record and `yes` in the recode in 18 works. Counts and family codes built on these rows are lower bounds, not wrong values.
 
 The three conflicts:
 
@@ -74,13 +75,13 @@ The low-agreement work fields follow the same pattern: `scheme_family` disagreem
 ## Caveats for publication
 
 1. **The second coder is not independent.** Both codings were made by Claude models. Blind to the codes, but same training, same reading habits, and this session had project notes in context that mention some findings (e.g. the Cantù and Weiß results). Report this as an intra-tool consistency check, not inter-rater reliability. For Digital Medievalist, a human second coder on a subset (say 30 works drawn from `sample.csv`) is needed.
-2. **Mostly OCR, not page images.** 62 of 64 recodes used the OCR text layer; page images were read for the doubtful cases only (Stubbs, Macquer DE, Mosheim). OCR loses ordinals (e.g. Streit's "4.7" for the third). This tests coding consistency more than transcription.
-3. **Snippet rows are under-tested** (12 of 29 reached), and they are where the record is weakest.
+2. **Mostly OCR, not page images.** 67 of 70 recodes used the OCR text layer; page images were read for the doubtful cases only (Stubbs, Macquer DE, Mosheim). OCR loses ordinals (e.g. Streit's "4.7" for the third). This tests coding consistency more than transcription.
+3. **Snippet rows are under-tested** (13 of 29 reached), and they are where the record is weakest.
 4. Cohen's κ is computed per field over all categories present, unweighted; for slot fields the categories are the ordinals plus "-" (not numbered or not captured).
 
 ## Next steps
 
-- Add the missing ordinals for the 13 "record incomplete" works (new coding, ids c09201–c09499), and the Streit universal table as an alt count.
+- Add the missing ordinals for the 14 "record incomplete" works (new coding, ids c09201–c09499), and the Streit universal table as an alt count.
 - Settle the two codebook conventions above.
-- Reach the 37 works through John's browser (Gallica, ANNO, Google Books, archive.org lending), then rerun `compare.py`.
+- Reach the remaining 31 works through John's browser (Gallica, ANNO, Google Books, archive.org lending), then rerun `compare.py`. The archive.org lending items can be searched with the full-text API filtered to one identifier (snippets only).
 - Human second coder on a subset, for a reportable inter-rater figure.

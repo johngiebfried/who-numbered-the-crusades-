@@ -25,3 +25,5 @@ sj-2001-constable-historiography,*,convention,,"'Fourth Crusade' used as a moder
 sj-1871-gindely-lehrbuch-2,*,record_incomplete,ocr_text,"Section head '[Der vierte Kreuzzug 1202-1204]' and Zeittafel '1203-4 Der vierte Kreuzzug'."
 sj-1910-baedeker-palaestina,*,record_incomplete,ocr_text,"'Ein vierter Kreuzzug 1204' in the history essay, next to the coded fifth."
 sc-1780-mosheim-schlegel-tafeln,*,interpretive,page_image,"Page image p. 749: bare entry '1210. Fünfter Creuzzug.' in the church-events column. Record leaves it out; recode assigns it to C by slot position. Referent genuinely unclear."
+1834-damen-conversations-lexikon,L1,interpretive,ocr_text,"'sechs Hauptkreuzzüge' ... 'Die Reihe dieser Züge schließt König Ludwig IX': record infers L1 = 6 from the total; recode codes L1 unnumbered but last. Same reading, different rule for implied ordinals; codebook should say which."
+1834-damen-conversations-lexikon,total,record_incomplete,ocr_text,"'zählen wir, außer vielen einzelnen, sechs Hauptkreuzzüge': stated total 6 not coded as a total claim."
