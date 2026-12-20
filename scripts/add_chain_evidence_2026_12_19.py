@@ -235,6 +235,14 @@ for r in STEMMA_ADD:
         stem.append({c: r.get(c, "") for c in scols})
 write(DATA / "stemma.csv", scols, stem)
 
+# Third pass (20 Dec 2026, browser + MDZ): the last two reviews/reports.
+LOG_20 = [
+    ("Google Books in-book search (jhH4ymLRyoIC, Nouvelles politiques 1810)", "Choiseul", "1810", "7", "all",
+     "Two-part review of Choiseul, 'Premier article' in the issue of Tue 23 Oct 1810 (book pp. PT55-57) and a second article c. 30 Oct 1810 (PT83-85); praises his notes in general, disputes the religious orders; no count, no mention of note 12"),
+    ("MDZ full-text search (bsb10487403, Moniteur 1808 Jul-Dec)", "croisades", "1808", "19", "all",
+     "Moniteur 1808 p. 726: report of the Institut's seance publique of Fri 1 July 1808 (prize shared by no. 4 Choiseul-Daillecourt and no. 10 Heeren; honourable mentions no. 6 Lemoine and no. 9 Le Prevost d'Iray); names entries and epigraphs only, no counts. pp. 1058-59 (late Sept 1808): Peuchet's review of Lemoine's Discours; no count"),
+]
+
 lc, log = read(DATA / "search_log.csv")
 have = {(r["corpus"], r["query"]) for r in log}
 with open(DATA / "search_log.csv", "a", newline="", encoding="utf-8") as f:
@@ -242,4 +250,7 @@ with open(DATA / "search_log.csv", "a", newline="", encoding="utf-8") as f:
     for corpus, q, dfilt, hits, ex, added in LOG:
         if (corpus, q) not in have:
             w.writerow([TODAY, corpus, q, dfilt, hits, ex, added, CODER])
+    for corpus, q, dfilt, hits, ex, added in LOG_20:
+        if (corpus, q) not in have:
+            w.writerow(["2026-12-20", corpus, q, dfilt, hits, ex, added, CODER])
 print("ok", len(works), "works", len(claims), "claims")

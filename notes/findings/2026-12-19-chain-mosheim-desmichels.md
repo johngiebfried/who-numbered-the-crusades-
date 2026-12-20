@@ -43,7 +43,10 @@ I found these through the Google Books data feed and read them in full view:
 - *Göttingische gelehrte Anzeigen*, 1810, c. pp. 729–735. The review is unsigned, in the Göttingen house that also published Heeren.
 - *Morgenblatt für gebildete Stände*, 1809, p. 429 (a notice), and the *Bibliotheek van theologische letterkunde*, 1810 (a listing).
 
-None of them mentions note 12 or any count. The *Nouvelles politiques* (1810, "Second article") was not reached. **Result:** the eight drew no comment in 1809–10. It sat in the apparatus, as Ellenblum's thesis would predict.
+- *Nouvelles politiques, nationales et étrangères*, 1810 (Google Books jhH4ymLRyoIC, read 20 Dec): a two-part review, "Premier article" in the issue of Tuesday 23 October 1810 and a second article about a week later. It praises the notes in general ("pas la partie la moins intéressante") and disputes his view of the mendicant orders.
+- The Institut's own report: *Moniteur* 1808, p. 726 (MDZ bsb10487403), on the séance publique of Friday 1 July 1808. The prize was shared by no. 4 (Choiseul-Daillecourt) and no. 10 (Heeren); honourable mentions went to no. 6 (Lemoine) and no. 9 (Le Prévost d'Iray). It gives entry numbers and epigraphs only, with no summary of the essays. The *Moniteur* also reviewed Lemoine (Peuchet, pp. 1058–59, late September 1808), with no count.
+
+None of them mentions note 12 or any count. **Result:** the eight drew no comment in 1809–10. It sat in the apparatus, as Ellenblum's thesis would predict.
 
 ## 4. Ameilhon (and Le Beau)
 
@@ -79,10 +82,9 @@ This pass ran through WebFetch to archive.org, because the desktop browser was o
 ## Still open
 
 - Maclaine → Koch. Does Koch's 1771 preface or Strasbourg teaching name Mosheim or Maclaine? This needs the 1771 front matter and Koch's lecture notes, if they survive.
-- The *Nouvelles politiques* 1810 review, second article.
 - Choiseul's prize manuscript (Institut archives, 1808). It may differ from the 1809 print. Choiseul says he revised the text before publishing.
 - Desmichels's 1820–23 working library. The 1822 *Tableau sommaire* and BnF G-31078 are still the author-only items.
-- Regenbogen 1809, Dacier's 1810 *Rapport* (negative, PR 25), and the Institut's 1 July 1808 report on the prize, which might print the entries' counts.
+- Regenbogen 1809. Dacier's 1810 *Rapport* was negative (PR 25), and the Institut's 1 July 1808 report (*Moniteur* p. 726) names entries without summarizing them. The fourth named entrant, Le Prévost d'Iray (no. 9), is unread; his memoir may never have been printed.
 
 ## Note on a lead from the English 1800–1850 thread (PR 28)
 
