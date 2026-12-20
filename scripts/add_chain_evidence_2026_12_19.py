@@ -31,6 +31,8 @@ DM23 = "sb-1823-desmichels-tableau-chronologique"
 LB = "se-1776-lebeau-bas-empire"
 LM = "sc-1808-lemoine-discours-croisades"
 DM40 = "sg-1840-desmichels-precis-7e"
+MG = "sc-1817-marchangy-gaule-poetique"
+K71 = "sb-1771-koch-tableau"
 
 W = [
     dict(work_id=LM,
@@ -96,11 +98,17 @@ CITES = [
          relation_note="lists Choiseul's book in the reading list on the results of the crusades",
          evidence="p. 232 n. 1 (page image, archive.org bub_gb_Hvw1AAAAMAAJ leaf 245): 'Michaud, tome V, chap. 18; — Heeren, Influence des Croisades; — Choiseul d'Aillecourt, Considérations sur l'influence des Croisades; — Voltaire, Essai sur les Mœurs.'",
          confidence="documented"),
+    dict(citing_work_id=MG, cited_work_id=CH, cited_agent_id="", relation="cites",
+         relation_note="cites Choiseul's book at least five times in the crusade notes of the same volume",
+         evidence="archive.org fts in lagaulepoetiqueo05marcuoft (t. 5, archive.org date 1813): 'M. de Choiseul d'Aillecourt, de l'Infl. des Crois., in-8o'; 'Choiseul d'Aillecourt, Infl. des Crois., p. 165'; 'M. Choiseul d'Aillecourt, Infl. des Croisades, p. 194' and two more (OCR snippets, 20 Dec 2026)",
+         confidence="documented"),
 ]
 
 STEMMA_ADD = [
     dict(child_work_id=DM23, parent_work_id=CH, parent_agent_id="", parent_text="", basis="inferred",
          evidence="inferred, not shown: (1) same slots C 4, D 5, F 6, L1 7, L2 8 'et dernière', with Andrew II named as leader of the fifth and Frederick II's in 1228; (2) Desmichels's 1820 Tableau sommaire (with Trognon) has the seven without Andrew (C 4, F 5, L1 6, L2 7; Andrew's expedition named, not numbered), and his 1823 Tableau has the eight with Andrew: the two counts Choiseul's note 12 sets side by side ('des auteurs qui ne comptent que sept Croisades, ne faisant pas mention de celle d'André II ... d'autres en comptent huit'); (3) Desmichels cites Choiseul's book by the 7th ed. of the Précis (sg-1840-desmichels-precis-7e, p. 232 n. 1). No citation in 1823. Peignot 1817 shows the list circulated."),
+    dict(child_work_id=MG, parent_work_id=CH, parent_agent_id="", parent_text="", basis="inferred",
+         evidence="inferred from wording, in a volume that cites Choiseul by page: Marchangy 'On compte huit Croisades; la première eut lieu en 1095, la huitième se termina par la mort de saint Louis' against Choiseul note 12 '1e. Croisade en 1095 ... 8e. et dernière Croisade, qui se termine par la mort de saint Louis' (1095 rather than the usual 1096 in both). Marchangy cites Choiseul's book at least five times in t. 5 (citations.csv)."),
 ]
 STEMMA_CH_K90_ADD = (" | [2026-12-19] Still inferred for the list, but Choiseul used Koch's book: Preuves notes 167 (p. 292) and 199 (p. 302) "
                      "cite 'Koch, Tableau des révolutions du moyen âge, Ve. période' (page images); see citations.csv.")
@@ -115,6 +123,14 @@ WORK_AGENTS = [(LM, "lemoine-jacques-joseph"), (DM40, "desmichels-c-o")]
 
 TAG = "[2026-12-19 K]"
 NOTES = {
+    MG: (f" | {TAG} Source: Choiseul 1809. The same volume (t. 5, archive.org lagaulepoetiqueo05marcuoft, dated 1813, Paris: Eymery/Chaumerot) "
+         "cites 'Choiseul d'Aillecourt, Infl. des Crois.' at least five times by page, and the eight note repeats Choiseul's 1095 and "
+         "'se termine par la mort de saint Louis'. So a Choiseul-derived total of eight was in a popular Restoration book from 1813, "
+         "ten years before Desmichels (stemma inferred, citation documented)."),
+    K71: (f" | {TAG} Sources (archive.org djvu text, read 20 Dec 2026): the Avertissement and notes name Orosius, Jordanes, Procopius, "
+          "Lazius, Vertot, Baronius, Pagi, Marca, Leibniz, Giannone, Muratori; the crusade notes cite Maimbourg and the Gesta Dei per "
+          "Francos. No Mosheim or Maclaine. The count is 'proprement sept' with no source. Koch names Maimbourg, whose fourth is Henry VI, "
+          "and departs from him."),
     CH: (f" | {TAG} Choiseul's own sources (archive.org djvu text of three copies; page images of pp. 292 and 302): the Preuves cite "
          "Koch's 'Tableau des révolutions du moyen âge, Ve. période' twice (notes 167 and 199, for the Hanse and for gunpowder) and "
          "Ameilhon's Bas-Empire once (note 89). No Mosheim, Maclaine, Moréri, Hénault or Heeren. So he had Koch's book open; the list in "
@@ -142,6 +158,15 @@ LOG = [
      f"only Le Beau's H6 4 and C 5 ({LB}, already coded) and 'première/seconde croisade'; nothing in Ameilhon's part"),
     ("archive.org djvu text", "Desmichels, Précis de l'histoire du moyen âge (Brussels 1835; 7th ed. c. 1840) and Histoire générale du moyen âge (1831): 'Choiseul', 'Aillecourt', 'Koch', 'Heeren'", "1831-1840", "3 items", "all",
      f"7th ed. p. 232 n. 1 cites Choiseul ({DM40}); 1835 Précis and 1831 Histoire cite nothing"),
+]
+
+LOG += [
+    ("archive.org djvu text (WebFetch)", "Koch, Tableau des révolutions de l'Europe (Lausanne/Strasbourg 1771), Avertissement and notes: named sources; Mosheim, Maclaine", "1771", "1", "whole djvu text",
+     f"no Mosheim or Maclaine; crusade notes cite Maimbourg and the Gesta Dei per Francos ({K71})"),
+    ("archive.org full text (fts)", '"influence des croisades" Choiseul Heeren', "all", "181", "50",
+     f"Marchangy, Gaule poétique t. 5 (1813) cites Choiseul by page ({MG}); Michelet, Écrits de jeunesse: Journal 1820-1823 (ecritsdejeunesse0000mich, lending copy) lists 'Choiseul d'Aillecourt, Influence des Croisades' and Heeren among his readings (entry date not seen); Annales des voyages 1809 reviews Heeren and notes Choiseul 'vient de publier'; no count in any snippet"),
+    ("archive.org full text (fts)", '"huit croisades"', "1805-1822", "6", "all",
+     f"Marchangy 1813/1819 ({MG}), Lacroix 1820 reprint, Bibliothèque sacrée 1822 (2 copies), Histoire du prolétariat 1822: all totals only"),
 ]
 
 # ---- apply ----

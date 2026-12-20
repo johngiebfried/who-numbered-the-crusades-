@@ -61,6 +61,21 @@ None of them mentions note 12 or any count. The *Nouvelles politiques* (1810, "S
 
   Against it: the 1823 *Tableau* and the 1835 Brussels *Précis* cite nothing, and "huitième et dernière" is the usual formula for a last crusade (Hénault's "sixième et dernière" is the same formula).
 
+## 6. Second pass (20 December): Koch's sources, Marchangy, Michelet
+
+This pass ran through WebFetch to archive.org, because the desktop browser was offline.
+
+- **Koch 1771 names no Mosheim.** I read the whole djvu text (`tableaudesrvolu07kochgoog`).
+  - The *Avertissement* and notes cite Orosius, Jordanes, Procopius, Lazius, Vertot, Baronius, Pagi, Marca, Leibniz, Giannone and Muratori.
+  - The crusade notes cite Maimbourg and the *Gesta Dei per Francos*.
+  - The count is stated flatly: "On en compte proprement sept de ces expéditions, entreprises en Orient". No source is given.
+  - So the Maclaine → Koch link still has no textual support. Koch cites Maimbourg, whose fourth is Henry VI's crusade, and does not follow him.
+- **Marchangy took his eight from Choiseul.** *La Gaule poétique*, t. 5 (archive.org copy dated 1813) cites "Choiseul d'Aillecourt, *Infl. des Crois.*" at least five times, by page. Its footnote, "On compte huit Croisades; la première eut lieu en 1095, la huitième se termina par la mort de saint Louis", repeats Choiseul's note 12, which also has 1095 and also ends the eighth with "qui se termine par la mort de saint Louis". I added a `cites` citation (documented) and an `inferred` stemma row. This means a total of eight, derived from Choiseul, was in a popular Restoration book from 1813, ten years before Desmichels. The slots stayed in Choiseul (and Peignot 1817).
+- **Michelet read Choiseul.** Michelet's *Écrits de jeunesse: Journal 1820–1823* lists "Choiseul d'Aillecourt, *Influence des Croisades*" and Heeren among his readings. Only an fts snippet of a lending copy was available, so I have not seen the date of the entry. Michelet was then a young history teacher in the Paris collèges, the milieu Desmichels taught in. This is context, not proof of what Desmichels used. Not coded.
+- **Reviews.** The *Annales des voyages* (1809) reviews Heeren and notes that Choiseul "vient de publier". There is no count in that snippet.
+
+**Revised chain.** Choiseul's printed eight had three French readers before 1823: Marchangy (1813, the total only), Peignot (1817, the full list, attributed) and Michelet (read, 1820–23). Desmichels moved from Choiseul's "seven" (1820) to his "eight" (1823) inside that circle. The 1823 link is still inferred, but it is no longer isolated.
+
 ## Still open
 
 - Maclaine → Koch. Does Koch's 1771 preface or Strasbourg teaching name Mosheim or Maclaine? This needs the 1771 front matter and Koch's lecture notes, if they survive.
