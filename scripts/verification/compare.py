@@ -26,7 +26,7 @@ D = ROOT / "data/verification/2026-12-19"
 SLOTS = ["E1", "E2", "E3", "H6", "C", "D", "F", "B", "L1", "L2", "E"]
 CORE = SLOTS[3:]  # the slot columns of works.csv; the record codes E1-E3 only sporadically
 WORK_FIELDS = ["enumerates", "highest_ordinal", "scheme_family", "signature_match"]
-REACHED = {"ocr_text", "page_image", "transcription"}
+REACHED = {"ocr_text", "page_image", "transcription", "snippet"}  # snippet = search-snippet recode (archive.org fts, Google Books)
 
 
 def parse_recode():
