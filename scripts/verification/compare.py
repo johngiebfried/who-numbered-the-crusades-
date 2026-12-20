@@ -178,9 +178,27 @@ def main():
                 w.writerow([f_, key, len(p), sum(a == b for a, b in p),
                             f"{100 * po:.1f}", "" if k is None else f"{k:.3f}"])
 
+    # category of each difference, and manual verdicts from adjudication.csv
+    # (keyed by work_id and field; field "*" covers every field of the work)
+    adj = {}
+    if (D / "adjudication.csv").exists():
+        for a in csv.DictReader(open(D / "adjudication.csv", encoding="utf-8")):
+            adj[(a["work_id"], a["field"])] = a["verdict"]
+    for d in dis:
+        f_, a, b = d["field"], d["existing"], d["recode"]
+        if f_ in ("E1", "E2", "E3") and a == "-":
+            cat = "e123_coverage"
+        elif f_ in SLOTS or f_ == "total":
+            cat = "recode_found_more" if a == "-" else "record_only" if b == "-" else "conflict"
+        elif f_ in ("claims_exact", "core_exact"):
+            cat = "summary"
+        else:
+            cat = "work_field"
+        d["category"] = cat
+        d["adjudication"] = adj.get((d["work_id"], f_)) or adj.get((d["work_id"], "*"), "")
     with open(D / "disagreements.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, ["work_id", "stratum", "route", "field", "existing", "recode",
-                               "recode_note", "adjudication"])
+        w = csv.DictWriter(f, ["work_id", "stratum", "route", "field", "category", "existing",
+                               "recode", "adjudication", "recode_note"])
         w.writeheader()
         w.writerows(dis)
 
