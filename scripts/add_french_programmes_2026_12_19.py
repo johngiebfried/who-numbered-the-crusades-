@@ -59,7 +59,7 @@ W = [
          "the rest as 'les quatre dernières croisades' dated 1215-1291, so the programme implies eight crusades with the fifth starting "
          "after 1215: the shape of Desmichels's modern eight (D, F, L1, L2 as fifth to eighth), not of Moréri's (Henry VI fourth) or "
          "the 1820 programme's seven (Frederick II fifth). The slots for 5-8 are not stated. [Q:implied_total=8] "
-         "Source given by Marchand: B.U., t. 7, n° 134, pp. 121-133.", PER(2376), how=HOW_IMG),
+         "Source given by Marchand: B.U., t. 7, n° 134, pp. 121-133. Independent printing: Rendu, Code universitaire (1846; archive.org codeuniversitai00frangoog, bub_gb_7-RCAAAAcAAJ), fts snippet ‘Les quatre dernières croisades. — Fin de la domination chrétienne’ (20 Dec 2026).", PER(2376), how=HOW_IMG),
     work("sgp-1840-bac-lettres-programme",
          "Règlement pour l'examen du baccalauréat ès lettres (14 July 1840), history programme, Moyen Âge question 14",
          "Conseil royal de l'Instruction publique (minister Cousin)", "Règlement pour l'examen du baccalauréat ès lettres", "1840",
@@ -148,6 +148,24 @@ W = [
          "Ferry's programmes drop every crusade ordinal, including the first.", PER(2456)),
 ]
 
+# 20 Dec 2026 follow-up: a textbook written to the programmes (archive.org full-text search snippets, WebFetch)
+GEN = work("sgp-1846-genouille-moyen-age",
+           "Jules Genouille, Histoire du moyen âge, rédigée d'après le programme universitaire (Paris: Imprimerie et librairie classiques, 1846)",
+           "Jules Genouille", "Histoire du moyen âge, rédigée d'après le programme universitaire", "1846", "", "", "partial",
+           "E1 1, C 4, D 5 (Honorius III); heading 'Histoire des quatre dernières croisades'; sixth to eighth not found in OCR", "5", "other",
+           "48. Histoire des quatre dernières croisades. — Résultats de ces expéditions. ... la cinquième croisade. L'armée étant rassemblée, Honorius III",
+           "Title page: 'rédigée d'après le programme universitaire'; preface: in line 'avec le dernier programme du baccalauréat, qui est devenu le "
+           "programme officiel des collèges' (the 1840 programme, made the collège programme by the circular of 11 Sept 1840). Its section 48 heading "
+           "repeats the 1838 programme ('les quatre dernières croisades') and its text fills the fifth with the 1217 expedition, so the book supplies "
+           "a number the programmes leave out. 'sixième', 'septième', 'huitième croisade' give no full-text hits (OCR or wording); not resolved.",
+           "https://archive.org/details/histoiredumoyena00geno",
+           how="archive.org full-text search snippets restricted to the item (WebFetch, 20 Dec 2026); imprint from archive.org metadata; text and page images not read")
+GEN.update(genre="School", census_frame="g_exam", place_publisher="Paris: Imprimerie et librairie classiques", pages="sections 47-48",
+           verification_level="snippet", title_page_note="Title wording from the full-text snippet of the title page; imprint from archive.org metadata",
+           organized_by="chapters and numbered sections")
+GEN["notes"] = GEN["notes"].replace("[2026-12-19 P]", "[2026-12-20 P]")
+W.append(GEN)
+
 M = "main"
 # (work, referent, type, ordinal, phrase, locator, extra)
 CL = [
@@ -208,13 +226,22 @@ CL = [
     ("sgp-1866-programmes-enseignement-special", "L2", "unnumbered", "", "saint Louis à Damiette et à Tunis", "p. 319", {}),
 ]
 
+CL += [
+    ("sgp-1846-genouille-moyen-age", "E1", "ordinal", "1", "jusqu'à la fin de la première croisade", "snippet (archive.org fts)", {}),
+    ("sgp-1846-genouille-moyen-age", "C", "ordinal", "4", "CHAPITRE XXVI. De la quatrième croisade et de l'empire des Latins à Constantinople", "ch. XXVI, p. 192 (snippet, archive.org fts)", {}),
+    ("sgp-1846-genouille-moyen-age", "D", "ordinal", "5", "l'honneur de commander la cinquième croisade. L'armée étant rassemblée, Honorius III", "snippet (archive.org fts)", {}),
+]
+
 STEMMA = [
     ("sgp-1849-bac-lettres-reglement", "sgp-1848-bac-lettres-programme", "documented", "Same question wording ('Première croisade, royaume de Jérusalem, ordres religieux et militaires. -Seconde, troisième, quatrième croisade. -Croisades de saint Louis')"),
     ("sgp-1865-programmes-lycees", "sgp-1857-programmes-lycees", "documented", "Same sequence and wording ('Innocent III et la quatrième croisade ; Venise')"),
     ("sgp-1848-bac-lettres-programme", "sgp-1840-bac-lettres-programme", "documented", "Revision ordered by the règlement of 2 Jan 1847 of the 1840 programme"),
+    ("sgp-1846-genouille-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Section heading 'Histoire des quatre dernières croisades' repeats the 1838 programme; the book fills the fifth (1217)"),
+    ("sg-1859-chevallier-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Heading 'III. Les quatre dernières croisades. — La cinquième croisade (1217-1221)' (archive.org bub_gb_FYkBAAAAQAAJ, histoiredumoyen00chevgoog; fts snippets 20 Dec 2026)"),
+    ("1861-victor-duruy", "sgp-1838-programme-classes-histoire", "documented", "French text heading 'Les quatre dernières croisades en Orient; les Mongols de Tchinghis-Khan' (archive.org histoiredumoyen00durugoog, 1861; same in the 1864, 1890 and 1896 issues; fts snippets 20 Dec 2026)"),
 ]
 
-WA = [(w["work_id"], "GP01", "programme", "school", "none_stated", "Université / Ministère de l'Instruction publique", "official programmes", "") for w in W]
+WA = [(w["work_id"], "GX05" if w["work_id"] == "sgp-1846-genouille-moyen-age" else "GP01", "programme", "school", "none_stated", "Université / Ministère de l'Instruction publique", "official programmes", "") for w in W]
 
 FRAME_UPDATE = {
     "GP01": dict(work="Programmes d'histoire and baccalauréat programmes, 1820-1880 (all texts printed in Marchand t. 1)",
@@ -232,22 +259,31 @@ FRAME_NEW = [
      "title-page date 1821 per catalogues (registered Bibliographie de la France 26 Oct 1822, no. 4729)", "French", "programme",
      "CCFr Base Patrimoine (19 Dec 2026): Grenoble BM J.5046 (67 p.); La Rochelle médiathèque 19257 C (68 p.); Rochefort médiathèque 1538. Not in BnF, SUDOC or digitized",
      "", "not_reached", "Found 19 Dec 2026. Ask Grenoble or La Rochelle for a scan of the crusade pages (if the modern-history course starts after them, a scan of the contents is enough).", "1", "check"),
+    ("GX05", "g_exam", "Textbooks written to the programmes, 1838-1880", "Genouille 1846 and books whose headings repeat 'les quatre dernières croisades' (Chevallier 1859, Duruy 1861-96)",
+     "1838-1880", "French", "school", "archive.org full text", "sgp-1846-genouille-moyen-age;sg-1859-chevallier-moyen-age;1861-victor-duruy", "partial",
+     "archive.org fts for 'quatre dernières croisades' (20 Dec 2026): 24 hits; the school books are Genouille 1846, Chevallier 1859, Duruy 1861/1864/1890/1896; Rendu's Code universitaire 1846 reprints the programme", "1", "full"),
     ("GP04", "g_prog", "Ministère de la Guerre; Ministère de l'Instruction publique", "Other official history examinations: Saint-Cyr and Polytechnique admission, écoles normales primaires, brevet",
-     "1820-1880", "French", "programme", "not searched", "", "to_read", "Outside Marchand; not reached 19 Dec 2026", "2", "check"),
+     "1820-1880", "French", "programme", "archive.org full text; Barnard, Military Schools (1872, Gutenberg 44443)", "", "not_reached", "Outside Marchand. 20 Dec 2026: Barnard (English summary of French programmes) gives Polytechnique history only as 'Europe from the Roman Empire to the accession of Louis XVI'; archive.org fts for Saint-Cyr and école normale programmes with croisade(s) found only catalogues and reviews. Needs Gallica or the Bulletin administratif", "2", "check"),
 ]
 
 LOG = [
     ("Persée (built-in browser)", "Marchand, Textes officiels t. 1: text layer of all pages, regex 'croisad'", "1795-1914 texts", "63 passages on 38 pages", "all", "; ".join(w["work_id"] for w in W)),
     ("CCFr (built-in browser, quick search)", "tableau sommaire histoire moderne Trognon", "", "4 (Base Patrimoine)", "4", "none (frame GP03: 2e éd. 1821, three municipal copies)"),
     ("CCFr (built-in browser, quick search)", "Questions sur l'histoire ancienne Brunot-Labbe", "", "3 (BnF-CG 2, Base Patrimoine 1 unrelated)", "3", "none (frame GP02: BnF copies only)"),
+    ("archive.org full text (fts, WebFetch)", '"quatre dernières croisades"', "", "24", "24", "sgp-1846-genouille-moyen-age; stemma rows for Chevallier 1859 and Duruy 1861"),
+    ("archive.org full text (fts, WebFetch)", '"école spéciale militaire" AND programme AND croisades; Saint-Cyr AND programme AND "quatrième croisade"', "", "50; 9", "all", "none"),
+    ("archive.org full text (fts, WebFetch)", '"écoles normales primaires" AND programme AND croisades', "", "50+", "50", "none (catalogues only)"),
+    ("Project Gutenberg 44443 (Barnard, Military Schools, 1872)", "crusade(s); history admission programmes", "", "0", "full text", "none"),
     ("WorldCat", 'ti:"tableau sommaire" au:Trognon', "", "not read", "0", "terms-of-use gate not accepted"),
 ]
 
 # ---------------------------------------------------------------- apply
 wcols, works = read(DATA / "works.csv")
 have = {w["work_id"] for w in works}
+byid = {w["work_id"]: w for w in works}
 for w in W:
-    if w["work_id"] in have:
+    if w["work_id"] in have:  # rows owned by this script: refresh their coded fields (slots are rederived)
+        byid[w["work_id"]].update(w)
         continue
     row = {c: "" for c in wcols}
     row.update(w)
@@ -294,6 +330,8 @@ for k, upd in FRAME_UPDATE.items():
 for r in FRAME_NEW:
     if r[0] not in fid:
         frows.append(dict(zip(fcols, r)))
+    else:
+        fid[r[0]].update(dict(zip(fcols, r)))
 write(SG / "frame.csv", fcols, frows)
 
 acols, arows = read(SG / "work_attrs.csv")

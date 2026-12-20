@@ -650,3 +650,7 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-19,"CCFr (built-in browser, quick search)",tableau sommaire histoire moderne Trognon,,4 (Base Patrimoine),4,"none (frame GP03: 2e éd. 1821, three municipal copies)",Claude
 2026-12-19,"CCFr (built-in browser, quick search)",Questions sur l'histoire ancienne Brunot-Labbe,,"3 (BnF-CG 2, Base Patrimoine 1 unrelated)",3,none (frame GP02: BnF copies only),Claude
 2026-12-19,WorldCat,"ti:""tableau sommaire"" au:Trognon",,not read,0,terms-of-use gate not accepted,Claude
+2026-12-19,"archive.org full text (fts, WebFetch)","""quatre dernières croisades""",,24,24,sgp-1846-genouille-moyen-age; stemma rows for Chevallier 1859 and Duruy 1861,Claude
+2026-12-19,"archive.org full text (fts, WebFetch)","""école spéciale militaire"" AND programme AND croisades; Saint-Cyr AND programme AND ""quatrième croisade""",,50; 9,all,none,Claude
+2026-12-19,"archive.org full text (fts, WebFetch)","""écoles normales primaires"" AND programme AND croisades",,50+,50,none (catalogues only),Claude
+2026-12-19,"Project Gutenberg 44443 (Barnard, Military Schools, 1872)",crusade(s); history admission programmes,,0,full text,none,Claude
