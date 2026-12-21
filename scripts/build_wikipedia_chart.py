@@ -84,7 +84,7 @@ a { color: var(--nine); }
 <div class="viz-root">
 <div class="card">
   <h1>How Wikipedia numbers the crusades, 2001–2026</h1>
-  <p class="sub">The highest crusade number each page uses, as the page stood on 1 July of each year, in ten language editions. German Wikipedia has kept its own seven since 2004; the others settled on nine, Arabic last (2011–13), and English dropped back to eight after its Ninth Crusade was renamed in 2019.</p>
+  <p class="sub">The highest crusade number each page uses, as the page stood on 1 July of each year, in ten language editions, with the navigation boxes of seven more below. German Wikipedia has kept its own seven since 2004; the others settled on nine, Arabic last (2011–13), and English dropped back to eight after its Ninth Crusade was renamed in 2019.</p>
   <div class="legend" id="legend"></div>
   <div class="chart-wrap" id="wrap" tabindex="0" aria-label="Timeline grid. Use arrow keys to move between cells.">
     <svg id="chart" role="img" aria-labelledby="chart-title"><title id="chart-title">Highest crusade ordinal by page and year, ten Wikipedia languages</title></svg>
