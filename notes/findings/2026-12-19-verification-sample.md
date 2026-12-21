@@ -91,3 +91,15 @@ The low-agreement work fields follow the same pattern: `scheme_family` disagreem
 - Settle the two codebook conventions above.
 - Identify the eight legacy rows or drop them from the frame.
 - Human second coder on a subset, for a reportable inter-rater figure.
+
+## Record fill (21 December 2026)
+
+The record-incomplete works are now filled: `scripts/add_verification_fill_2026_12_21.py` adds 57 claims (c09201–c09257) to 20 works and brings their work-level fields (shorthand, `enumerates`, `highest_ordinal`, `scheme_family`, `signature_match`) into line. Every phrase was re-read on 21 Dec: archive.org djvu text for open items, archive.org full-text search on lending items (snippets, signed in), GEI-Digital plaintext for Gindely, and the page images or Google Books readings already made for Macquer 1774 and Le Bas 1847.
+
+- Added: Sargent C 5; Willson total 6, E2, L1 6; Coulton E2, E3, L1 7, L2 8; Macquer E2, L1 5 (index), L2 6; Sickenberger C 4; Stüve E1–E3, L1 5 (last); Desing E1, L1 5; Malet E1–E3, C 4; Corso D 6; De Sanctis E1–E3, C 4; Enciclopedia militare E1–E3, H6 4, C 5, D 6, F 6; Gindely E1, E2, C 4; Baedeker E1, E3, C 4; Le Bas E2, E3, D 5; Sethe E1–E3, C 4, F 5; Knaur F 5 (weak: table line without its year); Nouveau Petit Larousse E3, C 4, D 5; Layman's guide total 10; Damen-Lexikon total 6; Streit universal table as an alt count (E1, F 4, L1 5 last).
+- D+F sixths (Corso, Enciclopedia militare) are coded as two plain claims with the same ordinal, as in the London Encyclopaedia, not as bundle referents.
+- Not added: Neues Wiener Tagblatt 1944 total 7 (already a reported total, c04420, which is what the German says); E1 where a source uses "first crusade" only as a name.
+- New readings: Sethe 1955 is a full Frederick-fifth seven (C 4, F 5, L1 6, L2 7); Sickenberger 1895 is near_modern (C 4, D 5, F 6); the Enciclopedia militare 1933 has a Moréri-slot eight in its Crociate article.
+- The agreement tables above compare the second coding with the record **before** this fill. They were not rerun, since a rerun would compare the recode with claims copied from it.
+
+Counts after the fill (on main of 21 Dec): 902 works, 2,831 claims, 0 errors / 173 warnings.
