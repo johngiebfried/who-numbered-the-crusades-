@@ -1,0 +1,93 @@
+# Verification sample and second coding, 19 December 2026
+
+Sampled from main at 86808cb (814 works, 2,397 claims). Nothing in `data/works.csv` or `data/claims.csv` was changed: every difference is logged in `data/verification/2026-12-19/disagreements.csv` for adjudication.
+
+## Design
+
+- **Unit:** the work (cluster sample: all of a sampled work's claims come with it).
+- **Strata:** `works.verification_level`. 12% of each stratum, rounded up, at least one per stratum. Seed 20261219. Script: `scripts/verification/draw_sample.py`.
+- **Drawn:** 101 of 814 works (12.4%), carrying 311 of 2,397 claims (13.0%). full_text 66, snippet 29, contents 3, paper_table 1, secondary 1, unverified 1.
+- **Blind packet:** the second coder saw only bibliographic fields, the URL and the claim locators (`blind_packet.csv`), never the codes, phrases or notes. Each work was coded from the source, in the notation in `recode.txt`.
+- **Comparison:** `scripts/verification/compare.py` compares main-count ordinals by slot (bundle claims count for every member, as in `derive_from_claims.py`), the stated total, and the hand-coded work fields. Blank `scheme_family` is read as `none`, blank `signature_match` as `no`.
+
+## Reach
+
+| Route | Works |
+|---|---|
+| OCR text layer read in full or around the locator (archive.org, GEI-Digital, MDZ hOCR; Gallica and ANNO text in John's Chrome) | 72 |
+| Search snippets only (archive.org full-text search on lending items; Google Books snippet images) | 16 |
+| Page image viewed (MDZ IIIF; Google Books, Delavigne 1835) | 2 |
+| Proofread transcription (Wikisource) | 1 |
+| Passage not found in the text | 1 |
+| Not reached | 9 |
+
+91 of 101 works were recoded (90%). By stratum: full_text 63 of 66, snippet 28 of 29, contents 1 of 3; the paper_table, secondary and unverified rows were not reached. Four legacy rows with no title or URL (Ploetz 1867, Raumer 1823, Damen-Conversations-Lexikon, Pütter 1795) were identified from author and year and read on archive.org/MDZ. The browser pass on 20 December reached Gallica and ANNO (Claude in Chrome passes the Cloudflare check), Google Books page and snippet images, and 14 archive.org lending items through the full-text search API filtered to one identifier. The 9 not reached: Le Bas 1847 (Gallica search endpoint blocked, no ark in the record) and eight legacy rows that cannot be identified from the record or whose edition is not online (Ploetz 1883, Pütz 1849, Cantù 1848, Michaud–Poujoulat 1838, Carion–Bullinger 1550, Pasquier 1590, English Wikipedia 2026, Netzwerk Lernen 2018).
+
+**Two cautions on the new rows.** The 16 snippet recodes see only what a phrase search returns, so a blank in the recode is weak evidence of absence. Two ANNO articles (1932, 1944) were read through Chrome's automatic English translation; the German wording must be checked before anything is coded from them.
+
+## Agreement (91 works compared)
+
+| Field | % agreement | Cohen's κ |
+|---|---|---|
+| H6 | 97.8 | 0.88 |
+| C | 83.5 | 0.72 |
+| D | 93.4 | 0.88 |
+| F | 94.5 | 0.91 |
+| B | 95.6 | 0.65 |
+| L1 | 89.0 | 0.82 |
+| L2 | 94.5 | 0.90 |
+| E | 95.6 | 0.58 |
+| total | 91.2 | 0.64 |
+| enumerates | 68.1 | 0.51 |
+| highest_ordinal | 83.5 | 0.80 |
+| scheme_family | 71.4 | 0.62 |
+| signature_match | 93.4 | 0.83 |
+| all eight slots identical (H6–E) | 67.0 | – |
+
+By stratum (full_text n=62 / snippet n=28): C 87.1 / 75.0, L1 88.7 / 92.9, scheme_family 75.8 / 60.7, enumerates 67.7 / 67.9, all eight slots identical 71.0 / 60.7. Full table: `agreement.csv`.
+
+κ for E is lower than its raw agreement (95.6%) because Edward is rarely numbered (prevalence problem). E1–E3 are left out of the headline: the record codes the First to Third only sporadically (251 claims in all), while the recode coded them whenever printed, so nearly all their differences are a coverage convention, not disagreements.
+
+## What the differences are
+
+Of 206 slot cells (H6–E) where **both** coders recorded an ordinal, 203 agree (98.5%); the three conflicts are the same as before the browser pass. Almost all the slot disagreement is about **what was captured**, not **what the source says**:
+
+Every slot difference was adjudicated on 20 December (`adjudication.csv`, merged into `disagreements.csv`). Page images were read where a reading was in doubt (archive.org IIIF and MDZ; copies in the project files under `evidence/verification-2026-12-19/`).
+
+| Verdict (cells in H6–E and total) | Cells | Works |
+|---|---|---|
+| Record incomplete: the source prints an ordinal or total the record lacks | 27 | 19 |
+| Count assignment: same claims, different count chosen as `main` | 16 | 4 |
+| Interpretive (both readings defensible) | 5 | 4 |
+| Coding convention (codebook silent) | 4 | 3 |
+| Unconfirmed: record value not found by the recoder (snippet search or one volume only) | 3 | 3 |
+| Record right, recode wrong | 2 | 2 |
+| Both right (different tables in one work) | 2 | 1 |
+
+(Before the browser pass this table also counted E1–E3 cells; it now counts only H6–E and the total.)
+
+**Headline for the article: no ordinal in the record was contradicted by its source.** The record's errors are omissions: in 19 of 91 checked works (21%) the source prints at least one ordinal the record does not capture, usually a C 4 or an L1/L2 next to a captured D 5/F 6 (Sargent 1849 C 5, Coulton 1930 L1 7/L2 8, Malet 1928 C 4, Gindely 1871 C 4, Corso 1851 D in the sixth; from the browser pass, Sethe 1955 C 4 and F 5 beside the coded L1 6/L2 7, Nouveau Petit Larousse 1952 C 4 and D 5). This is the record's evidence scope: many rows were coded from the passage that answered a strand's question. It is also why `enumerates` is `partial` in the record and `yes` in the recode in many works. Counts and family codes built on these rows are lower bounds, not wrong values.
+
+The three conflicts:
+
+- `sd2-1886-stubbs-lectures`: **record right.** Page image p. 197: the running head THE FIFTH CRUSADE sits over Andrew of Hungary's 1217 expedition and "the expedition against Damietta in 1219"; the Villehardouin crusade ends on the previous page. The recode misread it.
+- `sb-de-1842-streit-atlas`: **both right.** The German table has "1228 Fünfter Kreuzzug" (record F 5); the universal Zeittafel has "1228 Vierter Kreuzzug" and "1248 Fünfter u. letzter Kreuzzug" (recode F 4, L1 5 last). The universal table could be added as an alt count.
+- `si-1850-cantu-vii-t3-versailles`: **interpretive.** Name lists, not ordinals: the fifth list includes grand masters up to 1250, the sixth includes Thibaut of Champagne (1239) and 1270 crusaders.
+
+Three record values could not be confirmed and need a page check: Fleury t. 18 C 4 (not in the Gallica text of that volume), Csendes 1996 E1/E2, Le Moyen Âge 2001 total 9. Desmichels 1827 lists "le prince Edouard" among the chefs of the "Huitième et dernière croisade": a bundle-vs-leader convention question. Other verdicts worth acting on: Macquer's German church history (1774) has "zum sechsten Kreutzzug" for 1270 on p. 329 (page image), where the record codes the last crusade unnumbered; the 1861 Codice's "quarta Crociata" belongs to the liceo programme, not the technical-school row (recode wrong; the liceo programme could be a row of its own). Two convention questions for the codebook: bundle vs `included` for an expedition told inside another (Haydn 1866), and whether a modern scholar's use of "Fourth Crusade" as a name is an ordinal claim (Constable 2001).
+
+The low-agreement work fields follow the same pattern: `scheme_family` disagreements are mostly `none` vs `other` where one coder saw more ordinals than the other.
+
+## Caveats for publication
+
+1. **The second coder is not independent.** Both codings were made by Claude models. Blind to the codes, but same training, same reading habits, and this session had project notes in context that mention some findings (e.g. the Cantù and Weiß results). Report this as an intra-tool consistency check, not inter-rater reliability. For Digital Medievalist, a human second coder on a subset (say 30 works drawn from `sample.csv`) is needed.
+2. **Mostly OCR, not page images.** 72 of 91 recodes used the OCR text layer; page images were read for the doubtful cases only (Stubbs, Macquer DE, Mosheim). OCR loses ordinals (e.g. Streit's "4.7" for the third). This tests coding consistency more than transcription.
+3. **Snippet rows are now reached (28 of 29) but tested more weakly**: 16 recodes rest on search snippets, so the recode misses what a phrase search does not return. Two ANNO rows were read in machine translation.
+4. Cohen's κ is computed per field over all categories present, unweighted; for slot fields the categories are the ordinals plus "-" (not numbered or not captured).
+
+## Next steps
+
+- Add the missing ordinals for the 19 "record incomplete" works (new coding, ids c09201–c09499), and the Streit universal table as an alt count.
+- Settle the two codebook conventions above.
+- Page-check the three unconfirmed record values; read Le Bas 1847 when a Gallica ark is found; identify the eight legacy rows or drop them from the frame.
+- Human second coder on a subset, for a reportable inter-rater figure.
