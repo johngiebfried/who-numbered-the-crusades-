@@ -548,6 +548,150 @@ k_school,English,1800-1914,fam:henry_vi_fourth,1,8,0.125,0.022,0.471
 k_school,English,1800-1914,fam:other,3,8,0.375,0.137,0.694
 k_school,English,1800-1914,fam:partial,4,8,0.500,0.215,0.785
 k_school,English,1800-1914,fam:stated_only,0,8,0.000,0.000,0.324
+k_school,English (US),1800,numbering,1,2,0.500,0.095,0.905
+k_school,English (US),1800,fam:modern_eight,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:german_six,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:other,1,1,1.000,0.207,1.000
+k_school,English (US),1800,fam:partial,0,1,0.000,0.000,0.793
+k_school,English (US),1800,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,English (US),1810,numbering,1,2,0.500,0.095,0.905
+k_school,English (US),1810,fam:modern_eight,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:german_six,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:other,0,1,0.000,0.000,0.793
+k_school,English (US),1810,fam:partial,1,1,1.000,0.207,1.000
+k_school,English (US),1810,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,English (US),1830,numbering,3,4,0.750,0.301,0.954
+k_school,English (US),1830,fam:modern_eight,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:near_modern,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:frederick_fifth_seven,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:german_six,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:henry_vi_fourth,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:other,0,3,0.000,0.000,0.562
+k_school,English (US),1830,fam:partial,3,3,1.000,0.438,1.000
+k_school,English (US),1830,fam:stated_only,0,3,0.000,0.000,0.562
+k_school,English (US),1840,numbering,1,3,0.333,0.061,0.792
+k_school,English (US),1840,fam:modern_eight,1,1,1.000,0.207,1.000
+k_school,English (US),1840,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:german_six,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:other,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:partial,0,1,0.000,0.000,0.793
+k_school,English (US),1840,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,English (US),1850,numbering,3,4,0.750,0.301,0.954
+k_school,English (US),1850,fam:modern_eight,0,3,0.000,0.000,0.562
+k_school,English (US),1850,fam:near_modern,0,3,0.000,0.000,0.562
+k_school,English (US),1850,fam:frederick_fifth_seven,0,3,0.000,0.000,0.562
+k_school,English (US),1850,fam:german_six,0,3,0.000,0.000,0.562
+k_school,English (US),1850,fam:henry_vi_fourth,1,3,0.333,0.061,0.792
+k_school,English (US),1850,fam:other,0,3,0.000,0.000,0.562
+k_school,English (US),1850,fam:partial,2,3,0.667,0.208,0.939
+k_school,English (US),1850,fam:stated_only,0,3,0.000,0.000,0.562
+k_school,English (US),1860,numbering,1,3,0.333,0.061,0.792
+k_school,English (US),1860,fam:modern_eight,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:german_six,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:other,0,1,0.000,0.000,0.793
+k_school,English (US),1860,fam:partial,1,1,1.000,0.207,1.000
+k_school,English (US),1860,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,English (US),1870,numbering,4,4,1.000,0.510,1.000
+k_school,English (US),1870,fam:modern_eight,1,4,0.250,0.046,0.699
+k_school,English (US),1870,fam:near_modern,0,4,0.000,0.000,0.490
+k_school,English (US),1870,fam:frederick_fifth_seven,1,4,0.250,0.046,0.699
+k_school,English (US),1870,fam:german_six,0,4,0.000,0.000,0.490
+k_school,English (US),1870,fam:henry_vi_fourth,0,4,0.000,0.000,0.490
+k_school,English (US),1870,fam:other,1,4,0.250,0.046,0.699
+k_school,English (US),1870,fam:partial,1,4,0.250,0.046,0.699
+k_school,English (US),1870,fam:stated_only,0,4,0.000,0.000,0.490
+k_school,English (US),1880,numbering,2,4,0.500,0.150,0.850
+k_school,English (US),1880,fam:modern_eight,1,2,0.500,0.095,0.905
+k_school,English (US),1880,fam:near_modern,0,2,0.000,0.000,0.658
+k_school,English (US),1880,fam:frederick_fifth_seven,0,2,0.000,0.000,0.658
+k_school,English (US),1880,fam:german_six,0,2,0.000,0.000,0.658
+k_school,English (US),1880,fam:henry_vi_fourth,1,2,0.500,0.095,0.905
+k_school,English (US),1880,fam:other,0,2,0.000,0.000,0.658
+k_school,English (US),1880,fam:partial,0,2,0.000,0.000,0.658
+k_school,English (US),1880,fam:stated_only,0,2,0.000,0.000,0.658
+k_school,English (US),1890,numbering,3,4,0.750,0.301,0.954
+k_school,English (US),1890,fam:modern_eight,1,3,0.333,0.061,0.792
+k_school,English (US),1890,fam:near_modern,0,3,0.000,0.000,0.562
+k_school,English (US),1890,fam:frederick_fifth_seven,0,3,0.000,0.000,0.562
+k_school,English (US),1890,fam:german_six,0,3,0.000,0.000,0.562
+k_school,English (US),1890,fam:henry_vi_fourth,0,3,0.000,0.000,0.562
+k_school,English (US),1890,fam:other,0,3,0.000,0.000,0.562
+k_school,English (US),1890,fam:partial,2,3,0.667,0.208,0.939
+k_school,English (US),1890,fam:stated_only,0,3,0.000,0.000,0.562
+k_school,English (US),1900,numbering,2,4,0.500,0.150,0.850
+k_school,English (US),1900,fam:modern_eight,1,2,0.500,0.095,0.905
+k_school,English (US),1900,fam:near_modern,0,2,0.000,0.000,0.658
+k_school,English (US),1900,fam:frederick_fifth_seven,0,2,0.000,0.000,0.658
+k_school,English (US),1900,fam:german_six,0,2,0.000,0.000,0.658
+k_school,English (US),1900,fam:henry_vi_fourth,0,2,0.000,0.000,0.658
+k_school,English (US),1900,fam:other,0,2,0.000,0.000,0.658
+k_school,English (US),1900,fam:partial,1,2,0.500,0.095,0.905
+k_school,English (US),1900,fam:stated_only,0,2,0.000,0.000,0.658
+k_school,English (US),1910,numbering,3,4,0.750,0.301,0.954
+k_school,English (US),1910,fam:modern_eight,0,3,0.000,0.000,0.562
+k_school,English (US),1910,fam:near_modern,0,3,0.000,0.000,0.562
+k_school,English (US),1910,fam:frederick_fifth_seven,1,3,0.333,0.061,0.792
+k_school,English (US),1910,fam:german_six,0,3,0.000,0.000,0.562
+k_school,English (US),1910,fam:henry_vi_fourth,0,3,0.000,0.000,0.562
+k_school,English (US),1910,fam:other,0,3,0.000,0.000,0.562
+k_school,English (US),1910,fam:partial,2,3,0.667,0.208,0.939
+k_school,English (US),1910,fam:stated_only,0,3,0.000,0.000,0.562
+k_school,English (US),1800-1829,numbering,2,4,0.500,0.150,0.850
+k_school,English (US),1800-1829,fam:modern_eight,0,2,0.000,0.000,0.658
+k_school,English (US),1800-1829,fam:near_modern,0,2,0.000,0.000,0.658
+k_school,English (US),1800-1829,fam:frederick_fifth_seven,0,2,0.000,0.000,0.658
+k_school,English (US),1800-1829,fam:german_six,0,2,0.000,0.000,0.658
+k_school,English (US),1800-1829,fam:henry_vi_fourth,0,2,0.000,0.000,0.658
+k_school,English (US),1800-1829,fam:other,1,2,0.500,0.095,0.905
+k_school,English (US),1800-1829,fam:partial,1,2,0.500,0.095,0.905
+k_school,English (US),1800-1829,fam:stated_only,0,2,0.000,0.000,0.658
+k_school,English (US),1830-1859,numbering,7,11,0.636,0.354,0.848
+k_school,English (US),1830-1859,fam:modern_eight,1,7,0.143,0.026,0.513
+k_school,English (US),1830-1859,fam:near_modern,0,7,0.000,0.000,0.354
+k_school,English (US),1830-1859,fam:frederick_fifth_seven,0,7,0.000,0.000,0.354
+k_school,English (US),1830-1859,fam:german_six,0,7,0.000,0.000,0.354
+k_school,English (US),1830-1859,fam:henry_vi_fourth,1,7,0.143,0.026,0.513
+k_school,English (US),1830-1859,fam:other,0,7,0.000,0.000,0.354
+k_school,English (US),1830-1859,fam:partial,5,7,0.714,0.359,0.918
+k_school,English (US),1830-1859,fam:stated_only,0,7,0.000,0.000,0.354
+k_school,English (US),1860-1889,numbering,7,11,0.636,0.354,0.848
+k_school,English (US),1860-1889,fam:modern_eight,2,7,0.286,0.082,0.641
+k_school,English (US),1860-1889,fam:near_modern,0,7,0.000,0.000,0.354
+k_school,English (US),1860-1889,fam:frederick_fifth_seven,1,7,0.143,0.026,0.513
+k_school,English (US),1860-1889,fam:german_six,0,7,0.000,0.000,0.354
+k_school,English (US),1860-1889,fam:henry_vi_fourth,1,7,0.143,0.026,0.513
+k_school,English (US),1860-1889,fam:other,1,7,0.143,0.026,0.513
+k_school,English (US),1860-1889,fam:partial,2,7,0.286,0.082,0.641
+k_school,English (US),1860-1889,fam:stated_only,0,7,0.000,0.000,0.354
+k_school,English (US),1890-1914,numbering,8,12,0.667,0.391,0.862
+k_school,English (US),1890-1914,fam:modern_eight,2,8,0.250,0.071,0.591
+k_school,English (US),1890-1914,fam:near_modern,0,8,0.000,0.000,0.324
+k_school,English (US),1890-1914,fam:frederick_fifth_seven,1,8,0.125,0.022,0.471
+k_school,English (US),1890-1914,fam:german_six,0,8,0.000,0.000,0.324
+k_school,English (US),1890-1914,fam:henry_vi_fourth,0,8,0.000,0.000,0.324
+k_school,English (US),1890-1914,fam:other,0,8,0.000,0.000,0.324
+k_school,English (US),1890-1914,fam:partial,5,8,0.625,0.306,0.863
+k_school,English (US),1890-1914,fam:stated_only,0,8,0.000,0.000,0.324
+k_school,English (US),1800-1914,numbering,24,38,0.632,0.473,0.766
+k_school,English (US),1800-1914,fam:modern_eight,5,24,0.208,0.092,0.405
+k_school,English (US),1800-1914,fam:near_modern,0,24,0.000,0.000,0.138
+k_school,English (US),1800-1914,fam:frederick_fifth_seven,2,24,0.083,0.023,0.258
+k_school,English (US),1800-1914,fam:german_six,0,24,0.000,0.000,0.138
+k_school,English (US),1800-1914,fam:henry_vi_fourth,2,24,0.083,0.023,0.258
+k_school,English (US),1800-1914,fam:other,2,24,0.083,0.023,0.258
+k_school,English (US),1800-1914,fam:partial,13,24,0.542,0.351,0.721
+k_school,English (US),1800-1914,fam:stated_only,0,24,0.000,0.000,0.138
 k_school,French,1800,numbering,0,1,0.000,0.000,0.793
 k_school,French,1800,fam:modern_eight,0,0,,,
 k_school,French,1800,fam:near_modern,0,0,,,
@@ -827,3 +971,111 @@ k_school,German,1800-1914,fam:henry_vi_fourth,0,16,0.000,0.000,0.194
 k_school,German,1800-1914,fam:other,6,16,0.375,0.185,0.614
 k_school,German,1800-1914,fam:partial,3,16,0.188,0.066,0.430
 k_school,German,1800-1914,fam:stated_only,0,16,0.000,0.000,0.194
+k_school,Italian,1810,numbering,0,1,0.000,0.000,0.793
+k_school,Italian,1810,fam:modern_eight,0,0,,,
+k_school,Italian,1810,fam:near_modern,0,0,,,
+k_school,Italian,1810,fam:frederick_fifth_seven,0,0,,,
+k_school,Italian,1810,fam:german_six,0,0,,,
+k_school,Italian,1810,fam:henry_vi_fourth,0,0,,,
+k_school,Italian,1810,fam:other,0,0,,,
+k_school,Italian,1810,fam:partial,0,0,,,
+k_school,Italian,1810,fam:stated_only,0,0,,,
+k_school,Italian,1820,numbering,0,2,0.000,0.000,0.658
+k_school,Italian,1820,fam:modern_eight,0,0,,,
+k_school,Italian,1820,fam:near_modern,0,0,,,
+k_school,Italian,1820,fam:frederick_fifth_seven,0,0,,,
+k_school,Italian,1820,fam:german_six,0,0,,,
+k_school,Italian,1820,fam:henry_vi_fourth,0,0,,,
+k_school,Italian,1820,fam:other,0,0,,,
+k_school,Italian,1820,fam:partial,0,0,,,
+k_school,Italian,1820,fam:stated_only,0,0,,,
+k_school,Italian,1830,numbering,0,1,0.000,0.000,0.793
+k_school,Italian,1830,fam:modern_eight,0,0,,,
+k_school,Italian,1830,fam:near_modern,0,0,,,
+k_school,Italian,1830,fam:frederick_fifth_seven,0,0,,,
+k_school,Italian,1830,fam:german_six,0,0,,,
+k_school,Italian,1830,fam:henry_vi_fourth,0,0,,,
+k_school,Italian,1830,fam:other,0,0,,,
+k_school,Italian,1830,fam:partial,0,0,,,
+k_school,Italian,1830,fam:stated_only,0,0,,,
+k_school,Italian,1840,numbering,1,3,0.333,0.061,0.792
+k_school,Italian,1840,fam:modern_eight,1,1,1.000,0.207,1.000
+k_school,Italian,1840,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:german_six,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:other,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:partial,0,1,0.000,0.000,0.793
+k_school,Italian,1840,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,Italian,1860,numbering,0,1,0.000,0.000,0.793
+k_school,Italian,1860,fam:modern_eight,0,0,,,
+k_school,Italian,1860,fam:near_modern,0,0,,,
+k_school,Italian,1860,fam:frederick_fifth_seven,0,0,,,
+k_school,Italian,1860,fam:german_six,0,0,,,
+k_school,Italian,1860,fam:henry_vi_fourth,0,0,,,
+k_school,Italian,1860,fam:other,0,0,,,
+k_school,Italian,1860,fam:partial,0,0,,,
+k_school,Italian,1860,fam:stated_only,0,0,,,
+k_school,Italian,1870,numbering,2,2,1.000,0.342,1.000
+k_school,Italian,1870,fam:modern_eight,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:near_modern,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:frederick_fifth_seven,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:german_six,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:henry_vi_fourth,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:other,0,2,0.000,0.000,0.658
+k_school,Italian,1870,fam:partial,2,2,1.000,0.342,1.000
+k_school,Italian,1870,fam:stated_only,0,2,0.000,0.000,0.658
+k_school,Italian,1890,numbering,1,1,1.000,0.207,1.000
+k_school,Italian,1890,fam:modern_eight,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:frederick_fifth_seven,1,1,1.000,0.207,1.000
+k_school,Italian,1890,fam:german_six,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:other,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:partial,0,1,0.000,0.000,0.793
+k_school,Italian,1890,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,Italian,1800-1829,numbering,0,3,0.000,0.000,0.562
+k_school,Italian,1800-1829,fam:modern_eight,0,0,,,
+k_school,Italian,1800-1829,fam:near_modern,0,0,,,
+k_school,Italian,1800-1829,fam:frederick_fifth_seven,0,0,,,
+k_school,Italian,1800-1829,fam:german_six,0,0,,,
+k_school,Italian,1800-1829,fam:henry_vi_fourth,0,0,,,
+k_school,Italian,1800-1829,fam:other,0,0,,,
+k_school,Italian,1800-1829,fam:partial,0,0,,,
+k_school,Italian,1800-1829,fam:stated_only,0,0,,,
+k_school,Italian,1830-1859,numbering,1,4,0.250,0.046,0.699
+k_school,Italian,1830-1859,fam:modern_eight,1,1,1.000,0.207,1.000
+k_school,Italian,1830-1859,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:frederick_fifth_seven,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:german_six,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:other,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:partial,0,1,0.000,0.000,0.793
+k_school,Italian,1830-1859,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,Italian,1860-1889,numbering,2,3,0.667,0.208,0.939
+k_school,Italian,1860-1889,fam:modern_eight,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:near_modern,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:frederick_fifth_seven,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:german_six,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:henry_vi_fourth,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:other,0,2,0.000,0.000,0.658
+k_school,Italian,1860-1889,fam:partial,2,2,1.000,0.342,1.000
+k_school,Italian,1860-1889,fam:stated_only,0,2,0.000,0.000,0.658
+k_school,Italian,1890-1914,numbering,1,1,1.000,0.207,1.000
+k_school,Italian,1890-1914,fam:modern_eight,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:near_modern,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:frederick_fifth_seven,1,1,1.000,0.207,1.000
+k_school,Italian,1890-1914,fam:german_six,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:henry_vi_fourth,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:other,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:partial,0,1,0.000,0.000,0.793
+k_school,Italian,1890-1914,fam:stated_only,0,1,0.000,0.000,0.793
+k_school,Italian,1800-1914,numbering,4,11,0.364,0.152,0.646
+k_school,Italian,1800-1914,fam:modern_eight,1,4,0.250,0.046,0.699
+k_school,Italian,1800-1914,fam:near_modern,0,4,0.000,0.000,0.490
+k_school,Italian,1800-1914,fam:frederick_fifth_seven,1,4,0.250,0.046,0.699
+k_school,Italian,1800-1914,fam:german_six,0,4,0.000,0.000,0.490
+k_school,Italian,1800-1914,fam:henry_vi_fourth,0,4,0.000,0.000,0.490
+k_school,Italian,1800-1914,fam:other,0,4,0.000,0.000,0.490
+k_school,Italian,1800-1914,fam:partial,2,4,0.500,0.150,0.850
+k_school,Italian,1800-1914,fam:stated_only,0,4,0.000,0.000,0.490
