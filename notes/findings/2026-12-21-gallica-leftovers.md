@@ -1,6 +1,6 @@
 # Gallica leftovers (21 December 2026)
 
-Script: `scripts/add_gallica_leftovers_2026_12_21.py` (claims c09601–c09614; claim c00061 moved). 904 works, 2,788 claims, 0 errors / 174 warnings.
+Script: `scripts/add_gallica_leftovers_2026_12_21.py` (claims c09601–c09614; claim c00061 moved). 905 works, 2,788 claims, 0 errors / 174 warnings.
 
 ## 1. Trévoux 1721: the Moréri list is in Trévoux by 1721
 
