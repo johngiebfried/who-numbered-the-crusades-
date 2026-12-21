@@ -4,7 +4,7 @@ Protocol: `notes/strand-k-protocol.md`, amendment "Italy and US cells" (21 Dec, 
 
 ## 1. What was done
 
-24 new cells (Italian and US English, 1800–1914), run to the stop rule (10 pre-screened or 150 examined, or the universe exhausted). 2,040 items examined, 158 pre-screened, **49 kept** (11 Italian, 38 US), all coded. Three kept books were already in the corpus (Lévi Alvarès in Italian 1845, Zalla 1890, Anderson 1870) and got `k_school` added. Validation: 0 errors, 173 warnings (unchanged).
+24 new cells (Italian and US English, 1800–1914), run to the stop rule (10 pre-screened or 150 examined, or the universe exhausted). 2,485 items examined, 160 pre-screened, **49 kept** (11 Italian, 38 US), all coded. Three kept books were already in the corpus (Lévi Alvarès in Italian 1845, Zalla 1890, Anderson 1870) and got `k_school` added. Validation: 0 errors, 173 warnings (unchanged).
 
 **Italian yield is poor.** The title universe (*storia d'Italia*, *storia universale*, *medio evo* …) on archive.org is dominated by learned works (Cantù, Botta, Balbo, Gregorovius, Rohrbacher) and source editions. Five cells kept nothing (1800s, 1850s, 1880s, 1900s, 1910–14), and the 1890–1914 pool is one book. The session-3 rule (10), continuing empty cells down the hash order, was **not** applied here: every empty Italian cell except 1850s exhausted its universe, so continuing would add nothing. A better Italian universe would be the Biblioteca Digitale Italiana / Internet Culturale school-book collections or the INDIRE *Edisco* textbook database; neither was tried.
 
