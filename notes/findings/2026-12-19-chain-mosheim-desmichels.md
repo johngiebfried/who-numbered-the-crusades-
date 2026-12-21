@@ -79,6 +79,17 @@ This pass ran through WebFetch to archive.org, because the desktop browser was o
 
 **Revised chain.** Choiseul's printed eight had three French readers before 1823: Marchangy (1813, the total only), Peignot (1817, the full list, attributed) and Michelet (read, 1820–23). Desmichels moved from Choiseul's "seven" (1820) to his "eight" (1823) inside that circle. The 1823 link is still inferred, but it is no longer isolated.
 
+## 7. The fourth entrant: Le Prévost d'Iray (21 December)
+
+The *Moniteur* report names four entrants. The fourth is no. 9 (honourable mention), Chrétien-Siméon Le Prévost d'Iray, censeur des études at the Lycée impérial. He won the Institut's prizes of 1805 (George Syncellus) and 1807 (Roman Egypt, printed 1816), and he shared the 1810 prize on the historians of Alexius Comnenus with Wilken (*Histoire de la Classe*, Mémoires de l'Académie, 1833). I found no printed crusade memoir. It is not in Brunet's *Manuel*, the BnF catalogue, or Dantès 1875. The manuscript may survive in the Institut's archives.
+
+His school book does survive: *Tableau comparatif de l'histoire moderne* (1804), "adopté comme classique ou élémentaire par le gouvernement, pour les lycées" (Gallica bpt6k6529733j; row `sc-1804-leprevost-diray-tableau-histoire-moderne`). From the page images:
+
+- p. 2: "la quatrième croisade, dont la prise de Constantinople est la suite, en 1204" (C 4);
+- p. 34: "André II, en 1217, est, avec Jean de Brienne, à la tête de la sixième croisade" (D 6).
+
+The two numbers do not fit one series. The D 6 is Moréri's slot and the C 4 is not. Still, a government lycée chart had C 4 in 1804, beside Sérieys 1803 (C 4, L1 5). The C 4 was already in French school use before 1809. What Choiseul added was the run D 5, F 6, L1 7, L2 8.
+
 ## Still open
 
 - Maclaine → Koch. Does Koch's 1771 preface or Strasbourg teaching name Mosheim or Maclaine? This needs the 1771 front matter and Koch's lecture notes, if they survive.
