@@ -82,4 +82,6 @@ Each session ends with the session script (rerunnable), derive, validate, and a 
 
 ## Amendments
 
-(none yet)
+
+
+- 2026-12-19 (programmes pass): frame `g_prog` read from Marchand t. 1 on Persée (full text layer). Works prefix `sgp-` and claims c08501–c08999 reserved for this pass, kept apart from parallel threads. An implied total ("les quatre dernières croisades" after four numbered ones) is coded as unnumbered claims with `[Q:implied_total=8]` in the work notes, not as a `total` claim or a scheme family. Frame rows GP02 (BnF G-31078), GP03 (Tableau sommaire … histoire moderne, 2e éd., municipal copies) and GP04 (other official examinations) added.
