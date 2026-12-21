@@ -195,9 +195,34 @@ EN.update(place_publisher="Paris: Hachette (1886 printing)", pages="p. 52 (PAG_5
 EN["notes"] = EN["notes"].replace("[2026-12-19 P]", "[2026-12-21 P]")
 W.append(EN)
 
+# 21 Dec 2026, second Gallica pass: Beaugé 1874 prints the military schools' admission programmes (page images viewed)
+BEA = "https://gallica.bnf.fr/ark:/12148/bpt6k57898918"
+GALIMG = "Gallica ContentSearch snippets and IIIF page images (f46, f117, f118) viewed in the built-in browser, 21 Dec 2026"
+for wid, label, pg, enum, short, high, fam, quote, note in [
+        ("sgp-1874-saint-cyr-admission-programme",
+         "Programme d'admission à l'École spéciale militaire (Saint-Cyr), histoire, as printed in L. Beaugé, Les écoles militaires en France (1874)",
+         "ch. VI, pp. 32-34", "no", "no crusades: history starts at the end of the Middle Ages", "", "none",
+         "L'Europe et la France à la fin du moyen âge. — Divisions politiques.",
+         "In 1874 the Saint-Cyr admission history begins with Louis XI; no crusade is asked. Beaugé's book has 'croisade' only in the écoles d'administration chapter (row sgp-1874-ecoles-administration-programme). Polytechnique (ch. VII) prints no history programme."),
+        ("sgp-1874-ecoles-administration-programme",
+         "Programme d'admission aux écoles d'administration militaire, 4° Histoire de France ('Extrait des programmes officiels de l'enseignement secondaire spécial'), in L. Beaugé, Les écoles militaires en France (1874)",
+         "ch. XII, pp. 106-107", "partial", "E1 1, E3 3, C 4 ('Troisième et quatrième croisades'); Albigensian crusade and Saint Louis unnumbered", "4", "other",
+         "La première croisade. — Godefroy de Bouillon, roi de Jérusalem. ... Troisième et quatrième croisades. — Prise de Constantinople par les Français et par les Vénitiens. (Villehardouin). — Croisade contre les Albigeois. — Saint-Louis.",
+         "An extract of the 1866 enseignement spécial programme (sgp-1866-...), reused by the War Ministry for military-administration admission: the same ordinals carried into a second official exam."),
+        ]:
+    r = work(wid, label, "Ministère de la Guerre (printed by L. Beaugé)", "Les écoles militaires en France : manuel à l'usage des aspirants aux écoles militaires", "1874",
+             "", "", enum, short, high, fam, quote, note, BEA, how=GALIMG)
+    r.update(genre="Syllabus", place_publisher="Paris (Beaugé 1874)", pages=pg, verification_level="full_text",
+             title_page_note="Beaugé's compilation of War Ministry texts; original Journal militaire officiel printing not seen")
+    r["notes"] = r["notes"].replace("[2026-12-19 P]", "[2026-12-21 P]")
+    W.append(r)
+
 M = "main"
 # (work, referent, type, ordinal, phrase, locator, extra)
 CL = [
+    ("sgp-1874-ecoles-administration-programme", "E1", "ordinal", "1", "La première croisade. — Godefroy de Bouillon, roi de Jérusalem", "p. 107", {}),
+    ("sgp-1874-ecoles-administration-programme", "E3", "ordinal", "3", "Troisième et quatrième croisades", "p. 107", {}),
+    ("sgp-1874-ecoles-administration-programme", "C", "ordinal", "4", "Troisième et quatrième croisades. — Prise de Constantinople par les Français et par les Vénitiens", "p. 107", {}),
     ("sgp-1838-programme-classes-histoire", "E1", "ordinal", "1", "Histoire de la première croisade. -Royaume de Jérusalem ... 1095-1100", "p. 148, ch. IV §2", {}),
     ("sgp-1838-programme-classes-histoire", "E2", "ordinal", "2", "Seconde croisade. 1147-1149", "p. 148, ch. IV §2", {}),
     ("sgp-1838-programme-classes-histoire", "E3", "ordinal", "3", "Histoire de la troisième et de la quatrième croisade. ... 1189-1204", "p. 148, ch. IV §2", {}),
@@ -266,6 +291,8 @@ STEMMA = [
     ("sgp-1865-programmes-lycees", "sgp-1857-programmes-lycees", "documented", "Same sequence and wording ('Innocent III et la quatrième croisade ; Venise')"),
     ("sgp-1848-bac-lettres-programme", "sgp-1840-bac-lettres-programme", "documented", "Revision ordered by the règlement of 2 Jan 1847 of the 1840 programme"),
     ("sgp-1832-saint-cyr-admission-programme", "sgp-1830-saint-cyr-admission-programme", "documented", "Same history requirement ('l'histoire ancienne jusqu'à la destruction de l'empire d'Occident'); yearly reissue of the instruction"),
+    ("sgp-1874-ecoles-administration-programme", "sgp-1866-programmes-enseignement-special", "documented", "Headed 'Extrait des programmes officiels de l'enseignement secondaire spécial'; same wording ('Troisième et quatrième croisades. — Prise de Constantinople ... (Villehardouin)')"),
+    ("sgp-1874-saint-cyr-admission-programme", "sgp-1830-saint-cyr-admission-programme", "inferred", "Successor programme of the same examination; history range moved from antiquity to modern times"),
     ("sgp-1846-genouille-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Section heading 'Histoire des quatre dernières croisades' repeats the 1838 programme; the book fills the fifth (1217)"),
     ("sg-1859-chevallier-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Heading 'III. Les quatre dernières croisades. — La cinquième croisade (1217-1221)' (archive.org bub_gb_FYkBAAAAQAAJ, histoiredumoyen00chevgoog; fts snippets 20 Dec 2026)"),
     ("1861-victor-duruy", "sgp-1838-programme-classes-histoire", "documented", "French text heading 'Les quatre dernières croisades en Orient; les Mongols de Tchinghis-Khan' (archive.org histoiredumoyen00durugoog, 1861; same in the 1864, 1890 and 1896 issues; fts snippets 20 Dec 2026)"),
@@ -293,7 +320,7 @@ FRAME_NEW = [
      "1838-1880", "French", "school", "archive.org full text", "sgp-1846-genouille-moyen-age;sg-1859-chevallier-moyen-age;1861-victor-duruy", "partial",
      "archive.org fts for 'quatre dernières croisades' (20 Dec 2026): 24 hits; the school books are Genouille 1846, Chevallier 1859, Duruy 1861/1864/1890/1896; Rendu's Code universitaire 1846 reprints the programme", "1", "full"),
     ("GP04", "g_prog", "Ministère de la Guerre; Ministère de l'Instruction publique", "Other official history examinations: Saint-Cyr and Polytechnique admission, écoles normales primaires, brevet",
-     "1820-1880", "French", "programme", "Gallica (newspaper printings, Hachette compilations); archive.org full text; Barnard, Military Schools (1872, Gutenberg 44443)", "sgp-1830-saint-cyr-admission-programme;sgp-1832-saint-cyr-admission-programme;sgp-1881-ecoles-normales-programme", "partial", "Outside Marchand. 20 Dec 2026: Barnard (English summary of French programmes) gives Polytechnique history only as 'Europe from the Roman Empire to the accession of Louis XVI'; archive.org fts for Saint-Cyr and école normale programmes with croisade(s) found only catalogues and reviews. 21 Dec 2026 (Gallica): Saint-Cyr 1830 and 1832 stop history at 476 (no crusades); école normale programme 1881 has ‘Les croisades’ unnumbered. Not reached: Saint-Cyr 1852-53 texts, école normale 1866, Polytechnique, brevet", "2", "check"),
+     "1820-1880", "French", "programme", "Gallica (newspaper printings, Hachette compilations); archive.org full text; Barnard, Military Schools (1872, Gutenberg 44443)", "sgp-1830-saint-cyr-admission-programme;sgp-1832-saint-cyr-admission-programme;sgp-1874-saint-cyr-admission-programme;sgp-1874-ecoles-administration-programme;sgp-1881-ecoles-normales-programme", "partial", "Outside Marchand. 20 Dec 2026: Barnard (English summary of French programmes) gives Polytechnique history only as 'Europe from the Roman Empire to the accession of Louis XVI'; archive.org fts for Saint-Cyr and école normale programmes with croisade(s) found only catalogues and reviews. 21 Dec 2026 (Gallica): Saint-Cyr 1830 and 1832 stop history at 476 (no crusades); école normale programme 1881 has ‘Les croisades’ unnumbered. Second pass: Beaugé 1874 prints Saint-Cyr (history from Louis XI, no crusades), Polytechnique (no history) and the écoles d’administration (extract of the 1866 enseignement spécial programme, E1 1 E3 3 C 4). Not reached: Saint-Cyr 1852-53 texts, école normale 1866, brevet", "2", "check"),
 ]
 
 LOG = [
@@ -307,6 +334,8 @@ LOG = [
     ("Gallica (built-in browser, homepage form)", '"connaissances exigées pour l\'admission à l\'école spéciale militaire"', "", "52", "30 (pp. 1-2)", "sgp-1830-saint-cyr-admission-programme; sgp-1832-saint-cyr-admission-programme"),
     ("Gallica ContentSearch (per document)", "croisade; histoire; Occident in bpt6k44257238, bpt6k5361563x; croisade in Delalain/Hachette Programmes officiels 1854-69", "", "0 crusade hits in Saint-Cyr texts", "9 documents", "none beyond the two Saint-Cyr rows"),
     ("Gallica (built-in browser, homepage form)", '"programme" "écoles normales primaires" "les croisades"', "", "607", "15", "sgp-1881-ecoles-normales-programme"),
+    ("Gallica (built-in browser, homepage form)", '"école spéciale militaire" "programme" "croisades"', "", "1098", "15", "sgp-1874-saint-cyr-admission-programme; sgp-1874-ecoles-administration-programme"),
+    ("Gallica (built-in browser, homepage form)", '"brevet de capacité" "programme" "les croisades"', "", "688", "15", "none (dictionaries and arithmetic books)"),
     ("WorldCat", 'ti:"tableau sommaire" au:Trognon', "", "not read", "0", "terms-of-use gate not accepted"),
 ]
 
@@ -330,16 +359,22 @@ key = lambda c: (c["work_id"], c["count"], c["referent_id"], c["claim_type"], c[
 existing = {key(c) for c in claims}
 used = {int(c["claim_id"][1:]) for c in claims}
 nxt = FIRST_CLAIM
+byk = {key(c): c for c in claims}
+def loc_for(wid, loc):  # Marchand only for the Persée texts; other sources cite the work itself
+    w = WV[wid]
+    return f"{MAR}, {loc}" if "persee.fr" in w["url"] else f"{w['work']} ({w['year_label']}), {loc}"
 for wid, ref, ctype, ordinal, phrase, loc, extra in CL:
     k = (wid, M, ref, ctype, ordinal, phrase)
     if k in existing:
+        if k in byk:
+            byk[k]["locator"] = loc_for(wid, loc)
         continue
     while nxt in used:
         nxt += 1
     assert nxt <= LAST_CLAIM, "claim id range exhausted"
     c = {col: "" for col in ccols}
     c.update(claim_id=f"c{nxt:05d}", work_id=wid, count=M, referent_id=ref, claim_type=ctype, ordinal=ordinal, phrase=phrase,
-             locator=f"{MAR}, {loc}", evidence_scope="claim", verification_level=WV[wid]["verification_level"], checked_on=TODAY, coder=CODER)
+             locator=loc_for(wid, loc), evidence_scope="claim", verification_level=WV[wid]["verification_level"], checked_on=TODAY, coder=CODER)
     c.update(extra)
     claims.append(c)
     existing.add(k)

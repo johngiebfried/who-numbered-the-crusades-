@@ -693,3 +693,5 @@ date,corpus,query,date_filter,hits,hits_examined,works_added,searcher
 2026-12-19,"Gallica (built-in browser, homepage form)","""connaissances exigées pour l'admission à l'école spéciale militaire""",,52,30 (pp. 1-2),sgp-1830-saint-cyr-admission-programme; sgp-1832-saint-cyr-admission-programme,Claude
 2026-12-19,Gallica ContentSearch (per document),"croisade; histoire; Occident in bpt6k44257238, bpt6k5361563x; croisade in Delalain/Hachette Programmes officiels 1854-69",,0 crusade hits in Saint-Cyr texts,9 documents,none beyond the two Saint-Cyr rows,Claude
 2026-12-19,"Gallica (built-in browser, homepage form)","""programme"" ""écoles normales primaires"" ""les croisades""",,607,15,sgp-1881-ecoles-normales-programme,Claude
+2026-12-19,"Gallica (built-in browser, homepage form)","""école spéciale militaire"" ""programme"" ""croisades""",,1098,15,sgp-1874-saint-cyr-admission-programme; sgp-1874-ecoles-administration-programme,Claude
+2026-12-19,"Gallica (built-in browser, homepage form)","""brevet de capacité"" ""programme"" ""les croisades""",,688,15,none (dictionaries and arithmetic books),Claude
