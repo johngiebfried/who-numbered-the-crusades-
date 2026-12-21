@@ -51,7 +51,7 @@ c00055,sa-1752-trevoux,main,R0017,ordinal,6,,D;F;B,,,,work,snippet,2026-11-10,,
 c00058,sa-1752-trevoux,main,L1,ordinal,7,,,,,,work,snippet,2026-11-10,,
 c00059,sa-1752-trevoux,main,L2,ordinal,8,,,,,,work,snippet,2026-11-10,,
 c00060,sa-1752-trevoux,main,,total,8,,,,,,work,snippet,2026-11-10,,v1 stated_count
-c00061,sr-1755-velly-histoire-france,main,L1,ordinal,5,,,,,,work,snippet,2026-11-23,,
+c00061,sc-1786-velly-table-generale,main,L1,ordinal,5,,,,"Cinquième Croisade. 1244. 1246 ('5e Croisade', Louis IX)","t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,"[2026-12-21 GL] Gallica leftovers: moved from sr-1755-velly-histoire-france; the snippet is the Table générale, not Velly's text"
 c00062,sa-de-1756-broughton-lexicon,main,H6,ordinal,4,,,,,,work,full_text,2026-11-27,,
 c00063,sa-de-1756-broughton-lexicon,main,C,ordinal,5,,,,,,work,full_text,2026-11-27,,
 c00064,sa-de-1756-broughton-lexicon,main,R0018,ordinal,6,,D;F,,,,work,full_text,2026-11-27,,
@@ -2773,3 +2773,17 @@ c09011,sg-1840-desmichels-precis-7e,main,E3,ordinal,3,,,,"Troisième croisade, 1
 c09012,sg-1840-desmichels-precis-7e,main,C,ordinal,4,,,,"Quatrième croisade, 1202-1204",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
 c09013,sg-1840-desmichels-precis-7e,main,F,ordinal,6,,,,"Sixième croisade, 1228-1229",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
 c09014,sg-1840-desmichels-precis-7e,main,L1,ordinal,7,,,,"Septième croisade, 1248-1254",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09601,se-1721-trevoux,main,,total,8,,,,On compte 8 Croisades pour la conquête de la Terre sainte.,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09602,se-1721-trevoux,main,E1,ordinal,1,,,,La première ... 1095 ... Clermont,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09603,se-1721-trevoux,main,E2,ordinal,2,,,,La seconde en 1144 sous Louis VII.,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09604,se-1721-trevoux,main,E3,ordinal,3,,,,La troisième en 1188,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09605,se-1721-trevoux,main,H6,ordinal,4,,,,La quatrième en 1195 par le Pape Célestin III & l'Empereur Henri VI.,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09606,se-1721-trevoux,main,C,ordinal,5,,,,La cinquième fut publiée en 1198 par ordre d'Innocent III,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09607,se-1721-trevoux,main,R0016,ordinal,6,,D;F;B,,La sixième sous le même Pape commença tumultuairement ... & finit en 1244,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09608,se-1721-trevoux,main,L1,ordinal,7,,,,La septième fut résolue au Concile de Lyon en 1245. C'est la première de S. Louis.,"s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09609,se-1721-trevoux,main,L2,ordinal,8,,,,"La huitième, qui est la seconde de S. Louis, & la dernière de toutes","s.v. CROISADE, t. 2 (archive.org fre_b2062776, djvu text)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09610,sc-1786-velly-table-generale,main,E1,ordinal,1,,,,Première Croisade,"t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09611,sc-1786-velly-table-generale,main,E2,ordinal,2,,,,"Seconde Croisade ('2 Croisade', 1144)","t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09612,sc-1786-velly-table-generale,main,E3,ordinal,3,,,,Troisième Croisade ('3 Croisade'),"t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09613,sc-1786-velly-table-generale,main,C,ordinal,4,,,,Quatrième Croisade ('4 Croisade. 1205'),"t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
+c09614,sc-1786-velly-table-generale,main,L2,ordinal,6,,,,"'6e Croisade' (Tunis, 1270)","t. XXXI, art. CROISADE, pp. 396-400 (Google Books nxnWTsHFa-MC, full view)",claim,full_text,2026-12-21,Claude,[2026-12-21 GL] Gallica leftovers
