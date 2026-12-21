@@ -10,6 +10,7 @@ fr1810,French,1810,76,india.history.resource.17785,,1815,out,yes,out: learned hi
 fr1810,French,1810,82,histoiredefranc04royogoog,,1819,out,yes,out: history for general readers,,
 fr1810,French,1810,101,histoiredefranc00jeagoog,,1818,out,yes,out: history for general readers (Anquetil cont.),,
 fr1810,French,1810,116,bub_gb_MaVOAAAAcAAJ,,1811,out,yes,out: diplomatic history,,
+fr1810,French,1810,182,bub_gb_iACQZOjhuyoC,,1819,out,yes,out: learned history (Velly continuation),,gap fill 2026-12-21 (continuation past the old stop rule)
 fr1820,French,1820,8,histoiredefranc05unkngoog,,1827,out,yes,out: contemporary history for general readers,,
 fr1820,French,1820,12,histoiregnralep08illogoog,,1826,out,yes,out: learned history,,
 fr1820,French,1820,19,coursdhistoiremo00guizuoft,,1828,out,yes,out: university lectures,,
@@ -18,7 +19,7 @@ fr1820,French,1820,135,bub_gb_EF6V_pzAb5MC,,1827,out,yes,out: duplicate work in 
 fr1830,French,1830,1,bnf-bpt6k6465536q,,1830,out,yes,out: university lectures (literature),,
 fr1830,French,1830,5,4edhistoiredefra07martuoft,,1837,out,yes,out: learned history,,
 fr1830,French,1830,12,lesartsaumoyenag04duso,,1838,out,yes,out: history of art,,
-fr1830,French,1830,28,histoiredefranc10sggoog,,1834,kept_uncoded,yes,in: Ségur history for youth (vol. starting 1270: volume rule),,volume begins 1270; crusade volumes of the Lacrosse 1834 edition not found on archive.org
+fr1830,French,1830,28,histoiredefranc10sggoog,,1834,kept,yes,in: Ségur history for youth (vol. starting 1270: volume rule),rk-1834-segur-hdf,"2026-12-21: volume rule applied; crusade volumes of the 1834 edition read: histoiredefranc18sggoog (to Philippe Auguste), histoiredefranc14sggoog (Louis IX)"
 fr1830,French,1830,35,bub_gb_bCOc6kSDE_sC,,1839,out,yes,out: learned history (Hallam transl.),,
 fr1830,French,1830,38,bub_gb_154PAAAAQAAJ_2,,1830,out,yes,out: learned church history,,
 fr1830,French,1830,48,bub_gb_AlQEAAAAQAAJ,,1837,out,yes,out: university manual,,
@@ -65,6 +66,32 @@ fr1870,French,1870,46,latoscaneaumoyen01fleu,,1874,out,yes,out: architecture,,
 fr1870,French,1870,60,bub_gb_9Z4HAAAAQAAJ,,1877,out,yes,out: learned church history,,
 fr1870,French,1870,66,histoiregnra01sd,,1877,out,yes,out: learned history,,
 fr1870,French,1870,73,coursabrgdhi00fr,,1873,out,yes,out: Canadian imprint (Montréal),,
+fr1870,French,1870,78,nouveauxmelanges01cahi,,1874,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,80,histoiredefrance01duru,,1870,kept,yes,"in: Duruy, Histoire universelle school series (prize copy, concours des écoles primaires)",rk-1870-duruy-hdf-prize,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,88,gtu_32400003756396_6,,1872,out,yes,out: learned church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,95,repertoiredessou0000ulys_a1c2,,1877,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,106,histoiredefranc06durugoog,,1870,out,yes,"out: duplicate work in cell (Duruy HdF, illustrated ed.)",,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,109,histoiredefrance12mart,,1874,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,114,ledroitduseigneu00veui,,1878,out,yes,out: essays,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,121,lesartsaumoyenag00jaco,,1873,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,135,histoiregnra00jacquoft,,1870,out,yes,out: history of costume,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,156,laposieproven00bayluoft,,1876,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,163,histoiredefranc00goog,,1879,out,yes,out: history for general readers (Demolins),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,165,histoiredelala02aube,,1876,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,184,cihm_05780,,1873,out,yes,out: non-European imprint (Montréal),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,190,lalittratureall00bossgoog,,1870,out,yes,out: Sorbonne lectures (literature),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,192,b2486089x,,1877,out,yes,out: history of science and letters,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,212,cihm_92672,,1873,out,yes,out: non-European imprint (Québec),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,232,histoiregenerale0017labb,,1872,out,yes,out: learned church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,242,noticesurlavill00rogoog,,1878,out,yes,out: local history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,249,bwb_P9-EIO-981,,1871,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,251,bub_gb_vuPr1I30qBEC,,1872,out,yes,out: glossary,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,264,histoiredesarts02labagoog,,1872,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,270,histoireetthori03aubegoog,,1870,out,yes,out: religious symbolism,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,308,DussieuxLesGrandsFaitsDeLHistoire2edV1,,1879,out,yes,out: source reader (documents to complement studies),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,320,histoiredefrance0006henr_h0c1,,1879,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,335,histoiredefrance00fleuuoft,,1876,kept,yes,"in: racontée à la jeunesse (Lamé Fleury; London school reprint, European imprint)",rk-1876-fleury-hdf-jeunesse,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,340,critiquesetrfut00goog,,1872,out,yes,out: polemic,,gap fill 2026-12-21 (continuation past the old stop rule)
 fr1880,French,1880,1,laposiedumoye00pari,,1885,out,yes,out: learned (literature),,
 fr1880,French,1880,4,histoiredefranc00durugoog,Histoire de France,1883,kept,yes,in: Duruy Histoire universelle school series (vol. 2: volume rule),ss-fr-1876-duruy-hdf,read in substitute volume histoiredefranc03durugoog
 fr1880,French,1880,12,lemoyenge00unkngoog,,1889,out,yes,out: bibliographic manual for scholars,,
@@ -95,6 +122,38 @@ fr1900,French,1900,20,morceauxchoisisd00thom,,1902,out,yes,out: literary antholo
 fr1900,French,1900,29,p1histoiredefran08lavi,,1900,out,yes,out: learned history,,
 fr1900,French,1900,35,histoiredefrance00supe,,1900,out,yes,out: non-francophone imprint (New York),,
 fr1900,French,1900,38,lemoyenge21prougoog,,1905,out,yes,out: learned journal,,
+fr1900,French,1900,40,lavieenfranceaum00languoft,,1908,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,58,larchologiedum00brut,,1900,out,yes,out: archaeology,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,63,esquissedunehist00pica,,1907,out,yes,out: history of philosophy,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,71,lesclassesrurale00seeh,,1901,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,73,bwb_C0-DBP-854,,1902,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,81,lesanciensforsde00rogp,,1907,out,yes,out: legal history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,117,histoiregnra01lintuoft,,1904,out,yes,out: history of theatre,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,135,apollohistoireg00rein,,1907,out,yes,out: history of art (École du Louvre lectures),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,136,histoiredumoyen00frangoog,,1904,kept,yes,"in: cours complet, enseignement secondaire, classe de seconde, programmes de 1902 (Blanchet)",rk-1904-blanchet-moyen-age-seconde,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,139,histoiredelinqu01reingoog,,1900,out,yes,out: learned history (translation),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,162,histoiredelunive02morauoft,,1900,out,yes,out: history of universities,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,165,histoiredefranc00coutgoog,,1902,out,yes,out: scope 1789 to present (third-year volume of a girls' secondary course),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,178,RepertoireDesSourcesHistoriquesDuMoyenAge,,1905,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,198,lesconflitsentre00lero,,1902,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,205,originescatholiq00sepeuoft,,1901,out,yes,out: history of theatre,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,206,labretagneauxgrandssiecles,,1903,out,yes,out: university lectures,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,226,morceauxchoises00unkngoog,,1902,out,yes,out: university anthology,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,228,histoiredumoyen00langgoog,,1901,kept,yes,"in: Lectures historiques, classe de troisième, enseignement secondaire (Langlois)",rk-1901-langlois-lectures-troisieme,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,236,lgliseetlorie00br,,1907,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,239,melangesdhistoiredumoyenage13,,1901,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,245,lartreligieuxdel00ml,,1908,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,253,melangesdhistoiredumoyenage18,,1904,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,260,rflexionssurli00bert,,1901,out,yes,out: essay,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,269,repertoiredessou0002ulys,,1907,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,271,LaPoesieDuMoyenAgeS15ed,,1903,out,yes,out: literature lectures,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,278,micheletshistoir00mich,,1909,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,283,histoiredumoyen00toutgoog,,1904,kept,yes,"in: cours complet, premier cycle, classe de cinquième, programmes de 1902 (Blanchet & Toutain)",rk-1904-blanchet-toutain-moyen-age-cinquieme,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,288,histoiredefrance01supe,,1900,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,290,micheletshistoi00mich,,1909,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,324,esquissehistori00parigoog,,1907,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,326,ConteursFlorentinsDuMoyenAge2ed,,1901,out,yes,out: literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,342,lethatrefran00mortuoft,,1903,out,yes,out: university lectures (literature),,gap fill 2026-12-21 (continuation past the old stop rule)
 fr1910,French,1910,1,p2histoiredefran03laviuoft,,1911,out,yes,out: illustrated learned history,,
 fr1910,French,1910,4,mlangesdelitt00pari,,1910,out,yes,out: history of literature,,
 fr1910,French,1910,6,LavisseHistoireDeFranceCourslmentaire,"Histoire de France, Cours élémentaire",1913,kept,yes,in: cours élémentaire,ss-fr-1913-lavisse-elementaire,
@@ -198,14 +257,14 @@ de1880,German,1880,80,11623102bsb,,1888,out,yes,out: learned history (Ranke),,
 de1890,German,1890,9,deutschlandsges01watt,,1893,out,yes,out: learned source handbook,,
 de1890,German,1890,11,11808814bsb,"Grundriß der deutschen Geschichte nebst seiner Specialgeschichte Bayerns, 6. Aufl.",1896,kept,yes,in: Grundriss approved for school use,rk-1896-sattler-grundriss,
 de1890,German,1890,26,bub_gb_motAAAAAYAAJ,,1899,out,yes,out: history of art,,
-de1890,German,1890,30,bub_gb_81wyAQAAMAAJ,,1896,kept_uncoded,yes,in: für obere Klassen der Gymnasien und Realschulen (modern vol.; medieval vol. not found),,drawn volume is the modern period; the medieval volume of Dürr/Klett/Treuber 1896 not found on archive.org
+de1890,German,1890,30,bub_gb_81wyAQAAMAAJ,,1896,kept_uncoded,yes,in: für obere Klassen der Gymnasien und Realschulen (modern vol.; medieval vol. not found),,drawn volume is the modern period; the medieval volume of Dürr/Klett/Treuber 1896 not found on archive.org; 2026-12-21: not found on MDZ either; Google Books not searched (API quota exceeded)
 de1890,German,1890,50,11864162bsb,,1898,out,yes,out: annals,,
 de1890,German,1890,75,kaiserprophetie00kampgoog,,1895,out,yes,out: monograph,,
 de1890,German,1890,92,11611669bsb,,1895,out,yes,out: history of education,,
 de1890,German,1890,96,geschichtederchi02unse,,1898,out,yes,out: history of surgery,,
 de1890,German,1890,97,11820163bsb,,1897,out,yes,out: history of education,,
 de1890,German,1890,110,bub_gb_Sm4WAAAAYAAJ,,1897,out,yes,out: history of art,,
-de1900,German,1900,3,handbuchderallg01unkngoog,,1902,kept_uncoded,yes,in: für höhere Lehranstalten (15th-c. vol.; crusade vol. OCR unusable),,drawn volume is 15th century; the crusade volume of the 1902 edition (bub_gb_qr4EAAAAYAAJ) has unusable Fraktur OCR
+de1900,German,1900,3,handbuchderallg01unkngoog,,1902,kept_uncoded,yes,in: für höhere Lehranstalten (15th-c. vol.; crusade vol. not found),,"drawn volume is 15th century; 2026-12-21: bub_gb_qr4EAAAAYAAJ, earlier taken for the crusade volume, is Abt. 3 (from 1273); Abt. 2 (Meyer) not on archive.org or MDZ; Google Books not searched (API quota exceeded)"
 de1900,German,1900,24,hungersnteimmit00cursgoog,,1900,out,yes,out: monograph,,
 de1900,German,1900,25,dbc.wroc.pl.010421,,1904,out,yes,out: history of architecture,,
 de1900,German,1900,54,derenglischepet00jensgoog,,1903,out,yes,out: monograph,,
@@ -221,12 +280,39 @@ de1910,German,1910,18,quellenkundezur00herr,,1910,out,yes,out: source handbook,,
 de1910,German,1910,52,IA41543502_0046,,1910,out,yes,out: dissertation,,
 de1910,German,1910,60,bub_gb_iVHTAAAAMAAJ,,1913,out,yes,out: learned world history,,
 de1910,German,1910,148,IA41545317_0031,,1914,out,yes,out: dissertation,,
+de1910,German,1910,177,deutschegeschich00mentuoft,,1913,out,yes,out: university handbook (Handbuch für Studierende); scope 1493-1648,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,188,bub_gb_hok4AQAAMAAJ,,1910,out,yes,out: learned national history,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,229,geschichtedernat00stru,,1910,out,yes,out: history of science,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,243,geschichtederdeu0002vogt,,1910,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
 en1800,English,1800,18,historyengland01humeiala,,1803,out,yes,out: learned history,,
 en1800,English,1800,25,parliamentaryhi01unkngoog,,1806,out,yes,out: parliamentary record,,
 en1800,English,1800,110,10358939bsb,,1808,out,yes,out: geography,,
+en1800,English,1800,162,11690044bsb,,1807,out,yes,"out: university lectures (Tytler, Edinburgh course)",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,171,bim_eighteenth-century_a-history-of-england-in_goldsmith-oliver_1800_1,,1800,out,yes,out: not a British imprint (Paris),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,182,historyofengland01hume,,1800,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,276,10279109bsb,,1806,out,yes,out: parliamentary history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,296,bim_eighteenth-century_the-book-of-martyrs-f_fox-john_1800,,1800,out,yes,out: martyrology,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,326,newhistoryofengl0000jmme,,1807,kept,yes,"in: school history (Meiklejohn); scan is the 12th ed. London 1897, metadata 1807",rk-1897-meiklejohn-new-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,351,outlinesenglish00rowsgoog,,1808,kept,yes,in: outlines in verse for the young (Rowse; juvenile library),rk-1808-rowse-outlines-verse,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,526,catechismofmoder00pinn,,1800,kept,yes,"in: school catechism (Pinnock); undated new ed., text to c. 1830",rk-1830-pinnock-catechism-modern-history,gap fill 2026-12-21 (continuation past the old stop rule)
 en1810,English,1810,107,in.ernet.dli.2015.41672,Symbolic Illustrations of the History of England,1815,kept,yes,in: for the instruction of young persons,rk-1815-rundall-symbolic-illustrations,
 en1810,English,1810,134,summaryofgeograp00adam_0,"A Summary of Geography and History, both Ancient and Modern",1816,kept,yes,"in: school summary (Adam, rector of Edinburgh High School)",rk-1816-adam-summary-geography-history,
 en1820,English,1820,56,illustrationsofh02thomuoft,,1828,out,yes,out: history of manners,,
+en1820,English,1820,237,historyengland01unkngoog,,1828,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,275,sententiaechrono00slat,,1827,kept,yes,in: intended for the use of schools (Slater),rk-1827-slater-sententiae,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,318,elementsofgenera00woodrich,,1823,out,yes,out: US imprint,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,402,abridgmentofgold00golduoft,,1829,kept,yes,in: abridgment of Goldsmith for schools,rk-1829-goldsmith-abridgment-rivington,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,423,india.history.resource.35162,,1824,out,yes,out: almanac,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,432,historyofengland00rund,,1829,kept,yes,in: history for children with symbolical engravings (Rundall),rk-1829-rundall-history-england,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,486,india.history.resource.89496,,1824,out,yes,out: voyages,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,524,10225737bsb,,1823,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,588,memoirshistoryf02montgoog,,1823,out,yes,out: memoirs,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,594,encyclopediaofan1825fosb2,,1825,out,yes,out: antiquities,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,621,bwb_P8-BLS-513,,1823,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,755,asummaryofmoshei01moshuoft,,1822,out,yes,out: church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,805,bub_gb_zOhDEK1WiEcC,,1823,out,yes,out: general readers (no school purpose in the advertisement),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,824,historicalgalle01browgoog,,1823,out,yes,out: criminal cases,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,829,summaryofgeograp00adam,,1824,kept,yes,"in: by the Rector of the High School of Edinburgh, for classical pupils (Adam)",rk-1824-adam-summary-geography-history,gap fill 2026-12-21 (continuation past the old stop rule)
 en1830,English,1830,1,dli.ministry.02059,,1836,out,yes,out: family reading for general readers,,
 en1830,English,1830,27,elementsgeneral02woodgoog,,1831,out,yes,out: US imprint,,
 en1830,English,1830,34,atreatiseoneccl00milngoog,,1835,out,yes,out: history of architecture,,
@@ -237,6 +323,20 @@ en1830,English,1830,47,historyofengland04turnuoft,,1839,out,yes,out: learned his
 en1830,English,1830,64,vol5universalhis00wood,,1839,out,yes,out: US imprint,,
 en1830,English,1830,111,templesancientmo00bard,,1837,out,yes,out: architecture,,
 en1830,English,1830,124,britishhistorych01wadeuoft,,1839,out,yes,out: chronological reference,,
+en1830,English,1830,139,memoirsofmedieva0000loui,,1834,out,yes,out: modern book (1934),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,142,historyoffrance01crowiala,,1830,out,yes,out: general readers (Cabinet Cyclopaedia),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,160,b28740993,,1835,out,yes,out: botany,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,170,adictionaryarch02britgoog,,1838,out,yes,out: architecture dictionary,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,242,india.history.resource.37057,,1838,out,yes,"out: general readers (Story of the Nations); metadata 1838, book 1888",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,248,historyoffrancei00ransuoft,,1834,kept,yes,in: question-and-answer history for children (Ranson),rk-1834-ranson-france-question-answer,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,288,parallelunivers00pringoog,,1838,kept,yes,in: intended in great measure for the young (Prince),rk-1838-prince-parallel-universal-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,338,agricultureencyclo00loudrich,,1831,out,yes,out: agriculture,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,341,historyofengland09lingiala,,1837,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,447,10280311bsb,,1830,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,462,dli.bengal.10689.1939,,1834,out,yes,out: general readers (Cabinet Cyclopaedia),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,464,historyenglandf00angugoog,,1837,kept,yes,"in: adapted to the use of schools (Angus, Glasgow Blackie)",rk-1837-angus-history-england-schools,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,488,india.history.resource.92260,,1839,out,yes,out: not a British imprint (Bombay),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,574,pinnocksimprove00taylgoog,,1831,kept,yes,in: Goldsmith abridgment with questions for examination (Pinnock/Taylor),rk-1831-pinnock-goldsmith-taylor,gap fill 2026-12-21 (continuation past the old stop rule)
 en1840,English,1840,13,essaysonsubject05wriggoog,,1846,out,yes,out: essays,,
 en1840,English,1840,18,flowershistoryh00gilegoog,,1849,out,yes,out: medieval chronicle translation,,
 en1840,English,1840,33,historyenglandf48humegoog,,1848,out,yes,out: learned history,,
@@ -294,6 +394,20 @@ en1890,English,1890,99,illuminatedmanus00midd,,1892,out,yes,out: history of art,
 en1890,English,1890,105,bwb_Y0-AHF-183,,1897,out,yes,out: US anthology,,
 en1890,English,1890,106,universitiesofeu22unse,,1895,out,yes,out: history of universities,,
 en1890,English,1890,107,in.ernet.dli.2015.214805,,1891,out,yes,out: constitutional history,,
+en1890,English,1890,108,historyofengland00sanduoft,,1893,out,yes,out: general readers and young students (borderline),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,109,briefsurveyofbri025472mbp,,1899,kept,yes,in: school survey (Blackie); scan is the 1938 new edition,rk-1899-warner-brief-survey,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,116,india.history.resource.89478,,1890,kept,yes,in: Student's History of England (upper forms),rk-1890-gardiner-students-history-v1,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,162,libraryofbestwor0021edit,,1897,out,yes,out: literary anthology (US),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,164,in.ernet.dli.2015.226764,,1892,out,yes,"out: duplicate work in cell (Gardiner, Student's History)",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,175,bookstheirmakers01putnuoft,,1897,out,yes,out: history of books,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,179,bibliothecaacci01hartgoog,,1891,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,185,battlesofenglish00geor,,1895,out,yes,out: military history for general readers,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,187,historyofengland01lappuoft,,1894,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,235,bwb_KU-771-353,,1897,kept,yes,in: for beginners (Buckley),rk-1897-buckley-history-beginners,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,266,internationalli01mitcgoog,,1899,out,yes,out: literary anthology,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,283,guelphsghibellin00browuoft,,1894,out,yes,out: university extension,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,348,historyofartofw00oman,,1898,out,yes,out: military history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,390,in.ernet.dli.2015.272413,,1892,kept,yes,"in: school outline (Gardiner, Outline of English History)",rk-1892-gardiner-outline-english-history,gap fill 2026-12-21 (continuation past the old stop rule)
 en1900,English,1900,9,historianshistor0016henr_d6b3,,1908,out,yes,out: popular reference history,,
 en1900,English,1900,15,india.history.resource.84656,,1907,out,yes,out: travel source edition,,
 en1900,English,1900,29,b31361316_0001,,1906,out,yes,out: learned history,,
