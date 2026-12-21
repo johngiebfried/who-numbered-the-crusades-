@@ -2416,3 +2416,17 @@ c06146,sc-1754-pfeffel-abrege,main,E2,ordinal,2,,,,"seconde, 176.",index s.v. Cr
 c06147,sc-1754-pfeffel-abrege,main,E3,ordinal,3,,,,"troisième, 192.",index s.v. Croisade (OCR),claim,full_text,2026-12-15,Claude,
 c06148,sc-1754-pfeffel-abrege,main,H6,unnumbered,,,,,"de Henri VI, 198. (OCR 'de H nrt VU')",index s.v. Croisade (OCR),claim,full_text,2026-12-15,Claude,
 c06149,sc-1754-pfeffel-abrege,main,F,unnumbered,,,,,"de Frédéric II, 216.",index s.v. Croisade (OCR),claim,full_text,2026-12-15,Claude,
+c09001,sc-1808-lemoine-discours-croisades,main,E1,ordinal,1,,,,Nous ne parlerons pas davantage des événemens qui suivirent cette première croisade,p. 28 (text layer),claim,full_text,2026-12-19,Claude,
+c09002,sc-1808-lemoine-discours-croisades,main,E2,ordinal,2,,,,que la perte d'Edesse ... donnèrent lieu à la seconde; que Louis-le-Jeune et Conrad en furent les héros malheureux,p. 29 (page image),claim,full_text,2026-12-19,Claude,
+c09003,sc-1808-lemoine-discours-croisades,main,E3,ordinal,3,,,,la troisième croisade est la seule où ils paraissent en première ligne sous les enseignes de Richard,c. p. 100 (text layer),claim,full_text,2026-12-19,Claude,On p. 29 the Third is 'Celle qui suivit'; the ordinal is in the section on England.
+c09004,sc-1808-lemoine-discours-croisades,main,C,ordinal,4,,,,"et la quatrième, s'annonçant d'abord par un grand effort des princes de la Germanie ... s'emparant ensuite de Constantinople",p. 30 (page image),claim,full_text,2026-12-19,Claude,
+c09005,sc-1808-lemoine-discours-croisades,main,D,ordinal,5,,,,On rattache la cinquième à Jean de Brienne; mais plusieurs autres remplissent à peu près la première moitié du treizième siècle,p. 30 (page image),claim,full_text,2026-12-19,Claude,"The fifth is tied to John of Brienne (Damietta, 1218-21), not to Andrew II."
+c09006,sc-1808-lemoine-discours-croisades,main,F,unnumbered,,,,,"l'empereur Frédéric II, qui s'élève au-dessus d'eux, aime mieux négocier avec Méledin que de le combattre",pp. 30-31 (page image p. 30),claim,full_text,2026-12-19,Claude,
+c09007,sc-1808-lemoine-discours-croisades,main,L1,unnumbered,,,,,Saint-Louis ... part pour l'île de Chypre ... prend Damiette,p. 31 (text layer),claim,full_text,2026-12-19,Claude,
+c09008,sc-1808-lemoine-discours-croisades,main,L2,unnumbered,,,,,"vingt ans après sa première expédition, Saint-Louis alla ... débarquer en Afrique ... Ainsi finirent les croisades",p. 31 (text layer),claim,full_text,2026-12-19,Claude,
+c09009,sg-1840-desmichels-precis-7e,main,E1,ordinal,1,,,,"Première croisade, 1096-1100",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09010,sg-1840-desmichels-precis-7e,main,E2,ordinal,2,,,,"Seconde croisade, 1147-1149",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09011,sg-1840-desmichels-precis-7e,main,E3,ordinal,3,,,,"Troisième croisade, 1186-1199",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09012,sg-1840-desmichels-precis-7e,main,C,ordinal,4,,,,"Quatrième croisade, 1202-1204",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09013,sg-1840-desmichels-precis-7e,main,F,ordinal,6,,,,"Sixième croisade, 1228-1229",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
+c09014,sg-1840-desmichels-precis-7e,main,L1,ordinal,7,,,,"Septième croisade, 1248-1254",crusade chapter heading (OCR),claim,full_text,2026-12-19,Claude,
