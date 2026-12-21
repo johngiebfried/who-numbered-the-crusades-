@@ -248,6 +248,8 @@
        "j_scholar",
        "j_transl",
        "strand_j_sweep",
+       "k_school",
+       "k_ref",
        "strand_d3_sweep"
       ]
      },
@@ -475,6 +477,7 @@
        "strand_h",
        "strand_i",
        "strand_j",
+       "strand_k",
        "strand_d3"
       ]
      },

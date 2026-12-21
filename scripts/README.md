@@ -19,6 +19,8 @@ Every search still goes in `data/search_log.csv`. CI runs the first and third an
 | `validate.py` | Checks every table in `datapackage.json`, the row rules for `claims.csv`, and the agreement of `works.enumerates` and `highest_ordinal` with the claims |
 | `make_datapackage.py` | Generates `datapackage.json`. Edit this, not the JSON |
 | `d2_analyses.py` | Writes the D2 analysis tables in `data/strand_d2/` (Fourth by decade, pivot and series; Gibbon; Edward timeline and firsts; conversation edges; national) |
+| `strand_k_rates.py` | Strand K rates: reads `data/strand_k/draw.csv`, `ref_panel.csv` and `works.csv`, writes `data/strand_k/rates.csv` (share numbering past the Third, share per scheme family, Wilson intervals, by decade and period) |
+| `browser/strand_k_draw.js` | Strand K school-book draw from archive.org, to paste into the browser console (protocol `notes/strand-k-protocol.md`) |
 | `export_frame.py` | Prints a filtered view of `works.csv` (by census frame, source table or language) |
 | `browser/archiveorg_d2.js` | The archive.org full-text sweeps of 28 November, to paste into the browser console on archive.org (see `browser/README.md`) |
 | `build_ledger.py`, `ledger_code_corpus.py` | Build the ledger visualization tables (`data/ledger/`). The ledger is still hand-coded in `ledger_code_corpus.py`; `data/reconciliation/ledger_map.csv` maps its rows to `work_id` |
