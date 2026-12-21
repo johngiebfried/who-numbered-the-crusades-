@@ -166,6 +166,35 @@ GEN.update(genre="School", census_frame="g_exam", place_publisher="Paris: Imprim
 GEN["notes"] = GEN["notes"].replace("[2026-12-19 P]", "[2026-12-20 P]")
 W.append(GEN)
 
+# 21 Dec 2026 follow-up: Saint-Cyr and école normale programmes on Gallica (built-in browser; ContentSearch snippets, OAI dates)
+GAL = "Gallica ContentSearch snippets for the issue/volume and OAIRecord date, read in the built-in browser, 21 Dec 2026; page images not viewed"
+SC = []
+for wid, year, ark, paper, pg in [
+        ("sgp-1830-saint-cyr-admission-programme", "1830", "bpt6k44257238", "Gazette nationale ou le Moniteur universel, 20 April 1830", "p. 4 (PAG_4)"),
+        ("sgp-1832-saint-cyr-admission-programme", "1832", "bpt6k5361563x", "Journal politique et littéraire de Toulouse et de la Haute-Garonne, 3 May 1832", "p. 2 (PAG_2)")]:
+    r = work(wid, f"Programme des connaissances exigées pour l'admission à l'École spéciale militaire (Saint-Cyr), printed in the {paper}",
+             "Ministère de la Guerre", "Instruction sur les formalités à remplir pour l'admission à l'École spéciale militaire; Programme des connaissances exigées", year,
+             "", "", "no", "no crusades: history ends at 476", "", "none",
+             "la géographie ancienne plus développée, et l'histoire ancienne jusqu'à la destruction de l'empire d'Occident",
+             "Saint-Cyr admission history stops at the fall of the Western Empire, so no crusade is asked; 'croisade' gives no hit in the issue. "
+             "The 1852 and 1853 programmes (arrêtés of 23 Jan, listed in the Annuaire de l'Instruction publique, Gallica bd6t54189144j f333/f335) were not read.",
+             f"https://gallica.bnf.fr/ark:/12148/{ark}", how=GAL)
+    r.update(genre="Other", place_publisher=paper, pages=pg, verification_level="snippet", title_page_note="Newspaper printing of the official text")
+    r["notes"] = r["notes"].replace("[2026-12-19 P]", "[2026-12-21 P]")
+    SC.append(r)
+W.extend(SC)
+EN = work("sgp-1881-ecoles-normales-programme",
+          "Programmes d'enseignement des écoles normales primaires (arrêté of 3 August 1881), histoire, deuxième année; read in Règlements et programmes d'études des écoles normales (Hachette 1886)",
+          "Ministre de l'Instruction publique (Ferry)", "Règlements et programmes d'études des écoles normales d'instituteurs et d'institutrices", "1881",
+          "", "", "no", "no ordinals", "", "none",
+          "Les croisades. ... les communes et le pouvoir royal en France. — Louis VI. — Philippe-Auguste. — Saint Louis. — Philippe le Bel",
+          "First national école normale programme with a history topic list after 1880 (the 1886 Hachette volume and the 1891 Organisation pédagogique, bpt6k70505631 p. 64, print the same list). "
+          "'Les croisades' as one topic, no ordinal; 'huitième', 'septième', 'première croisade' give no hit. The 1866 école normale programme was not reached (Gallica search hit a bot check).",
+          "https://gallica.bnf.fr/ark:/12148/bpt6k4235959c", how=GAL)
+EN.update(place_publisher="Paris: Hachette (1886 printing)", pages="p. 52 (PAG_52)", verification_level="snippet", title_page_note="Hachette compilation of the official text; original Bulletin administratif printing not seen")
+EN["notes"] = EN["notes"].replace("[2026-12-19 P]", "[2026-12-21 P]")
+W.append(EN)
+
 M = "main"
 # (work, referent, type, ordinal, phrase, locator, extra)
 CL = [
@@ -236,6 +265,7 @@ STEMMA = [
     ("sgp-1849-bac-lettres-reglement", "sgp-1848-bac-lettres-programme", "documented", "Same question wording ('Première croisade, royaume de Jérusalem, ordres religieux et militaires. -Seconde, troisième, quatrième croisade. -Croisades de saint Louis')"),
     ("sgp-1865-programmes-lycees", "sgp-1857-programmes-lycees", "documented", "Same sequence and wording ('Innocent III et la quatrième croisade ; Venise')"),
     ("sgp-1848-bac-lettres-programme", "sgp-1840-bac-lettres-programme", "documented", "Revision ordered by the règlement of 2 Jan 1847 of the 1840 programme"),
+    ("sgp-1832-saint-cyr-admission-programme", "sgp-1830-saint-cyr-admission-programme", "documented", "Same history requirement ('l'histoire ancienne jusqu'à la destruction de l'empire d'Occident'); yearly reissue of the instruction"),
     ("sgp-1846-genouille-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Section heading 'Histoire des quatre dernières croisades' repeats the 1838 programme; the book fills the fifth (1217)"),
     ("sg-1859-chevallier-moyen-age", "sgp-1838-programme-classes-histoire", "documented", "Heading 'III. Les quatre dernières croisades. — La cinquième croisade (1217-1221)' (archive.org bub_gb_FYkBAAAAQAAJ, histoiredumoyen00chevgoog; fts snippets 20 Dec 2026)"),
     ("1861-victor-duruy", "sgp-1838-programme-classes-histoire", "documented", "French text heading 'Les quatre dernières croisades en Orient; les Mongols de Tchinghis-Khan' (archive.org histoiredumoyen00durugoog, 1861; same in the 1864, 1890 and 1896 issues; fts snippets 20 Dec 2026)"),
@@ -263,7 +293,7 @@ FRAME_NEW = [
      "1838-1880", "French", "school", "archive.org full text", "sgp-1846-genouille-moyen-age;sg-1859-chevallier-moyen-age;1861-victor-duruy", "partial",
      "archive.org fts for 'quatre dernières croisades' (20 Dec 2026): 24 hits; the school books are Genouille 1846, Chevallier 1859, Duruy 1861/1864/1890/1896; Rendu's Code universitaire 1846 reprints the programme", "1", "full"),
     ("GP04", "g_prog", "Ministère de la Guerre; Ministère de l'Instruction publique", "Other official history examinations: Saint-Cyr and Polytechnique admission, écoles normales primaires, brevet",
-     "1820-1880", "French", "programme", "archive.org full text; Barnard, Military Schools (1872, Gutenberg 44443)", "", "not_reached", "Outside Marchand. 20 Dec 2026: Barnard (English summary of French programmes) gives Polytechnique history only as 'Europe from the Roman Empire to the accession of Louis XVI'; archive.org fts for Saint-Cyr and école normale programmes with croisade(s) found only catalogues and reviews. Needs Gallica or the Bulletin administratif", "2", "check"),
+     "1820-1880", "French", "programme", "Gallica (newspaper printings, Hachette compilations); archive.org full text; Barnard, Military Schools (1872, Gutenberg 44443)", "sgp-1830-saint-cyr-admission-programme;sgp-1832-saint-cyr-admission-programme;sgp-1881-ecoles-normales-programme", "partial", "Outside Marchand. 20 Dec 2026: Barnard (English summary of French programmes) gives Polytechnique history only as 'Europe from the Roman Empire to the accession of Louis XVI'; archive.org fts for Saint-Cyr and école normale programmes with croisade(s) found only catalogues and reviews. 21 Dec 2026 (Gallica): Saint-Cyr 1830 and 1832 stop history at 476 (no crusades); école normale programme 1881 has ‘Les croisades’ unnumbered. Not reached: Saint-Cyr 1852-53 texts, école normale 1866, Polytechnique, brevet", "2", "check"),
 ]
 
 LOG = [
@@ -274,6 +304,9 @@ LOG = [
     ("archive.org full text (fts, WebFetch)", '"école spéciale militaire" AND programme AND croisades; Saint-Cyr AND programme AND "quatrième croisade"', "", "50; 9", "all", "none"),
     ("archive.org full text (fts, WebFetch)", '"écoles normales primaires" AND programme AND croisades', "", "50+", "50", "none (catalogues only)"),
     ("Project Gutenberg 44443 (Barnard, Military Schools, 1872)", "crusade(s); history admission programmes", "", "0", "full text", "none"),
+    ("Gallica (built-in browser, homepage form)", '"connaissances exigées pour l\'admission à l\'école spéciale militaire"', "", "52", "30 (pp. 1-2)", "sgp-1830-saint-cyr-admission-programme; sgp-1832-saint-cyr-admission-programme"),
+    ("Gallica ContentSearch (per document)", "croisade; histoire; Occident in bpt6k44257238, bpt6k5361563x; croisade in Delalain/Hachette Programmes officiels 1854-69", "", "0 crusade hits in Saint-Cyr texts", "9 documents", "none beyond the two Saint-Cyr rows"),
+    ("Gallica (built-in browser, homepage form)", '"programme" "écoles normales primaires" "les croisades"', "", "607", "15", "sgp-1881-ecoles-normales-programme"),
     ("WorldCat", 'ti:"tableau sommaire" au:Trognon', "", "not read", "0", "terms-of-use gate not accepted"),
 ]
 
