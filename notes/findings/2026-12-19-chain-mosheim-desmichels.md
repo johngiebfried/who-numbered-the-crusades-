@@ -7,7 +7,7 @@
 | Link | Status before | Status now | Evidence |
 |---|---|---|---|
 | Mosheim 1755 → Maclaine 1765 | translation (documented); tables are Maclaine's | unchanged | PR 25 |
-| Maclaine 1765 → Koch 1771 | hypothesis | unchanged: no new evidence | — |
+| Maclaine 1765 → Koch 1771 | hypothesis | dead end (21 Dec): no intermediate text or carrier; see 2026-12-21-maclaine-koch-gap.md | PR 41 |
 | Koch → Choiseul 1809 | inferred (same slots, same leaders) | **Choiseul used Koch's book** (documented). The list itself is still uncited | Preuves n. 167 (p. 292) and n. 199 (p. 302), page images |
 | Choiseul → Desmichels 1823 | none | **inferred, with two supports**. Desmichels cites Choiseul by c. 1840 | Précis 7th ed., p. 232 n. 1, page image |
 
