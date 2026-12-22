@@ -24,7 +24,7 @@ No route and no intermediate text. The searches that can be run from here are ex
    - "Proprement" and "en Orient" read as a correction of a larger count he knew. That fits Moréri's eight or the Miraeus ten still taught at Freiburg (Biner 1767). Dropping 1101 and Henry VI (not "proper" expeditions) and Tunis (Africa, not the Orient) turns Miraeus's ten into exactly Koch's seven.
    - Mosheim's run of separate thirteenth-century expeditions (C, D, F, L1) gives the same seven.
    - The text does not let us choose between them. It is an inference.
-5. **Koch → Choiseul (side result).** Koch dates the first crusade 1095 (Clermont), as Choiseul's note 12 does ("1e. Croisade en 1095"). Maclaine, Miraeus, Biner and Hénault have 1096 or 1099. This adds a small point to the Koch → Choiseul link, which is already supported (Choiseul cites Koch's *Tableau* twice).
+5. **Koch → Choiseul (side result, corrected 22 Dec).** An earlier draft said Koch dates the first crusade 1095, as Choiseul's note 12 does. That was an OCR misread: the page image of Koch 1771 p. 64 (/mnt/project-files/evidence/koch-1771/koch-1771-p064.jpg) reads "La premiere fut entreprise en 1096". The date therefore adds nothing to the Koch → Choiseul link, which rests on the matching sequence and Choiseul's two citations of Koch's *Tableau*.
 
 ## Where this leaves the chain
 
@@ -32,7 +32,7 @@ No route and no intermediate text. The searches that can be run from here are ex
 |---|---|
 | Mosheim 1755 → Maclaine 1765 | translation (documented); the tables are Maclaine's |
 | Maclaine 1765 → Koch 1771 | **dead end**: no intermediate text, no citation, and no French or German carrier of Maclaine's 4–5 before 1771 |
-| Koch 1771 → Choiseul 1809 | inferred, strengthened (cites Koch; 1095 date) |
+| Koch 1771 → Choiseul 1809 | inferred (same sequence; Choiseul cites Koch twice) |
 | Choiseul 1809 → Desmichels 1823 | inferred (chain note §5) |
 
 Suggested wording for the article: *Koch's 4–7 has two possible antecedents, Mosheim's sequence of separate thirteenth-century expeditions (numbered 4 and 5 in Maclaine's English tables, 1765) and the Miraeus ten still taught in Catholic universities nearby (Biner 1767), each "properly" reduced to the expeditions to the East. Koch names neither.*

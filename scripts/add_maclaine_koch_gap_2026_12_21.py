@@ -101,7 +101,7 @@ LOG = [
     ("archive.org djvu text", "Mosheim, Dell'istoria ecclesiastica antica e moderna (Italian, from Maclaine's English; 1769), 7 volumes on archive.org", "1769", "7 volumes", "all",
      "no 'quarta/quinta crociata'; Maclaine's tables not found in the volumes scanned"),
     ("archive.org djvu text", "Koch, Tableau des révolutions (1771), crusade passage re-read", "1771", "1", "pp. 64-65",
-     "'On en compte proprement sept de ces sortes d'expéditions, entreprises en Orient'; no source; first crusade dated 1095 (Clermont), as in Choiseul 1809 note 12"),
+     "'On en compte proprement sept de ces sortes d'expéditions, entreprises en Orient'; no source; first crusade 'entreprise en 1096' (page image p. 64; an earlier OCR reading of 1095 was wrong)"),
 ]
 
 wcols, works = read(DATA / "works.csv")
