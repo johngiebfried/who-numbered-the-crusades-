@@ -16,6 +16,7 @@ a{color:inherit}
 .vz-top .vz-home{font-family:var(--title);font-size:18px;color:var(--ink)}
 .vz-top nav{display:flex;gap:4px;flex-wrap:wrap}
 .vz-top nav a{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:15px;border:1px solid var(--line)}
+.vz-top nav a.vz-story{padding:0 12px;font-family:var(--title);font-size:15px;color:var(--rubric);border-color:var(--rubric)}
 .vz-top nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 main{max-width:1240px;margin:0 auto;padding:20px 20px 48px}
 h1{font:400 clamp(32px,4.6vw,50px)/1.05 var(--title);margin:8px 0 10px;letter-spacing:-.01em}

@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Numbered the Crusades? The story in texts</title>
+<meta name="claude:search" content="Scrolling illustrated history of how the crusades got their numbers, from a 1474 manuscript to Wikipedia: fourteen key texts in the short version and thirty-two in the long one, each with its own quotation, translation and a live diagram of how it numbers the expeditions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/common.css">
+<style>
+main.hist{max-width:1280px}
+.intro{max-width:760px;margin:6px 0 10px}
+.kick{font:italic 400 22px/1.3 var(--title);color:var(--rubric);margin:0 0 6px}
+.intro h1{font-size:clamp(38px,5.4vw,60px)}
+.intro .dek{font-size:18px;max-width:64ch}
+.mode{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:16px 0 4px}
+.mode .hint{font-size:14px;color:var(--muted)}
+.scrolly{display:grid;grid-template-columns:minmax(0,1fr);gap:0 36px;position:relative}
+@media(min-width:1000px){.scrolly{grid-template-columns:minmax(0,520px) minmax(0,1fr)}}
+/* sticky graphic */
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 6px;order:-1;margin:0 -20px;padding-left:20px;padding-right:20px}
+@media(min-width:1000px){.sticky{order:0;top:16px;align-self:start;border:1px solid var(--line);border-radius:14px;margin:0;padding:16px 18px 12px;background:var(--panel)}}
+.st-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.st-yr{font:400 34px/1 var(--title)}
+.st-ttl{font:400 20px/1.15 var(--title);flex:1 1 200px}
+@media(max-width:999px){.st-yr{font-size:24px}.st-ttl{font-size:16px}.st-head{margin:0 0 4px}}
+.ruler{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px;margin:2px 0 4px}
+.ruler .h{font-size:11.5px;line-height:1.12;color:var(--muted);text-align:center;align-self:end;padding-bottom:3px;hyphens:auto}
+.ruler .h b{display:block;font-weight:600;color:var(--ink)}
+.ruler .b{height:52px;border-radius:6px;display:grid;place-items:center;font:600 22px/1 var(--sans);background:var(--grid);color:var(--muted);transition:background .35s,color .35s,border-color .35s;border:2px solid transparent;position:relative}
+.ruler .b.n{background:var(--ink);color:var(--bg)}
+.ruler .b.m{background:var(--g-modern);color:#fff}
+.ruler .b.u{background:transparent;border:2px dashed var(--muted);color:var(--muted);font-size:13px;font-weight:400}
+.ruler .b.x{background:transparent;border:2px dotted var(--line)}
+.ruler .b.sm{font-size:15px}
+.ruler .mod{font-size:11px;color:var(--muted);text-align:center}
+@media(max-width:999px){.ruler .b{height:34px;font-size:16px}.ruler .b.sm{font-size:11.5px}.ruler .h{font-size:10.5px}.ruler .h span{display:none}.ruler .mod{display:none}}
+.status{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--muted);margin:4px 0 6px;min-height:1.4em}
+.status b{color:var(--ink);font-weight:600}
+.pips{display:inline-flex;gap:3px;vertical-align:middle;margin-right:4px}
+.pips i{width:10px;height:10px;border-radius:5px;background:var(--grid);border:1px solid var(--line)}
+.pips i.on{background:var(--g-modern);border-color:var(--g-modern)}
+.tl svg{display:block;width:100%;overflow:visible}
+.tl .era-band{fill:var(--grid)}
+.tl .era-band.alt{fill:transparent}
+.tl .era-lbl{font:italic 12.5px var(--title);fill:var(--muted)}
+.tl .era-lbl.on{fill:var(--rubric)}
+.tl .dens{fill:var(--g-none)}
+.tl .dot{stroke:var(--bg);stroke-width:2;cursor:pointer;transition:r .2s}
+.tl .dot.more{opacity:.9}
+.tl .act-ring{fill:none;stroke:var(--rubric);stroke-width:2}
+.tl .act-lbl{font:600 12.5px var(--sans);fill:var(--ink)}
+.idx{list-style:none;margin:8px 0 0;padding:6px 0 0;border-top:1px solid var(--line);overflow:auto;max-height:calc(100vh - 500px);min-height:120px;font-size:13px}
+.idx li{display:grid;grid-template-columns:3.2em minmax(0,1fr) 112px;gap:8px;align-items:center;padding:2px 6px;border-radius:6px;cursor:pointer}
+.idx li:hover{background:var(--grid)}
+.idx li.on{background:var(--hi)}
+.idx li[hidden]{display:none}
+.idx .y{color:var(--muted);font-variant-numeric:tabular-nums}
+.idx .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.idx .ms{display:grid;grid-template-columns:repeat(11,1fr);gap:1px}
+.idx .ms i{height:9px;border-radius:2px;background:transparent;border:1px solid var(--line)}
+.idx .ms i.n{background:var(--ink);border-color:var(--ink)}.idx .ms i.m{background:var(--g-modern);border-color:var(--g-modern)}.idx .ms i.u{border-style:dashed;border-color:var(--muted)}
+@media(max-width:999px){.idx{display:none}}
+.legend-line{font-size:12.5px;color:var(--muted);margin:6px 0 0;line-height:1.4}
+.legend-line i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin:0 3px 0 8px}
+@media(max-width:999px){.legend-line{display:none}}
+/* steps */
+.steps{padding:10px 0 30vh}
+.era{margin:34px 0 8px;padding-top:6px;border-top:3px solid var(--ink)}
+.era h2{font:400 32px/1.08 var(--title);margin:4px 0 4px}
+.era .span{font:italic 16px var(--title);color:var(--rubric)}
+.era p{color:var(--muted);margin:6px 0 0;font-size:16.5px}
+.step{margin:22px 0 0;padding:14px 16px 14px 18px;border-radius:12px;border:1px solid var(--line);border-left:4px solid var(--line);background:var(--bg);transition:border-color .25s,box-shadow .25s}
+.step.on{border-left-color:var(--rubric);box-shadow:0 4px 18px rgba(0,0,0,.07)}
+.step[hidden]{display:none}
+.step .top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.step .yr{font:400 30px/1 var(--title)}
+.tag{font-size:12px;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);border-radius:10px;padding:1px 8px;color:var(--muted)}
+.tag.t-turning{color:var(--rubric);border-color:var(--rubric)}
+.tag.t-seminal{color:var(--ink);border-color:var(--ink)}
+.tag.t-outlier{border-style:dashed}
+.tag.more{border:0;padding:0;text-transform:none;letter-spacing:0;font-style:italic}
+.step h3{font:400 25px/1.12 var(--title);margin:6px 0 2px}
+.step .who{font-size:14px;color:var(--muted);margin:0 0 8px}
+.step blockquote{margin:10px 0 4px;padding:2px 0 2px 12px;border-left:2px solid var(--rubric);font:italic 400 19px/1.35 var(--title)}
+.step .tr{margin:0 0 8px;font-size:15px;color:var(--muted)}
+.step .tr small{font-size:12px}
+.step p.b{margin:8px 0}
+.step figure{margin:8px 0}
+.step figure img{max-width:100%;max-height:220px;border-radius:6px;border:1px solid var(--line);display:block}
+.step figcaption{font-size:12px;color:var(--muted)}
+.step .links{font-size:14px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.step .links a{color:var(--rubric)}
+.step .mini{display:none}
+@media(max-width:999px){.step{scroll-margin-top:170px}}
+/* end */
+.next{margin:10px 0 0}
+.next h2{font:400 34px/1.1 var(--title);margin:0 0 6px}
+.next .lead{max-width:70ch;color:var(--muted);margin:0 0 16px}
+.paths{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:800px){.paths{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.path{border-top:3px solid var(--ink);padding-top:10px}
+.path h3{font:400 24px/1.1 var(--title);margin:0 0 4px}
+.path p{margin:0 0 8px;color:var(--muted);font-size:15px}
+.path ul{margin:0;padding:0;list-style:none}
+.path li{margin:6px 0}
+.path a{font-weight:600}
+.path li span{display:block;font-size:14px;color:var(--muted)}
+</style>
+</head><body>
+<main class="hist">
+<header class="intro">
+  <p class="kick">The story, in texts</p>
+  <h1>Who Numbered the Crusades?</h1>
+  <p class="dek">Nobody who went on a crusade called it the Fifth. The count most of us learned, <b>eight crusades with Frederick II sixth and Tunis last</b>, is first printed complete in a footnote of 1809 and entered French schools in 1823. Every piece of it is older. The combination is not, and it never won everywhere. Scroll through the texts that made the count, copied it, and broke it.</p>
+  <div class="mode">
+    <span class="seg" role="group" aria-label="Length">
+      <button id="m-core" aria-pressed="true">Short story · <span id="n-core">14</span> texts</button>
+      <button id="m-all" aria-pressed="false">Long story · <span id="n-all">32</span> texts</button>
+    </span>
+    <span class="hint">The boxes follow you down the page: they show how each text numbers the expeditions. <b style="color:var(--g-modern)">Blue</b> = the number in today’s usual count.</span>
+  </div>
+</header>
+
+<div class="scrolly">
+  <div class="steps" id="steps"></div>
+  <aside class="sticky" id="sticky" aria-label="How the current text numbers the crusades">
+    <div class="st-head"><span class="st-yr" id="st-yr"></span><span class="st-ttl" id="st-ttl"></span></div>
+    <div class="ruler" id="ruler"></div>
+    <div class="status" id="status"></div>
+    <div class="tl" id="tl"></div>
+    <ol class="idx" id="idx" aria-label="Texts in this story"></ol>
+    <p class="legend-line">Small numbers under the boxes: today’s usual number. Boxes: <i style="background:var(--g-modern)"></i>modern number <i style="background:var(--ink)"></i>other number <i style="border:2px dashed var(--muted);background:none"></i>told, not numbered <i style="border:2px dotted var(--line);background:none"></i>not there. Timeline: one dot per text here, coloured by counting scheme; grey bars = all <span id="n-works"></span> works in the record, per decade.</p>
+  </aside>
+</div>
+
+<section class="next" id="next">
+  <h2>Where to go next</h2>
+  <p class="lead">Each text above is one row in the record. The ten views below put all of them side by side, and every dot or row opens the same evidence card: claims, quotations, page images where we have them.</p>
+  <div class="paths">
+    <div class="path"><h3>Follow the argument</h3><p>The story above, with all the evidence.</p><ul>
+      <li><a href="assembly.html">Who assembled the eight?</a><span>When each piece of the modern count first appears, and when they meet.</span></li>
+      <li><a href="timeline.html">Five centuries of counting</a><span>Every work, by date and tradition.</span></li>
+      <li><a href="nations.html">National chains</a><span>France, Germany, Italy, Britain and the US, side by side.</span></li>
+      <li><a href="ladders.html">One title, many editions</a><span>Moréri, Britannica, Brockhaus, Cantù: how one book’s count changes.</span></li></ul></div>
+    <div class="path"><h3>Look something up</h3><p>You met “the Fifth Crusade” somewhere. Which one?</p><ul>
+      <li><a href="decoder.html">What does “the Fifth” mean?</a><span>Pick a number and a date; see what it meant then.</span></li>
+      <li><a href="builder.html">Count them yourself</a><span>Choose your expeditions and see who counted like you.</span></li>
+      <li><a href="explorer.html">The ledger</a><span>Every work and claim, searchable, with sources.</span></li></ul></div>
+    <div class="path"><h3>Look closer</h3><p>Patterns in the record as a whole.</p><ul>
+      <li><a href="genome.html">Many ways to make eight</a><span>Every distinct complete scheme, as a barcode.</span></li>
+      <li><a href="network.html">Who copied whom</a><span>Copying and citation, and how often they agree.</span></li>
+      <li><a href="map.html">Where the counts were printed</a><span>The schemes city by city, decade by decade.</span></li></ul></div>
+  </div>
+  <p class="note">Quotations are verbatim from the record (long s printed as s; “…” marks cuts). Translations are ours. Blurbs summarize the project’s findings as of December 2026 and will change as the record grows; “earliest” always means earliest found so far. <a href="index.html">All ten views and how the site fits together</a>.</p>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>window.d3 || document.write('<script src="lib/d3.min.js"><\/script>')</script>
+<script src="data/viz-data.js"></script>
+<script src="data/history.js"></script>
+<script src="lib/common.js"></script>
+<script>
+(function () {
+  const { byId, W, G, gcol, esc, ordOf, tip, EVIDENCE } = VZ;
+  VZ.top('history.html');
+  const H = window.HISTORY;
+  const ERA = Object.fromEntries(H.eras.map(e => [e.id, e]));
+  const items = H.items.map(it => ({ ...it, w: byId.get(it.id) })).filter(it => {
+    if (!it.w) console.warn('history: missing work', it.id);
+    return it.w;
+  });
+  document.getElementById('n-core').textContent = items.filter(i => i.tier === 'core').length;
+  document.getElementById('n-all').textContent = items.length;
+  document.getElementById('n-works').textContent = W.length;
+
+  // ---- ruler columns
+  const COLS = [
+    ['E1', '1st', '1096', 1], ['E2', '2nd', '1147', 2], ['E3', '3rd', '1189', 3],
+    ['H6', 'Henry VI', '1197', null], ['C', 'Constan&shy;tinople', '1202', 4], ['D', 'Damietta', '1217', 5],
+    ['F', 'Frederick II', '1228', 6], ['B', 'Barons’', '1239', null], ['L1', 'Louis IX, Egypt', '1248', 7],
+    ['L2', 'Tunis', '1270', 8], ['E', 'Edward', '1271', null],
+  ];
+  const SHORT = { E1: '1st', E2: '2nd', E3: '3rd', H6: 'Hen VI', C: 'Cpl', D: 'Dam', F: 'Fr II', B: 'Bar', L1: 'Egypt', L2: 'Tunis', E: 'Edw' };
+  const ruler = document.getElementById('ruler');
+  const narrow = () => innerWidth < 1000;
+  function drawRulerHead() {
+    const compact = narrow() || ruler.clientWidth < 620;
+    ruler.innerHTML = COLS.map(([k, n, y]) => `<div class="h">${narrow() ? SHORT[k] : compact ? `<b>${SHORT[k]}</b><span>${y}</span>` : `<b>${n}</b><span>${y}</span>`}</div>`).join('')
+      + COLS.map(([k]) => `<div class="b x" data-k="${k}"></div>`).join('')
+      + COLS.map(([, , , m]) => `<div class="mod">${m ? (compact ? m : 'today ' + m) : '—'}</div>`).join('');
+  }
+  drawRulerHead();
+  addEventListener('resize', () => { const a = active; drawRulerHead(); drawTL(); if (a) setActive(a, true); });
+
+  function boxState(w, k, mod) {
+    const m = ordOf(w);
+    if (m[k]) {
+      const v = [...new Set(m[k])].sort((a, b) => a - b);
+      return { cls: 'n' + (v.length === 1 && v[0] === mod ? ' m' : '') + (v.length > 1 ? ' sm' : ''), txt: v.join('/'), title: `numbered ${v.join(' and ')}` };
+    }
+    if ((w.unnum || []).includes(k)) return { cls: 'u', txt: narrow() ? '–' : 'told', title: 'told, not numbered' };
+    return { cls: 'x', txt: '', title: (w.absent || []).includes(k) ? 'explicitly left out' : 'not in this text' };
+  }
+  const MOD = { E1: 1, E2: 2, E3: 3, C: 4, D: 5, F: 6, L1: 7, L2: 8 };
+  const NUMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen'];
+  const ORDW = { 1: 'first', 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth', 10: 'tenth', 13: 'thirteenth' };
+  function setRuler(it) {
+    const w = it.w;
+    for (const [k, , , mod] of COLS) {
+      const el = ruler.querySelector(`.b[data-k="${k}"]`);
+      const s = boxState(w, k, mod);
+      el.className = 'b ' + s.cls; el.textContent = s.txt; el.title = `${k}: ${s.title}`;
+      el.setAttribute('aria-label', `${k}: ${s.title}`);
+    }
+    const m = ordOf(w);
+    const hits = Object.entries(MOD).filter(([k, n]) => m[k] && m[k].length === 1 && m[k][0] === n).length;
+    const maxOrd = Math.max(0, ...Object.keys(w.slots).filter(o => /^\d+$/.test(o)).map(Number));
+    const bits = [`<span><span class="pips">${Object.keys(MOD).map((k, i) => `<i class="${i < hits ? 'on' : ''}"></i>`).join('')}</span><b>${hits} of 8</b> modern numbers</span>`];
+    if (w.total) bits.push(`<span>Says: <b>${NUMW[w.total] || w.total} crusades</b></span>`);
+    else if (w.last) bits.push(`<span>Calls the <b>${ORDW[w.last] || w.last + 'th'}</b> the last</span>`);
+    else if (maxOrd) bits.push(`<span>Highest number: <b>${ORDW[maxOrd] || maxOrd}</b></span>`);
+    if (!Object.keys(w.slots).length && w.total) bits.push('<span>No list given</span>');
+    document.getElementById('status').innerHTML = bits.join('');
+    document.getElementById('st-yr').textContent = w.year;
+    document.getElementById('st-ttl').textContent = it.name + ' · ' + it.head.replace(/[“”]/g, '');
+  }
+
+  // ---- steps
+  const steps = document.getElementById('steps');
+  let html = '', lastEra = null;
+  for (const it of items) {
+    if (it.era !== lastEra) {
+      const e = ERA[it.era];
+      html += `<section class="era" data-era="${e.id}"><span class="span">${e.span[0] === 1450 ? 'c. 1470' : e.span[0]}–${e.span[1] === 2030 ? 'today' : e.span[1]}</span><h2>${esc(e.title)}</h2><p>${esc(e.intro)}</p></section>`;
+      lastEra = it.era;
+    }
+    const w = it.w, ev = EVIDENCE[it.id] || [];
+    const tagc = 't-' + it.tag.split(' ')[0].toLowerCase();
+    html += `<article class="step" id="s-${esc(it.id)}" data-id="${esc(it.id)}" data-tier="${it.tier}" data-era="${it.era}">
+      <div class="top"><span class="yr">${esc(w.yl && /^c\./.test(w.yl) ? w.yl.replace(/-(\d\d)$/, '–$1') : w.year)}</span><span class="tag ${tagc}">${esc(it.tag)}</span>${it.tier === 'more' ? '<span class="tag more">long story</span>' : ''}</div>
+      <h3>${esc(it.head)}</h3>
+      <div class="who">${esc(it.who)}</div>
+      <blockquote lang="${it.lang}">${esc(it.quote)}</blockquote>
+      ${it.tr ? `<p class="tr">${esc(it.tr)} <small>(our translation)</small></p>` : ''}
+      ${it.qsrc ? `<p class="tr"><small>Quoted from ${esc(it.qsrc)}.</small></p>` : ''}
+      <p class="b">${esc(it.blurb)}</p>
+      ${ev.length ? `<figure><a href="${ev[ev.length > 1 ? 1 : 0][0]}" target="_blank" rel="noopener"><img loading="lazy" src="${ev[ev.length > 1 ? 1 : 0][0]}" alt="${esc(ev[ev.length > 1 ? 1 : 0][1])}"></a><figcaption>Page image: ${esc(ev[ev.length > 1 ? 1 : 0][1])}</figcaption></figure>` : ''}
+      <p class="links"><a href="explorer.html#${encodeURIComponent(it.id)}">Claims and source in the ledger</a>${(it.see || []).filter(s => s[0] !== 'explorer.html').map(s => `<a href="${s[0]}">${esc(s[1])}</a>`).join('')}${w.url ? `<a href="${esc(w.url.split(' ; ')[0].trim())}" target="_blank" rel="noopener">Read it where we read it</a>` : ''}</p>
+    </article>`;
+  }
+  steps.innerHTML = html;
+  const idx = document.getElementById('idx');
+  idx.innerHTML = items.map(it => `<li data-id="${esc(it.id)}" data-tier="${it.tier}" title="${esc(it.head)}"><span class="y">${it.w.year}</span><span class="t">${esc(it.name)}</span><span class="ms">${COLS.map(([k, , , mod]) => {const c = boxState(it.w, k, mod).cls.split(' '); return `<i class="${c[0]}${c.includes('m') ? ' m' : ''}"></i>`; }).join('')}</span></li>`).join('');
+  idx.addEventListener('click', ev => { const li = ev.target.closest('li'); if (li) document.getElementById('s-' + li.dataset.id).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); });
+
+  // ---- timeline
+  const tlEl = document.getElementById('tl');
+  const X0 = 1450, X1 = 2030;
+  let x, dotSel, ringSel, lblSel, eraLbl;
+  const dec = d3.rollup(W.filter(w => w.year >= X0 && w.year < X1), v => v.length, w => Math.floor(w.year / 10) * 10);
+  function drawTL() {
+    const Wd = tlEl.clientWidth || 300;
+    const small = narrow();
+    const Ht = small ? 68 : 160;
+    const m = { l: 4, r: 4, t: small ? 4 : 32, b: 18 };
+    x = d3.scaleLinear([X0, X1], [m.l, Wd - m.r]);
+    tlEl.innerHTML = '';
+    const svg = d3.select(tlEl).append('svg').attr('viewBox', `0 0 ${Wd} ${Ht}`).attr('height', Ht).attr('role', 'img').attr('aria-label', 'Timeline of the selected texts, 1450 to today');
+    // era bands
+    svg.selectAll('rect.era-band').data(H.eras).join('rect').attr('class', (d, i) => 'era-band' + (i % 2 ? ' alt' : ''))
+      .attr('x', d => x(Math.max(X0, d.span[0]))).attr('width', d => x(Math.min(X1, d.span[1])) - x(Math.max(X0, d.span[0])))
+      .attr('y', m.t).attr('height', Ht - m.t - m.b);
+    if (!small) {
+      eraLbl = svg.selectAll('text.era-lbl').data(H.eras).join('text').attr('class', 'era-lbl')
+        .attr('x', d => (x(d.span[0]) + x(Math.min(X1, d.span[1]))) / 2).attr('y', (d, i) => i % 2 ? 26 : 12).attr('text-anchor', 'middle')
+        .text(d => d.short);
+    } else eraLbl = null;
+    // density of the whole record
+    const maxD = d3.max([...dec.values()]);
+    const dh = small ? 12 : 40;
+    const yb = Ht - m.b;
+    svg.append('g').selectAll('rect').data([...dec]).join('rect').attr('class', 'dens')
+      .attr('x', d => x(d[0]) + .5).attr('width', d => Math.max(1, x(d[0] + 10) - x(d[0]) - 1))
+      .attr('y', d => yb - dh * d[1] / maxD).attr('height', d => dh * d[1] / maxD);
+    // axis
+    const ax = d3.axisBottom(x).tickValues(small ? [1500, 1600, 1700, 1800, 1900, 2000] : d3.range(1500, 2001, 50)).tickFormat(d3.format('d')).tickSizeOuter(0).tickSize(3);
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${yb})`).call(ax).call(g => g.select('.domain').remove());
+    // dots, packed so near-simultaneous texts do not overlap
+    const vis = items.filter(it => mode === 'all' || it.tier === 'core');
+    const r = small ? 4 : 7, gap = 2 * r + 2;
+    const rows = [];
+    const midY = small ? m.t + 7 : m.t + 22;
+    for (const it of vis.slice().sort((a, b) => a.w.year - b.w.year)) {
+      const px = x(it.w.year); let row = 0;
+      while (rows[row] != null && px - rows[row] < gap) row++;
+      rows[row] = px; it._x = px; it._y = midY + Math.min(row, small ? 3 : 4) * (small ? gap - 2 : gap);
+    }
+    ringSel = svg.append('circle').attr('class', 'act-ring').attr('r', r + 4).style('opacity', 0);
+    dotSel = svg.append('g').selectAll('circle').data(vis).join('circle')
+      .attr('class', d => 'dot' + (d.tier === 'more' ? ' more' : '')).attr('r', d => d.tier === 'core' ? r : r - 1.5)
+      .attr('cx', d => d._x).attr('cy', d => d._y).attr('fill', d => gcol(d.w.group))
+      .on('mousemove', (ev, d) => tip.show(ev, `<b>${esc(d.w.year)} · ${esc(d.head)}</b><br><span class="m">${esc(d.who)}</span><br><span class="m">${esc(G[d.w.group].label)}</span>`))
+      .on('mouseleave', tip.hide)
+      .on('click', (ev, d) => { tip.hide(); document.getElementById('s-' + d.id).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); });
+    lblSel = small ? null : svg.append('text').attr('class', 'act-lbl').attr('text-anchor', 'middle');
+  }
+
+  // ---- mode + active step
+  let mode = /long/.test(location.hash) ? 'all' : 'core';
+  let active = null;
+  function setActive(it, force) {
+    if (!it || (active === it && !force)) return;
+    active = it;
+    steps.querySelectorAll('.step.on').forEach(e => e.classList.remove('on'));
+    document.getElementById('s-' + it.id).classList.add('on');
+    setRuler(it);
+    idx.querySelectorAll('li.on').forEach(e => e.classList.remove('on'));
+    const li = idx.querySelector(`li[data-id="${CSS.escape(it.id)}"]`);
+    if (li) { li.classList.add('on'); const r = li.getBoundingClientRect(), R = idx.getBoundingClientRect(); if (r.top < R.top || r.bottom > R.bottom) idx.scrollTop += r.top - R.top - R.height / 2; }
+    if (dotSel) {
+      ringSel.attr('cx', it._x).attr('cy', it._y).style('opacity', 1);
+      if (lblSel) {
+        const Wd = tlEl.clientWidth;
+        const lx = Math.max(60, Math.min(Wd - 60, it._x));
+        lblSel.attr('x', lx).attr('y', Math.max(...items.filter(d => d._y != null && (mode === 'all' || d.tier === 'core')).map(d => d._y)) + 22).text(`${it.w.year} · ${it.name}`);
+      }
+      dotSel.attr('stroke', d => d === it ? 'var(--rubric)' : null);
+      if (eraLbl) eraLbl.classed('on', d => d.id === it.era);
+    }
+  }
+  function applyMode() {
+    document.getElementById('m-core').setAttribute('aria-pressed', mode === 'core');
+    document.getElementById('m-all').setAttribute('aria-pressed', mode === 'all');
+    steps.querySelectorAll('.step').forEach(e => { e.hidden = mode === 'core' && e.dataset.tier === 'more'; });
+    idx.querySelectorAll('li').forEach(e => { e.hidden = mode === 'core' && e.dataset.tier === 'more'; });
+    drawTL();
+    const vis = items.filter(it => mode === 'all' || it.tier === 'core');
+    setActive(active && vis.includes(active) ? active : vis[0], true);
+  }
+  function setMode(m) {
+    mode = m; history.replaceState(null, '', m === 'all' ? '#long' : location.pathname + location.search);
+    const anchor = active; applyMode();
+    if (anchor && !document.getElementById('s-' + anchor.id).hidden && document.getElementById('s-' + anchor.id).getBoundingClientRect().top < 0) document.getElementById('s-' + anchor.id).scrollIntoView({ block: 'center' });
+  }
+  document.getElementById('m-core').onclick = () => setMode('core');
+  document.getElementById('m-all').onclick = () => setMode('all');
+
+  // the active step is the visible one that crosses the reading line
+  function pick() {
+    const sb = document.getElementById('sticky').getBoundingClientRect().bottom;
+    const line = narrow() ? sb + (innerHeight - sb) * 0.35 : innerHeight * 0.45;
+    let best = null, bd = Infinity;
+    for (const el of steps.querySelectorAll('.step:not([hidden])')) {
+      const r = el.getBoundingClientRect();
+      const d = r.top <= line && r.bottom >= line ? 0 : Math.min(Math.abs(r.top - line), Math.abs(r.bottom - line));
+      if (d < bd) { bd = d; best = el; }
+    }
+    if (best) setActive(items.find(i => i.id === best.dataset.id));
+  }
+  let raf = 0;
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; pick(); }); }, { passive: true });
+  applyMode();
+  pick();
+})();
+</script>
+</body></html>

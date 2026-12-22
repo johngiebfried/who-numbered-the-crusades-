@@ -2,6 +2,8 @@
 
 Ten working demos of the views the finished site could offer, plus an overview page (`index.html`) with a rationale for each. They run on the project's real data. Open `index.html` in a browser, from disk or from GitHub Pages; there is no build step.
 
+**Start here: `history.html`** (added 16 December 2026). A scrolling history of crusade numbering from Mamerot (1474) to Wikipedia: a short story of 14 texts and a long one of 32, grouped in six eras. Each text has its own words (verbatim from the record), a translation, a short account and links into the views below. A sticky row of boxes shows how the current text numbers each expedition (blue = today's usual number), over a timeline of the whole record. The texts, eras, quotations and blurbs are hand-written in `data/history.js`, keyed by `work_id`; slots and links come from `viz-data.js`. Edit the blurbs there when findings change.
+
 | # | Page | Question it answers | Form |
 |---|---|---|---|
 | 1 | `timeline.html` | What is in the record, and how did counts change over five centuries? | Beeswarm by tradition, coloured by counting scheme, story beats marked |
@@ -18,6 +20,7 @@ Ten working demos of the views the finished site could offer, plus an overview p
 ## Files
 
 - `data/viz-data.js`: all the data the pages use, written by `scripts/build_viz_data.py` from `data/`. Do not edit by hand.
+- `data/history.js`: the curated texts for `history.html` (hand-written; not generated).
 - `data/geo.js`: land outlines (Natural Earth 1:50m via world-atlas 2.0.2, public domain), clipped to Europe and North America.
 - `lib/d3.min.js` (D3 7.9.0, ISC licence), `lib/common.js` (shared helpers: colours, tooltip, evidence card, navigation), `lib/common.css`.
 - `evidence/`: a few page images (Choiseul-Daillecourt 1809, Desmichels 1823, Anquetil 1805, BnF fr. 5594), reduced from `/mnt/project-files/evidence/`. Sources: Google Books and Gallica (BnF) scans of public-domain editions.
@@ -30,7 +33,7 @@ Ten working demos of the views the finished site could offer, plus an overview p
 python3 scripts/build_viz_data.py            # reads ./data, writes site/viz/data/viz-data.js
 ```
 
-The committed `viz-data.js` was built from main after PRs 19–22 were merged (15 Dec 2026): 813 works, 2,397 claims. Rerun the script whenever data/ changes and commit the result.
+The committed `viz-data.js` is rebuilt when `data/` changes; the works and claims totals are in its `meta`. Rerun the script whenever data/ changes and commit the result.
 
 ## Display rules (all in `scripts/build_viz_data.py`)
 

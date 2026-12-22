@@ -40,6 +40,10 @@ table.cov{border-collapse:collapse;font-size:14px;min-width:720px;width:100%}
 .notes{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 28px}
 @media(min-width:800px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .notes h3{font:400 22px/1.15 var(--title);margin:0 0 4px}.notes p,.notes li{font-size:15px}
+.start{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center;margin:44px 0 0;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+@media(min-width:800px){.start{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.start img{display:block;width:100%;border-radius:10px;border:1px solid var(--line)}
+.start a.open{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:8px;background:var(--rubric);color:#fff;text-decoration:none;font-weight:600}
 footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 </style>
 </head><body>
@@ -55,10 +59,20 @@ footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-si
   <div class="frame"><iframe src="assembly.html?embed=1" title="Who assembled the eight? (live demo)" loading="eager"></iframe><div class="cap">Demo 2 of 10, embedded as it would be in the article page.</div></div>
 </section>
 
+<section class="start">
+  <a class="start-img" href="history.html"><img src="thumbs/history.jpg" alt="Screenshot of the scrolling history: a text card on the left, and on the right the boxes showing how that text numbers each expedition, above a timeline"></a>
+  <div>
+    <p class="kick">Start here</p>
+    <h2 class="sec" style="margin-top:0">The story, in texts</h2>
+    <p class="lead">A scrolling history from a 1474 manuscript to Wikipedia. Fourteen texts in the short version, thirty-two in the long one, each with its own words, a translation and a short account of what it did to the count. As you scroll, a row of boxes shows how the current text numbers each expedition and turns blue where it matches today’s count. It ends by sending the reader into the ten views below.</p>
+    <a class="open" href="history.html">Read the story</a>
+  </div>
+</section>
+
 <h2 class="sec">How the site fits together</h2>
 <p class="lead">Three ways in, for three kinds of visitor. Every view shares one colour code for counting schemes and one evidence card, so a reader who clicks a dot anywhere lands on the same claims, quotations and page images.</p>
 <div class="paths">
-  <div class="path"><h3>Read the story</h3><p>For the general reader and the article. A scroll essay that stops at each beat and uses these views as its figures.</p><ol><li><a href="timeline.html">Five centuries of counting</a></li><li><a href="assembly.html">Who assembled the eight?</a></li><li><a href="nations.html">National chains</a></li><li><a href="ladders.html">One title, many editions</a></li></ol></div>
+  <div class="path"><h3>Read the story</h3><p>For the general reader and the article. <a href="history.html">The story, in texts</a> is the way in; these four views are its figures.</p><ol><li><a href="timeline.html">Five centuries of counting</a></li><li><a href="assembly.html">Who assembled the eight?</a></li><li><a href="nations.html">National chains</a></li><li><a href="ladders.html">One title, many editions</a></li></ol></div>
   <div class="path"><h3>Look something up</h3><p>For students, teachers, translators, Wikipedia editors: a question in, an answer with its evidence out.</p><ol start="5"><li><a href="decoder.html">What does “the Fifth” mean?</a></li><li><a href="builder.html">Count them yourself</a></li><li><a href="explorer.html">The ledger</a></li></ol></div>
   <div class="path"><h3>Look closer</h3><p>For scholars and DH reviewers: the patterns behind the argument (frame and fill, transmission, geography).</p><ol start="8"><li><a href="genome.html">Many ways to make eight</a></li><li><a href="network.html">Who copied whom</a></li><li><a href="map.html">Where the counts were printed</a></li></ol></div>
 </div>
@@ -73,12 +87,12 @@ footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-si
 
 <h2 class="sec">Notes and next steps</h2>
 <div class="notes">
-  <div><h3>What I'd build first</h3><ol><li><b>For the article:</b> Who assembled the eight (thesis), the decoder's ordinal grid (slot ambiguity), Many ways to make eight (frame and fill) and Who copied whom (transmission). All four export to static figures.</li><li><b>For the site launch:</b> the timeline as the front door, the decoder and the ledger as tools, the builder for classrooms.</li><li><b>Later:</b> map and edition ladders, once imprints and series are filled in.</li></ol></div>
+  <div><h3>What I'd build first</h3><ol><li><b>For the article:</b> Who assembled the eight (thesis), the decoder's ordinal grid (slot ambiguity), Many ways to make eight (frame and fill) and Who copied whom (transmission). All four export to static figures.</li><li><b>For the site launch:</b> the scrolling story as the front door, with the timeline behind it, the decoder and the ledger as tools, the builder for classrooms.</li><li><b>Later:</b> map and edition ladders, once imprints and series are filled in.</li></ol></div>
   <div><h3>About the data in these demos</h3><ul><li id="built"></li><li>"No full count" (about half the works) means a total only, a partial reading, or no ordinals past the Third. Those works are hollow or hidden, never guessed.</li><li>Display families fold the codebook's 18 scheme codes into nine colours; the folding lives in <code>scripts/build_viz_data.py</code>.</li><li>Rows whose main count is C 4, L1 5, L2 6 join the sixes for display (Hénault, Pasquier, Anquetil 1805); the codebook still has them as <code>other</code>.</li></ul></div>
   <div><h3>How it's built</h3><p>Static HTML, one page per view, D3 7.9 shipped with the site, no build step. One script turns the CSVs into a single data file (about 900 KB), so the pages open from GitHub Pages or straight from disk. Every page has a light and a dark theme, keyboard focus, and hover plus click on every mark.</p></div>
   <div><h3>Known rough edges</h3><ul><li>The map places 583 of 813 works; the rest have no imprint recorded.</li><li>The ledger has no claim-level view yet, and the network uses only the 196 recorded links.</li><li>Labels can still collide on narrow phones in the timeline and network.</li></ul></div>
 </div>
-<footer>Data CC BY 4.0, code MIT. Page images: Gallica (BnF) and Google Books scans of public-domain editions, shown for verification. Built 15 December 2026.</footer>
+<footer>Data CC BY 4.0, code MIT. Page images: Gallica (BnF) and Google Books scans of public-domain editions, shown for verification. Built 15 December 2026; the story page added 16 December.</footer>
 </main>
 <script src="data/viz-data.js"></script>
 <script>
