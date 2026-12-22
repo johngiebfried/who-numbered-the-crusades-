@@ -35,3 +35,27 @@ en1880,English,1880,1880-01-01,1889-12-31,1613,2026-12-20,77,36,12,9,0,8,2,10,3,
 en1890,English,1890,1890-01-01,1899-12-31,2568,2026-12-21,390,160,78,17,27,66,18,24,4,0,0,"gap fill 2026-12-21: continued in hash order past the old stop rule until 4 kept or the universe was exhausted (4 kept); 25 fetch errors not retried, counted under no_text"
 en1900,English,1900,1900-01-01,1909-12-31,3545,2026-12-20,89,29,13,7,2,13,15,10,1,0,0,stop rule: 10 pre-screened
 en1910,English,1910,1910-01-01,1914-12-31,1450,2026-12-20,64,27,10,6,1,9,1,10,1,0,0,stop rule: 10 pre-screened
+it1800,Italian,1800,1800-01-01,1809-12-31,46,2026-12-21,46,30,0,0,0,7,7,2,0,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1810,Italian,1810,1810-01-01,1819-12-31,27,2026-12-21,27,15,0,0,0,6,5,1,1,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1820,Italian,1820,1820-01-01,1829-12-31,231,2026-12-21,150,105,0,0,0,18,23,4,2,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py)
+it1830,Italian,1830,1830-01-01,1839-12-31,370,2026-12-21,150,94,0,0,0,18,33,5,1,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py)
+it1840,Italian,1840,1840-01-01,1849-12-31,337,2026-12-21,102,38,0,0,0,10,44,10,3,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py)
+it1850,Italian,1850,1850-01-01,1859-12-31,230,2026-12-21,77,42,0,0,0,9,16,10,0,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py)
+it1860,Italian,1860,1860-01-01,1869-12-31,198,2026-12-21,43,23,0,0,0,3,7,10,1,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py)
+it1870,Italian,1870,1870-01-01,1879-12-31,94,2026-12-21,94,50,0,0,0,19,17,8,2,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1880,Italian,1880,1880-01-01,1889-12-31,144,2026-12-21,144,73,0,0,0,13,52,6,0,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1890,Italian,1890,1890-01-01,1899-12-31,62,2026-12-21,62,43,0,0,0,10,4,5,1,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1900,Italian,1900,1900-01-01,1909-12-31,49,2026-12-21,49,40,0,0,0,3,2,4,0,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+it1910,Italian,1910,1910-01-01,1914-12-31,25,2026-12-21,25,14,0,0,0,5,2,4,0,0,0,stop rule: universe exhausted; container run (scripts/strand_k_draw.py)
+us1800,English (US),1800,1800-01-01,1809-12-31,599,2026-12-21,150,105,22,15,0,6,0,2,2,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1810,English (US),1810,1810-01-01,1819-12-31,631,2026-12-21,150,115,25,2,1,3,1,3,2,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1820,English (US),1820,1820-01-01,1829-12-31,837,2026-12-21,150,112,18,4,1,13,0,2,0,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1830,English (US),1830,1830-01-01,1839-12-31,742,2026-12-21,150,97,34,7,2,1,2,7,4,0,1,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1840,English (US),1840,1840-01-01,1849-12-31,1326,2026-12-21,150,101,25,5,1,9,1,8,3,0,0,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1850,English (US),1850,1850-01-01,1859-12-31,1580,2026-12-21,150,96,26,7,4,8,0,9,4,0,1,stop rule: 150 examined; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1860,English (US),1860,1860-01-01,1869-12-31,1319,2026-12-21,99,52,24,5,0,5,3,10,3,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1870,English (US),1870,1870-01-01,1879-12-31,1524,2026-12-21,72,29,22,7,0,4,0,10,4,0,3,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints
+us1880,English (US),1880,1880-01-01,1889-12-31,1613,2026-12-21,91,43,21,11,1,5,0,10,4,0,2,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints; 1 fetch errors counted under no_text
+us1890,English (US),1890,1890-01-01,1899-12-31,2568,2026-12-21,134,44,42,7,3,9,19,10,4,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints; 2 fetch errors counted under no_text
+us1900,English (US),1900,1900-01-01,1909-12-31,3545,2026-12-21,94,31,29,7,3,3,11,10,4,0,0,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints; 1 fetch errors counted under no_text
+us1910,English (US),1910,1910-01-01,1914-12-31,1451,2026-12-21,126,51,40,9,3,10,3,10,4,0,2,stop rule: 10 pre-screened; container run (scripts/strand_k_draw.py); US cell: not_british column counts non-US imprints; 2 fetch errors counted under no_text
