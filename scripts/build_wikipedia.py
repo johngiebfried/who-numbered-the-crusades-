@@ -588,6 +588,36 @@ def main():
                     "stated": r["stated_count"],
                     "revid": r["revision_id"], "url": r["url"], "note": r["notes"],
                 } for r in pts]})
+    # navigation boxes of the nine further languages (second pass, navbox_new_languages.csv); added 21 Dec 2026
+    NEW_NAME = {"pt": "Portuguese", "tr": "Turkish", "ru": "Russian", "pl": "Polish", "cs": "Czech",
+                "sv": "Swedish", "hu": "Hungarian", "da": "Danish", "no": "Norwegian"}
+    nb = list(csv.DictReader(open(os.path.join(OUT, "navbox_new_languages.csv"), encoding="utf-8")))
+    for lang in NEW_NAME:
+        pts = [r for r in nb if r["language"] == lang]
+        if not pts:
+            continue
+        points = []
+        for r in sorted(pts, key=lambda r: r["sample_year"]):
+            ord_map = {}
+            for code, ords in parse_linked(r["linked_codes"]).items():
+                for n in ords:
+                    ord_map.setdefault(n, code)
+            covered = set(n for n in ord_map if n <= 9)
+            highest = max(covered) if covered else 0
+            if covered >= set(range(1, 10)):
+                family = "nine"
+            elif covered >= set(range(1, 9)) and highest == 8:
+                family = "eight"
+            else:
+                family = "partial"
+            points.append({
+                "date": f"{r['sample_year']}-07-01", "family": family, "highest": highest,
+                "shorthand": ", ".join(f"{ord_map[n]} {n}" for n in sorted(covered)),
+                "barons": "B" in parse_linked(r["linked_codes"]),
+                "stated": "", "revid": r["revision_id"], "url": url(lang, r["revision_id"]),
+                "note": f"Navigation box revision of {r['revision_date']} (second pass, links only)."})
+        lanes.append({"language": lang, "language_name": NEW_NAME[lang], "page": "navbox",
+                      "title": pts[0]["template"], "points": points})
     barons = {c["language"]: c["first_article_utc"][:10] for c in creation if c["article_code"] == "B"}
     events = [{"date": k[0], "language": k[1], "page": k[2], "change": k[5]} for k in KEY_EDITS]
     statements = [{"language": s[0], "page": s[1], "from": s[2], "to": s[3], "count": s[5],

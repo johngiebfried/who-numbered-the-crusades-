@@ -2391,7 +2391,7 @@ c04504,sg-1805-anquetil-histoire-de-france,main,C,ordinal,4,,,,Quatrième croisa
 c04505,sg-1805-anquetil-histoire-de-france,main,L1,ordinal,5,,,,Cinquième croisade. 1248,"t. II p. 243 (margin) and table p. 485, page images",claim,full_text,2026-12-15,Claude,
 c04506,sg-1805-anquetil-histoire-de-france,main,L2,ordinal,6,last,,,"dans la seconde croisade de Saint Louis, la sixième et la dernière de toutes","t. II p. 300 (text and margin 'Sixième croisade'; table p. 486 '1269. Sixième croisade, 300'), page images",claim,full_text,2026-12-15,Claude,
 c06124,sb-1823-desmichels-tableau-chronologique,main,E1,ordinal,1,,,,Première croisade. [1096-1100],p. 62 (page image),claim,full_text,2026-12-15,Claude,
-c06125,sf-1474-mamerot-passages-fr5594,main,E2,ordinal,3,,,,La tierce grant croisee qui fut faicte par Conrad empereur,"table of rubrics, ch. xliii (Gallica f13, page image)",claim,contents,2026-12-15,Claude,
+c06125,sf-1474-mamerot-passages-fr5594,main,E2,ordinal,3,,,,La tierce grant croisee qui fut faicte par Conrad empereur,"table of rubrics, ch. xliii (Gallica f13, page image); body rubric, ch. xliii (view f288, page image)",claim,contents,2026-12-21,Claude,
 c06126,sf-1474-mamerot-passages-fr5594,main,F,unnumbered,,,,,Du passaige fait oultremer par le desloyal empereur Frederic estant excommunié,"table of rubrics, ch. lxx (page image)",claim,contents,2026-12-15,Claude,
 c06127,sf-1474-mamerot-passages-fr5594,main,B,unnumbered,,,,,Autre croisee faicte en France dont Thiebault conte de Champaigne et Roy de Navarre fut chief,"table of rubrics, ch. lxxi (page image)",claim,contents,2026-12-15,Claude,
 c06128,sf-1474-mamerot-passages-fr5594,main,L1,unnumbered,,,,,[Louis IX] la premiere fois,"table of rubrics, ch. lxxiii (page image)",claim,contents,2026-12-15,Claude,"person-relative ('the first time'), not a crusade ordinal"
@@ -2861,3 +2861,241 @@ c09856,sc-1822-france-chretienne-michaud-review,main,L2,ordinal,8,,,,"la septiè
 c09857,sc-1823-mois-litteraire-michaud-review,main,D,ordinal,6,,,,Ce fut en Égypte que se porta l'armée chrétienne à l'époque de la sixième croisade,p. 285 (view f27),claim,full_text,2026-12-22,Claude,
 c09858,sc-1823-mois-litteraire-michaud-review,main,L1,ordinal,7,,,,La septième croisade va nous offrir un spectacle aussi imposant que douloureux,p. 288 (view f30),claim,full_text,2026-12-22,Claude,
 c09859,sc-1823-mois-litteraire-michaud-review,main,L2,ordinal,8,,,,"Si, dans la huitième croisade, qui ravit au monde ce grand et excellent monarque",p. 290 (view f32),claim,full_text,2026-12-22,Claude,
+c09801,sf-1474-mamerot-passages-fr5594,main,R0002,ordinal,2,,,"crusade of 1101 (William IX of Aquitaine, Hugh of Vermandois, Burgundy, Stephen of Blois)",Le premier passaige fait par les françois apres la conqueste de Jhrlm. et la seconde grant Croisee. en la quelle furent: Le duc daquitaine ...,"body rubric, ch. xxxvi (Gallica view f224, page image)",claim,contents,2026-12-21,Claude,
+c09802,sf-1474-mamerot-passages-fr5594,alt,E1,ordinal,2,,,,Et ainsi fine le passaige dit de Godefroy second des grans passaiges doultre mer fais par lespeciale conduicte et esmeute des francois,"explicit before ch. xxxvi (Gallica view f224, page image)",claim,contents,2026-12-21,Claude,"count of the French 'grans passaiges', with Charlemagne's legendary passage (chs. i-iiii) first; not a crusade count"
+c09803,sf-1474-mamerot-passages-fr4769,main,R0002,ordinal,2,,,crusade of 1101,et la seconde grant croisee en laquelle estoit le duc daquitaine conte de poitiers hues le maisne,"body rubric, ch. xxxvi, f. 108v (Gallica view f114, page image)",claim,contents,2026-12-21,Claude,
+c09804,sf-1474-mamerot-passages-fr4769,main,E2,ordinal,3,,,,Comment la tierce grant croisee fut faite par conrad empereur dalmaigne et loys le maisne roy de france,"body rubric, ch. xliii, f. 140r (Gallica view f146, page image)",claim,contents,2026-12-21,Claude,
+c09805,sf-1474-mamerot-passages-fr2626,alt,E1,ordinal,2,,,,le passaige ... de Godefroy second des grans passaiges doultremer fait par lespeciale conduitte et esmeulte des francoys,"explicit of the Godfrey chapters (Gallica view f90, page image)",claim,contents,2026-12-21,Claude,"count of the French 'grans passaiges', with Charlemagne's legendary passage first; not a crusade count"
+c09751,1820-charles-mills,main,E,ordinal,9,last,,,"Like the two preceding Crusades, the ninth and last great transmarine expedition was partly composed of Englishmen and partly of Frenchmen","vol. 2, ch. VI, footnote (archive.org in.ernet.dli.2015.110073 and historyofcrusade02milluoft, djvu text)",claim,full_text,2026-12-21,Claude,"Chapter VI is 'The last crusade' (Tunis and Prince Edward); coded on E (Edward), the expedition the footnote describes as English and French; Tunis is told in the same chapter. Complements c00173 (chapter title 'THE LAST CRUSADE', unnumbered)."
+c09701,sc-1767-biner-apparatus,main,E1,ordinal,1,,,,"Prima Bullionii, aliorumque Principum gloriosa",summary § 3,claim,full_text,2026-12-21,Claude,
+c09702,sc-1767-biner-apparatus,main,R0002,ordinal,2,,,crusade of 1101,"Altera Welfonis, perfidia Alexii Comneni frustrata",summary § 4,claim,full_text,2026-12-21,Claude,
+c09703,sc-1767-biner-apparatus,main,E2,ordinal,3,,,,"Tertia expeditio a Conrado III Imperatore, Ludovico VII. Galliae Rege suscepta",summary § 7,claim,full_text,2026-12-21,Claude,
+c09704,sc-1767-biner-apparatus,main,E3,ordinal,4,,,,"Suscepta igitur quarta expeditio a Friderico I. Imperatore, Leopoldo Austriaco, & Richardo Angliae Rege",summary § 11,claim,full_text,2026-12-21,Claude,
+c09705,sc-1767-biner-apparatus,main,H6,ordinal,5,,,,"Quinta expeditio pariter sine suo fructu; text: Caelestinus III. quintam expeditionem cruciatam urgebat (1195), mittente etiam Henrico",summary § 14; body,claim,full_text,2026-12-21,Claude,
+c09706,sc-1767-biner-apparatus,main,C,ordinal,6,,,,"In sexta, a Balduino, Dandalo suscepta expugnata Constantinopolis",summary § 15,claim,full_text,2026-12-21,Claude,
+c09707,sc-1767-biner-apparatus,main,D,ordinal,7,,,,Septimam adornavit Andreas Rex Hungariae; body 'Septima dein expeditio suscepta est anno 1217. ab Andrea Rege Hungariae & Leopoldo Austriae Duce',summary § 17; body § 17,claim,full_text,2026-12-21,Claude,
+c09708,sc-1767-biner-apparatus,main,F,ordinal,8,,,,"Octavam Fridericus II. Imperator, qui recepta Jerosolyma mox rediit",summary § 18,claim,full_text,2026-12-21,Claude,
+c09709,sc-1767-biner-apparatus,main,L1,ordinal,9,,,,Nona decreta est in Concilio Lugdunensi I. suscepta a S. Ludovico,summary § 19; body § 19,claim,full_text,2026-12-21,Claude,
+c09710,sc-1767-biner-apparatus,main,L2,ordinal,10,last,,,Decimam denique idem Rex molitus est cum Eduardo Angliae Principe. At expugnata Carthagine obiit,summary § 20,claim,full_text,2026-12-21,Claude,
+c09711,sc-1755-sassi-archiepiscopi-mediolanenses,main,D,ordinal,4,,,,"Collectis autem undique Italicis Crucesignatis, quarta expeditio facta est Anno MCCXVIII","life of Henricus I Septala, c. p. 549",claim,full_text,2026-12-21,Claude,
+c09712,sc-1757-henault-nuovo-compendio-it,main,E1,ordinal,1,,,,Prima Crociata intimata nel Concilio di Clermont,year 1095,claim,full_text,2026-12-21,Claude,
+c09713,sc-1757-henault-nuovo-compendio-it,main,E2,ordinal,2,,,,Il motivo di questa seconda Crociata era l'espugnazione di Edessa,year 1147,claim,full_text,2026-12-21,Claude,
+c09714,sc-1757-henault-nuovo-compendio-it,main,E3,ordinal,3,,,,"Filippo, e Riccardo mettono alla vela per la terza Crociata",year 1190,claim,full_text,2026-12-21,Claude,
+c09715,sc-1757-henault-nuovo-compendio-it,main,C,ordinal,4,,,,Quarta Crociata: Bonifacio Marchese di Monferrato Capo dell'Impresa in luogo del Conte di Sciampagna,years 1202-04,claim,full_text,2026-12-21,Claude,
+c09716,sc-1757-henault-nuovo-compendio-it,main,L1,ordinal,5,,,,Quinta Crociata. S. Lodovico parte per Terra Santa il Venerdì 12. di Giugno 1248,year 1248,claim,full_text,2026-12-21,Claude,
+c09651,sp-1817-journal-des-savants-michaud,main,D,ordinal,6,,,,"Sous le titre de Sixième Croisade, M. Michaud a compris l'espace de plus de trente années ... depuis ... Jean de Brienne ... jusqu'à ... Frédéric II","Oct. 1817, p. 584",claim,full_text,2026-12-21,Claude,"[2026-12-21 periodicals 1814-22]; reported (Michaud's sixth: 1217-1229, incl. Frederick II); reviewer rejects the bundle"
+c09652,sp-1817-journal-general-litterature-michaud,main,H6,ordinal,4,,,,"Ainsi se termina la quatrième croisade, qui ne dura que quelques mois","review of Michaud t. III, 1st extract",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; German crusade of 1197
+c09653,sp-1817-journal-general-litterature-michaud,main,C,ordinal,5,,,,Ce fut un curé de Neuilly-sur-Marne qui donna le premier mouvement à la cinquième Croisade,"review of Michaud t. III, 2nd extract",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]
+c09654,sp-1819-journal-des-savants-daru,main,C,ordinal,4,,,,"Lors de la quatrième croisade, Innocent III avoit expressément défendu aux croisés d'employer leurs armes contre les chrétiens",Jan. 1819,claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]
+c09655,sp-1820-journal-general-litterature-etrangere-mills,main,H6,ordinal,4,,,,"La quatrième croisade, sous les princes allemands, qui eut lieu en 1195, à l'instigation du pape Célestin III","1820, Histoire section",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09656,sp-1820-journal-general-litterature-etrangere-mills,main,C,ordinal,5,,,,"et la cinquième, en 1200, qui a fini par la prise de Constantinople",1820,claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09657,sp-1820-journal-general-litterature-etrangere-mills,main,D,ordinal,6,,,,"La sixième, décrétée par le quatrième concile de Latran",1820,claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09658,sp-1820-journal-general-litterature-etrangere-mills,main,B,ordinal,7,,,,"la septième croisade, consistant dans les expéditions du comte de Champagne et du comte de Cornwall, en 1237 à 1239",1820 (OCR 'septiAfne'),claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09659,sp-1820-journal-general-litterature-etrangere-mills,main,L1,ordinal,8,,,,"la croisade de Saint-Louis, en 1248, qui est regardée comme la huitième",1820,claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09660,sp-1821-bibliotheque-universelle-mills,main,E1,ordinal,1,,,,"On sait que la première Croisade, dans laquelle Godefroi de Bouillon joua le principal rôle","t. 17, Histoire",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]
+c09661,sp-1821-bibliotheque-universelle-mills,main,E2,ordinal,2,,,,La seconde Croisade fut prêchée par St. Bernard en 1147,"t. 17, Histoire",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]
+c09662,sp-1821-bibliotheque-universelle-mills,main,C,ordinal,5,,,,"le détrônent et mettent à sa place Baudouin, comte de Flandre (1204). Telle fut l'issue de la cinquième Croisade","t. 17, Histoire",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]; reports Mills
+c09663,sp-1817-annales-du-musee-salon,main,L2,ordinal,6,,,,partit pour la sixième croisade ... assiégea Tunis en Afrique,"Salon de 1817, notice of 'La mort de saint Louis'",claim,full_text,2026-12-21,Claude,[2026-12-21 periodicals 1814-22]
+c07164,rk-1834-segur-hdf,main,E1,ordinal,1,,,,,t. 4 (archive.org histoiredefranc18sggoog),claim,full_text,2026-12-21,Claude,wording not transcribed
+c07165,rk-1834-segur-hdf,main,E2,ordinal,2,,,,,t. 4 (histoiredefranc18sggoog),claim,full_text,2026-12-21,Claude,wording not transcribed
+c07166,rk-1834-segur-hdf,main,C,ordinal,4,,,,entreprendre une quatrième croisade,t. 4 (histoiredefranc18sggoog),claim,full_text,2026-12-21,Claude,
+c07167,rk-1834-segur-hdf,main,L1,unnumbered,,,,,,Louis IX volume (histoiredefranc14sggoog),claim,full_text,2026-12-21,Claude,
+c07168,rk-1834-segur-hdf,main,L2,unnumbered,,,,,Croisade de Tunis,Louis IX volume (histoiredefranc14sggoog),claim,full_text,2026-12-21,Claude,
+c07169,rk-1870-duruy-hdf-prize,main,E1,ordinal,1,,,,,t. 1 ch. XX,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07170,rk-1870-duruy-hdf-prize,main,E2,ordinal,2,,,,,t. 1 ch. XX,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07171,rk-1870-duruy-hdf-prize,main,E3,ordinal,3,,,,,t. 1 ch. XX,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07172,rk-1870-duruy-hdf-prize,main,C,ordinal,4,,,,la quatrième (1202) avec les Vénitiens,t. 1 ch. XX,claim,full_text,2026-12-21,Claude,
+c07173,rk-1870-duruy-hdf-prize,main,D,ordinal,5,,,,La cinquième (1217),t. 1 ch. XX,claim,full_text,2026-12-21,Claude,
+c07174,rk-1870-duruy-hdf-prize,main,F,ordinal,6,,,,la sixième (1228),t. 1 ch. XX,claim,full_text,2026-12-21,Claude,
+c07175,rk-1870-duruy-hdf-prize,main,L1,ordinal,7,,,,La septième (1248),t. 1 ch. XX,claim,full_text,2026-12-21,Claude,
+c07176,rk-1870-duruy-hdf-prize,main,L2,ordinal,8,,,,la huitième (1270),t. 1 ch. XX,claim,full_text,2026-12-21,Claude,
+c07177,rk-1876-fleury-hdf-jeunesse,main,E1,ordinal,1,,,,Cette première Croisade prêchée par Pierre l'Ermite,ch. Philippe Ier,claim,full_text,2026-12-21,Claude,
+c07178,rk-1876-fleury-hdf-jeunesse,main,E2,ordinal,2,,,,"saint Bernard, prêcha cette seconde croisade",ch. Louis VII,claim,full_text,2026-12-21,Claude,
+c07179,rk-1876-fleury-hdf-jeunesse,main,E3,ordinal,3,,,,tous deux réunirent leurs armées pour tenter une troisième croisade,ch. Philippe-Auguste,claim,full_text,2026-12-21,Claude,
+c07180,rk-1876-fleury-hdf-jeunesse,main,L1,unnumbered,,,,,une nouvelle croisade contre les Sarrasins,ch. Louis IX,claim,full_text,2026-12-21,Claude,
+c07181,rk-1876-fleury-hdf-jeunesse,main,L2,unnumbered,,,,,qu'il dirigea cette nouvelle croisade,ch. Louis IX,claim,full_text,2026-12-21,Claude,
+c07182,rk-1904-blanchet-moyen-age-seconde,main,E1,ordinal,1,,,,,chronological table,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07183,rk-1904-blanchet-moyen-age-seconde,main,C,ordinal,4,,,,qui prit part à la quatrième croisade,literature section (Villehardouin),claim,full_text,2026-12-21,Claude,
+c07184,rk-1904-blanchet-moyen-age-seconde,main,L1,ordinal,7,,,,Il fut à ses côtés pendant la septième croisade,literature section (Joinville),claim,full_text,2026-12-21,Claude,
+c07185,rk-1901-langlois-lectures-troisieme,main,E1,ordinal,1,,,,,readings,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07186,rk-1901-langlois-lectures-troisieme,main,E2,ordinal,2,,,,pendant la seconde croisade,readings,claim,full_text,2026-12-21,Claude,
+c07187,rk-1901-langlois-lectures-troisieme,main,C,ordinal,4,,,,après la quatrième croisade,readings,claim,full_text,2026-12-21,Claude,
+c07188,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,E1,ordinal,1,,,,La première croisade,ch. Les croisades §2,claim,full_text,2026-12-21,Claude,
+c07189,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,E2,ordinal,2,,,,La seconde croisade ... provoqua la deuxième croisade,§4,claim,full_text,2026-12-21,Claude,
+c07190,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,E3,ordinal,3,,,,La troisième croisade,§5,claim,full_text,2026-12-21,Claude,
+c07191,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,C,ordinal,4,,,,La quatrième croisade,§7,claim,full_text,2026-12-21,Claude,
+c07192,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,D,ordinal,5,,,,La cinquième croisade ... alla échouer en Egypte,§8,claim,full_text,2026-12-21,Claude,
+c07193,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,F,ordinal,6,,,,"La sixième croisade, conduite par l'empereur Frédéric II",§8,claim,full_text,2026-12-21,Claude,
+c07194,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,L1,ordinal,7,,,,La septième et la huitième croisade,§9,claim,full_text,2026-12-21,Claude,
+c07195,rk-1904-blanchet-toutain-moyen-age-cinquieme,main,L2,ordinal,8,last,,,La huitième et dernière croisade fut dirigée ... contre le roi de Tunis,§9,claim,full_text,2026-12-21,Claude,
+c07196,rk-1897-meiklejohn-new-history,main,E1,ordinal,1,,,,,contemporary-events tables,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07197,rk-1897-meiklejohn-new-history,main,E2,ordinal,2,,,,,tables,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07198,rk-1897-meiklejohn-new-history,main,E3,ordinal,3,,,,,Richard I ch.,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07199,rk-1897-meiklejohn-new-history,main,C,ordinal,4,,,,taken by the Crusaders (Fourth),tables,claim,full_text,2026-12-21,Claude,
+c07200,rk-1897-meiklejohn-new-history,main,D,ordinal,5,,,,1216-20. Fifth Crusade,tables,claim,full_text,2026-12-21,Claude,
+c07201,rk-1897-meiklejohn-new-history,main,L1,ordinal,6,,,,1248-54. Sixth Crusade,tables,claim,full_text,2026-12-21,Claude,
+c07202,rk-1897-meiklejohn-new-history,main,L2,ordinal,7,last,,,the Seventh or Last Crusade. St. Louis,Henry III ch.,claim,full_text,2026-12-21,Claude,
+c07203,rk-1808-rowse-outlines-verse,main,E,unnumbered,,last,,,For conquest in the last crusade,Henry III,claim,full_text,2026-12-21,Claude,
+c07204,rk-1830-pinnock-catechism-modern-history,main,E1,ordinal,1,,,,,ch. on the crusades,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07205,rk-1830-pinnock-catechism-modern-history,main,E2,ordinal,2,,,,,ch. on the crusades,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07206,rk-1830-pinnock-catechism-modern-history,main,E3,ordinal,3,,,,What caused the third crusade ?,ch. on the crusades,claim,full_text,2026-12-21,Claude,
+c07207,rk-1830-pinnock-catechism-modern-history,main,L1,unnumbered,,last,,,"Who conducted the last crusade ? A. St. Louis, king of France, a. d. 1248",ch. on the crusades,claim,full_text,2026-12-21,Claude,
+c07208,rk-1827-slater-sententiae,main,E1,ordinal,1,,,,The first Crusade undertaken,date 120,claim,full_text,2026-12-21,Claude,
+c07209,rk-1827-slater-sententiae,main,E3,ordinal,3,,,,"the third Crusade, which Richard undertook",date 128,claim,full_text,2026-12-21,Claude,
+c07210,rk-1829-goldsmith-abridgment-rivington,main,E,unnumbered,,,,,,William II to Edward I,claim,full_text,2026-12-21,Claude,no ordinals in the full text
+c07211,rk-1829-rundall-history-england,main,E1,ordinal,1,,,,The princes engaged in this first Crusade,p. 87,claim,full_text,2026-12-21,Claude,
+c07212,rk-1824-adam-summary-geography-history,main,E1,ordinal,1,,,,The first expedition was resolved upon in the council of Clermont,Modern Italy: Account of the Crusades p. 165,claim,full_text,2026-12-21,Claude,
+c07213,rk-1824-adam-summary-geography-history,main,E2,ordinal,2,,,,gave rise to a second crusade,p. 165,claim,full_text,2026-12-21,Claude,
+c07214,rk-1824-adam-summary-geography-history,main,E3,ordinal,3,,,,A third and last effort was made soon after,p. 165,claim,full_text,2026-12-21,Claude,'last' here is not a label for the series: later expeditions follow
+c07215,rk-1824-adam-summary-geography-history,main,R0004,ordinal,2,,,,"he embarked in the second crusade, but died in consequence of bathing in the Cydnus, 1190",Germany section,claim,full_text,2026-12-21,Claude,conflation
+c07216,rk-1824-adam-summary-geography-history,main,L1,unnumbered,,,,,St. Louis having made an unfortunate attempt upon Egypt in 1248,p. 165,claim,full_text,2026-12-21,Claude,
+c07217,rk-1824-adam-summary-geography-history,main,L2,unnumbered,,last,,,set out on the last crusade with St. Louis,"England, Henry III",claim,full_text,2026-12-21,Claude,
+c07218,rk-1824-adam-summary-geography-history,main,E,included,,,L2,,Edward ... set out on the last crusade with St. Louis,"England, Henry III",claim,full_text,2026-12-21,Claude,
+c07219,rk-1834-ranson-france-question-answer,main,E1,ordinal,1,,,,,reign of Philip I,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07220,rk-1834-ranson-france-question-answer,main,E2,ordinal,2,,,,,reign of Louis VII,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07221,rk-1834-ranson-france-question-answer,main,E3,ordinal,3,,,,,reign of Philip II,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07222,rk-1834-ranson-france-question-answer,main,C,ordinal,4,,,,Was there not a fourth crusade begun at this time ? Yes.,reign of Philip II,claim,full_text,2026-12-21,Claude,
+c07223,rk-1838-prince-parallel-universal-history,main,,total,8,,,,Eight separate attempts made by combined Christendom,'The First Crusade',claim,full_text,2026-12-21,Claude,
+c07224,rk-1838-prince-parallel-universal-history,main,E1,ordinal,1,,,,The First Crusade,heading,claim,full_text,2026-12-21,Claude,
+c07225,rk-1838-prince-parallel-universal-history,main,E2,ordinal,2,,,,,section after 'The First Crusade',claim,full_text,2026-12-21,Claude,wording not transcribed
+c07226,rk-1838-prince-parallel-universal-history,main,H6,ordinal,4,,,,"The fourth was undertaken 1195, by the emperor Henry VI",'The Fourth and Fifth Crusades',claim,full_text,2026-12-21,Claude,
+c07227,rk-1838-prince-parallel-universal-history,main,C,ordinal,5,,,,The fifth began 1198,'The Fourth and Fifth Crusades',claim,full_text,2026-12-21,Claude,
+c07228,rk-1838-prince-parallel-universal-history,main,L2,ordinal,8,last,,,the eighth and last crusade,1270,claim,full_text,2026-12-21,Claude,
+c07229,rk-1837-angus-history-england-schools,main,E,unnumbered,,,,,,full text,claim,full_text,2026-12-21,Claude,no ordinals in the full text
+c07230,rk-1831-pinnock-goldsmith-taylor,main,E1,unnumbered,,,,,"I mean the Crusades, which were now first projected",William II ch.,claim,full_text,2026-12-21,Claude,
+c07231,rk-1831-pinnock-goldsmith-taylor,main,E3,unnumbered,,,,,,Richard I ch.,claim,full_text,2026-12-21,Claude,
+c07232,rk-1831-pinnock-goldsmith-taylor,main,E,unnumbered,,,,,,Henry III ch.,claim,full_text,2026-12-21,Claude,
+c07233,rk-1899-warner-brief-survey,main,E3,ordinal,3,,,,RICHARD I AND THE THIRD CRUSADE,ch. 7,claim,full_text,2026-12-21,Claude,
+c07234,rk-1890-gardiner-students-history-v1,main,E1,ordinal,1,,,,,"text, chs. on William II to Richard I",claim,full_text,2026-12-21,Claude,wording not transcribed
+c07235,rk-1890-gardiner-students-history-v1,main,E2,ordinal,2,,,,,text,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07236,rk-1890-gardiner-students-history-v1,main,E3,ordinal,3,,,,,text,claim,full_text,2026-12-21,Claude,wording not transcribed
+c07237,rk-1890-gardiner-students-history-v1,main,E,ordinal,7,,,,Edward I ... takes part in the seventh Crusade 204,index,claim,full_text,2026-12-21,Claude,
+c07238,rk-1897-buckley-history-beginners,main,E,unnumbered,,,,,,full text,claim,full_text,2026-12-21,Claude,no ordinals in the full text
+c07239,rk-1892-gardiner-outline-english-history,main,E1,ordinal,1,,,,First Crusade (William II) . . . . 1096,table,claim,full_text,2026-12-21,Claude,
+c07240,rk-1847-courtin-encyclopedie-moderne,main,E2,ordinal,2,,,,Le pape Eugène III sollicita une seconde croisade,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07241,rk-1847-courtin-encyclopedie-moderne,main,E3,ordinal,3,,,,une troisième croisade. L'empereur Frédéric Ier,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07242,rk-1847-courtin-encyclopedie-moderne,main,C,ordinal,4,,,,Tel fut le résultat de la quatrième croisade,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07243,rk-1847-courtin-encyclopedie-moderne,main,D,ordinal,5,,,,C'est la cinquième croisade,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07244,rk-1847-courtin-encyclopedie-moderne,main,F,ordinal,6,,,,La sixième commença l'an 1228 ; Frédéric II,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07245,rk-1847-courtin-encyclopedie-moderne,main,L1,ordinal,7,,,,( Septième croisade. ) Il s'embarqua le 25 août 1248,art. CROISADES,claim,full_text,2026-12-21,Claude,
+c07246,rk-1847-courtin-encyclopedie-moderne,main,L2,ordinal,8,last,,,Cette huitième croisade fut le dernier effort des chrétiens,art. CROISADES,claim,full_text,2026-12-21,Claude,covers Tunis and Edward to 1272
+c07247,rk-1847-courtin-encyclopedie-moderne,main,E,included,,,L2,,quitta la Palestine en juillet 1272. Cette huitième croisade,art. CROISADES,claim,full_text,2026-12-21,Claude,Edward inside the eighth
+c07248,rk-1898-nouveau-larousse-illustre-t3,main,,total,8,,,,"Ils comptent huit croisades, de 1095 à 1270",art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07249,rk-1898-nouveau-larousse-illustre-t3,main,E1,ordinal,1,,,,la première croisade fut surtout l'effet de la ferveur religieuse,art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07250,rk-1898-nouveau-larousse-illustre-t3,main,E2,ordinal,2,,,,"L'expédition de 1147, qui porte le nom de seconde croisade",art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07251,rk-1898-nouveau-larousse-illustre-t3,main,E3,ordinal,3,,,,(troisième croisade),art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07252,rk-1898-nouveau-larousse-illustre-t3,main,C,ordinal,4,,,,La quatrième croisade,art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07253,rk-1898-nouveau-larousse-illustre-t3,main,D,ordinal,5,,,,La cinquième croisade (1219-1221),art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07254,rk-1898-nouveau-larousse-illustre-t3,main,F,ordinal,6,,,,La sixième croisade (1228-1229),art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07255,rk-1898-nouveau-larousse-illustre-t3,main,L1,ordinal,7,,,,Septième croisade : En 1248,art. CROISADE,claim,full_text,2026-12-21,Claude,
+c07256,rk-1898-nouveau-larousse-illustre-t3,main,L2,ordinal,8,,,,(huitième croisade),art. CROISADE,claim,full_text,2026-12-21,Claude,OCR 'hnitième'
+c07257,rk-1860-english-cyclopaedia-arts-t3,main,E1,ordinal,1,,,,First Crusade.—,heading,claim,full_text,2026-12-21,Claude,
+c07258,rk-1860-english-cyclopaedia-arts-t3,main,E2,ordinal,2,,,,preached a second crusade,narrative,claim,full_text,2026-12-21,Claude,
+c07259,rk-1860-english-cyclopaedia-arts-t3,main,E3,ordinal,3,,,,Third Crusade.—,heading,claim,full_text,2026-12-21,Claude,
+c07260,rk-1860-english-cyclopaedia-arts-t3,main,C,ordinal,4,,,,"Fourth Crusade,—Isaac Angelos",heading,claim,full_text,2026-12-21,Claude,
+c07261,rk-1860-english-cyclopaedia-arts-t3,main,D,ordinal,4,,,,"the fourth crusade undertaken by Andrew, king of Hungary",closing analysis,claim,full_text,2026-12-21,Claude,conflicts with the heading Fourth = C
+c07262,rk-1860-english-cyclopaedia-arts-t3,main,F,ordinal,5,,,,was the cause of the fifth crusade,closing analysis,claim,full_text,2026-12-21,Claude,
+c07263,rk-1860-english-cyclopaedia-arts-t3,main,L1,ordinal,6,,,,"Sixth Crusade—Louis IX., king of France",heading; also closing analysis 'The sixth and seventh crusades',claim,full_text,2026-12-21,Claude,
+c07264,rk-1860-english-cyclopaedia-arts-t3,main,L2,ordinal,7,,,,The sixth and seventh crusades were undertaken with the object of regaining possession of Palestine,closing analysis,claim,full_text,2026-12-21,Claude,the heading scheme leaves Tunis unnumbered inside the Sixth
+c07265,rk-1860-english-cyclopaedia-arts-t3,main,E,ordinal,7,last,,,England was the pioneer of the seventh and last crusade,heading,claim,full_text,2026-12-21,Claude,
+c07266,rk-1855-haydn-dictionary-dates,main,E1,ordinal,1,,,,The first crusade was published,art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07267,rk-1855-haydn-dictionary-dates,main,E2,ordinal,2,,,,"The second crusade was excited by the preaching of St. Bernard, 1147",art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07268,rk-1855-haydn-dictionary-dates,main,E3,ordinal,3,,,,The third (which Richard I. of England joined) was in 1191,art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07269,rk-1870-haydn-dictionary-dates-putnam,main,E1,ordinal,1,,,,I. Crusade (1096),art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07270,rk-1870-haydn-dictionary-dates-putnam,main,E2,ordinal,2,,,,II. Preached by St. Bernard in 1146,art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07271,rk-1870-haydn-dictionary-dates-putnam,main,E3,ordinal,3,,,,III. Emperor Frederick Barbarossa,art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07272,rk-1870-haydn-dictionary-dates-putnam,main,H6,ordinal,4,,,,"IV. 1195, by emperor Henry VI",art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07273,rk-1870-haydn-dictionary-dates-putnam,main,C,ordinal,5,,,,"V. Proclaimed by Innocent III., 1198",art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07274,rk-1870-haydn-dictionary-dates-putnam,main,D,ordinal,6,,,,VI. In 1216,art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07275,rk-1870-haydn-dictionary-dates-putnam,main,F,ordinal,6,,,,"In 1229, emperor Frederick II. obtained possession of Jerusalem",art. CRUSADES,claim,full_text,2026-12-21,Claude,under VI
+c07276,rk-1870-haydn-dictionary-dates-putnam,main,L1,ordinal,7,,,,"VII. By Louis IX. (St. Louis), 1248",art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07277,rk-1870-haydn-dictionary-dates-putnam,main,L2,ordinal,8,last,,,"VIII. And last, in 1270, by the same prince",art. CRUSADES,claim,full_text,2026-12-21,Claude,
+c07401,rk-1873-sforzosi-compendio-storia-italia,main,C,ordinal,4,,,,il fatto principale di questo tempo fu la quarta crociata,archive.org OCR text (bub_gb_07gYRGgFUuIC),claim,full_text,2026-12-21,Claude,Strand K school draw it1870
+c07402,rk-1870-de-angeli-compendio-storia-universale,main,E1,ordinal,1,,,,In esso fu proclamata la prima crociata,archive.org OCR text (bub_gb_3BNM3-zK7poC),claim,full_text,2026-12-21,Claude,Strand K school draw it1870
+c07403,rk-1870-de-angeli-compendio-storia-universale,main,E2,ordinal,2,,,,per far bandire la seconda crociata da S. Bernardo,archive.org OCR text (bub_gb_3BNM3-zK7poC),claim,full_text,2026-12-21,Claude,Strand K school draw it1870
+c07404,rk-1870-de-angeli-compendio-storia-universale,main,E3,ordinal,3,,,,Terza crociata e morte di Federico I,archive.org OCR text (bub_gb_3BNM3-zK7poC),claim,full_text,2026-12-21,Claude,Strand K school draw it1870
+c07405,rk-1870-de-angeli-compendio-storia-universale,main,C,ordinal,4,,,,§ 8. La quarta crociata. Innocenzo fu anche il promotore della IV crociata,archive.org OCR text (bub_gb_3BNM3-zK7poC),claim,full_text,2026-12-21,Claude,Strand K school draw it1870
+c07406,rk-1840-henrion-storia-chiesa-it,main,E1,ordinal,1,,,,durante questa prima crociata,archive.org OCR text (bub_gb__j4uh9q9zpwC),claim,full_text,2026-12-21,Claude,Strand K school draw it1840
+c07407,rk-1845-marmocchi-corso-geografia-storica,main,E1,ordinal,1,,,,Geografia Storica dell'Asia Occidentale all'epoca della prima Crociata,archive.org OCR text (bub_gb_fdz-mczua04C),claim,full_text,2026-12-21,Claude,Strand K school draw it1840
+c07408,rk-1806-tucker-sacred-profane-history,main,E1,ordinal,1,,,,the fruits of this first crusade,archive.org OCR text (sacredprofanehis00tuck),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07409,rk-1806-tucker-sacred-profane-history,main,E2,ordinal,2,,,,the principal agents in the second crusade,archive.org OCR text (sacredprofanehis00tuck),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07410,rk-1806-tucker-sacred-profane-history,main,E3,ordinal,3,,,,By whom was the third crusade undertaken?,archive.org OCR text (sacredprofanehis00tuck),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07411,rk-1900-guggenberger-general-history-christian-era,main,E1,ordinal,1,,,,"§ 3. THE FIRST CRUSADE, 1095-1099",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07412,rk-1900-guggenberger-general-history-christian-era,main,E2,ordinal,2,,,,"§ 7. THE SECOND CRUSADE, 1147-1149",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07413,rk-1900-guggenberger-general-history-christian-era,main,E3,ordinal,3,,,,"THE THIRD CRUSADE, 1189-1192",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07414,rk-1900-guggenberger-general-history-christian-era,main,C,ordinal,4,,,,§ 3. THE DIVERSION OF THE FOURTH CRUSADE TO CONSTANTINOPLE,archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07415,rk-1900-guggenberger-general-history-christian-era,main,D,ordinal,5,,,,"559. The Fifth Crusade, 1217-1221",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07416,rk-1900-guggenberger-general-history-christian-era,main,L1,ordinal,6,,,,"576. The Sixth Crusade, 1248-1252",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07417,rk-1900-guggenberger-general-history-christian-era,main,L2,ordinal,7,,,,"Seventh Crusade, 1270-12[..] (chronological tables)",archive.org OCR text (generalhistoryof01gugg_0),claim,full_text,2026-12-21,Claude,Strand K school draw us1800
+c07418,rk-1813-tytler-elements-philadelphia,main,E2,ordinal,2,,,,The second crusade set out from the west in 1146,archive.org OCR text (elementsofgenera09wood),claim,full_text,2026-12-21,Claude,Strand K school draw us1810
+c07419,rk-1813-tytler-elements-philadelphia,main,E3,ordinal,3,,,,In this third crusade the emperor Frederick died,archive.org OCR text (elementsofgenera09wood),claim,full_text,2026-12-21,Claude,Strand K school draw us1810
+c07420,rk-1813-tytler-elements-philadelphia,main,C,ordinal,4,,,,A fourth crusade was fitted out in 1202,archive.org OCR text (elementsofgenera09wood),claim,full_text,2026-12-21,Claude,Strand K school draw us1810
+c07421,rk-1813-tytler-elements-philadelphia,main,D,ordinal,5,,,,The object of a fifth crusade was to lay waste Egypt,archive.org OCR text (elementsofgenera09wood),claim,full_text,2026-12-21,Claude,Strand K school draw us1810
+c07422,rk-1813-tytler-elements-philadelphia,main,L1,ordinal,5,,,,1248 The fifth Crusade under St. Lewis (chronological table),archive.org OCR text (elementsofgenera09wood),claim,full_text,2026-12-21,Claude,Strand K school draw us1810
+c07423,rk-1832-frost-outlines-universal-history,main,C,ordinal,4,,,,as the fourth crusade was then preparing to set out for Asia,archive.org OCR text (in.ernet.dli.2015.92228),claim,full_text,2026-12-21,Claude,Strand K school draw us1830
+c07424,rk-1832-frost-outlines-universal-history,main,D,ordinal,5,,,,1216. The fifth crusade was chiefly composed of Germans ... Andrew,archive.org OCR text (in.ernet.dli.2015.92228),claim,full_text,2026-12-21,Claude,Strand K school draw us1830
+c07425,rk-1833-worcester-elements-history,main,C,ordinal,4,,,,collected an army to act against the Mahometans in a fourth crusade,archive.org OCR text (elementsofhistor05worc),claim,full_text,2026-12-21,Claude,Strand K school draw us1830
+c07426,rk-1849-hart-elements-universal-history,main,C,ordinal,4,,,,"Fourth Crusade, 1203",archive.org OCR text (elementsunivers01hartgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1840
+c07427,rk-1849-hart-elements-universal-history,main,D,ordinal,5,,,,"Fifth Crusade, 1217.— This expedition was undertaken by the king of Hungary",archive.org OCR text (elementsunivers01hartgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1840
+c07428,rk-1849-hart-elements-universal-history,main,F,ordinal,6,,,,"Sixth Crusade, 1228.— The failure of the fifth crusade incited the pope",archive.org OCR text (elementsunivers01hartgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1840
+c07429,rk-1849-hart-elements-universal-history,main,L1,ordinal,7,,,,The seventh crusade? (review questions),archive.org OCR text (elementsunivers01hartgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1840
+c07430,rk-1849-hart-elements-universal-history,main,L2,ordinal,8,,,,"The eighth crusade? (review questions); heading 'Crusade, 1270'",archive.org OCR text (elementsunivers01hartgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1840
+c07431,rk-1854-worcester-elements-history,main,C,ordinal,4,,,,collected an army to act against the Mahometans in a fourth crusade,archive.org OCR text (elementsofhistor00worc),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07432,rk-1839-russell-history-france,main,L2,ordinal,8,,,,This eighth and last crusade,archive.org OCR text (historyoffrancef02russ),claim,full_text,2026-12-21,Claude,Strand K school draw us1830
+c07433,rk-1854-russell-history-france,main,L2,ordinal,8,,,,This eighth and last crusade,archive.org OCR text (historyoffrancef01russ),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07434,rk-1855-kerney-compendium-history,main,H6,ordinal,4,,,,"A fourth Crusade was undertaken about the year 1195, in which Henry IV. [sic], emperor of Germany",archive.org OCR text (compendiumofanci00kernuoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07435,rk-1855-kerney-compendium-history,main,C,ordinal,5,,,,"22. The Fifth Crusade ... Boniface, marquis of Montferrat, and Baldwin",archive.org OCR text (compendiumofanci00kernuoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07436,rk-1855-kerney-compendium-history,main,D,ordinal,6,,,,26. The Sixth Crusade ... John of Brienne ... Damietta,archive.org OCR text (compendiumofanci00kernuoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07437,rk-1855-kerney-compendium-history,main,L1,ordinal,7,,,,1248 Seventh Crusade.,archive.org OCR text (compendiumofanci00kernuoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07438,rk-1855-kerney-compendium-history,main,L2,ordinal,8,,,,1270 Eighth and last Crusade.,archive.org OCR text (compendiumofanci00kernuoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1850
+c07439,rk-1861-taylor-manual-modern-history,main,,total,7,,,,Six principal crusades followed the first great movement,archive.org OCR text (manualofmodernhi00tayluoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1860
+c07440,rk-1861-taylor-manual-modern-history,main,C,ordinal,4,,,,The fourth crusade was undertaken at the instigation of Innocent III (a.d. 1202),archive.org OCR text (manualofmodernhi00tayluoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1860
+c07441,rk-1861-taylor-manual-modern-history,main,D,ordinal,5,,,,The fifth crusade was conducted by the king of Hungary,archive.org OCR text (manualofmodernhi00tayluoft),claim,full_text,2026-12-21,Claude,Strand K school draw us1860
+c07442,rk-1874-thalheimer-manual-mediaeval-modern,main,E2,ordinal,2,,,,The Second Crusade,archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07443,rk-1874-thalheimer-manual-mediaeval-modern,main,E3,ordinal,3,,,,"The Third Crusade, Richard Coeur de Lion",archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07444,rk-1874-thalheimer-manual-mediaeval-modern,main,C,ordinal,4,,,,The Fourth Crusade 71 Capture of Constantinople,archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07445,rk-1874-thalheimer-manual-mediaeval-modern,main,D,ordinal,5,,,,Fifth Crusade. Germans in Egypt,archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07446,rk-1874-thalheimer-manual-mediaeval-modern,main,F,ordinal,6,,,,"Sixth Crusade. Frederic II, King of Jerusalem",archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07447,rk-1874-thalheimer-manual-mediaeval-modern,main,L1,ordinal,7,,,,"Seventh Crusade, led by Louis IX of France",archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07448,rk-1874-thalheimer-manual-mediaeval-modern,main,L2,ordinal,8,,,,The news in Europe of the fall of Antioch occasioned an Eighth Crusade,archive.org OCR text (manualofmediaeva00thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07449,rk-1879-quackenbos-school-history-world,main,C,ordinal,4,,,,Fourth Crusade (1202-1204),archive.org OCR text (illustratedschoo03quac),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07450,rk-1879-quackenbos-school-history-world,main,D,ordinal,5,,,,Fifth Crusade (1216-1220),archive.org OCR text (illustratedschoo03quac),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07451,rk-1879-quackenbos-school-history-world,main,L1,ordinal,6,,,,"Sixth and Seventh Crusades (1249-1254, 1269-1272)",archive.org OCR text (illustratedschoo03quac),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07452,rk-1879-quackenbos-school-history-world,main,L2,ordinal,7,,,,"Sixth and Seventh Crusades (1249-1254, 1269-1272)",archive.org OCR text (illustratedschoo03quac),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07453,rk-1875-keightley-history-world,main,C,ordinal,4,,,,as the fourth crusade was then preparing to set out for Asia,archive.org OCR text (historyofworld00keig),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07454,rk-1875-keightley-history-world,main,L1,ordinal,5,,,,1248 The fifth Crusade (chronological table),archive.org OCR text (historyofworld00keig),claim,full_text,2026-12-21,Claude,Strand K school draw us1870
+c07455,rk-1883-steele-brief-history-peoples,main,,total,8,,,,1-8. The Eight Crusades,archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07456,rk-1883-steele-brief-history-peoples,main,C,ordinal,4,,,,The Fourth Crusade (1202),archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07457,rk-1883-steele-brief-history-peoples,main,D,ordinal,5,,,,"The Fifth Crusade (1218), led by the King of Hungary",archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07458,rk-1883-steele-brief-history-peoples,main,F,ordinal,6,,,,The Sixth Crusade (1228) was a pacific one,archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07459,rk-1883-steele-brief-history-peoples,main,L1,ordinal,7,,,,"The Seventh and Eighth Crusades (1249, 1270) were conducted by Saint Louis",archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07460,rk-1883-steele-brief-history-peoples,main,L2,ordinal,8,,,,"The Seventh and Eighth Crusades (1249, 1270)",archive.org OCR text (briefhistoryofan01stee),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07461,rk-1885-smith-students-ecclesiastical-history,main,H6,ordinal,4,,,,His Ecclesiastical Policy — The Fourth Crusade — Deaths of Henry and Celestine,archive.org OCR text (historychristia01smitgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07462,rk-1885-smith-students-ecclesiastical-history,main,D,ordinal,6,,,,Unsuccessful Sixth Crusade to Egypt,archive.org OCR text (historychristia01smitgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07463,rk-1885-smith-students-ecclesiastical-history,main,L1,ordinal,7,,,,The Seventh Crusade. Louis IX. in Egypt,archive.org OCR text (historychristia01smitgoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1880
+c07464,rk-1897-school-history-france,main,C,ordinal,4,,,,he found at Venice the army of the fourth crusade,archive.org OCR text (schoolhistoryoff00ande),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07465,rk-1896-duruy-history-france-en,main,C,ordinal,4,,,,Fourth Crusade (1202-1204),archive.org OCR text (historyoffrance0000duru),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07466,rk-1896-duruy-history-france-en,main,L1,ordinal,7,,,,Joinville shows in his Memoirs of the seventh crusade,archive.org OCR text (historyoffrance0000duru),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07467,rk-1891-duruy-history-middle-ages-en,main,E2,ordinal,2,,,,Second Crusade (1147),archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07468,rk-1891-duruy-history-middle-ages-en,main,E3,ordinal,3,,,,Third Crusade (1189),archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07469,rk-1891-duruy-history-middle-ages-en,main,C,ordinal,4,,,,Fourth Crusade (1201-1204),archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07470,rk-1891-duruy-history-middle-ages-en,main,D,ordinal,5,,,,"Andrew II, King of Hungary, conducted the fifth crusade",archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07471,rk-1891-duruy-history-middle-ages-en,main,F,ordinal,6,,,,The sixth crusade was more successful ... The Emperor Frederick II,archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07472,rk-1891-duruy-history-middle-ages-en,main,L1,ordinal,7,,,,Seventh and Eighth Crusades (1248 and 1270),archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07473,rk-1891-duruy-history-middle-ages-en,main,L2,ordinal,8,,,,Seventh and Eighth Crusades (1248 and 1270),archive.org OCR text (bwb_T3-CBT-006),claim,full_text,2026-12-21,Claude,Strand K school draw us1890
+c07474,rk-1905-myers-mediaeval-modern-history,main,,total,8,,,,"The last four expeditions — the Fifth, Sixth, Seventh, and Eighth",archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07475,rk-1905-myers-mediaeval-modern-history,main,E2,ordinal,2,,,,III. The Second Crusade (1147-1149),archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07476,rk-1905-myers-mediaeval-modern-history,main,E3,ordinal,3,,,,IV. The Third Crusade (1189-1192),archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07477,rk-1905-myers-mediaeval-modern-history,main,C,ordinal,4,,,,V. The Fourth Crusade (1202-1204),archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07478,rk-1905-myers-mediaeval-modern-history,main,D,ordinal,5,,,,The Fifth Crusade (1216-1220) was led by the kings of Hungary and Cyprus,archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07479,rk-1905-myers-mediaeval-modern-history,main,F,ordinal,6,,,,"The Sixth Crusade (1227-1229), headed by Frederick II",archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07480,rk-1905-myers-mediaeval-modern-history,main,L1,ordinal,7,,,,The Seventh Crusade ... was under the lead of Louis IX,archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07481,rk-1905-myers-mediaeval-modern-history,main,L2,ordinal,8,,,,"the Fifth, Sixth, Seventh, and Eighth",archive.org OCR text (mediaevalandmod00myergoog),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07482,rk-1903-thalheimer-history-england,main,L2,ordinal,8,,,,to take part in the Eighth Crusade,archive.org OCR text (historyofengland02thal),claim,full_text,2026-12-21,Claude,Strand K school draw us1900
+c07483,rk-1913-thomas-history-england,main,C,ordinal,4,,,,What is known as the fourth crusade (1202-1204),archive.org OCR text (historyofengland02thom),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07484,rk-1913-thomas-history-england,main,L2,ordinal,8,,,,This is generally known as the eighth and last crusade,archive.org OCR text (historyofengland02thom),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07485,rk-1912-harding-story-middle-ages,main,C,ordinal,4,,,,The Fourth Crusade takes Constantinople (1204),archive.org OCR text (bwb_S0-EHH-259),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07486,rk-1912-harding-story-middle-ages,main,F,ordinal,5,,,,"As a result of the Fifth Crusade, Jerusalem was recovered for a while; but this was accomplished through a treaty",archive.org OCR text (bwb_S0-EHH-259),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07487,rk-1912-harding-story-middle-ages,main,L1,ordinal,6,,,,"The Sixth Crusade was led by the good King, St. Louis of France",archive.org OCR text (bwb_S0-EHH-259),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07488,rk-1914-adams-civilization-middle-ages,main,,total,8,,,,"eight crusades, as they are commonly reckoned",archive.org OCR text (civilizationduri00ada),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
+c07489,rk-1914-adams-civilization-middle-ages,main,C,ordinal,4,,,,the fourth crusade assembled,archive.org OCR text (civilizationduri00ada),claim,full_text,2026-12-21,Claude,Strand K school draw us1910
