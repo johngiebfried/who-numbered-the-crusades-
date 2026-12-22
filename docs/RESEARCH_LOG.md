@@ -2,6 +2,24 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-22 — Data collection closed; version 0.9.0
+
+`docs/HANDOVER.md`, `notes/findings/2026-12-22-handover-checks.md`. Script `scripts/add_handover_checks_2026_12_22.py`. PRs 38-47 merged. 1,003 works, 3,114 claims, 0 errors, 173 warnings.
+
+1. **Mercier 1802 and Gin 1802** both count Henry VI as the fourth, so neither is Choiseul's "seven without Andrew".
+2. **Koch 1771** read on page images: First Crusade 1096, not 1095.
+3. 100 claims of 1750-1845 given wording and locator; no ordinal changed.
+4. README, plan, interim conclusions and essay outline corrected: Choiseul-Daillecourt 1809 is the first print found with the modern eight, Desmichels 1823 the first school text.
+
+## 2026-12-13 to 2026-12-22 — Sessions reported only in `notes/findings/`
+
+This log was not kept in these days. In date order:
+
+- **13-14 December:** Strand I session 2 (Italy 1870-1914); Strand J (1910-2001, with Austria).
+- **15 December:** Desmichels page check; Anquetil 1805 (six, not eight); **French numeral sweep, which found Choiseul-Daillecourt 1809**; pre-Koch sweep; Strand H session 2; Ellenblum notes.
+- **19-20 December:** chain from Mosheim to Desmichels; English 1800-1850 (Strand D3); French programmes 1820-1880; school and reference rates (Strand K); verification sample with blind second coding by Claude.
+- **21-22 December:** Strand K gap fill, Italy and US; Restoration periodicals; Maclaine-Koch gap (dead end); Mamerot's rubrics; Gallica press search and leftovers; Wikipedia sub-project closed.
+
 ## 2026-12-12 — Gallica sweep and Michaud's editions entered; warnings triaged
 
 `notes/findings/2026-12-12-gallica-sweep.md`, `notes/findings/2026-12-04-michaud-editions.md`. Scripts `scripts/add_gallica_michaud_2026_12_12.py` and `scripts/fix_warnings_2026_12_12.py`. 19 new works, 66 new claims; 536 works, 1,646 claims; 0 errors, 179 warnings (from 269).

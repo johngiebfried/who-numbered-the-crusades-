@@ -2,6 +2,13 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-22 — Data collection closed (the author's decision)
+
+- **Collection stops here** and the repository goes to a separate project for the analysis. What is left is listed in `docs/HANDOVER.md`, section 5.
+- **Version 0.9.0** is the frozen record the analysis starts from. 1.0.0 is kept for the release with the article, after a human has second-coded a subset. (Version number: Claude's call.)
+- **Gin 1802 keeps two sixths** in its main count (D and L1), because the book uses the number twice. (Claude's call, for the author to confirm.)
+- **Mercier's unnamed "quatrième croisade"** is coded as Henry VI's: it is the only expedition between the Third and Foulques de Neuilly's preaching. (Claude's call, for the author to confirm.)
+
 ## 2026-12-13 — Strand I session 1 calls (the author deferred them to Claude)
 
 - **Cantù 1842.** Accepted: the fifth is Innocent III's projected crusade of 1213–16 (event referent R0118), not Andrew II. Page images pp. 121, 123.
