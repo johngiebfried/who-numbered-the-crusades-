@@ -7,7 +7,7 @@
 | Link | Status before | Status now | Evidence |
 |---|---|---|---|
 | Mosheim 1755 → Maclaine 1765 | translation (documented); tables are Maclaine's | unchanged | PR 25 |
-| Maclaine 1765 → Koch 1771 | hypothesis | unchanged: no new evidence | — |
+| Maclaine 1765 → Koch 1771 | hypothesis | dead end (21 Dec): no intermediate text or carrier; see 2026-12-21-maclaine-koch-gap.md | PR 41 |
 | Koch → Choiseul 1809 | inferred (same slots, same leaders) | **Choiseul used Koch's book** (documented). The list itself is still uncited | Preuves n. 167 (p. 292) and n. 199 (p. 302), page images |
 | Choiseul → Desmichels 1823 | none | **inferred, with two supports**. Desmichels cites Choiseul by c. 1840 | Précis 7th ed., p. 232 n. 1, page image |
 
@@ -89,6 +89,14 @@ His school book does survive: *Tableau comparatif de l'histoire moderne* (1804),
 - p. 34: "André II, en 1217, est, avec Jean de Brienne, à la tête de la sixième croisade" (D 6).
 
 The two numbers do not fit one series. The D 6 is Moréri's slot and the C 4 is not. Still, a government lycée chart had C 4 in 1804, beside Sérieys 1803 (C 4, L1 5). The C 4 was already in French school use before 1809. What Choiseul added was the run D 5, F 6, L1 7, L2 8.
+
+**Closed (21 December, expansive tier item 4).** A last check finds no printed crusade memoir by Le Prévost d'Iray.
+- archive.org has his plays (*Les troubadours*, 1797/1801; *Alphonse et Léonore*, 1798) and *Poésies fugitives* (1826), and nothing on the crusades.
+- A full-text search for his name with "croisades" gives no hits.
+- The Institut's own history (Mémoires, t. VII, 1833) confirms the three prizes: 1805 Syncellus, 1807 Roman Egypt, and 1810 shared with Wilken.
+- The *Moniteur* index for 1799–1814 lists a prize to him at p. 648 and nothing on a crusade essay.
+
+So the 1808 no. 9 entry survives, if at all, only as a manuscript in the Institut's archives (a reading-room item). The 1804 *Tableau comparatif* row stays as coded.
 
 ## Still open
 
