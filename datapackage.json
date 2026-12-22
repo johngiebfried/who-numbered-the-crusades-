@@ -250,7 +250,8 @@
        "strand_j_sweep",
        "k_school",
        "k_ref",
-       "strand_d3_sweep"
+       "strand_d3_sweep",
+       "periodicals_1814_1822"
       ]
      },
      {
@@ -478,7 +479,8 @@
        "strand_i",
        "strand_j",
        "strand_k",
-       "strand_d3"
+       "strand_d3",
+       "periodicals"
       ]
      },
      {
