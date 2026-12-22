@@ -103,7 +103,7 @@ Columns and codes: `docs/CODEBOOK.md`. Ready-made queries: `docs/QUERIES.md`. Th
 2. Fix the unit of analysis (text, edition or series) and the evidence threshold, and write both down before computing anything.
 3. Rerun `analysis/` on this version and compare it with the 4 December report, finding by finding.
 4. Test the main claim: was it reference books, not school books, that carried the eight in France, and why did Germany and Britain keep other counts?
-5. Then draft the article. Work from the tagged version `v0.9.0`, so the numbers in the text can be reproduced.
+5. Then draft the article. Work from version 0.9.0, commit `83f15fb`, so the numbers in the text can be reproduced. (No git tag exists yet; add `v0.9.0` on that commit from GitHub's Releases page.)
 
 New readings may still turn up. Add them as claims with wording, page and link, rerun the scripts in `scripts/README.md`, and note the change in `docs/RESEARCH_LOG.md`.
 
