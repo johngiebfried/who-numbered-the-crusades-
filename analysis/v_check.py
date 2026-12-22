@@ -3,7 +3,7 @@ key figures in the report."""
 import itertools, math, os
 from collections import Counter, defaultdict
 import pandas as pd
-D = os.path.join(os.environ.get("CRUSADE_REPO", "/home/claude/johngiebfried/who-numbered-the-crusades-"), "data") + "/"
+D = os.path.join(os.environ.get("CRUSADE_REPO", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data") + "/"
 w = pd.read_csv(D + "works.csv", dtype=str); c = pd.read_csv(D + "claims.csv", dtype=str)
 # referents layer (12 Dec 2026): expand claims on author-defined bundles to one row per comprised expedition
 _std = set(pd.read_csv(D + "referents.csv", dtype=str).query("kind == 'standard'").referent_id)

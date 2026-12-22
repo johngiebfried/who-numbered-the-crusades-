@@ -1,5 +1,7 @@
 # Popular essay: narrative outline
 
+> **Out of date (22 December 2026).** This outline is built on Bouillet (1842) as the origin. That claim is refuted twice over: see `docs/HANDOVER.md`, section 2, before using any of it. Items 2 and 10 need rewriting; the shape of the essay can stand.
+
 Started 9 November 2026 from the author's dictation; revised the same afternoon after the second dictation. Claims are flagged against the project data. Format assumed: a scroll essay on the project site, like the Wikipedia story, with every chapter anchored to one object (a book, a page, a dictionary entry) and one visual from the ledger. A spoken script can be cut from it later.
 
 ## The spine

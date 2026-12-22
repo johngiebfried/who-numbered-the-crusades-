@@ -25,4 +25,6 @@ python3 a2_descriptives.py
 | `charts_data.py` | Data for the charts on totals and hinges | 1, 3 |
 | `v_check.py` | Independent re-implementation of the key figures | check |
 
+**Out of date since:** the report describes the record of 4 December 2026 (133 complete schemes). On the record of 22 December every script here still runs, and `v_check.py` gives 258 complete schemes in 54 configurations, 131 ending at eight. The report's figures have to be recomputed before they are cited. `CRUSADE_REPO` is now optional: the scripts default to the checkout they sit in.
+
 Checked on commit 0b1e96c on 5 December 2026: `v_check.py` gives 133 complete schemes, 80 ending at eight, the modern eight ranked 52nd of 255 against pre-1823 print, and `a2b_compensation.py` p = 0.29 by distinct configuration, as in the report. One change from the project copy: `v_check.py` reads `CRUSADE_REPO` instead of a hard-coded path.

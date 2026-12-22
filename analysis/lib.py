@@ -15,7 +15,7 @@ import sys
 import pandas as pd
 
 REPO = os.environ.get(
-    "CRUSADE_REPO", "/home/claude/johngiebfried/who-numbered-the-crusades-"
+    "CRUSADE_REPO", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 )
 DATA = os.path.join(REPO, "data")
 sys.path.insert(0, os.path.join(REPO, "scripts"))

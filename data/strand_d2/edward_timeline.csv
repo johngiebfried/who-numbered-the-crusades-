@@ -3,7 +3,8 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1801,sd2-1801-tytler-elements,school,Scotland,absent,,,,,,full_text
 1808,sa-1808-rees,reference,England,,tunis,,8,9,nine_F7,full_text
 1818,sd2-1818-hallam-middle-ages,scholarly,England,absent,,,,,,full_text
-1820,1820-charles-mills,popular,England,last_unnumbered,,,8,,,full_text
+1820,1820-charles-mills,popular,England,ninth_alone,edward,9,8,,,full_text
+1826,sd3-1826-hunt-little-world,school,unknown,,,,8,9,nine_F7,full_text
 1830,sa-1830-americana,reference,US,absent,,,6,,german_six,full_text
 1830,sd2-1830-edinburgh-encyclopaedia,reference,Scotland,last_unnumbered,,,,,none,full_text
 1830,sd2-1830-james-chivalry,popular,England,named_unnumbered,,,,,,full_text
@@ -28,7 +29,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1853,sd2-1853-bloss-heroines,popular,US,inside_last,,8,7,8,moreri_eight,full_text
 1853,sd2-1853-goodrich-all-nations,school,US,absent,,,6,7,gibbon_seven,full_text
 1854,sd2-1854-hume-england,church_national,England,named_unnumbered,,,,,none,full_text
-1854,sd2-1854-willson-outlines,school,US,last_unnumbered,,,,,,full_text
+1854,sd2-1854-willson-outlines,school,US,last_unnumbered,,,6,,other,full_text
 1856,sd2-1856-procter-philadelphia,popular,US,inside_last,,8,7,8,barons_sixth,full_text
 1857,sd2-1857-chepmell-short-course,school,England,named_unnumbered,tunis,,6,7,gibbon_seven,full_text
 1857,sd2-1857-masonic-knights-east-west,popular,England,ninth_alone,edward,9,,,,snippet
@@ -36,8 +37,10 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1858,sd2-1858-taylor-students-manual,school,England,,other,,7,8,modern_eight,full_text
 1858,sd2-1858-white-eighteen-centuries,school,Scotland,absent,,,7,8,modern_eight,full_text
 1859,sd2-1859-students-hume,school,England,named_unnumbered,,,,,none,full_text
+1860,rk-1860-english-cyclopaedia-arts-t3,reference,England,,,7,6,7,other,full_text
 1860,sd2-1860-edgar-crusaders,popular,US,last_unnumbered,,,,,none,full_text
 1860,sd2-1860-hazlitt-venetian-republic,popular,England,,tunis,,,9,,snippet
+1862,rk-1862-engelbach-epitome-verse,school,England,,,,8,9,other,full_text
 1862,sd2-1862-townsend-manual-dates,reference,England,ninth_with_tunis,tunis+edward,9,,9,nine_H6,full_text
 1864,sd2-1864-reading-book-evening-schools,school,England,,tunis,,8,9,,snippet
 1864,sd2-1864-yonge-landmarks,school,England,last_unnumbered,,,7,,near_modern,full_text
@@ -73,6 +76,7 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1887,sd2-1887-cox-concise-england,school,England,ninth_alone,edward,9,,,,full_text
 1887,sd2-1887-johonnot-ten-great-events,school,US,,tunis,,,9,,snippet
 1888,sd2-1888-ransome-short-history,school,England,named_unnumbered,,,,,none,full_text
+1890,rk-1890-gardiner-students-history-v1,school,England,,,7,,,none,full_text
 1890,sd2-1890-beazley-james-aragon,scholarly,England,absent,other,,,,,snippet
 1891,sd2-1891-gays-circle,reference,US,ninth_with_tunis,tunis+edward,9,8,9,nine_B7,full_text
 1892,sd2-1892-atlas-chronology,reference,US,ninth_with_tunis,tunis+edward,9,,9,,snippet
@@ -102,11 +106,11 @@ year,work_id,genre,country_pub,edward_status,ninth_referent,E,L1,L2,scheme_famil
 1917,sd2-1917-nelsons-perpetual,reference,US,inside_last,,7,6,7,frederick_fifth_seven,full_text
 1920,sd2-1920-parry-pilgrim,popular,England,ninth_alone,edward,9,8,,,full_text
 1921,sd2-1921-colliers-new,reference,US,absent,,,6,,german_six,full_text
-1923,1923-ernest-barker,other,England,named_unnumbered,,,7,8,,contents
+1923,1923-ernest-barker,reference,England,named_unnumbered,,,7,8,,contents
 1926,sd2-1926-cmh-v5,scholarly,England,last_unnumbered,,,,,,full_text
 1927,sd2-1927-newhall-crusades,scholarly,US,last_unnumbered,,,,,,full_text
 1929,sd2-1929-eb14-crusades,reference,England,named_unnumbered,,,7,8,modern_eight,full_text
-1930,sd2-1930-coulton-crusades-commerce,popular,Scotland,inside_last,,,,,,full_text
+1930,sd2-1930-coulton-crusades-commerce,popular,Scotland,inside_last,,,7,8,,full_text
 1930,sd2-1930-lamb-flame-islam,popular,US,named_unnumbered,,,,,none,full_text
 1934,sd2-1934-daily-express-encyclopaedia,reference,England,,other,,9,,,snippet
 1935,sd2-1935-outhwaite-unrolling,popular,US,ninth_alone,edward,9,,,,snippet

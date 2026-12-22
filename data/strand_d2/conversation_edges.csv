@@ -1,4 +1,7 @@
 citing,citing_year,citing_follows,cited,relation,relation_note,confidence,shared_slots,numbers_vs_cited
+sf-1602-crespin-estate-church,1602,,sf-1533-lemaire-promptuaire,names,(translation of Crespin) 'as Iohn le Maire saith',documented,,
+se-1687-jurieu-accomplishment,1687,,se-1685-jurieu-prejuges,same_author,"different books (Accomplissement des prophéties, 1686, vs Préjugés légitimes, 1685)",documented,,
+se-1771-millot-elements-france-en,1771,,se-1716-fleury-discours-croisades,cites,the same quotation in translation,documented,C,agrees
 sd2-1818-hallam-middle-ages,1818,gibbon,gibbon-edward,names,assesses in note on authorities,documented,C,agrees
 1820-charles-mills,1820,michaud_mills,gibbon-edward,names,criticizes coverage in preface,documented,C D L1,disagrees
 1820-charles-mills,1820,michaud_mills,turner-sharon,names,praises in preface,documented,,
@@ -9,8 +12,8 @@ sd2-1830-james-chivalry,1830,michaud_mills,vertot-rene-aubert-de,cites,cites,doc
 1842-george-proctor,1842,own,michaud-joseph-francois,cites,cites,documented,C D L1 L2,partly agrees
 1842-george-proctor,1842,own,gibbon-edward,abridges,abridges for Nicaea,documented,C D L1 L2,partly agrees
 1849-wilhelm-putz,1849,unclear,gibbon-edward,parallel,same seven with F for D,untested,C L1 L2,agrees
-sd2-1849-sargent-sketches,1849,michaud_mills,gibbon-edward,quotes,quotes,documented,D,disagrees
-sd2-1849-sargent-sketches,1849,michaud_mills,mills-charles,names,names,documented,H6 D,agrees
+sd2-1849-sargent-sketches,1849,michaud_mills,gibbon-edward,quotes,quotes,documented,C D,disagrees
+sd2-1849-sargent-sketches,1849,michaud_mills,mills-charles,names,names,documented,H6 C D,agrees
 sd2-1850-rts-crusades,1850,michaud_mills,gibbon-edward,quotes,cites in footnote; quotes,documented,C D L1,disagrees
 sd2-1853-bloss-heroines,1853,moreri,mills-charles,names,names,documented,H6 C D L1,partly agrees
 sd2-1853-hardwick-middle-age,1853,unclear,gibbon-edward,cites,cites in footnote,documented,,no shared slot
@@ -18,7 +21,7 @@ sd2-1853-hardwick-middle-age,1853,unclear,michaud-joseph-francois,cites,cites in
 sd2-1853-hardwick-middle-age,1853,unclear,wilken-friedrich,cites,cites in footnote,documented,,
 sd2-1854-newman-turks,1854,unclear,gibbon-edward,cites,cites in footnote,documented,,no shared slot
 sd2-1854-willson-outlines,1854,gibbon,sd2-1830-james-chivalry,copies,"echoes sentence, renumbered",inferred,C,disagrees
-sd2-1854-willson-outlines,1854,gibbon,gibbon-edward,cites,cites in footnotes,documented,C D,agrees
+sd2-1854-willson-outlines,1854,gibbon,gibbon-edward,cites,cites in footnotes,documented,C D L1,agrees
 sd2-1857-chepmell-short-course,1857,gibbon,gibbon-edward,names,names in preface,documented,C D L1 L2,agrees
 sd2-1859-students-hume,1859,unclear,sd2-1868-students-gibbon,same_series,same publisher or series,documented,,no shared slot
 sd2-1860-mosheim-reid,1860,gibbon,gibbon-edward,cites,cites in footnote,documented,L1,agrees

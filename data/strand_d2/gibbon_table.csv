@@ -1,17 +1,17 @@
 work_id,year,genre,country_pub,gibbon_cited,gibbon_edition,numbering,scheme_family,gibbon_numbers,numbers_follow
 sd2-1818-hallam-middle-ages,1818,scholarly,England,footnote,unspecified,C 4,,all,gibbon;inferred
-1820-charles-mills,1820,popular,England,preface;footnote,unspecified,"H6 4, C 5, D+F 6, B 7, L1 8",,none,michaud_mills;inferred
+1820-charles-mills,1820,popular,England,preface;footnote,unspecified,"H6 4, C 5, D+F 6, B 7, L1 8, L2+E 9 ('ninth and last', footnote)",,none,michaud_mills;inferred
 sd2-1830-stebbing-chivalry,1830,popular,Scotland,footnote,unspecified,"H6+C 4, D+F 5, L1 6, L2 7",frederick_fifth_seven,all,german;inferred
 sd2-1830-turner-middle-ages,1830,church_national,England,footnote,unspecified,L2 7,,all,gibbon;inferred
 sd2-1834-keightley-crusaders,1834,popular,England,footnote,unspecified,,none,,unclear;inferred
 1842-george-proctor,1842,popular,England,footnote,unspecified,"C 4, D+F 5, B 6, L1 7, L2+E 8",barons_sixth,some,own;documented
 sd-1847-milner-sketches,1847,school,England,named_in_text,,"H6 4, C 5, D 6, F 7, L1 8, L2 9",nine_F7,none,michaud_mills;inferred
-sd2-1849-sargent-sketches,1849,popular,England,quoted;footnote,unspecified,"H6 4, D 6",,none,michaud_mills;inferred
+sd2-1849-sargent-sketches,1849,popular,England,quoted;footnote,unspecified,"H6 4, C 5, D 6",,none,michaud_mills;inferred
 sd2-1850-rts-crusades,1850,popular,England,footnote;quoted,unspecified,"H6 4, C 5, D 6, B 7, L1 8",,none,michaud_mills;inferred
 1852-michaud-trans-william-robson,1852,popular,England,footnote,unspecified,"H6 4, C 5, D 6, L1 7, L2+E 8",moreri_eight,none,own;documented
 sd2-1853-hardwick-middle-age,1853,church_national,England,footnote,Milman,,none,,unclear;inferred
 sd2-1854-newman-turks,1854,church_national,Ireland,footnote,unspecified,,none,,unclear;inferred
-sd2-1854-willson-outlines,1854,school,US,footnote,unspecified,"C 4, D 5",,all,gibbon;inferred
+sd2-1854-willson-outlines,1854,school,US,footnote,unspecified,"total 6 ('Six principal crusades'); C 4, D 5 (Frederick II told inside it), L1 6 (Tunis inside it)",other,all,gibbon;inferred
 sd2-1856-procter-philadelphia,1856,popular,US,footnote,unspecified,"C 4, D+F 5, B 6, L1 7, L2+E 8",barons_sixth,some,own;documented
 sd2-1857-chepmell-short-course,1857,school,England,preface,unspecified,"C 4, D 5, L1 6, L2 7",gibbon_seven,all,gibbon;documented
 sd2-1859-students-hume,1859,school,England,footnote,Student's Gibbon,,none,,unclear;inferred
@@ -40,4 +40,4 @@ sd2-1920-wells-outline,1920,popular,US,quoted,unspecified,"C 4, D 5, F 6, L1 7",
 sd2-1921-krey-first-crusade,1921,scholarly,US,footnote,unspecified,,none,,unclear;inferred
 sd2-1926-cmh-v5,1926,scholarly,England,named_in_text,unspecified,"C 4, D 5",,all,modern;inferred
 sd2-1927-newhall-crusades,1927,scholarly,US,named_in_text,unspecified,C 4,,all,modern;inferred
-sd2-1930-coulton-crusades-commerce,1930,popular,Scotland,named_in_text,unspecified,"C 4, D 5",,all,modern;inferred
+sd2-1930-coulton-crusades-commerce,1930,popular,Scotland,named_in_text,unspecified,"C 4, D 5, L1 7, L2 8; Frederick II implied sixth ('the last four Crusades')",,all,modern;inferred
