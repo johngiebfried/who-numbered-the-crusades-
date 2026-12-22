@@ -1,0 +1,590 @@
+cell,language,decade,rank,identifier,title,date,status,school_marker,screen,work_id,notes
+fr1800,French,1800,6,bub_gb_9Uy_cNvfAb0C_2,,1809,out,yes,out: learned history,,
+fr1800,French,1800,10,lesannalesdelav00genlgoog,"Les annales de la vertu, ou Histoire universelle ... pour servir à l'éducation de la jeunesse, t. 2",1806,kept,yes,in: universal history for the education of youth (Genlis),rk-1806-genlis-annales-vertu,
+fr1800,French,1800,30,histoiredefranc00changoog,,1808,out,yes,out: chronological reference (substitute for Art de vérifier les dates),,
+fr1800,French,1800,31,histoiredelapein00emer,,1800,out,yes,out: history of art,,
+fr1800,French,1800,80,bub_gb_N346AQAAIAAJ,,1806,out,yes,out: geographical dictionary,,
+fr1800,French,1800,96,bub_gb_eJxD8LKZjk8C,,1802,out,yes,out: history for general readers,,
+fr1810,French,1810,21,histoiredesrpub24sismgoog,,1818,out,yes,out: learned history,,
+fr1810,French,1810,76,india.history.resource.17785,,1815,out,yes,out: learned history,,
+fr1810,French,1810,82,histoiredefranc04royogoog,,1819,out,yes,out: history for general readers,,
+fr1810,French,1810,101,histoiredefranc00jeagoog,,1818,out,yes,out: history for general readers (Anquetil cont.),,
+fr1810,French,1810,116,bub_gb_MaVOAAAAcAAJ,,1811,out,yes,out: diplomatic history,,
+fr1810,French,1810,182,bub_gb_iACQZOjhuyoC,,1819,out,yes,out: learned history (Velly continuation),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1820,French,1820,8,histoiredefranc05unkngoog,,1827,out,yes,out: contemporary history for general readers,,
+fr1820,French,1820,12,histoiregnralep08illogoog,,1826,out,yes,out: learned history,,
+fr1820,French,1820,19,coursdhistoiremo00guizuoft,,1828,out,yes,out: university lectures,,
+fr1820,French,1820,48,histoiredefranc22sggoog,"Histoire de France, t. 8",1823,kept,yes,in: Ségur abrégé of universal history for youth,rk-1823-segur-hdf-t8,
+fr1820,French,1820,135,bub_gb_EF6V_pzAb5MC,,1827,out,yes,out: duplicate work in cell (Ségur Histoire de France already kept),,
+fr1830,French,1830,1,bnf-bpt6k6465536q,,1830,out,yes,out: university lectures (literature),,
+fr1830,French,1830,5,4edhistoiredefra07martuoft,,1837,out,yes,out: learned history,,
+fr1830,French,1830,12,lesartsaumoyenag04duso,,1838,out,yes,out: history of art,,
+fr1830,French,1830,28,histoiredefranc10sggoog,,1834,kept,yes,in: Ségur history for youth (vol. starting 1270: volume rule),rk-1834-segur-hdf,"2026-12-21: volume rule applied; crusade volumes of the 1834 edition read: histoiredefranc18sggoog (to Philippe Auguste), histoiredefranc14sggoog (Louis IX)"
+fr1830,French,1830,35,bub_gb_bCOc6kSDE_sC,,1839,out,yes,out: learned history (Hallam transl.),,
+fr1830,French,1830,38,bub_gb_154PAAAAQAAJ_2,,1830,out,yes,out: learned church history,,
+fr1830,French,1830,48,bub_gb_AlQEAAAAQAAJ,,1837,out,yes,out: university manual,,
+fr1830,French,1830,49,bub_gb_QJhrjt4lxUkC,,1835,out,yes,out: university lectures,,
+fr1830,French,1830,50,bub_gb_UgMopnn9HEMC,,1830,out,yes,out: university lectures (literature),,
+fr1830,French,1830,89,lhistoiredumoye00fleugoog,"L'histoire du moyen âge racontée aux enfans, 2e partie",1834,kept,yes,in: history told to children (Lamé Fleury),rk-1834-lame-fleury-moyen-age,
+fr1840,French,1840,6,b29328202_0004,,1840,out,yes,out: learned history,,
+fr1840,French,1840,21,tableaudesinstit03hurt,,1843,out,yes,out: learned history,,
+fr1840,French,1840,22,DELTA53535RES,,1843,out,yes,out: not a general history,,
+fr1840,French,1840,27,histoireunivers33unkngoog,,1846,out,yes,out: learned universal history (translation),,
+fr1840,French,1840,28,bub_gb_658sAAAAYAAJ,,1846,out,yes,out: popular history for general readers,,
+fr1840,French,1840,29,leuropeaumoyeng00unkngoog,,1840,out,yes,out: learned history (Hallam transl.),,
+fr1840,French,1840,30,bub_gb_gmwZmrfDNc4C_2,Précis de l'histoire du Moyen Age,1847,kept,yes,"in: Desmichels Précis, adopted for collèges",sg-1847-desmichels-precis-meline,
+fr1840,French,1840,34,essaisurlapprec00lebegoog,,1847,out,yes,out: monograph,,
+fr1840,French,1840,38,b29292220,,1843,out,yes,out: iconographic dictionary,,
+fr1840,French,1840,39,tudessurlaphil00rous,,1840,out,yes,out: learned (philosophy),,
+fr1850,French,1850,6,lesmystresdelac01arougoog,,1858,out,yes,out: not a general history,,
+fr1850,French,1850,13,histoiregnra013ceil,,1858,out,yes,out: learned reference,,
+fr1850,French,1850,14,bub_gb_TgRl_eTNuOcC,,1852,out,yes,out: learned geography,,
+fr1850,French,1850,20,tableaudelalitt00eich,,1853,out,yes,out: learned (literature),,
+fr1850,French,1850,21,histoiredefranc03bonngoog,"Histoire de France depuis l'origine jusqu'à nos jours, t. 1",1850,kept,yes,"in: approved by Conseil de l'instruction publique, for schools",rk-1850-bonnechose-hdf,
+fr1850,French,1850,23,histoireunivers19rohr,,1850,out,yes,out: learned church history,,
+fr1850,French,1850,33,bub_gb_U57DvWkNQAsC,,1851,out,yes,out: history of freemasonry,,
+fr1850,French,1850,34,annuairedesdeuxm08pariuoft,,1850,out,yes,out: yearbook,,
+fr1850,French,1850,40,geographie-du-moyen-age-t.-1-1852_202012,,1852,out,yes,out: learned geography,,
+fr1850,French,1850,43,histoiredefranc00chargoog,,1859,out,yes,out: illustrated popular history (Magasin pittoresque),,
+fr1860,French,1860,1,essaisurladomina00reyeuoft,,1866,out,yes,out: learned,,
+fr1860,French,1860,2,annalesdelapeint00parr,,1862,out,yes,out: learned (art),,
+fr1860,French,1860,3,histoiredefrance0004henr,,1864,out,yes,out: learned history,,
+fr1860,French,1860,12,bub_gb_SBBAAAAAcAAJ,,1865,out,yes,out: learned history,,
+fr1860,French,1860,20,bub_gb_Gy5IAQAAMAAJ,,1864,out,yes,out: history of ideas,,
+fr1860,French,1860,44,bub_gb_81QoAAAAYAAJ,,1860,out,yes,out: local history,,
+fr1860,French,1860,50,histoireuniverse10cantuoft,,1862,out,yes,out: learned universal history (translation),,
+fr1860,French,1860,51,MaginMarrensHistoireDeFranceAbregee1860,"Histoire de France abrégée, nouvelle édition",1860,kept,yes,in: abrégé for schools,rk-1860-magin-marrens-hdf-abregee,
+fr1860,French,1860,52,archologiechrti00bourgoog,,1867,out,yes,out: archaeology,,
+fr1860,French,1860,54,bub_gb_BAeGPrh5QEwC,"Histoire de France, t. 1: La France au moyen âge",1863,kept,yes,in: lessons published for school youth (borderline: also gens du monde),rk-1863-trognon-hdf-t1,
+fr1870,French,1870,11,b24867998,,1873,out,yes,out: learned (medicine),,
+fr1870,French,1870,14,histoiregnra10viccuoft,,1872,out,yes,out: learned regional history,,
+fr1870,French,1870,21,sc_0000974753_00000000834882,,1876,out,yes,out: learned national history,,
+fr1870,French,1870,22,histoiregenerale0018labb,,1873,out,yes,out: learned church history,,
+fr1870,French,1870,23,histoiredefranc00toucgoog,,1872,out,yes,out: satire,,
+fr1870,French,1870,43,pauliciensbulga00lombgoog,,1879,out,yes,out: monograph,,
+fr1870,French,1870,46,latoscaneaumoyen01fleu,,1874,out,yes,out: architecture,,
+fr1870,French,1870,60,bub_gb_9Z4HAAAAQAAJ,,1877,out,yes,out: learned church history,,
+fr1870,French,1870,66,histoiregnra01sd,,1877,out,yes,out: learned history,,
+fr1870,French,1870,73,coursabrgdhi00fr,,1873,out,yes,out: Canadian imprint (Montréal),,
+fr1870,French,1870,78,nouveauxmelanges01cahi,,1874,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,80,histoiredefrance01duru,,1870,kept,yes,"in: Duruy, Histoire universelle school series (prize copy, concours des écoles primaires)",rk-1870-duruy-hdf-prize,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,88,gtu_32400003756396_6,,1872,out,yes,out: learned church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,95,repertoiredessou0000ulys_a1c2,,1877,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,106,histoiredefranc06durugoog,,1870,out,yes,"out: duplicate work in cell (Duruy HdF, illustrated ed.)",,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,109,histoiredefrance12mart,,1874,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,114,ledroitduseigneu00veui,,1878,out,yes,out: essays,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,121,lesartsaumoyenag00jaco,,1873,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,135,histoiregnra00jacquoft,,1870,out,yes,out: history of costume,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,156,laposieproven00bayluoft,,1876,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,163,histoiredefranc00goog,,1879,out,yes,out: history for general readers (Demolins),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,165,histoiredelala02aube,,1876,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,184,cihm_05780,,1873,out,yes,out: non-European imprint (Montréal),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,190,lalittratureall00bossgoog,,1870,out,yes,out: Sorbonne lectures (literature),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,192,b2486089x,,1877,out,yes,out: history of science and letters,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,212,cihm_92672,,1873,out,yes,out: non-European imprint (Québec),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,232,histoiregenerale0017labb,,1872,out,yes,out: learned church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,242,noticesurlavill00rogoog,,1878,out,yes,out: local history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,249,bwb_P9-EIO-981,,1871,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,251,bub_gb_vuPr1I30qBEC,,1872,out,yes,out: glossary,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,264,histoiredesarts02labagoog,,1872,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,270,histoireetthori03aubegoog,,1870,out,yes,out: religious symbolism,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,308,DussieuxLesGrandsFaitsDeLHistoire2edV1,,1879,out,yes,out: source reader (documents to complement studies),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,320,histoiredefrance0006henr_h0c1,,1879,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,335,histoiredefrance00fleuuoft,,1876,kept,yes,"in: racontée à la jeunesse (Lamé Fleury; London school reprint, European imprint)",rk-1876-fleury-hdf-jeunesse,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1870,French,1870,340,critiquesetrfut00goog,,1872,out,yes,out: polemic,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1880,French,1880,1,laposiedumoye00pari,,1885,out,yes,out: learned (literature),,
+fr1880,French,1880,4,histoiredefranc00durugoog,Histoire de France,1883,kept,yes,in: Duruy Histoire universelle school series (vol. 2: volume rule),ss-fr-1876-duruy-hdf,read in substitute volume histoiredefranc03durugoog
+fr1880,French,1880,12,lemoyenge00unkngoog,,1889,out,yes,out: bibliographic manual for scholars,,
+fr1880,French,1880,15,lhistoirelittera0000unse_n1f3,,1883,out,yes,out: history of literature,,
+fr1880,French,1880,19,melangesdarcheol00quic,,1886,out,yes,out: learned archaeology,,
+fr1880,French,1880,20,lanciennefrance09jacouoft,,1887,out,yes,"out: popular illustrated, not school",,
+fr1880,French,1880,21,histoiregnralede31darr,,1881,out,yes,out: learned church history,,
+fr1880,French,1880,33,lecturesdhistoi01raff,"Lectures d'histoire moderne (France, Moyen âge, Temps modernes), vol. 1270-1610",1884,kept,yes,in: readings for baccalauréat candidates,rk-1884-raffy-lectures,
+fr1880,French,1880,46,histoiregnralede02brin,,1880,out,yes,out: history of philosophy,,
+fr1880,French,1880,66,sc_0000931124_00000001658956,,1886,out,yes,out: historical geography (Freeman transl.),,
+fr1890,French,1890,7,albumhistorique03lavigoog,"Album historique, t. 2: Le Moyen âge",1896,kept,yes,"in: school history album (collège Chaptal teacher, Colin)",rk-1896-parmentier-album-moyen-age,
+fr1890,French,1890,9,tudehistoriques01finogoog,,1899,out,yes,out: learned,,
+fr1890,French,1890,14,LesChroniqueursFrancaisMoyenAge,"Les chroniqueurs français du Moyen Âge: études, analyses et extraits conformes au programme de l'enseignement moderne",1895,kept,yes,in: conformes au programme de l'enseignement moderne,rk-1895-debidour-chroniqueurs,
+fr1890,French,1890,18,lagrandechirurgi00guyd,,1890,out,yes,out: not a history,,
+fr1890,French,1890,19,histoiregnra03poinuoft,,1896,out,yes,out: learned regional history,,
+fr1890,French,1890,30,entretienssurlhi02zell,,1892,out,yes,out: conversations for general readers,,
+fr1890,French,1890,45,documentsindit00ozanuoft,,1897,out,yes,out: source edition,,
+fr1890,French,1890,54,IA41550422_0048,,1897,out,yes,out: thesis/source translation,,
+fr1890,French,1890,55,histoiregenerale0002unse_a5o6,,1893,out,yes,out: learned collective history (Lavisse-Rambaud),,
+fr1890,French,1890,57,histoiredumoyen00gailgoog,Histoire du moyen âge (395-1270) pour la classe de troisième,1895,kept,yes,in: for the classe de troisième,sg-1895-gregoire-gaillard-moyen-age,
+fr1900,French,1900,8,IA41545807_0158,,1904,out,yes,out: doctoral thesis,,
+fr1900,French,1900,12,histoiregnra00sayouoft,,1900,out,yes,out: learned national history,,
+fr1900,French,1900,14,histoiredefrance01peti,,1909,out,yes,out: illustrated popular history,,
+fr1900,French,1900,15,histoireuniver01rohr,,1901,out,yes,out: learned church history,,
+fr1900,French,1900,17,ParisLangloisChrestomathie4ed,,1904,out,yes,out: literary anthology,,
+fr1900,French,1900,19,IA41545811_0021,,1907,out,yes,out: doctoral thesis,,
+fr1900,French,1900,20,morceauxchoisisd00thom,,1902,out,yes,out: literary anthology,,
+fr1900,French,1900,29,p1histoiredefran08lavi,,1900,out,yes,out: learned history,,
+fr1900,French,1900,35,histoiredefrance00supe,,1900,out,yes,out: non-francophone imprint (New York),,
+fr1900,French,1900,38,lemoyenge21prougoog,,1905,out,yes,out: learned journal,,
+fr1900,French,1900,40,lavieenfranceaum00languoft,,1908,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,58,larchologiedum00brut,,1900,out,yes,out: archaeology,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,63,esquissedunehist00pica,,1907,out,yes,out: history of philosophy,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,71,lesclassesrurale00seeh,,1901,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,73,bwb_C0-DBP-854,,1902,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,81,lesanciensforsde00rogp,,1907,out,yes,out: legal history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,117,histoiregnra01lintuoft,,1904,out,yes,out: history of theatre,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,135,apollohistoireg00rein,,1907,out,yes,out: history of art (École du Louvre lectures),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,136,histoiredumoyen00frangoog,,1904,kept,yes,"in: cours complet, enseignement secondaire, classe de seconde, programmes de 1902 (Blanchet)",rk-1904-blanchet-moyen-age-seconde,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,139,histoiredelinqu01reingoog,,1900,out,yes,out: learned history (translation),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,162,histoiredelunive02morauoft,,1900,out,yes,out: history of universities,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,165,histoiredefranc00coutgoog,,1902,out,yes,out: scope 1789 to present (third-year volume of a girls' secondary course),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,178,RepertoireDesSourcesHistoriquesDuMoyenAge,,1905,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,198,lesconflitsentre00lero,,1902,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,205,originescatholiq00sepeuoft,,1901,out,yes,out: history of theatre,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,206,labretagneauxgrandssiecles,,1903,out,yes,out: university lectures,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,226,morceauxchoises00unkngoog,,1902,out,yes,out: university anthology,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,228,histoiredumoyen00langgoog,,1901,kept,yes,"in: Lectures historiques, classe de troisième, enseignement secondaire (Langlois)",rk-1901-langlois-lectures-troisieme,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,236,lgliseetlorie00br,,1907,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,239,melangesdhistoiredumoyenage13,,1901,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,245,lartreligieuxdel00ml,,1908,out,yes,out: history of art,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,253,melangesdhistoiredumoyenage18,,1904,out,yes,out: learned,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,260,rflexionssurli00bert,,1901,out,yes,out: essay,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,269,repertoiredessou0002ulys,,1907,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,271,LaPoesieDuMoyenAgeS15ed,,1903,out,yes,out: literature lectures,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,278,micheletshistoir00mich,,1909,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,283,histoiredumoyen00toutgoog,,1904,kept,yes,"in: cours complet, premier cycle, classe de cinquième, programmes de 1902 (Blanchet & Toutain)",rk-1904-blanchet-toutain-moyen-age-cinquieme,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,288,histoiredefrance01supe,,1900,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,290,micheletshistoi00mich,,1909,out,yes,out: US imprint (college French reader),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,324,esquissehistori00parigoog,,1907,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,326,ConteursFlorentinsDuMoyenAge2ed,,1901,out,yes,out: literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1900,French,1900,342,lethatrefran00mortuoft,,1903,out,yes,out: university lectures (literature),,gap fill 2026-12-21 (continuation past the old stop rule)
+fr1910,French,1910,1,p2histoiredefran03laviuoft,,1911,out,yes,out: illustrated learned history,,
+fr1910,French,1910,4,mlangesdelitt00pari,,1910,out,yes,out: history of literature,,
+fr1910,French,1910,6,LavisseHistoireDeFranceCourslmentaire,"Histoire de France, Cours élémentaire",1913,kept,yes,in: cours élémentaire,ss-fr-1913-lavisse-elementaire,
+fr1910,French,1910,25,bwb_S0-BFP-585,,1911,out,yes,out: learned illustrated history,,
+fr1910,French,1910,37,bwb_W9-CVR-562,,1910,out,yes,"out: US imprint (Rockford, Ill.)",,
+fr1910,French,1910,39,chrestomathiedu00pari,,1912,out,yes,out: literary anthology,,
+fr1910,French,1910,53,christianismeetc00goyauoft,,1914,out,yes,out: essays,,
+fr1910,French,1910,66,laconnaissance00lang,,1911,out,yes,out: literary history,,
+fr1910,French,1910,72,parodiesdethemespieuxhelsi,,1914,out,yes,out: literary edition,,
+fr1910,French,1910,76,lacitdeligea02kurtuoft,,1910,out,yes,out: local history,,
+de1800,German,1800,7,dieweltgeschich03pl,"Die Weltgeschichte: ein Lehr- und Lesebuch für gebildete Stände, Gymnasien und Schulen, Bd. 2",1806,kept,yes,in: Lehr- und Lesebuch für Gymnasien und Schulen (vol. 3: volume rule),rk-1806-politz-weltgeschichte,read in substitute volume dieweltgeschicht02pluoft
+de1800,German,1800,9,dieweltgeschicht04beck,"Die Weltgeschichte für die Jugend, Theil 4-5",1804,kept,yes,in: für die Jugend,sb-de-1804-becker-weltgeschichte,
+de1800,German,1800,28,10017201bsb,,1808,out,yes,out: learned history,,
+de1800,German,1800,31,11687445bsb,,1804,out,yes,out: learned (literary culture),,
+de1800,German,1800,32,11709632bsb,,1803,out,yes,out: local history,,
+de1800,German,1800,50,11254438bsb,Abriß der deutschen Geschichte: ein Lese- und Lehrbuch,1807,kept,yes,in: Lese- und Lehrbuch,rk-1807-westenrieder-abriss,
+de1800,German,1800,55,11420229bsb,"Umständlichere Erzählung der wichtigeren Begebenheiten aus der allgemeinen Weltgeschichte, für Bürger- und Landschulen, 2. Aufl.",1806,kept,yes,in: for Bürger- und Landschulen (Bredow),rk-1806-bredow-umstaendlichere-erzaehlung,
+de1800,German,1800,62,11710071bsb,,1801,out,yes,out: history of literature,,
+de1800,German,1800,83,11286314bsb,,1801,out,yes,out: academic church history,,
+de1800,German,1800,93,10701006bsb,,1809,out,yes,out: chronological reference tables,,
+de1810,German,1810,3,10034741bsb,"Die Weltgeschichte für die Jugend, Theil 4",1814,kept,yes,in: für die Jugend,rk-1814-becker-weltgeschichte,
+de1810,German,1810,12,10716535bsb,"Weltgeschichte, Bd. 1",1813,kept,yes,in: Weltgeschichte from the author's history teaching,rk-1813-godicke-weltgeschichte,
+de1810,German,1810,45,bub_gb_svAEAAAAYAAJ,,1812,out,yes,out: learned history (Rotteck),,
+de1810,German,1810,51,11096642bsb,,1818,out,yes,out: learned history (Schlosser),,
+de1810,German,1810,61,10016304bsb,"Die teutsche Geschichte für Schulen, Bd. 1",1819,kept,yes,in: Teutsche Geschichte für Schulen (vol. 2: volume rule),rk-1816-kohlrausch-teutsche-geschichte,read in substitute volume 10016303bsb
+de1810,German,1810,62,10031322bsb,"Lehrbuch der allgemeinen Geschichte für die Studien-Anstalten des Königreiches Baiern, Bd. 2",1817,kept,yes,in: Lehrbuch for Bavarian Studien-Anstalten (Breyer),rk-1817-breyer-lehrbuch,
+de1810,German,1810,106,11415850bsb,,1811,out,yes,out: local history,,
+de1810,German,1810,108,10716928bsb,,1817,out,yes,out: popular education library for non-students,,
+de1810,German,1810,109,11420231bsb,,1812,in_not_kept,yes,"in: für den ersten Unterricht, Bürger- und Landschulen (5th in cell: not kept)",,5th or later eligible item in the cell
+de1810,German,1810,120,11690018bsb,,1813,out,yes,out: for educated readers and students,,
+de1820,German,1820,5,11929726bsb,,1824,out,yes,out: university handbook,,
+de1820,German,1820,32,10016900bsb,,1829,out,yes,out: monograph,,
+de1820,German,1820,39,10031490bsb,Grundriß der allgemeinen Weltgeschichte für Schulen,1828,kept,yes,in: Grundriss für Schulen,sb-de-1828-cammerer-grundriss,
+de1820,German,1820,44,bub_gb_HIgAAAAAcAAJ,"Lehrbuch der Geschichte der Deutschen für höhere Töchterschulen, Bd. 1",1828,kept,yes,in: Lehrbuch für höhere Töchterschulen,rk-1828-nosselt-geschichte-deutschen,
+de1820,German,1820,51,11249794bsb,,1827,out,yes,out: learned history (Rotteck),,
+de1820,German,1820,77,10408788bsb,,1829,out,yes,out: learned history,,
+de1820,German,1820,83,bub_gb_4olBAAAAYAAJ,Die Geschichte der Deutschen für die reifere Jugend und zum Selbstunterricht,1825,kept,yes,in: für die reifere Jugend,rk-1825-menzel-geschichte-deutschen,
+de1820,German,1820,88,11298891bsb,Kurze Darstellung der deutschen Geschichte für Volksschulen,1822,kept,yes,in: for Volksschulen (Kohlrausch Kurze Darstellung),rk-1822-kohlrausch-volksschulen,
+de1820,German,1820,91,11690014bsb,,1823,out,yes,out: for educated adult readers (preface),,
+de1820,German,1820,102,10309617bsb,,1821,in_not_kept,yes,in: school tables (Bredow) (5th in cell: not kept),,5th or later eligible item in the cell
+de1830,German,1830,5,10574568bsb,,1833,out,yes,out: university (poetry),,
+de1830,German,1830,16,11929728bsb,,1831,out,yes,out: university handbook,,
+de1830,German,1830,25,10032020bsb,Handbuch der allgemeinen Weltgeschichte für Schule und Haus,1835,kept,yes,in: für Schule und Haus,sb-de-1835-handbuch-schule-haus,
+de1830,German,1830,38,bub_gb_NCgTAAAAYAAJ,,1838,out,yes,"out: literature anthology, not a history book",,
+de1830,German,1830,51,11249829bsb,,1839,out,yes,out: learned history (Rotteck),,
+de1830,German,1830,79,11690575bsb,,1830,out,yes,out: learned history,,
+de1830,German,1830,82,bub_gb_P-AGAAAAcAAJ,,1830,out,yes,out: for educated readers and students,,
+de1830,German,1830,83,bub_gb_nG0PAAAAQAAJ,,1832,out,yes,out: history of the Jews,,
+de1830,German,1830,86,kleineweltgesch01plgoog,Kleine Weltgeschichte für höhere Lehranstalten,1834,kept,yes,in: for höhere Lehranstalten (Pölitz),rk-1834-politz-kleine-weltgeschichte,
+de1830,German,1830,134,bub_gb_SWAIAAAAQAAJ,Die deutsche Geschichte (für Schulen),1833,kept,yes,in: Kohlrausch Deutsche Geschichte (school book),rk-1833-kohlrausch-deutsche-geschichte,
+de1840,German,1840,4,bub_gb_YZ86AAAAcAAJ,,1841,out,yes,"out: US history, New York imprint",,
+de1840,German,1840,15,10032453bsb,"Lehrbuch der allgemeinen Geschichte, Bd. 2",1845,kept,yes,in: Lehrbuch for Bavarian gymnasia,rk-1845-hofler-lehrbuch,
+de1840,German,1840,22,10716598bsb,,1842,out,yes,out: general readers,,
+de1840,German,1840,24,10031695bsb,Die Weltgeschichte in einem leicht überschaulichen ... Grundrisse: ein Leitfaden für den Unterricht in untern Gymnasien,1841,kept,yes,in: Leitfaden for lower Gymnasien and schools,rk-1841-dittmar-weltgeschichte,
+de1840,German,1840,25,10734399bsb,,1843,out,yes,out: history of literature,,
+de1840,German,1840,29,grundrissderges03kobegoog,,1847,out,yes,out: history of literature,,
+de1840,German,1840,40,11000648bsb,"Die deutsche Geschichte für Schule und Haus, Bd. 1",1844,kept,yes,in: für Schule und Haus (vol. 2: volume rule),rk-1844-kohlrausch-schule-haus,read in substitute volume 11000647bsb
+de1840,German,1840,43,10137536bsb,"Weltgeschichte für Töchterschulen und zum Privatunterricht, Bd. 3",1843,kept,yes,in: world history for girls' schools (vol. 3: volume rule),rk-1843-oeser-toechterschulen,
+de1840,German,1840,48,11686173bsb,,1842,in_not_kept,yes,in: Lehrbuch for Latin and higher schools (5th in cell: not kept),,5th or later eligible item in the cell
+de1840,German,1840,49,10034255bsb,,1846,in_not_kept,yes,in: Grundriss for Latin schools (6th in cell: not kept),,5th or later eligible item in the cell
+de1850,German,1850,10,10031690bsb,Grundriß der allgemeinen Geschichte für die oberen Gymnasialclassen,1854,kept,yes,in: für die oberen Gymnasialklassen,sb-de-1854-dietsch-grundriss,
+de1850,German,1850,21,allgemeineweltg04unkngoog,,1857,out,yes,out: for the educated classes,,
+de1850,German,1850,22,10734924bsb,,1850,out,yes,out: history of literature,,
+de1850,German,1850,26,lehrbuchderwelt01weisgoog,,1859,out,yes,out: university-level multi-volume work,,
+de1850,German,1850,47,11687520bsb,,1853,out,yes,out: history of literature,,
+de1850,German,1850,49,11748758bsb,,1851,out,yes,out: history of literature,,
+de1850,German,1850,50,bub_gb_oX7TAAAAMAAJ,,1855,out,yes,out: learned,,
+de1850,German,1850,55,10137425bsb,"Lehrbuch der Weltgeschichte für Töchterschulen, Bd. 3",1850,kept,yes,in: Lehrbuch für Töchterschulen (Nösselt),rk-1850-nosselt-toechterschulen,
+de1850,German,1850,56,geschichtederde04vilmgoog,,1857,out,yes,out: history of literature,,
+de1850,German,1850,77,10022955bsb,,1854,out,yes,out: academic church history,,
+de1860,German,1860,2,10034385bsb,"Weltgeschichte in Annalen-, Chroniken- u. Historienweise, Bd. 2",1865,kept,yes,in: recommended by the k. k. Ministry of Education,rk-1865-zaranski-weltgeschichte,
+de1860,German,1860,7,11768937bsb,,1867,out,yes,out: history of literature,,
+de1860,German,1860,9,allgemeinegeschi01beeruoft,,1860,out,yes,out: learned (commerce),,
+de1860,German,1860,20,10137603bsb,"Weltgeschichte in Biographien, Bd. 1",1868,kept,yes,in: Realschule course in biographies,rk-1868-weltgeschichte-biographien,
+de1860,German,1860,43,bub_gb_MsY-AAAAcAAJ,,1869,out,yes,out: history of art,,
+de1860,German,1860,55,10137625bsb,Lehrbuch der Weltgeschichte für Schulen,1868,kept,yes,in: Lehrbuch der Weltgeschichte für Schulen,rk-1868-welter-lehrbuch,
+de1860,German,1860,66,11250012bsb,"Charakterbilder der allgemeinen Geschichte, Bd. 2",1866,kept,yes,in: historical reader for Lehranstalten (vol.: volume rule),rk-1865-schoppner-charakterbilder,read in substitute volume 11690548bsb
+de1860,German,1860,109,10736960bsb,,1867,out,yes,out: history of literature,,
+de1860,German,1860,117,10993385bsb,,1868,out,yes,out: learned world history (Weiß),,
+de1860,German,1860,122,geschichtederde01frgoog,,1860,out,yes,out: history of art,,
+de1870,German,1870,4,dieuniversittpar00budi,,1876,out,yes,out: learned,,
+de1870,German,1870,7,11690057bsb,"Lehrbuch der Weltgeschichte, 18. Aufl., Bd. 1",1879,kept,yes,"in: Lehrbuch der Weltgeschichte (textbook, 18th ed.)",rk-1879-weber-lehrbuch,
+de1870,German,1870,11,geschichtederde00klgoog,,1872,out,yes,out: contemporary political history,,
+de1870,German,1870,18,bub_gb_UsQyAQAAMAAJ,,1878,out,yes,out: not a history,,
+de1870,German,1870,36,11372479bsb,,1878,out,yes,out: contemporary volume of learned world history,,
+de1870,German,1870,43,11690507bsb,,1879,out,yes,out: learned world history for educated classes,,
+de1870,German,1870,46,bub_gb_JcgOAAAAYAAJ,,1875,out,yes,out: learned history,,
+de1870,German,1870,53,bub_gb_g6EaAAAAYAAJ,,1874,out,yes,out: history of architecture,,
+de1870,German,1870,56,11690035bsb,Leitfaden der allgemeinen Weltgeschichte für erweiterte Schulanstalten,1870,kept,yes,in: Leitfaden für erweiterte Schulanstalten,rk-1870-valkus-leitfaden,
+de1870,German,1870,74,11421438bsb,,1874,out,yes,out: history of mathematics,,
+de1880,German,1880,4,11835102bsb,,1883,out,yes,out: history of literature,,
+de1880,German,1880,18,deutschlandsges07wattgoog,,1885,out,yes,out: learned source handbook,,
+de1880,German,1880,51,bub_gb_YwcMAQAAMAAJ,,1880,out,yes,out: learned history,,
+de1880,German,1880,52,geschichtederdeu01kaufuoft,,1888,out,yes,out: history of universities,,
+de1880,German,1880,53,11534114bsb,"Lehrbuch der Weltgeschichte, Bd. 1",1888,kept,yes,in: Lehrbuch für höhere Schulanstalten (vol. 2: volume rule),rk-1888-weber-lehrbuch,read in substitute volume 11534113bsb
+de1880,German,1880,58,bub_gb_lVAHAAAAQAAJ,,1882,out,yes,out: history of schools,,
+de1880,German,1880,60,11643933bsb,"Das Nötigste aus der deutschen Sprachlehre, Geographie, deutschen Geschichte ... für deutsche Schulen, 30. Aufl.",1882,kept,yes,in: handbook for German schools incl. history,rk-1882-seyfried-notigste,
+de1880,German,1880,66,bub_gb_IBVcwex1SdwC,,1887,out,yes,out: history of education,,
+de1880,German,1880,67,11623217bsb,,1888,out,yes,out: learned world history,,
+de1880,German,1880,80,11623102bsb,,1888,out,yes,out: learned history (Ranke),,
+de1890,German,1890,9,deutschlandsges01watt,,1893,out,yes,out: learned source handbook,,
+de1890,German,1890,11,11808814bsb,"Grundriß der deutschen Geschichte nebst seiner Specialgeschichte Bayerns, 6. Aufl.",1896,kept,yes,in: Grundriss approved for school use,rk-1896-sattler-grundriss,
+de1890,German,1890,26,bub_gb_motAAAAAYAAJ,,1899,out,yes,out: history of art,,
+de1890,German,1890,30,bub_gb_81wyAQAAMAAJ,,1896,kept_uncoded,yes,in: für obere Klassen der Gymnasien und Realschulen (modern vol.; medieval vol. not found),,drawn volume is the modern period; the medieval volume of Dürr/Klett/Treuber 1896 not found on archive.org; 2026-12-21: not found on MDZ either; Google Books not searched (API quota exceeded)
+de1890,German,1890,50,11864162bsb,,1898,out,yes,out: annals,,
+de1890,German,1890,75,kaiserprophetie00kampgoog,,1895,out,yes,out: monograph,,
+de1890,German,1890,92,11611669bsb,,1895,out,yes,out: history of education,,
+de1890,German,1890,96,geschichtederchi02unse,,1898,out,yes,out: history of surgery,,
+de1890,German,1890,97,11820163bsb,,1897,out,yes,out: history of education,,
+de1890,German,1890,110,bub_gb_Sm4WAAAAYAAJ,,1897,out,yes,out: history of art,,
+de1900,German,1900,3,handbuchderallg01unkngoog,,1902,kept_uncoded,yes,in: für höhere Lehranstalten (15th-c. vol.; crusade vol. not found),,"drawn volume is 15th century; 2026-12-21: bub_gb_qr4EAAAAYAAJ, earlier taken for the crusade volume, is Abt. 3 (from 1273); Abt. 2 (Meyer) not on archive.org or MDZ; Google Books not searched (API quota exceeded)"
+de1900,German,1900,24,hungersnteimmit00cursgoog,,1900,out,yes,out: monograph,,
+de1900,German,1900,25,dbc.wroc.pl.010421,,1904,out,yes,out: history of architecture,,
+de1900,German,1900,54,derenglischepet00jensgoog,,1903,out,yes,out: monograph,,
+de1900,German,1900,77,handbuchderquell02vild,,1906,out,yes,out: source handbook,,
+de1900,German,1900,81,allgemeinegesch02batk,,1909,out,yes,out: history of music,,
+de1900,German,1900,84,dlibra.bibliotekaelblaska.pl.KD.47.4_300.851208533,,1907,out,yes,out: popular world history,,
+de1900,German,1900,101,diekirchlicheku00gabegoog,,1907,out,yes,out: history of art,,
+de1900,German,1900,105,allgemeinegeschi02batk,,1909,out,yes,out: history of music,,
+de1900,German,1900,121,deutschegeschich01jger,,1909,out,yes,out: national history for general readers,,
+de1910,German,1910,7,p3grundrissderge02meis,,1911,out,yes,out: university handbook,,
+de1910,German,1910,14,dieschriftunters0000gard,,1913,out,yes,out: not a general history,,
+de1910,German,1910,18,quellenkundezur00herr,,1910,out,yes,out: source handbook,,
+de1910,German,1910,52,IA41543502_0046,,1910,out,yes,out: dissertation,,
+de1910,German,1910,60,bub_gb_iVHTAAAAMAAJ,,1913,out,yes,out: learned world history,,
+de1910,German,1910,148,IA41545317_0031,,1914,out,yes,out: dissertation,,
+de1910,German,1910,177,deutschegeschich00mentuoft,,1913,out,yes,out: university handbook (Handbuch für Studierende); scope 1493-1648,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,188,bub_gb_hok4AQAAMAAJ,,1910,out,yes,out: learned national history,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,229,geschichtedernat00stru,,1910,out,yes,out: history of science,,gap fill 2026-12-21 (continuation past the old stop rule)
+de1910,German,1910,243,geschichtederdeu0002vogt,,1910,out,yes,out: history of literature,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,18,historyengland01humeiala,,1803,out,yes,out: learned history,,
+en1800,English,1800,25,parliamentaryhi01unkngoog,,1806,out,yes,out: parliamentary record,,
+en1800,English,1800,110,10358939bsb,,1808,out,yes,out: geography,,
+en1800,English,1800,162,11690044bsb,,1807,out,yes,"out: university lectures (Tytler, Edinburgh course)",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,171,bim_eighteenth-century_a-history-of-england-in_goldsmith-oliver_1800_1,,1800,out,yes,out: not a British imprint (Paris),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,182,historyofengland01hume,,1800,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,276,10279109bsb,,1806,out,yes,out: parliamentary history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,296,bim_eighteenth-century_the-book-of-martyrs-f_fox-john_1800,,1800,out,yes,out: martyrology,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,326,newhistoryofengl0000jmme,,1807,kept,yes,"in: school history (Meiklejohn); scan is the 12th ed. London 1897, metadata 1807",rk-1897-meiklejohn-new-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,351,outlinesenglish00rowsgoog,,1808,kept,yes,in: outlines in verse for the young (Rowse; juvenile library),rk-1808-rowse-outlines-verse,gap fill 2026-12-21 (continuation past the old stop rule)
+en1800,English,1800,526,catechismofmoder00pinn,,1800,kept,yes,"in: school catechism (Pinnock); undated new ed., text to c. 1830",rk-1830-pinnock-catechism-modern-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1810,English,1810,107,in.ernet.dli.2015.41672,Symbolic Illustrations of the History of England,1815,kept,yes,in: for the instruction of young persons,rk-1815-rundall-symbolic-illustrations,
+en1810,English,1810,134,summaryofgeograp00adam_0,"A Summary of Geography and History, both Ancient and Modern",1816,kept,yes,"in: school summary (Adam, rector of Edinburgh High School)",rk-1816-adam-summary-geography-history,
+en1820,English,1820,56,illustrationsofh02thomuoft,,1828,out,yes,out: history of manners,,
+en1820,English,1820,237,historyengland01unkngoog,,1828,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,275,sententiaechrono00slat,,1827,kept,yes,in: intended for the use of schools (Slater),rk-1827-slater-sententiae,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,318,elementsofgenera00woodrich,,1823,out,yes,out: US imprint,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,402,abridgmentofgold00golduoft,,1829,kept,yes,in: abridgment of Goldsmith for schools,rk-1829-goldsmith-abridgment-rivington,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,423,india.history.resource.35162,,1824,out,yes,out: almanac,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,432,historyofengland00rund,,1829,kept,yes,in: history for children with symbolical engravings (Rundall),rk-1829-rundall-history-england,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,486,india.history.resource.89496,,1824,out,yes,out: voyages,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,524,10225737bsb,,1823,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,588,memoirshistoryf02montgoog,,1823,out,yes,out: memoirs,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,594,encyclopediaofan1825fosb2,,1825,out,yes,out: antiquities,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,621,bwb_P8-BLS-513,,1823,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,755,asummaryofmoshei01moshuoft,,1822,out,yes,out: church history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,805,bub_gb_zOhDEK1WiEcC,,1823,out,yes,out: general readers (no school purpose in the advertisement),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,824,historicalgalle01browgoog,,1823,out,yes,out: criminal cases,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1820,English,1820,829,summaryofgeograp00adam,,1824,kept,yes,"in: by the Rector of the High School of Edinburgh, for classical pupils (Adam)",rk-1824-adam-summary-geography-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,1,dli.ministry.02059,,1836,out,yes,out: family reading for general readers,,
+en1830,English,1830,27,elementsgeneral02woodgoog,,1831,out,yes,out: US imprint,,
+en1830,English,1830,34,atreatiseoneccl00milngoog,,1835,out,yes,out: history of architecture,,
+en1830,English,1830,35,historyenglandd00turngoog,,1830,out,yes,out: learned history,,
+en1830,English,1830,36,historyengland00mackgoog,,1830,out,yes,out: general readers (Cabinet Cyclopaedia),,
+en1830,English,1830,42,acompendiumanci00arrogoog,,1839,out,yes,out: geography,,
+en1830,English,1830,47,historyofengland04turnuoft,,1839,out,yes,out: learned history,,
+en1830,English,1830,64,vol5universalhis00wood,,1839,out,yes,out: US imprint,,
+en1830,English,1830,111,templesancientmo00bard,,1837,out,yes,out: architecture,,
+en1830,English,1830,124,britishhistorych01wadeuoft,,1839,out,yes,out: chronological reference,,
+en1830,English,1830,139,memoirsofmedieva0000loui,,1834,out,yes,out: modern book (1934),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,142,historyoffrance01crowiala,,1830,out,yes,out: general readers (Cabinet Cyclopaedia),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,160,b28740993,,1835,out,yes,out: botany,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,170,adictionaryarch02britgoog,,1838,out,yes,out: architecture dictionary,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,242,india.history.resource.37057,,1838,out,yes,"out: general readers (Story of the Nations); metadata 1838, book 1888",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,248,historyoffrancei00ransuoft,,1834,kept,yes,in: question-and-answer history for children (Ranson),rk-1834-ranson-france-question-answer,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,288,parallelunivers00pringoog,,1838,kept,yes,in: intended in great measure for the young (Prince),rk-1838-prince-parallel-universal-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,338,agricultureencyclo00loudrich,,1831,out,yes,out: agriculture,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,341,historyofengland09lingiala,,1837,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,447,10280311bsb,,1830,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,462,dli.bengal.10689.1939,,1834,out,yes,out: general readers (Cabinet Cyclopaedia),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,464,historyenglandf00angugoog,,1837,kept,yes,"in: adapted to the use of schools (Angus, Glasgow Blackie)",rk-1837-angus-history-england-schools,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,488,india.history.resource.92260,,1839,out,yes,out: not a British imprint (Bombay),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1830,English,1830,574,pinnocksimprove00taylgoog,,1831,kept,yes,in: Goldsmith abridgment with questions for examination (Pinnock/Taylor),rk-1831-pinnock-goldsmith-taylor,gap fill 2026-12-21 (continuation past the old stop rule)
+en1840,English,1840,13,essaysonsubject05wriggoog,,1846,out,yes,out: essays,,
+en1840,English,1840,18,flowershistoryh00gilegoog,,1849,out,yes,out: medieval chronicle translation,,
+en1840,English,1840,33,historyenglandf48humegoog,,1848,out,yes,out: learned history,,
+en1840,English,1840,35,dressesdecoratio12shaw,,1843,out,yes,out: costume history,,
+en1840,English,1840,43,anepitomeuniver00hardgoog,An Epitome of Universal History,1848,kept,yes,in: preface addresses instructors and their pupils,rk-1848-harding-epitome,
+en1840,English,1840,61,dli.bengal.10689.3073,,1843,out,yes,out: university lectures,,
+en1840,English,1840,77,rogerofwendovers02roge_0,,1849,out,yes,out: chronicle translation,,
+en1850,English,1850,11,outlineshistory00manngoog,Outlines of the History of the Middle Ages,1853,kept,yes,"in: outlines with questions for examination, for a school",rk-1853-manning-outlines-middle-ages,
+en1850,English,1850,18,cu31924087991059,,1856,out,yes,out: popular history for general readers,,
+en1850,English,1850,25,matthewparisseng0003unse,,1854,out,yes,out: chronicle translation,,
+en1850,English,1850,35,historyeuropefr46alisgoog,,1854,out,yes,out: learned history,,
+en1850,English,1850,44,achildshistoryw00sinngoog,"A Child's History of the World; or, Glimpses of the World's History",1853,kept,yes,in: written for the instruction of a child,rk-1853-sinnett-childs-history,
+en1850,English,1850,47,historyofancient0000russ,,1852,out,yes,out: history of Egypt,,
+en1850,English,1850,58,india.history.resource.70687,,1851,out,yes,out: learned history,,
+en1850,English,1850,79,sirlancelotlegen00faberich,,1857,out,yes,out: poem,,
+en1850,English,1850,85,historyofengland0000john_q7d6,,1855,out,yes,out: learned history,,
+en1850,English,1850,90,modernhistory00chamgoog,,1856,out,yes,out: scope after 1453 (crusades only mentioned),,
+en1860,English,1860,10,handbooksculptu01westgoog,,1864,out,yes,out: history of art,,
+en1860,English,1860,22,englishhistorya00gilbgoog,English History (enlarged ed. of Outlines of English History),1864,kept,yes,in: enlarged ed. of Outlines of English history (school),rk-1864-ince-gilbert-english-history,
+en1860,English,1860,26,historyoffrancet12bonn,,1868,out,yes,out: translation for general readers,,
+en1860,English,1860,33,anepitomeuniver00engegoog,"An Epitome of Universal History, in Verse, designed expressly for the Young",1862,kept,yes,in: epitome designed for the young,rk-1862-engelbach-epitome-verse,
+en1860,English,1860,38,ageneralhistory02brengoog,,1868,out,yes,out: history of freemasonry,,
+en1860,English,1860,39,historyofeurope102alis,,1864,out,yes,out: learned history,,
+en1860,English,1860,50,historyofengland01creauoft,,1869,out,yes,out: learned history,,
+en1860,English,1860,52,cihm_33567,,1868,out,yes,out: lectures,,
+en1860,English,1860,54,historyenglandd00unkngoog,,1867,out,yes,out: learned history,,
+en1860,English,1860,71,manualenglishhi00budggoog,"Manual of English History Simplified; or, Our Country's Story",1866,kept,yes,in: school manual (ed. former inspector of schools),rk-1866-budge-manual-english-history,
+en1870,English,1870,7,india.history.resource.94196,,1877,out,yes,out: college lectures,,
+en1870,English,1870,21,11016761bsb,,1870,out,yes,out: text edition,,
+en1870,English,1870,43,historyofengland0001samu_j6r1,,1875,out,yes,out: learned history,,
+en1870,English,1870,51,bub_gb_h3uG9eI-5JsC,,1870,out,yes,out: learned history,,
+en1870,English,1870,63,lecturesonrisede01scotiala,,1879,out,yes,out: history of architecture,,
+en1870,English,1870,66,summaryofmodernh00michuoft,,1875,out,yes,out: translation of a history of 1453 onward,,
+en1870,English,1870,75,curiousmythsofmi0000sabi,,1872,out,yes,out: essays,,
+en1870,English,1870,84,lincolnsinnitsan00spiluoft,,1873,out,yes,out: architecture,,
+en1870,English,1870,92,readingsfromeng01unkngoog,"Readings from English History, pt. 1",1879,kept,yes,in: school readings (Green),rk-1879-green-readings,
+en1870,English,1870,93,in.ernet.dli.2015.260552,,1874,out,yes,"out: US imprint, learned",,
+en1880,English,1880,14,historyfrancefr02fragoog,The History of France from the Earliest Times to the Outbreak of the Revolution,1889,kept,yes,in: abridgement by a Harrow schoolmaster (borderline),rk-1889-guizot-masson-history-france,
+en1880,English,1880,21,cu31924082452453,,1885,out,yes,out: essays,,
+en1880,English,1880,25,riseearlyconstit013884mbp,,1887,out,yes,out: history of education,,
+en1880,English,1880,30,lessonsinenglis00yarngoog,Lessons in English History,1880,kept,yes,in: elementary school lessons,rk-1880-yarnold-lessons,
+en1880,English,1880,31,epochsofenglishh00creiuoft,"Epochs of English History, complete edition in one volume",1889,kept,yes,in: Epochs of English History school series,rk-1889-creighton-epochs-english-history,
+en1880,English,1880,38,storymediaevalf00massgoog,,1888,out,yes,"out: popular series, not school",,
+en1880,English,1880,55,cu31924026586630,,1887,out,yes,out: lectures,,
+en1880,English,1880,56,threeenglishstat00smitrich,,1882,out,yes,out: lectures,,
+en1880,English,1880,65,illustrationshi00unkngoog,,1884,out,yes,out: history of thought,,
+en1880,English,1880,77,bwb_KV-420-041,,1882,out,yes,out: history of literature,,
+en1890,English,1890,10,thehistoryofthep02pastuoft,,1899,out,yes,out: learned history,,
+en1890,English,1890,14,stoicssaintslect00browrich,,1893,out,yes,out: lectures,,
+en1890,English,1890,46,medievalempire02fish,,1898,out,yes,out: learned history,,
+en1890,English,1890,73,india.history.resource.84728,,1896,out,yes,out: social history,,
+en1890,English,1890,78,dli.ministry.01452,,1896,out,yes,out: comprehensive history for general readers,,
+en1890,English,1890,84,libraryofworldsb30newy,,1896,out,yes,out: US anthology,,
+en1890,English,1890,99,illuminatedmanus00midd,,1892,out,yes,out: history of art,,
+en1890,English,1890,105,bwb_Y0-AHF-183,,1897,out,yes,out: US anthology,,
+en1890,English,1890,106,universitiesofeu22unse,,1895,out,yes,out: history of universities,,
+en1890,English,1890,107,in.ernet.dli.2015.214805,,1891,out,yes,out: constitutional history,,
+en1890,English,1890,108,historyofengland00sanduoft,,1893,out,yes,out: general readers and young students (borderline),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,109,briefsurveyofbri025472mbp,,1899,kept,yes,in: school survey (Blackie); scan is the 1938 new edition,rk-1899-warner-brief-survey,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,116,india.history.resource.89478,,1890,kept,yes,in: Student's History of England (upper forms),rk-1890-gardiner-students-history-v1,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,162,libraryofbestwor0021edit,,1897,out,yes,out: literary anthology (US),,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,164,in.ernet.dli.2015.226764,,1892,out,yes,"out: duplicate work in cell (Gardiner, Student's History)",,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,175,bookstheirmakers01putnuoft,,1897,out,yes,out: history of books,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,179,bibliothecaacci01hartgoog,,1891,out,yes,out: bibliography,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,185,battlesofenglish00geor,,1895,out,yes,out: military history for general readers,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,187,historyofengland01lappuoft,,1894,out,yes,out: learned history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,235,bwb_KU-771-353,,1897,kept,yes,in: for beginners (Buckley),rk-1897-buckley-history-beginners,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,266,internationalli01mitcgoog,,1899,out,yes,out: literary anthology,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,283,guelphsghibellin00browuoft,,1894,out,yes,out: university extension,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,348,historyofartofw00oman,,1898,out,yes,out: military history,,gap fill 2026-12-21 (continuation past the old stop rule)
+en1890,English,1890,390,in.ernet.dli.2015.272413,,1892,kept,yes,"in: school outline (Gardiner, Outline of English History)",rk-1892-gardiner-outline-english-history,gap fill 2026-12-21 (continuation past the old stop rule)
+en1900,English,1900,9,historianshistor0016henr_d6b3,,1908,out,yes,out: popular reference history,,
+en1900,English,1900,15,india.history.resource.84656,,1907,out,yes,out: travel source edition,,
+en1900,English,1900,29,b31361316_0001,,1906,out,yes,out: learned history,,
+en1900,English,1900,40,mediaevalstagevo0001ekch,,1903,out,yes,out: history of theatre,,
+en1900,English,1900,44,mediaevalstageb00chamgoog,,1903,out,yes,out: history of theatre,,
+en1900,English,1900,47,in.ernet.dli.2015.170684,Outline of English History,1905,kept,yes,"in: school outline (Gardiner, Outline of English History)",rk-1905-gardiner-outline-english-history,
+en1900,English,1900,51,bwb_C0-AAS-492_2,,1907,out,yes,out: learned history,,
+en1900,English,1900,59,guidetomediaeval00brit,,1907,out,yes,out: museum guide,,
+en1900,English,1900,86,livesofpopes07mannuoft,,1902,out,yes,out: learned,,
+en1900,English,1900,89,in.ernet.dli.2015.172750,,1907,out,yes,out: learned history,,
+en1910,English,1910,6,dli.ernet.11464,,1914,out,yes,out: popular reference history,,
+en1910,English,1910,9,in.ernet.dli.2015.203899,,1913,out,yes,out: learned history,,
+en1910,English,1910,32,cambridgemedieva0001hmgw,,1911,out,yes,out: learned history,,
+en1910,English,1910,36,in.ernet.dli.2015.283066,,1911,out,yes,out: learned history,,
+en1910,English,1910,40,historyoffrancea0000will,,1910,out,yes,out: US imprint,,
+en1910,English,1910,41,artscourseatmedi0000loiu,,1910,out,yes,out: thesis,,
+en1910,English,1910,45,in.ernet.dli.2015.202447,,1912,out,yes,out: learned history,,
+en1910,English,1910,49,in.ernet.dli.2015.215760,The Beginning of the Middle Ages (Epochs of Modern History),1914,kept,yes,in: Epochs of Modern History school series,rk-1914-church-beginning-middle-ages,
+en1910,English,1910,50,in.ernet.dli.2015.283064,,1911,out,yes,out: learned history,,
+en1910,English,1910,64,lecturesonmodern00actouoft,,1912,out,yes,out: lectures,,
+it1800,Italian,1800,6,bub_gb_eW5nBgTomEgC,"Storia universale sacra, e profana del signor Giacomo Hardion continuata dal sig. Linguet e proseguita sino a' tempi nostri tradotta dal francese in italiano. Tomo primo 35.",1807,out,yes,out: learned universal history (Hardion-Linguet),,
+it1800,Italian,1800,22,bub_gb_MaJp_0pIZy8C,"Storia Universale Sacra, e Profana Tomo Decimoterzo",1807,out,yes,out: learned universal history (Hardion-Linguet),,
+it1810,Italian,1810,5,bub_gb_H50xq-DMCScC,"Bellezze della storia universale antica e moderna Bellezze della storia di Turchia che comprende i fatti più notabili dell'istoria musulmana, dopo Maometto, i califfi suoi successori, e i sovrani dell",1819,kept,yes,"in: youth series 'Bellezze della storia' (Durdent), for the memory of the young",rk-1819-durdent-bellezze-turchia,
+it1820,Italian,1820,33,bub_gb_4aRSfpp5ojEC,Supplemento alla Storia d'Italia di Carlo Botta contenente la corrispondenza del governo francese col generale Bonaparte,1825,out,yes,out: learned history (Botta),,
+it1820,Italian,1820,42,bub_gb_hq_JKpF6gSsC,Bellezze Della Storia Universale,1821,kept,yes,"in: 'Opera destinata alla istruzione della gioventù' (Nougaret, Bellezze)",rk-1821-nougaret-bellezze-sicilia,
+it1820,Italian,1820,62,bub_gb_IOeiDbTfemsC,Storia d'Italia dal 1789 al 1814 scritta da Carlo Botta. Tomo primo quarto Supplemento alla storia d'Italia di Carlo Botta contenente la corrispondenza del governo francese col generale Bonaparte,1825,out,yes,out: learned history (Botta),,
+it1820,Italian,1820,115,bub_gb_zee1DTBFhyUC,"Bellezze della storia universale antica e moderna Bellezze della storia del Portogallo o compendio della storia di questo paese da tempi remoti fino a' nostri giorni, nel quale trovasi la descrizione ",1822,kept,yes,"in: 'Opera destinata alla istruzione della gioventù' (Durdent, Bellezze)",rk-1822-durdent-bellezze-portogallo,
+it1830,Italian,1830,5,gri_33125008674166,"Descrizione degli Scudi posseduti dal banchiere Ambrogio Uboldo nobile de-Villareggio, socio di varie accademie : precedono alcune notizie sull'uso, sulla forma, ecc. degli scudi nel medio evo e nei t",1839,out,yes,out: not a history book (arms catalogue),,
+it1830,Italian,1830,10,bub_gb_aB2gpxQ-LjEC,"Storia universale antica e moderna del conte di Ségur e suoi continuatori Storia moderna. 9, Storia di Francia. 27",1834,kept,yes,"in: Ségur, universal history for the education of youth (Italian translation)",rk-1834-segur-storia-francia-it,
+it1830,Italian,1830,67,bub_gb_-Ykd4uGDhH8C,Storia universale scritta da Cesare Cantù Introduzione,1839,out,yes,out: learned history (Cantù),,
+it1830,Italian,1830,119,bub_gb_AAD33Kb34RQC,Storia universale di Giovanni De Müller,1839,out,yes,out: learned history (Müller),,
+it1830,Italian,1830,148,bub_gb_XDWnB_Qj3SgC,Storia d'Italia Guicciardini 14901534,1836,out,yes,out: learned history (Guicciardini),,
+it1840,Italian,1840,2,bub_gb_YRyrmRYbjOMC,Cantu Storia Universale,1848,out,yes,out: learned history (Cantù; ancient volume),,
+it1840,Italian,1840,3,bub_gb_QbrQxNJD9dkC,Storia d'Italia continuata da quella di Francesco Guicciardini sino all'anno 1789 con ischiarimenti e note di Carlo Botta,1843,out,yes,out: learned history (Botta),,
+it1840,Italian,1840,4,bub_gb_rIx1kN-eQTsC,Storia universale scritta da Cesare Cantù Biografie per corredo alla Storia universale,1845,out,yes,out: biographies (Cantù),,
+it1840,Italian,1840,7,bub_gb__j4uh9q9zpwC,Storia universale della Chiesa dalla predicazione degli apostoli fino al pontificato di Gregorio 16. opera compilata per uso dei seminari e del clero dal barone Henrion,1840,kept,yes,"in: 'compilata per uso dei Seminari' (Henrion, church history)",rk-1840-henrion-storia-chiesa-it,
+it1840,Italian,1840,17,bub_gb_fdz-mczua04C,"Corso di geografia storica antica, del Medioevo e moderna esposto in 25 studi, diviso in cento lezioni F. C. Marmocchi Geografia storica antica",1845,kept,yes,"in: course in lessons, 'sussidio necessario alle scuole' (Marmocchi)",rk-1845-marmocchi-corso-geografia-storica,
+it1840,Italian,1840,28,bub_gb_aR56WYbvq1EC,Tavole illustrative ed indici per corredo alla Storia universale di Cesare Cantù,1846,out,yes,out: tables and indexes (Cantù),,
+it1840,Italian,1840,35,bub_gb_7WE7AAAAcAAJ,"Della Storia d'Italia, dalle origini fino all'anno 1814 [Texto impreso] : sommario",1848,out,yes,out: popular encyclopedia text (Balbo),,
+it1840,Italian,1840,51,bub_gb_5Q8anruAld0C,Elementi di storia moderna generale compilati con un nuovo metodo da Lèvi Alvarès Storia del Medio Evo e moderna. 2,1845,kept,yes,"in: Lévi Alvarès for schools, trans. Della Latta (Scuole Pie)",si-1845-levi-alvares-elementi-it,
+it1840,Italian,1840,97,bub_gb_FWKi2ZFiW2oC,Storia universale di Giovanni De Müller,1840,out,yes,out: learned history (Müller),,
+it1840,Italian,1840,102,bub_gb_aECCx8o76ZcC,Sulle religioni : documenti alla Storia universale di Cesare Cantù,1840,out,yes,out: documents (Cantù),,
+it1850,Italian,1850,2,bub_gb_VR52GZcMkPQC,Storia universale della chiesa cattolica dal principio del mondo sino ai di' nostri dell'abate Rohrbacher,1854,out,yes,out: learned church history (Rohrbacher),,
+it1850,Italian,1850,4,bub_gb_V8mOgxmqzTAC,Il genio cristiano del medio evo in Italia,1854,out,yes,out: academy speech,,
+it1850,Italian,1850,10,bub_gb_tlYPgxSvSiIC,Storia d'Italia narrata al popolo italiano da Giuseppe La Farina 12501314,1851,out,yes,out: popular history (La Farina),,
+it1850,Italian,1850,13,ilcomunedivercel01mand,Il comune di Vercelli nel medio evo: studi storici,1857,out,yes,out: local study,,
+it1850,Italian,1850,14,ilmedioevostudii00dand,Il Medio Evo; studii storici filosofici e letterarj,1857,out,yes,out: learned studies,,
+it1850,Italian,1850,20,bub_gb_fP4Vkbm8298C,Pensieri sulla storia d'Italia. Studi,1858,out,yes,out: essays (Balbo),,
+it1850,Italian,1850,24,bub_gb_L91Ev7GH5BgC,Cantu Storia Universale,1854,out,yes,out: learned history (Cantù),,
+it1850,Italian,1850,29,bub_gb_j2329XNzuMAC,Della Storia d'Italia dalle origini fino ai nostri tempi Sommario di Cesare Balbo,1856,out,yes,out: popular text (Balbo),,
+it1850,Italian,1850,71,bub_gb_IXKw6yyGgTAC,"Storia esteticocritica delle arti del disegno, ovvero l'Architettura, la pittura, la statuaria considerate nelle correlazioni fra loro e negli svolgimenti storici, estetici e tecnici lezioni dette nel",1856,out,yes,out: art history lectures,,
+it1850,Italian,1850,77,bub_gb_io3Qjys6IrQC,Storia della medicina scritta da Francesco Puccinotti Medicina del Medio Evo,1859,out,yes,out: history of medicine,,
+it1860,Italian,1860,3,bub_gb_hfoEY6zNtbgC,"Nuova guida al romanticismo, ovvero Progresso letterarioscientifico in Italia dal Medioevo a questa parte con influenza della civiltà cristiana studii dell'avv. Carmelo ArcidiaconoCostanzo",1863,out,yes,out: literary history,,
+it1860,Italian,1860,5,bub_gb_yCwRIvWAf00C,Storia universale della Chiesa Cattolica dal principio del mondo sino ai dì nostri dell'abate Rohrbacher,1865,out,yes,out: learned church history (Rohrbacher),,
+it1860,Italian,1860,17,miscellaneadist03lombgoog,Miscellanea di storia italiana,1862,out,yes,out: source edition,,
+it1860,Italian,1860,19,bibliografiastor00bran,Bibliografia storica ossia collezione delle migliori e più recenti opere di ogni nazione intorno ai principali periodi e personaggi della storia universale,1862,out,yes,out: bibliography,,
+it1860,Italian,1860,23,bub_gb_aJ9UHDX6teMC,Storia d'Italia dal 1815 al 1850 di Giuseppe La Farina,1863,out,yes,out: scope (1815-1850),,
+it1860,Italian,1860,27,bub_gb_Apob-4hNmlQC,I documenti della storia d'Italia con prospetti statistico-economico-ammistrativi lavoro dedicato a S.A.R. il principe di Piemonte,1868,out,yes,out: documents,,
+it1860,Italian,1860,34,storiaditalia00gattgoog,Storia d'Italia,1865,kept,yes,in: 'ad uso delle scuole elementari e popolari' (Gatta),rk-1865-gatta-storia-italia,
+it1860,Italian,1860,39,storiaditalianel02zamp,Storia d'Italia nel Medio Evo colla notizia dei maggiori stati d' Europa,1867,out,yes,"out: learned history (Zamponi), no school purpose on reading",,
+it1860,Italian,1860,40,storiauniversale0202cantuoft,Storia universale,1862,out,yes,out: learned history (Cantù),,
+it1860,Italian,1860,43,bub_gb_YBSDTBxc77AC,Della storia d'Italia dalle origini fino ai nostri tempi; sommario,1865,out,yes,out: popular text (Balbo),,
+it1870,Italian,1870,4,bub_gb_07gYRGgFUuIC,"Compendio della storia d'Italia dai primi tempi sino all'anno 1850 : Nuovamente scritto per uso delle scuole da Luigi Sforzosi, e continuato sino alla proclamazione del regno d'Italia, marzo, 1861 ..",1873,kept,yes,"in: 'per uso delle scuole' (Sforzosi, Manuali storici ad uso delle scuole)",rk-1873-sforzosi-compendio-storia-italia,
+it1870,Italian,1870,7,bub_gb_MWZFW323z1kC,Storia generale delle storie,1873,out,yes,out: historiography (Rosa),,
+it1870,Italian,1870,12,bub_gb_VURZho0VcSQC,Storia generale d'Italia scritta da una società di amici sotto la direzione di Pasquale Villari Storia antica,1874,out,yes,out: scope (ancient history),,
+it1870,Italian,1870,36,bub_gb_mS9LF5pYI4MC,Storia della Marina pontificia nel Medio Evo dal 728 al 1499 per il p. Alberto Guglielmotti 1,1871,out,yes,out: learned history (Guglielmotti),,
+it1870,Italian,1870,45,bub_gb_BPpK0e6ReQQC,Storia della città di Roma nel Medio Evo dal secolo 5. al 16. di Ferdinando Gregorovius 3,1873,out,yes,out: learned history (Gregorovius),,
+it1870,Italian,1870,51,storiadellacitt02greggoog,Storia della citta di Roma nel medio evo dal secolo V al XVI,1872,out,yes,out: learned history (Gregorovius),,
+it1870,Italian,1870,77,bub_gb_1td72Ntn6VMC,La storia d'Italia sacra civile e letteraria dal nascimento di Gesù Cristo fino al 1870 per Biagio Cognetti,1875,out,yes,"out: learned history (Cognetti), no school purpose shown",,
+it1870,Italian,1870,82,bub_gb_3BNM3-zK7poC,Compendio di storia universale secondo i programmi ministeriali per gli esami di licenza liceale e di ammissione alle Universita del professore Felice De Angeli,1870,kept,yes,in: 'secondo i programmi ministeriali per gli esami di licenza liceale' (De Angeli),rk-1870-de-angeli-compendio-storia-universale,
+it1880,Italian,1880,17,fontiperlastori42isti,Fonti per la storia d'Italia pubblicate dall'Istituto storico italiano,1887,out,yes,out: source edition,,
+it1880,Italian,1880,23,lecronacheitalia00balz,Le cronache italiane nel medio evo,1884,out,yes,out: learned study,,
+it1880,Italian,1880,64,romanellamemori02grafgoog,Roma nella memoria e nelle immaginazioni del medio evo,1882,out,yes,out: learned study,,
+it1880,Italian,1880,96,nnc1_0315315207_1105,Storia universale / di Cesare Cantù v.4,1884,out,yes,out: learned history (Cantù),,
+it1880,Italian,1880,104,ilromanopontific01marc,"Il romano pontificato nella storia d'Italia, per il padre Marcellino da Civezza, minore osservante",1886,out,yes,out: learned history,,
+it1880,Italian,1880,131,bullettinodellis10romeuoft,Bullettino dell'Istituto storico italiano per il Medio Evo e Archivio muratoriano,1886,out,yes,out: journal,,
+it1890,Italian,1890,1,monumentiartisti00rahn,Monumenti artistici del medio evo nel cantone Ticino,1894,out,yes,out: art history,,
+it1890,Italian,1890,9,balan-storia-d-italia-c-1-v-4,Storia D'Italia V 4,1894,out,yes,out: learned history (Balan),,
+it1890,Italian,1890,10,storiadelmedioev00zalluoft,"Storia del medio evo (476-1492), corredata di tavole cronologiche",1890,kept,yes,in: school history of the Middle Ages (Zalla),si-1890-zalla-storia-medio-evo,
+it1890,Italian,1890,26,lafigurazionesto12lunguoft,"La figurazione storica del medio evo italiano nel poema di Dante, conferenze",1891,out,yes,out: lectures on Dante,,
+it1890,Italian,1890,31,storiageneraled02veccgoog,"Storia generale della marina militare, corredata d'incisioni e carte",1895,out,yes,out: naval history,,
+it1900,Italian,1900,3,bibliografiadiro00calv,Bibliografia di Roma nel medio evo (476-1499),1906,out,yes,out: bibliography,,
+it1900,Italian,1900,6,gri_33125007829688,Le cronache italiane nel medio evo,1900,out,yes,out: learned study,,
+it1900,Italian,1900,15,storiadellacitta02greg_0,Storia della citta di Roma nel medio evo,1900,out,yes,out: learned history (Gregorovius),,
+it1900,Italian,1900,38,medioevolatinotr00illi,Medio evo latino : trilogia,1900,out,yes,out: libretto,,
+it1910,Italian,1910,6,CresciniMusicaFrancese,Musica Francese Del Medioevo,1912,out,yes,out: musicology,,
+it1910,Italian,1910,12,centenariodellan11amar,"Centenario della nascita di Michele Amari; scritti di filologia e storia araba; di geografia, storia, diritto della Sicilia medievale; study bizantini e giudaici relative all'Italia meridionale nel Me",1910,out,yes,out: festschrift,,
+it1910,Italian,1910,14,dellastoriadital01balb,Della storia d'Italia dalle origini fino ai nostri giorni;,1914,out,yes,out: scholarly edition (Balbo),,
+it1910,Italian,1910,23,050BalboDellaStoriaDItalia1Si021,Storia d'Italia dalle origini fino ai nostri giorni vol. 1,1913,out,yes,out: scholarly edition (Balbo),,
+us1800,English (US),1800,3,sacredprofanehis00tuck,Sacred and profane history epitomized; with a continuation of modern history to the present time,1806,kept,yes,in: catechism 'to give the youth under my care' (Tucker),rk-1806-tucker-sacred-profane-history,
+us1800,English (US),1800,26,generalhistoryof01gugg_0,A general history of the Christian era,1800,kept,yes,"in: 'for Catholic colleges and reading circles' (Guggenberger; title page 1900, catalogued 1800)",rk-1900-guggenberger-general-history-christian-era,
+us1810,English (US),1810,14,historicalletter00incolv,"Historical letters; originally written for and published in the Virginia argus: including a brief but general view of the history of the world, civil, military and religious, from the earliest times t",1812,out,yes,out: newspaper letters,,
+us1810,English (US),1810,25,elementsofgenera09wood,"Elements of general history, ancient and modern",1813,kept,yes,"in: college text: 'an aid to the students' (Tytler, Philadelphia reprint)",rk-1813-tytler-elements-philadelphia,
+us1810,English (US),1810,84,flowersmodernhi00adamgoog,"The Flowers of Modern History: Comprehending on a New Plan, the Most ...",1813,kept,yes,in: 'for the improvement and entertainment of youth' (Adams),rk-1813-adams-flowers-modern-history,
+us1820,English (US),1820,32,humeandsmollett02robigoog,"Hume and Smollett's celebrated history of England, from its first settlement to the year 1760",1827,out,yes,out: abridgement; marker in author's list only,,
+us1820,English (US),1820,143,ahistoryengland02lindgoog,"A history of England, from the first invasion by the Romans",1827,out,yes,out: learned history (Lingard),,
+us1830,English (US),1830,8,elementsofgeogra00worc_1,"Elements of geography, ancient and modern:",1839,out,yes,out: geography book,,
+us1830,English (US),1830,18,in.ernet.dli.2015.92228,Outlines Of Universal History,1832,kept,yes,"in: 'for examination of students' (Frost, Outlines of universal history)",rk-1832-frost-outlines-universal-history,
+us1830,English (US),1830,20,historyofenglan00russ,"History of England, with separate historical sketches of Scotland, Wales, and Ireland; from the invasion of Julius Cæsar until the accession of Queen Victoria ..",1839,kept,yes,"in: 'designed for the use of schools' (Russell, History of England)",rk-1839-russell-history-england,
+us1830,English (US),1830,53,elementsofhistor05worc,"Elements of history, ancient and modern",1833,kept,yes,in: 'books used in most of the schools in this country' (Worcester),rk-1833-worcester-elements-history,
+us1830,English (US),1830,61,historyoffrancef02russ,"History of France, from the earliest times to the present day",1839,kept,yes,"in: 'arranged for the use of schools' (Russell, History of France)",rk-1839-russell-history-france,
+us1830,English (US),1830,127,peterparleysuni00parlgoog,"Peter Parley's universal history, on the basis of geography",1837,in_not_kept,yes,in: Peter Parley for parents and teachers (5th in cell: not kept),,5th or later eligible item in the cell
+us1830,English (US),1830,134,festivalsgamesam00smituoft,"Festivals, games, and amusements : ancient and modern",1832,out,yes,out: not a history book,,
+us1840,English (US),1840,52,generalhistoryof03guiz,"General history of civilization in Europe, from the fall of the Roman Empire to the French Revolution.",1846,out,yes,out: lectures (Guizot),,
+us1840,English (US),1840,69,modernhistory00pottgoog,Modern History,1846,out,yes,out: learned history,,
+us1840,English (US),1840,90,scandinaviaanci02wheagoog,"Scandinavia, ancient and modern: being a history of Denmark ..., Volume 1",1841,out,yes,out: learned history,,
+us1840,English (US),1840,115,questionsadapted02grim,"Questions adapted to Grimshaw's History of England, continued to the accession of Victoria, in 1837",1847,kept,yes,in: question book for teachers (Grimshaw's History of England),rk-1847-grimshaw-questions-history-england,
+us1840,English (US),1840,118,modernhistoryfro00fred,Modern history; from the coming of Christ and change of the Roman Republic into an empire,1842,kept,yes,"in: college text (Fredet, professor at St Mary's College, Baltimore)",rk-1842-fredet-modern-history,
+us1840,English (US),1840,128,socialhistorygr02goodgoog,"The social history of Great Britain during the reigns of the Stuarts, beginning with the seventeenth century",1843,out,yes,out: scope (Stuarts),,
+us1840,English (US),1840,135,elementsunivers01hartgoog,"Elements of universal history, on a new and systematic plan: from the earliest times to the treaty of Vienna. To which is added, a summary of the leading events since that period. For the use of schoo",1849,kept,yes,"in: 'for the use of schools' (Hart, Elements of universal history)",rk-1849-hart-elements-universal-history,
+us1840,English (US),1840,137,literatureancie01goodgoog,"Literature, ancient and modern, with specimens",1845,out,yes,out: literature,,
+us1850,English (US),1850,10,lighttruthcollec00lewi,"Light and truth : collected from the Bible and ancient and modern history, containing the universal history of the colored and the Indian race, from the creation of the world to the present time",1851,out,yes,out: polemical history,,
+us1850,English (US),1850,63,elementsofhistor00worc,"Elements of history, ancient and modern",1854,kept,yes,"in: ordered by the Boston School Committee (Worcester, new ed.)",rk-1854-worcester-elements-history,
+us1850,English (US),1850,82,b21719895,"Dietetical and medical hydrology : a treatise on baths; including cold, sea, warm, hot, vapour, gas, and mud baths, also on the watery regimen, hydropathy, and pulmonary inhalation; with a description",1850,out,yes,out: medicine,,
+us1850,English (US),1850,96,historyoffrancef01russ,"History of France, from the earliest times to the present day",1854,kept,yes,"in: 'for the use of schools, with questions for the examination of students' (Russell)",rk-1854-russell-history-france,
+us1850,English (US),1850,112,compendiumofanci00kernuoft,A Compendium of ancient and modern history : with questions adapted to the use of schools and academies : also an appendix,1855,kept,yes,in: 'adapted to the use of schools and academies' (Kerney),rk-1855-kerney-compendium-history,
+us1850,English (US),1850,114,childshistoryofe00dickrich,A child's history of England,1854,kept,yes,"in: child's history (Dickens, New York: Harper)",rk-1854-dickens-childs-history-england,
+us1850,English (US),1850,117,lecturesonhistor00schl,"Lectures on the history of literature, ancient and modern",1858,out,yes,out: literature (Schlegel),,
+us1850,English (US),1850,131,lecturesonhistor00stepuoft,Lectures on the history of France,1855,out,yes,out: lectures (Stephen),,
+us1850,English (US),1850,132,handbookofmediae00ptrich,Handbook of mediaeval geography and history,1850,in_not_kept,yes,in: college handbook (Pütz) (5th in cell: not kept),,5th or later eligible item in the cell
+us1860,English (US),1860,3,modernhistoryfro02lord,"A modern history, from the time of Luther to the fall of Napoleon",1864,out,yes,out: scope (from Luther),,
+us1860,English (US),1860,7,ageneralhistory00rebogoog,"A general history of free-masonry in Europe, based upon the ancient documents relating to, and the monuments erected by this fraternity from its foundation in the year 715 B.C. to the present time",1868,out,yes,out: freemasonry,,
+us1860,English (US),1860,16,manualofmodernhi00tayluoft,"A manual of modern history; containing the rise and progress of the principal European nations, their political history, and the changes in their social condition with A history of the colonies founde",1861,kept,yes,"in: college manual (W. C. Taylor, revised American ed.)",rk-1861-taylor-manual-modern-history,
+us1860,English (US),1860,30,peterparleysuni02hawtgoog,"Peter Parley's universal history, on the basis of geography",1866,kept,yes,"in: Peter Parley's universal history, for families",rk-1866-parley-universal-history,
+us1860,English (US),1860,41,researchesondan01patogoog,Researches on the Danube and the Adriatic; Or Contributions to the Modern History of Hungary and ...,1861,out,yes,out: learned study,,
+us1860,English (US),1860,63,adescriptiveand06ewbagoog,"A descriptive and historical account of hydraulic and other machines for raising water, ancient and modern : with observations on various subjects connected with the mechanic arts. In five books",1864,out,yes,out: machines,,
+us1860,English (US),1860,70,greeceancientmod00feltiala,"Greece, ancient and modern : lectures delivered before the Lowell Institute",1866,out,yes,out: lectures,,
+us1860,English (US),1860,88,generalhistory04darruoft,A general history of the Catholic church : from the commencement of the Christian era until the present time,1865,out,yes,out: learned church history (Darras),,
+us1860,English (US),1860,89,martinshistoryf06martgoog,Martin's history of France: the age of Louis XIV,1865,out,yes,out: scope (Louis XIV),,
+us1860,English (US),1860,99,schoolhistoryen00beragoog,School History of England,1862,kept,yes,in: school history (Berard),rk-1862-berard-school-history-england,
+us1870,English (US),1870,1,lecturesofmediev0000tren,"Lectures of medieval church history : delivered at Queen's College, London",1878,out,yes,out: lectures (Trench),,
+us1870,English (US),1870,13,manualofmediaeva00thal,A manual of mediaeval and modern history,1874,kept,yes,in: manual for students (Thalheimer),rk-1874-thalheimer-manual-mediaeval-modern,
+us1870,English (US),1870,18,generalhistorycy00macoiala,"General history, cyclopedia and dictionary of freemasonry",1872,out,yes,out: freemasonry,,
+us1870,English (US),1870,28,manualofgeneralh01ande,A manual of general history; being an outline history of the world from the creation to the present time,1870,kept,yes,in: school manual (Anderson),sd2-1870-anderson-manual,
+us1870,English (US),1870,38,illustratedschoo03quac,"Illustrated school history of the world, from the earliest ages to the present time: accompanied with numerous maps and engravings",1879,kept,yes,in: school history (Quackenbos),rk-1879-quackenbos-school-history-world,
+us1870,English (US),1870,39,lecturesonhisto00frosgoog,"Lectures on the History of Literature, Ancient and Modern: From the German of Frederick Schlegel",1878,out,yes,out: literature (Schlegel),,
+us1870,English (US),1870,40,historyofworld00keig,The history of the world,1875,kept,yes,"in: for the youthful reader (Keightley, Philadelphia)",rk-1875-keightley-history-world,
+us1870,English (US),1870,55,outlinesofworlds00swinrich,"Outlines of the world's history : ancient, mediæval, and modern : with special relation to the history of civilization and the progress of mankind : for use in the higher classes in public schools, an",1874,in_not_kept,yes,in: for public and high schools (Swinton) (5th in cell: not kept),,5th or later eligible item in the cell
+us1870,English (US),1870,71,frpopularhistory01guizuoft,"A popular history of France, from the earliest times",1870,in_not_kept,yes,"in: told to children (Guizot, popular history) (5th in cell: not kept)",,5th or later eligible item in the cell
+us1870,English (US),1870,72,parleyscommonsc00goodgoog,Parley's Common School History of the World: A Pictorial History of the ...,1870,in_not_kept,yes,in: common school history (Parley) (5th in cell: not kept),,5th or later eligible item in the cell
+us1880,English (US),1880,8,errorschainshowf00dobbuoft,"Error's chains: how forged and broken, a complete graphic, and comparative history of the many strange beliefs, supersititous practices, domestic peculiarities, sacred writings systems of philosophy, ",1883,out,yes,out: polemical,,
+us1880,English (US),1880,29,briefhistoryofan01stee,"A brief history of ancient, mediæval, and modern peoples",1883,kept,yes,in: Barnes's school series (Steele),rk-1883-steele-brief-history-peoples,
+us1880,English (US),1880,37,historychristia01smitgoog,"The history of the Christian church during the middle ages with a summary of the reformation, centuries XI to XVI",1885,kept,yes,"in: Student's series (P. Smith, American edition)",rk-1885-smith-students-ecclesiastical-history,
+us1880,English (US),1880,44,childshistoryoff00yonguoft,Child's history of France,1881,kept,yes,in: for young readers (Yonge),rk-1881-yonge-childs-history-france,
+us1880,English (US),1880,46,elementsofuniver00cott,Elements of universal history for higher institutes in republics and for self-instruction,1884,kept,yes,in: for higher institutes (Cottinger),rk-1884-cottinger-elements-universal-history,
+us1880,English (US),1880,62,historyfrancetr01elizgoog,The history of France from the earliest times to 1848,1884,in_not_kept,yes,in: told to grandchildren (Guizot-de Witt) (5th in cell: not kept),,5th or later eligible item in the cell
+us1880,English (US),1880,69,outlinesmedival00myergoog,"Outlines of mediæval and modern history. A text-book for high schools, seminaries, and colleges",1886,in_not_kept,yes,in: text-book for high schools (Myers) (5th in cell: not kept),,5th or later eligible item in the cell
+us1880,English (US),1880,70,54930290R.nlm.nih.gov,"Medicine in the Middle Ages : extracts from ""Le moyen âge médical"" of Dr. Edmond Dupouy",1889,out,yes,out: medicine,,
+us1880,English (US),1880,88,jstor-982361,Mediæval Sermon-Books and Stories,1883,out,yes,out: article,,
+us1880,English (US),1880,91,cu31924022262533,A general history of music from the infancy of the Greek drama to the present period,1886,out,yes,out: music,,
+us1890,English (US),1890,26,schoolhistoryoff00ande,A school history of France ..,1897,kept,yes,in: school history of France,rk-1897-school-history-france,
+us1890,English (US),1890,27,libraryofworldsbe36warn,"Library of the world's best literature, ancient and modern",1896,out,yes,out: anthology,,
+us1890,English (US),1890,28,historyoffrance0000duru,A history of France,1896,kept,yes,in: Duruy abridged and translated for classes,rk-1896-duruy-history-france-en,
+us1890,English (US),1890,40,viewstateeurope03hallgoog,View of the state of Europe during the middle ages,1899,out,yes,out: learned history (Hallam),,
+us1890,English (US),1890,42,bwb_T5-AES-059,Libraries In The Medieval And Renaissance Periods,1894,out,yes,out: libraries,,
+us1890,English (US),1890,54,bwb_T3-CBT-006,The history of the middle ages,1891,kept,yes,in: Duruy translated 'for school use',rk-1891-duruy-history-middle-ages-en,
+us1890,English (US),1890,97,masterpiecesofwo0015unse,"Masterpieces of the world's literature, ancient and modern : the great authors of the world with their master productions",1898,out,yes,out: anthology,,
+us1890,English (US),1890,114,riseearlyconstit00laurrich,"The rise and early constitution of universities, with a survey of mediæval education",1892,out,yes,out: history of education,,
+us1890,English (US),1890,117,ahandbookenglis01guesgoog,A handbook of English history based on the lectures of M.J. Guest : and brought down to the year 1880 with a supplementary chapter upon English literature of the nineteenth century,1893,kept,yes,"in: college lectures (Guest, Boston)",rk-1893-guest-handbook-english-history,
+us1890,English (US),1890,134,historyofengland0002leck,A history of England in the eighteenth century,1891,out,yes,out: scope (18th c.),,
+us1900,English (US),1900,5,youngpeopleshist00morr,Young people's history of the world for one hundred years ..,1901,out,yes,out: scope (19th c.),,
+us1900,English (US),1900,23,historyofeuroped0001hall,History of Europe During the Middle Ages,1900,out,yes,out: learned history (Hallam),,
+us1900,English (US),1900,34,mediaevalandmod00myergoog,Mediaeval and modern history,1905,kept,yes,in: college text (Myers),rk-1905-myers-mediaeval-modern-history,
+us1900,English (US),1900,38,historianshistor027449mbp,The Historians History Of The World Volume XXII,1904,out,yes,out: compilation,,
+us1900,English (US),1900,42,ahistoryengland01terrgoog,A history of England from the earliest times to the death of Queen Victoria,1901,kept,yes,"in: school history (Terry, Chicago)",rk-1901-terry-history-england,
+us1900,English (US),1900,52,historyofengland00andruoft,A history of England,1903,kept,yes,in: Allyn and Bacon's series of school histories (Andrews),rk-1903-andrews-history-england,
+us1900,English (US),1900,57,topicalstudiesqu00conw,"Topical studies and questions in history of education, with brief outlines of general history;",1901,out,yes,out: history of education,,
+us1900,English (US),1900,66,libraryofworldsbv25warn,"Library of the world's best literature, ancient and modern",1902,out,yes,out: anthology,,
+us1900,English (US),1900,79,queenvictoriaher00coul,"Queen Victoria, her grand life and glorious reign; a complete story of the career of the marvelous queen and empress, and a life of the new king, Edward VII, with a brief history of England",1901,out,yes,out: scope (Victoria),,
+us1900,English (US),1900,94,historyofengland02thal,A history of England for the use of schools,1903,kept,yes,in: 'for the use of schools' (Thalheimer),rk-1903-thalheimer-history-england,
+us1910,English (US),1910,4,cu31924012466433,Old-time makers of medicine; the story of the students and teachers of the sciences related to medicine during the middle ages,1911,out,yes,out: medicine,,
+us1910,English (US),1910,7,englishhistoryfo03higg,English history for Americans,1914,kept,yes,in: for students (Higginson and Channing),rk-1914-higginson-english-history-americans,
+us1910,English (US),1910,15,historyofengland02thom,A history of England,1913,kept,yes,in: college text (Thomas),rk-1913-thomas-history-england,
+us1910,English (US),1910,44,historyofengland01inne,A history of England from the earliest times to the present day,1913,out,yes,out: learned history (Innes),,
+us1910,English (US),1910,65,parallelsourcepr00dun,Parallel source problems in medieval history,1912,out,yes,out: source book,,
+us1910,English (US),1910,77,bwb_S0-EHH-259,The Story of the Middle Ages,1912,kept,yes,"in: school book (Harding, Lake History Stories)",rk-1912-harding-story-middle-ages,
+us1910,English (US),1910,89,civilizationduri00ada,Civilization during the middle ages,1914,kept,yes,"in: college text (Adams, Yale)",rk-1914-adams-civilization-middle-ages,
+us1910,English (US),1910,92,shorthistoryeng00andrgoog,A short history of England,1912,in_not_kept,yes,in: school histories series (Andrews) (5th in cell: not kept),,5th or later eligible item in the cell
+us1910,English (US),1910,97,cu31924030560027,A history of education during the middle ages and the transition to modern times,1910,out,yes,out: history of education,,
+us1910,English (US),1910,126,newmedivalmode00hardrich,New mediæval and modern history,1913,in_not_kept,yes,in: for schools (Harding) (5th in cell: not kept),,5th or later eligible item in the cell

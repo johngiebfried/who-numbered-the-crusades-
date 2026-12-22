@@ -24,7 +24,7 @@ window.HISTORY = {
       who: 'Sébastien Mamerot, Les passages d’oultremer, BnF fr. 5594 (c. 1474–75)',
       quote: 'La tierce grant croisee qui fut faicte par Conrad empereur', lang: 'fr',
       tr: 'The third great crusade, which was made by the emperor Conrad',
-      blurb: 'Mamerot’s history of the passages overseas calls Conrad III’s expedition of 1147 the third great crusade. It is the only medieval crusade ordinal the project has found, and it does not match ours. Most of his chapters are named, not numbered: Frederick II’s is “the passage of the disloyal emperor, being excommunicated.”',
+      blurb: 'Mamerot’s history of the passages overseas calls Conrad III’s expedition of 1147 the third great crusade. The expedition of 1101 is his second, so his count does not match ours. His manuscripts are the only medieval ones in the project that number crusades this way. Most of his chapters are named, not numbered: Frederick II’s is “the passage of the disloyal emperor, being excommunicated.”',
       see: [['decoder.html', 'What does “the Fifth” mean?']] },
     { id: 'sf-1596-pasquier-recherches', name: 'Pasquier', tier: 'core', era: 'voyages', tag: 'Seminal',
       head: 'Six French voyages',

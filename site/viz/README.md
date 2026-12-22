@@ -33,7 +33,7 @@ Ten working demos of the views the finished site could offer, plus an overview p
 python3 scripts/build_viz_data.py            # reads ./data, writes site/viz/data/viz-data.js
 ```
 
-The committed `viz-data.js` was built from main after PRs 19–22 were merged (15 Dec 2026): 813 works, 2,397 claims. Rerun the script whenever data/ changes and commit the result.
+The committed `viz-data.js` is rebuilt when `data/` changes; the works and claims totals are in its `meta`. Rerun the script whenever data/ changes and commit the result.
 
 ## Display rules (all in `scripts/build_viz_data.py`)
 
