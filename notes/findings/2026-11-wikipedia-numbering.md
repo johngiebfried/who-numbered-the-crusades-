@@ -131,7 +131,26 @@ Limits:
 
 ## Next
 
-1. Check Charles Mills, *History of the Crusades* (1820), for a count of nine: Wikipedia credited him with it until October 2019.
+1. ~~Check Charles Mills (1820) for a count of nine~~ Done 21 Dec: he has nine, with different slots (see Closing pass).
 2. Library of Congress subject headings, by hand (automated access is blocked).
-3. Add the nine new languages' navboxes to the timeline chart.
+3. ~~Add the nine new languages' navboxes to the timeline chart~~ Done 21 Dec (seven have a box).
 4. Pageviews have a gap: titles before a rename are counted separately (included for Spanish, French and Greek; not for every minor rename).
+
+## Closing pass (21 December 2026)
+
+This pass was done from the workspace, without a browser. Wikipedia itself is unreachable from here (neither the API nor old revisions load).
+
+**Mills and the nine.** Charles Mills does count nine. A footnote to ch. VI of the *History of the Crusades* (1820; the 1821 text agrees) reads: "the ninth and last great transmarine expedition was partly composed of Englishmen and partly of Frenchmen". That is the Tunis-and-Edward expedition, after his "seventh and eighth" (Barons', Louis IX in Egypt). The deleted 2019 sentence was right that Mills had nine in 1820. It was wrong to imply his nine is Wikipedia's. Mills's slots are H6 4, C 5, D+F 6, B 7, L1 8, Tunis/Edward 9. Wikipedia's are C 4, D 5, F 6, L1 7, L2 8, E 9. The two share only the total and an English Ninth for Edward. Coded as claim c09751 on `1820-charles-mills` (`scripts/add_mills_ninth_2026_12_21.py`). The row was already in the record with highest 8.
+
+**The two coding questions.** These were decided under John's standing preference that coding calls are left to the coordinator's judgement:
+1. *Templates against articles:* (c) for the data. Each page stays its own lane, unreconciled. For a single headline number per language and year, use (a), the navigation box, with (b), the main article, as the fallback before a box exists.
+2. *Title against lead sentence:* (b), three levels: title, list label, aside. The data already carries all three (`linked_codes_raw`, `ordinals_in_text_raw`, `count_statements.csv`, German brackets). A `status = aside` value in `numberings.csv` waits for schema option 1 (qualifiers), which is not built.
+
+**Chart.** `site/wikipedia-timeline.html` now has the navigation boxes of the seven further languages that have one (Portuguese, Turkish, Russian, Polish, Czech, Swedish, Hungarian). Danish and Norwegian have none. `build_wikipedia.py` reads `navbox_new_languages.csv` (links only).
+- Portuguese is nine from 2005, one of the earliest complete boxes anywhere.
+- Polish is a stable seven from 2007: D 5, L1 6, L2 7, with Frederick II unnumbered. It is the only non-German box with a seven, and it is not the German seven (which bundles D and F as the fifth).
+
+**Still open (needs the browser, so John's Chrome):**
+- The 13 April 2003 English revision (Jeronimo, rev 1093670) that first has a Ninth heading. Does it cite a source? The print hypothesis is the Columbia Encyclopedia, 2nd ed. 1950 and later (Strand J session 2).
+- The March 2008 talk-page question on the English Ninth's source, and any answer to it.
+- Library of Congress subject headings (by hand).
