@@ -31,7 +31,9 @@ Every search still goes in `data/search_log.csv`. CI runs the first and third an
 - `pin_evidence_2026_12_02.py` (2 Dec, step 6): claim-level wording and locators for the bracket works; adds claims the texts show
 - `add_strand_c_2026_12_02.py` (2 Dec, step 5): works, claims, agents, reasons and citations from the Strand C sweep; Beck 1790 corrected
 
-Run `derive_from_claims.py`, `d2_analyses.py` and `validate.py` after either.
+- Later sessions have one `add_<topic>_<date>.py` each; the header says what it adds. The last is `add_handover_checks_2026_12_22.py`.
+
+Run `derive_from_claims.py`, `d2_analyses.py` and `validate.py` after any of them, and `build_viz_data.py` to refresh the site.
 
 ## One-time conversions (do not rerun)
 

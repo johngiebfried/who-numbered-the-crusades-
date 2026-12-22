@@ -14,7 +14,9 @@ Explain how the crusades acquired numbers, and show it. The project produces thr
 
 ## 2. Thesis as it stands
 
-The paper's original answer (Mombert, 1894) fails. Numbering is early modern, and the modern one-to-eight sequence is a nineteenth-century convention of reference books and schoolbooks. The earliest modern eight found so far is Bouillet's Hachette dictionary of 1842, which looks like a synthesis of Gibbon's fourth and fifth with the sixth to eighth of French school counts such as Lefranc's (1834). Cantù re-split his own chapters to match it by 1851, Duruy carried it in 1861, and American schoolbooks took it up from 1885. Other countries kept other counts, each fixing a different point: Tunis as the eighth in France, Frederick II as the fifth in Germany, Henry VI's expedition as the fourth in British popular histories into the 1870s.
+*Rewritten 22 December 2026. The November version, which named Bouillet (1842), is in the git history.*
+
+The paper's original answer (Mombert, 1894) fails. No one person can be shown to have invented the modern one-to-eight. Its fourth to seventh slots are in print by 1771 (Koch). The full eight is in print by 1809, in a note by Choiseul-Daillecourt that reports it as other people's count. It is in a Paris school text by 1823 (Desmichels) and becomes the convention of French reference books from the 1840s. Other countries kept other counts for a century or more: German reference books kept Frederick II as the fifth, and English ones long kept Henry VI's expedition as the fourth. What is firm, what is inferred and what is open: `docs/HANDOVER.md`.
 
 ## 3. Scope
 
