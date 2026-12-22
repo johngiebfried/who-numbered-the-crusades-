@@ -32,7 +32,7 @@ If the wording check holds, the 2001 article was the Catholic Encyclopedia's lis
 
 ### 2.3 Prior literature the paper and essay outline miss
 
-- Alan V. Murray, "The Crusades: Names and Numbers," front matter to *The Crusades: An Encyclopedia* (ABC-CLIO, 2006): numbers first allocated in the eighteenth century, first to ninth, inconsistent, misleading. (**verified** via quotation in Wikipedia's "List of Crusades" and a text copy.) The paper's "most thorough exploration to date is Constable" and the essay's "only a three-page appendix" both need amending.
+- Alan V. Murray, "The Crusades: Names and Numbers," front matter to *The Crusades: An Encyclopedia* (ABC-CLIO, 2006): numbers first allocated in the eighteenth century, first to ninth, inconsistent, misleading. (**verified** via quotation in Wikipedia's "List of Crusades" and a text copy; read on the page, vol. 1, p. xxxv, 22 December 2026: one unsigned page, no source cited.) The paper's "most thorough exploration to date is Constable" and the essay's "only a three-page appendix" both need amending.
 - Rosa Cetro, "The Crusades in French dictionaries: a diachronic study (17th–20th centuries)," open-access Routledge chapter, DOI 10.4324/9781003371144-7. Bouillet's genre exactly. Book title and year not retrieved. (**verified** that it exists; unread.)
 - English Wikipedia's "Historiography of the Crusades" still says Mills counted nine in 1820 and credits Pasquier with the first numbering (six). The sub-project notes record the Mills claim as deleted from "Crusades" in 2019; it survives one article over. (**verified**)
 
