@@ -23,9 +23,9 @@ KR-FR-GDM,French,Encyclopédie des gens du monde,1860,1865,1833-44,,to_read,
 KR-FR-COU,French,"Courtin, Encyclopédie moderne",1820,1825,1st ed. 1824-32,sa-1824-courtin,read,
 KR-FR-COU,French,"Courtin, Encyclopédie moderne",1830,1835,1st ed. 1824-32,sa-1824-courtin,read,
 KR-FR-COU,French,"Courtin, Encyclopédie moderne",1840,1845,1st ed. 1824-32,sa-1824-courtin,read,
-KR-FR-COU,French,"Courtin, Encyclopédie moderne",1850,1855,Didot ed. 1846-51,,to_read,
-KR-FR-COU,French,"Courtin, Encyclopédie moderne",1860,1865,Didot ed. 1846-51,,to_read,
-KR-FR-COU,French,"Courtin, Encyclopédie moderne",1870,1875,Didot ed. 1846-51,,to_read,
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1850,1855,Didot ed. 1846-51,rk-1847-courtin-encyclopedie-moderne,read,Didot ed. 1847 read (art. CROISADES): modern eight
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1860,1865,Didot ed. 1846-51,rk-1847-courtin-encyclopedie-moderne,read,Didot ed. 1847 read (art. CROISADES): modern eight
+KR-FR-COU,French,"Courtin, Encyclopédie moderne",1870,1875,Didot ed. 1846-51,rk-1847-courtin-encyclopedie-moderne,read,Didot ed. 1847 read (art. CROISADES): modern eight
 KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1850,1855,,,blank_not_yet,First ed. 1857
 KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1860,1865,1863 ed.,sa-1863-dezobry,read,
 KR-FR-DEZ,French,"Dezobry et Bachelet, Dictionnaire général de biographie et d'histoire",1870,1875,ed. 1873,,to_read,
@@ -36,8 +36,8 @@ KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illust
 KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1870,1875,GDU vol. 5 1869,sa-1869-larousse,read,
 KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1880,1885,GDU vol. 5 1869,sa-1869-larousse,read,
 KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1890,1895,GDU vol. 5 1869,sa-1869-larousse,read,
-KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1900,1905,Nouveau Larousse illustré vol. 3 (c. 1899),,to_read,
-KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1910,1912,Nouveau Larousse illustré,,to_read,
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1900,1905,Nouveau Larousse illustré vol. 3 (c. 1899),rk-1898-nouveau-larousse-illustre-t3,read,"NLI t. 3 dated 1898 (art. CROISADE): modern eight, called 'la convention en usage'"
+KR-FR-LAR,French,Larousse (Grand dictionnaire universel; Nouveau Larousse illustré),1910,1912,Nouveau Larousse illustré,rk-1898-nouveau-larousse-illustre-t3,read,Nouveau Larousse illustré still in force; t. 3 (1898) read
 KR-FR-PL,French,Petit Larousse illustré,1900,1905,1st ed. 1905 (dated 1906),pn-fr-1906-petit-larousse,proxy,Issued July 1905 with the 1906 date
 KR-FR-PL,French,Petit Larousse illustré,1910,1912,1906 printing,pn-fr-1906-petit-larousse,read,
 KR-FR-GE,French,La Grande Encyclopédie,1880,1885,,,blank_not_yet,Vol. 13 (Croisades) c. 1891
@@ -98,9 +98,9 @@ KR-EN-REES,English,"Rees, Cyclopaedia",1830,1835,,,blank_closed,More than 25 yea
 KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1830,1835,,,blank_not_yet,Crusades vol. 8 1837
 KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1840,1845,Penny vol. 8 1837,sa-1837-penny,read,
 KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1850,1855,Penny vol. 8 1837,sa-1837-penny,read,
-KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1860,1865,English Cyclopaedia 1854-62,,to_read,
-KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1870,1875,English Cyclopaedia 1854-62,,to_read,
-KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1880,1885,English Cyclopaedia 1854-62,,to_read,
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1860,1865,English Cyclopaedia 1854-62,rk-1860-english-cyclopaedia-arts-t3,read,"English Cyclopaedia, Arts and Sciences vol. 3 (c. 1860), art. CRUSADES: two schemes (headings C4 L1 6 E 7 last; analysis D4 F5 L1 6 L2 7)"
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1870,1875,English Cyclopaedia 1854-62,rk-1860-english-cyclopaedia-arts-t3,read,"English Cyclopaedia, Arts and Sciences vol. 3 (c. 1860), art. CRUSADES: two schemes (headings C4 L1 6 E 7 last; analysis D4 F5 L1 6 L2 7)"
+KR-EN-PEN,English,Penny Cyclopaedia / English Cyclopaedia,1880,1885,English Cyclopaedia 1854-62,rk-1860-english-cyclopaedia-arts-t3,read,"English Cyclopaedia, Arts and Sciences vol. 3 (c. 1860), art. CRUSADES: two schemes (headings C4 L1 6 E 7 last; analysis D4 F5 L1 6 L2 7)"
 KR-EN-CH,English,Chambers's Encyclopaedia,1860,1865,1st ed. 1859-68,sd-1868-chambers-enc,read,
 KR-EN-CH,English,Chambers's Encyclopaedia,1870,1875,1st ed. 1859-68,sd-1868-chambers-enc,read,
 KR-EN-CH,English,Chambers's Encyclopaedia,1880,1885,1st ed. 1859-68,sd-1868-chambers-enc,read,
@@ -108,9 +108,9 @@ KR-EN-CH,English,Chambers's Encyclopaedia,1890,1895,new ed. 1888-92,sd-1901-cham
 KR-EN-CH,English,Chambers's Encyclopaedia,1900,1905,new ed. (1901 printing),sd-1901-chambers-enc,read,
 KR-EN-CH,English,Chambers's Encyclopaedia,1910,1912,new ed. 1908-12,,to_read,
 KR-EN-HAY,English,"Haydn, Dictionary of Dates",1840,1845,early ed. 1844,sa-1844-haydn,read,
-KR-EN-HAY,English,"Haydn, Dictionary of Dates",1850,1855,ed. of c. 1851-55,,to_read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1850,1855,ed. of c. 1851-55,rk-1855-haydn-dictionary-dates,read,London (Moxon) 1855 ed. read: numbers First to Third only
 KR-EN-HAY,English,"Haydn, Dictionary of Dates",1860,1865,ed. 1866 (Moxon),sd2-1866-haydn-moxon,proxy,1 year after mid-year
-KR-EN-HAY,English,"Haydn, Dictionary of Dates",1870,1875,ed. of c. 1871-75,,to_read,
+KR-EN-HAY,English,"Haydn, Dictionary of Dates",1870,1875,ed. of c. 1871-75,rk-1870-haydn-dictionary-dates-putnam,proxy,New York (Putnam) 1870 reprint of Vincent's London text; London ed. of 1871-75 not on archive.org; 5 years before mid-year
 KR-EN-HAY,English,"Haydn, Dictionary of Dates",1880,1885,ed. of 1881-85,sd2-1883-haydn-harper,proxy,US reprint of the London text
 KR-EN-HAY,English,"Haydn, Dictionary of Dates",1890,1895,ed. of 1889-95,sd2-1898-haydn-toronto,proxy,Toronto reprint 1898 of the London text
 KR-EN-HAY,English,"Haydn, Dictionary of Dates",1900,1905,ed. of 1904,sd-1910-haydn-dates-25,proxy,25th ed. 1910 read
