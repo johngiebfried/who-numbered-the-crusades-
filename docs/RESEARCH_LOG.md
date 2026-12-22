@@ -369,7 +369,8 @@ Setup: repository skeleton, licenses, codebook, plan, 85 works migrated into `da
 - [ ] Strand A gaps: Trévoux 1704, 1721, 1732 page images; Moréri 1674–94; *Encyclopédie des gens du monde* t. 7 (1836); d'Harmonville (1842); EB4–7; title pages for Courtin 1824 and Furne 1838; Furetière 1690 page image
 - [ ] Strand A, German: Brockhaus, Pierer, Meyer, Ersch-Gruber
 - [ ] Compare Wikipedia rev 349190657 with Bréhier (1908) word for word
-- [ ] Read Murray (2006) and Cetro; rewrite the paper's opening claim
+- [x] Read Murray (2006): vol. 1, p. xxxv, 22 December 2026
+- [ ] Read Cetro; rewrite the paper's opening claim
 - [ ] Strand B, in this order: Schöll, *Cours d'histoire des états européens* t. 3 (1830); Le Bas's source in *L'Univers*; Lefranc 1838 and 1841; Université programmes and baccalauréat lists 1830–42; *Annuaire du Bureau des longitudes* (1802)
 - [ ] Cantù editions 1844–51: which one switched (1842 vol. 11 confirmed Damietta sixth, 2026-11-23)
 - [x] Université history programmes 1821–22; any 1822 printing of Desmichels's *Tableau chronologique* (27 November: 1820 programme set, 1821 question table, registration 21 Dec 1822; no separate 1822 printing)

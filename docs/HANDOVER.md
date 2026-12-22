@@ -83,11 +83,12 @@ Columns and codes: `docs/CODEBOOK.md`. Ready-made queries: `docs/QUERIES.md`. Th
 
 | Item | Why it matters |
 |---|---|
-| Read Alan V. Murray, "The Crusades: Names and Numbers" (*The Crusades: An Encyclopedia*, 2006). It is reported to say the numbers were first allocated in the eighteenth century, and it is known here only at second hand | Sets how much novelty the article can claim. Do this first |
-| Search IMB, RI-OPAC and JSTOR for prior work on the numbering | Same |
+| Search IMB, RI-OPAC and JSTOR for prior work on the numbering | Sets how much novelty the article can claim. Do this first |
 | Order BnF G-31078, *Questions sur l'histoire* (Brunot-Labbe, 1822), question 14 and the title page | The one official text that could have the eight before Desmichels. Cannot move the 1809 date |
 | Get scans of the crusade section of the *Tableau sommaire*, 2nd ed. (October 1822): Grenoble J.5046, La Rochelle 19257 C or Rochefort 1538 | Same |
 | Find a human to recode 20 to 30 works blind (`data/verification/2026-12-19/`) | The only real reliability test, and *Digital Medievalist* will ask |
+
+**Settled on 22 December: Murray 2006.** "The Crusades: Names and Numbers" is a one-page, unsigned note in the front matter of *The Crusades: An Encyclopedia*, ed. Alan V. Murray (ABC-CLIO, 2006), vol. 1, p. xxxv. It is not one of the A to Z entries. Read on the page. It dates the first numbering to the eighteenth century, gives no source, and names no historian, book or country. It does not anticipate the article. The date is too late: Lonicer (1578), Bizzarri (1579) and Pasquier (1596) already number past the Third. Cite it and correct it.
 
 **Optional, and none of it blocks the article**
 
