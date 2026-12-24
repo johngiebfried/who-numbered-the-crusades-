@@ -1,0 +1,116 @@
+1. Frame: machine-read whole texts, and how many number a crusade past the Third
+  1500-1699     0 /  262    0.0%  (0.0-1.4)
+  1700-1744     0 /  106    0.0%  (0.0-3.5)
+  1745-1799     1 /  519    0.2%  (0.0-1.1)
+  1800-1845    11 /  662    1.7%  (0.9-3.0)
+  1846-1874    43 /  755    5.7%  (4.3-7.6)
+  1875-1899    27 /  628    4.3%  (3.0-6.2)
+  1900-1935    36 /  445    8.1%  (5.9-11.0)
+
+2a. What the numbers stand for, all works (duplicates dropped)
+              works   4=H6    4=C    5=C    5=D    5=F   5=L1    6=D    6=F    6=B   6=L1   7=L1   7=L2
+  1745-1799       3      2      1      2      0      0      1      1      0      0      0      1      0
+  1800-1845      13      5      4      6      1      1      1      0      4      0      1      2      1
+  1846-1874      63      8     34      9     19      5      0      7     16      4      6     19     11
+  1875-1899      55      0     32      0     16      3      0      3     13      4      1     16      2
+  1900-1935      52      1     22      4     11      0      0      0     12      8      2     11      3
+  1936-1975      91      1     35      0     31      1      0      0     22      3      5     27      1
+  1976-1999      66      0     18      0     17      1      0      0     14      5      2     13      1
+  2000-2026      86      0     22      0     26      1      0      0     29      3      2     20      1
+  undated        13      0      7      0      5      0      0      0      3      0      0      2      0
+
+2b. Same, works searched in full text or in volume only
+              works   4=H6    4=C    5=C    5=D    5=F   5=L1    6=D    6=F    6=B   6=L1   7=L1   7=L2
+  1745-1799       3      2      1      2      0      0      1      1      0      0      0      1      0
+  1800-1845      13      5      4      6      1      1      1      0      4      0      1      2      1
+  1846-1874      50      7     31      8     16      4      0      7     12      4      5     16      7
+  1875-1899      46      0     31      0     12      3      0      3     12      3      1     12      2
+  1900-1935      35      1     18      2      7      0      0      0      7      7      2      6      1
+  1936-1975       6      1      4      0      2      0      0      0      2      0      0      2      0
+  2000-2026       1      0      1      0      0      0      0      0      0      0      0      0      0
+  undated         7      0      6      0      2      0      0      0      1      0      0      0      0
+
+2c. Translations only
+              works   4=H6    4=C    5=C    5=D    5=F   5=L1    6=D    6=F    6=B   6=L1   7=L1   7=L2
+  1745-1799       3      2      1      2      0      0      1      1      0      0      0      1      0
+  1800-1845       7      3      1      5      0      0      1      0      1      0      0      0      0
+  1846-1874      21      4     11      6      6      2      0      3      5      2      2      8      4
+  1875-1899       4      0      1      0      1      0      0      0      1      0      1      0      1
+  1900-1935       7      1      4      1      1      0      0      0      0      0      2      1      1
+  1936-1975       8      1      6      0      2      0      0      0      1      0      0      2      0
+  1976-1999       2      0      0      0      1      0      0      0      0      0      0      1      0
+  2000-2026      12      0      1      0      6      0      0      0      5      0      0      5      0
+
+2d. Not marked as translations
+              works   4=H6    4=C    5=C    5=D    5=F   5=L1    6=D    6=F    6=B   6=L1   7=L1   7=L2
+  1800-1845       6      2      3      1      1      1      0      0      3      0      1      2      1
+  1846-1874      42      4     23      3     13      3      0      4     11      2      4     11      7
+  1875-1899      51      0     31      0     15      3      0      3     12      4      0     16      1
+  1900-1935      45      0     18      3     10      0      0      0     12      8      0     10      2
+  1936-1975      83      0     29      0     29      1      0      0     21      3      5     25      1
+  1976-1999      64      0     18      0     16      1      0      0     14      5      2     12      1
+  2000-2026      74      0     21      0     20      1      0      0     24      3      2     15      1
+  undated        13      0      7      0      5      0      0      0      3      0      0      2      0
+
+3. Translations among works with a numbered crusade past the Third
+  1745-1799     3  {'fr': 2, 'en': 1}
+  1800-1845    13  {'native/unknown': 6, 'fr': 7}
+  1846-1874    72  {'native/unknown': 48, 'en': 1, 'fr': 17, 'it': 3, 'de': 3}
+  1875-1899    56  {'en': 2, 'native/unknown': 52, 'fr': 2}
+  1900-1935    55  {'native/unknown': 48, 'de': 3, 'fr': 3, 'it': 1}
+  1936-1975    91  {'native/unknown': 83, 'fr': 6, 'ru': 1, 'en': 1}
+  1976-1999    66  {'native/unknown': 64, 'fr': 2}
+  2000-2026    86  {'native/unknown': 74, 'en': 8, 'it': 2, 'fr': 2}
+
+4. Stated totals
+  1745-1799  {'7': 1, '8': 1}
+  1800-1845  {'6': 1, '8': 4}
+  1846-1874  {'6': 2, '7': 7, '8': 2}
+  1875-1899  {'6': 1}
+  1900-1935  {'7': 1, '8': 1}
+  1936-1975  {'6': 2, '7': 4, '8': 20, '9': 1}
+  1976-1999  {'7': 4, '8': 14, '9': 3}
+  2000-2026  {'5': 3, '7': 4, '8': 19, '9': 9}
+
+5. Iberian campaigns and the count (hand-coded rows, works, duplicates dropped)
+                            1500-1699  1700-1744  1745-1799  1800-1845  1846-1874  1875-1899  1900-1935  1936-1975  1976-1999  2000-2026
+  I_continuous                      1          0          0          3         17         34         33         66         27         15
+  I_continuous_denied               0          0          0          0          0          0          0          0          1          1
+  I_continuous_reported             0          0          0          0          0          0          0          0          4          3
+  I_equated                         1          0          0          1          0          0          0          0          0          0
+  I_first                           2          0          0          0          1          1          1          3          5          1
+  I_first_reported                  0          0          0          0          0          0          0          1          1          0
+  I_linked                          0          0          0          0          0          0          0          0          0          1
+  I_named                           0          0          0          1          2          1          2          0          0          0
+  I_numbered                        0          0          1          0          0          0          0          0          0          1
+  I_parallel                        0          0          0          0          3          0          0          2          3          0
+  I_reason                          0          0          0          0          1          0          1          0          0          0
+  I_second                          0          0          0          0          0          0          0          0          4          0
+
+6. Books that number eastern crusades and also carry an Iberian code
+  28 Counter({'I_named': 20, 'I_continuous': 7, 'I_parallel': 2, 'I_reason': 1, 'I_second': 1, 'I_numbered': 1})
+
+7. Navarrese kings tied to a number, by period
+   {'1846-1874': 3, '1875-1899': 6, '1900-1935': 13, '1936-1975': 9, '1976-1999': 11, '2000-2026': 5}
+   [((6, 'B'), 23), ((8, 'L2'), 23), ((7, 'L1'), 3), ((6, 'F'), 1), ((7, 'L2'), 1), ((7, 'B'), 1)]
+
+Totals: 1029 works; 944 after duplicates; 455 with a number past the Third; 1152 claims; 441 Iberian rows; Counter({'snippet': 578, 'full_text_searched': 218, 'in_volume_search': 148})
+
+8. Scheme by period (works with at least two placed ordinals, duplicates dropped)
+  1745-1799  {'moreri_eight': 2, 'six': 1}
+  1800-1845  {'other': 3, 'moreri_eight': 2, 'six': 1, 'syllabus_seven': 1, 'fits modern eight': 1}
+  1846-1874  {'fits modern eight': 20, 'other': 16, 'syllabus_seven': 6, 'moreri_eight': 5}
+  1875-1899  {'fits modern eight': 19, 'other': 2, 'syllabus_seven': 2, 'moreri_eight': 1, 'barons_sixth_eight': 1}
+  1900-1935  {'fits modern eight': 13, 'barons_sixth_eight': 1, 'moreri_eight': 1, 'other': 1}
+  1936-1975  {'fits modern eight': 33, 'other': 1, 'barons_sixth_eight': 1, 'syllabus_seven': 1}
+  1976-1999  {'fits modern eight': 15, 'barons_sixth_eight': 3, 'syllabus_seven': 1}
+  2000-2026  {'fits modern eight': 24, 'other': 5, 'syllabus_seven': 1}
+
+9. Frame again, only books that mention cruzada(s) five times or more
+  1500-1699     0 /   71    0.0%  (0.0-5.1)
+  1700-1744     0 /   22    0.0%  (0.0-14.9)
+  1745-1799     1 /  107    0.9%  (0.2-5.1)
+  1800-1845     9 /  187    4.8%  (2.6-8.9)
+  1846-1874    43 /  381   11.3%  (8.5-14.9)
+  1875-1899    26 /  220   11.8%  (8.2-16.8)
+  1900-1935    36 /  182   19.8%  (14.6-26.2)
