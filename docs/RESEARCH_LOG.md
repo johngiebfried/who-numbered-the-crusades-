@@ -2,6 +2,14 @@
 
 Newest first. Findings in detail go in `notes/findings/`.
 
+## 2026-12-24 — Strand L: Spain and the Reconquista
+
+`notes/strand-l-protocol.md`, `notes/findings/2026-12-24-spain-reconquista.md`, `data/strand_l/`. Not part of version 0.9.0.
+
+1. No history read numbers an Iberian campaign in the eastern series; the Reconquista is called one continuous crusade in about 195 works from 1833.
+2. Mellado 1846 numbers two "crusades against the Moors of Spain"; the French source (Harmonville 1842) does not.
+3. The first numbers found in Spanish are French imports (Maimbourg 1745, Moreri 1753); the spread dates from the 1840s.
+
 ## 2026-12-22 — Data collection closed; version 0.9.0
 
 `docs/HANDOVER.md`, `notes/findings/2026-12-22-handover-checks.md`. Script `scripts/add_handover_checks_2026_12_22.py`. PRs 38-47 merged. 1,003 works, 3,114 claims, 0 errors, 173 warnings.

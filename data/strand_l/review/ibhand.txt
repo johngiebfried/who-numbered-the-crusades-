@@ -1,0 +1,40 @@
+segundapartedela00beut|I_first|preaching of 1095-99 and of the 1140s|Beuter's index: "predicacion dela cruzada, primera y segunda"|0.04; 0.415|A count of preachings of the Cruzada, not of eastern expeditions
+analesdelreinod3v4more|I_first|Zaragoza 1101|todas las guerras de nuestros reyes ... del mismo género en la sustancia ... esta es la primera jornada que con nombre de Cruzada|0.178 (lib. XVI cap. III)|Moret d. 1687, vol. 2 published posthumously; read in the 1890 reprint, same wording in the 1766 printing (Google). Also I_continuous in substance
+analesdelreinod3v4more|I_continuous|all wars on the Moors|del mismo género en la sustancia|0.178|same passage
+D0w3HAuOboAC|I_first|Zaragoza 1101|la primera jornada, que con nombre de cruzada|PA543|copies the Moret wording
+memoriashistric00unkngoog|I_numbered|Balearic / 1118|una segunda Cruzada contra los Moros de España|window|Capmany 1779; "a second" after the Balearic crusade; repeated by Tapia, Pi y Arimon, Madoz
+diccionariounive02mell|I_parallel|1147-1212; 1309|la primera comenzó en el año de 1147 ... La segunda cruzada tuvo principio en 1509 [sic]|0.695|Text from Harmonville, Dictionnaire des dates (Paris 1842), which gives no numbers; "primera" and "segunda" are in the Spanish only
+raha_103319|I_parallel|1147-1212; 1309|La segunda cruzada tuvo principio en 1509 [sic]|window|later printing of the same dictionary
+diccionariounive02mexiuoft|I_parallel|1147-1212; 1309|la segunda cruzada tuvo principio en 1309|0.881|Mexican reworking of the 1846 dictionary; corrects the date
+GZRMAQAAMAAJ|I_first|early war on the Moors|primera cruzada española|desc|snippet only
+Zpr3xnxDqVEC|I_first|Pelayo|Pelayo su primera cruzada|desc|snippet only
+uBlJAQAAIAAJ|I_first|Reconquista|Primera Cruzada de Occidente|desc|snippet only
+B8gNAQAAIAAJ|I_first|Barbastro 1064|primera cruzada ... Barbastro en 1064|desc|snippet only
+aqJmAAAAMAAJ|I_first|Barbastro 1064|la primera cruzada a España|desc|snippet only
+mCDnVMEELtYC|I_first_reported|Barbastro 1064|suele a veces citarse como primera cruzada|desc|reports the view
+5zZpAAAAMAAJ|I_first|Barbastro 1064|primera cruzada de España|desc|snippet only
+Ow7XwnpU8K0C|I_first|Barbastro 1064|primera cruzada de España|desc|snippet only
+FhdpAAAAMAAJ|I_first|Barbastro 1064|primera cruzada ... en la Península|desc|snippet only
+LgBIpSNAp54C|I_first_reported|Barbastro 1064|sea o no la primera cruzada española|desc|calls it disputed
+mRGTAAAAIAAJ|I_first|Barbastro 1064|Barbastro en la primera cruzada|desc|snippet only
+qWvr6z4RrEgC|I_first|Barbastro 1064|Esta primera Cruzada|desc|snippet only
+RpKBAAAAMAAJ|I_first|Barbastro 1064|predicación de la primera cruzada|desc|snippet only
+lwpmAAAAMAAJ|I_parallel|Spanish crusades, ten|Novena cruzada ... Décima cruzada: La nueva reconquista|desc|1 = Henry the Navigator; 8 = the ultramontanes; 9 = the Primo de Riveras; 10 = the new reconquest
+-t1ZAAAAIAAJ|I_parallel|Spanish crusades, ten|(chapter list)|desc|Saiz Barbera 1977; first = Magellan
+sUEjAQAAIAAJ|I_second|Lisbon, Almería, Tortosa 1147-48|Segunda Cruzada ... Lisboa y Almería|desc|
+g2YjAQAAIAAJ|I_second|Almería, Tortosa 1147-48|segunda cruzada ... Tortosa|desc|
+T2vuNg6Yz_QC|I_second|Almería 1147|Segunda Cruzada ... Almería|desc|
+KYRtAAAAMAAJ|I_second|Almería 1147|SEGUNDA CRUZADA ... Almería|desc|
+Vc-7EQAAQBAJ|I_numbered|Las Navas 1212|Cuarta Cruzada contra los almohades|PA410|devotional book; a slip: its own list has 4 = 1202-04
+nr0TjJ_646cC|I_named|Las Navas 1212|Su derrota en la Navas de Tolosa|PA66|official syllabus 1846: Las Navas in another lesson, no number
+historiagenerald11henr|I_reason|Las Navas, Salado|cruzada continua y permanente|window|Spanish editor's note hung on "sesta cruzada"
+3OlcAAAAcAAJ|I_reason|Reconquista|no es una serie de guerras como las cruzadas de Oriente, es una sola campaña|desc|Mella, speech of 17 May 1913: explains why the war is one
+historiadeespa01altauoft|I_named|Las Navas 1212|cruzada de Alfonso VIII|window|beside "sexta Cruzada" for Teobaldo I
+compendiodehisto00more|I_named|Las Navas 1212|Cruzada contra los Almohades|window|beside "sexta Cruzada" for Teobaldo I
+leccioneselemen00calvgoog|I_named|Las Navas 1212|la Cruzada|window|beside "sexta Cruzada" for Teobaldo I (Merelo)
+leccionesdehisto00here|I_named|Las Navas 1212|una especie de cruzada|window|beside 4 = 1204, 5 = Damietta
+historiaeclesist04duguat|I_named|crusade against the Moors 1213|cruzada contra los moros|window|unnumbered beside quinta = 1204 (Ducreux)
+ErgtAAAAMAAJ|I_parallel|Spanish crusades, eight|(chapter list)|desc|Saiz Barbera 1981; 1 = the Reconquista 712-1492; 3 = against Protestantism; 4 = Lepanto
+trwtAAAAMAAJ|I_parallel|Spanish crusades, eight|(chapter list)|desc|Saiz Barbera 1984; same list
+ikefSgAACAAJ|I_parallel|Civil War 1936-|La novena cruzada|title|Alconchel 1937, title only
+8W0MAQAAMAAJ|I_linked|Las Navas 1212|génesis ... de la Quinta Cruzada|PA1079|Hispania review (2007) of Damian Smith on Innocent III: Las Navas helped give rise to the Fifth Crusade, "un episodio de Cristiandad", not a purely Hispanic one; no number given to it

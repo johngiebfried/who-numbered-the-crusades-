@@ -1,0 +1,68 @@
+historiapontific00ille DROP
+bub_gb_rk6Tw3l3VCQC DROP
+bub_gb_2nzaIxi7EEcC DROP
+bub_gb_ejaOqsFPeHUC DROP
+bub_gb_wr9MPz8sxg4C DROP
+historiadelreyno00fari_0 DROP
+espaasagradathea42flre DROP
+historiagenerald11prvo DROP
+noticiasdelahis02clavgoog DROP
+bub_gb_C1lBAAAAcAAJ DROP
+bub_gb_IPOonCMirU8C 7=L1 tr:it
+historiaeclesist04duguat 5=C tr:fr
+historiagenerald10mari_0 4=C
+A278222 4=H6 5=C tr:fr
+A056317132 DROP
+nuevoselementosd31837sala DROP
+A278210 5=C tr:fr
+diccionariogeogr07mado DROP
+diccionariounive02mexiuoft 4=C 5=D 6=F 8=L2 T
+diccionariounive02mell 4=C 5=D 8=L2 T
+diccionariouniv01espgoog DROP
+bub_gb_6dOEgFtWjrAC 4=H6 5=C 6=B 7=L1 8=L2 tr:fr
+historiageneral47lafugoog DROP
+raha_102929 4=C tr:fr
+bub_gb_67WynKC4stkC DROP
+elpanteonunivers01ayguuoft DROP
+diccionariouniv01unkngoog 4=C 8=L2 dup:diccionariounive02mexiuoft
+bub_gb_NAD-BLrGo9MC 4=C 5=F tr:de
+historiaunivers01cuegoog 4=C 8=L2 tr:it
+diccionariohist00pascgoog 7=L1
+bub_gb_3jvefS4rGzIC DROP
+historiadeespaa00goog 4=L1
+elementosdehisto00nuev 4=?
+historiagenerald11henr 6=L1 7=L2 tr:fr
+manualdehistoria00gonz_0 4=C 5=F
+leccioneselemen00calvgoog 6=B NAV
+apuntesparaunah02orsgoog 4=C
+bub_gb_5MFxuMVwG70C 4=H6 5=C 6=D 7=L1
+resmendehistor00cast 4=C 6=F 7=L1 8=L2
+diccionarioencic02cuesuoft 4=C
+H904034 6=B NAV
+geografiahistori00unse 4=C
+compendiodehisto00da 4=C 5=D 6=F 7=L1 8=L2
+compendiodelahisuniv00valeguat 4=C 5=F
+constitucionesd01martgoog 7=L1 8=L2 T
+nocionesdehisto00reyegoog 4=C
+nocionesdehistor00free 4=C tr:en
+historiagenerald08dome 4=C
+p2diccionarioenc05vizu 4=C 5=D 6=F 7=L1 8=L2
+historiageneral00spagoog 7=L1
+losamantesdeteru01fern DROP
+compendiodehisto00more 4=C 6=B NAV
+laespanadelaedad00paza 4=C
+historiadeespa01altauoft 6=B NAV
+enciclopediauniv0000unse_r4j6 4=C 5=?
+enciclopediauniversalvol41 5=D 6=F 7=L1 8=L2
+leccionesdehisto00here 4=C 5=D
+memoriasdelarea02barcgoog 4=C
+crnicadeltercer00unkngoog 4=C
+historiadelalit02genegoog 4=C
+historiadelalite00poncuoft 4=C
+enciclopediauniv0027unse 4=?
+bwb_S0-BPY-224 4=? 7=D
+enciclopediasope01unse 4=C 5=D 6=F 7=L1
+analesdelreinode12more DROP
+analesdelreinod11v12more DROP
+A026150 dup:A026148
+A026148 4=?

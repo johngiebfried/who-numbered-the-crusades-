@@ -2,6 +2,11 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 2026-12-24 — Collection reopened for Spain only (the author's decision)
+
+- **Strand L** covers Spanish-language works from 1500 to the present. It overrides the closing of 22 December for Spain only.
+- **Kept apart from v0.9.0** in `data/strand_l/`, with its own ids (`sl-`, `lc`, `li`), so the frozen record does not change. Whether and how to merge it is open. (Claude's call, for the author to confirm.)
+
 ## 2026-12-22 — Data collection closed (the author's decision)
 
 - **Collection stops here** and the repository goes to a separate project for the analysis. What is left is listed in `docs/HANDOVER.md`, section 5.
