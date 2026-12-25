@@ -13,6 +13,10 @@ FRAME_PERIODS = [(1400, 1749), (1750, 1799), (1800, 1849), (1850, 1899), (1900, 
 WORK_PERIODS = [(1200, 1499), (1500, 1699), (1700, 1799), (1800, 1849),
                 (1850, 1899), (1900, 1949), (1950, 2026)]
 
+CRUSADES = ["E1", "E2", "E3", "H6", "D", "F", "B", "L1", "L2", "E"]
+CRUSADE_PERIODS = [(1200, 1749), (1750, 1799), (1800, 1849), (1850, 1899),
+                   (1900, 1949), (1950, 2026)]
+
 
 def read(name):
     with open(DATA / name, newline="", encoding="utf-8") as handle:
@@ -54,6 +58,25 @@ def work_counts(works, label):
         print(f"  {lo}-{hi}: {len(group)} works; {dict(status)}; numbers {dict(number)}")
 
 
+def all_crusades(works, label):
+    """Which crusades get a number, and which are told without one."""
+    year = {w["id"]: w["period_year"] for w in works}
+    rows = [r for r in read("all_crusades.csv") if r["work"] in year]
+    print(f"\n{label} (n={len(works)})")
+    for code in CRUSADES:
+        cell = [r for r in rows if r["expedition"] == code]
+        parts = []
+        for lo, hi in CRUSADE_PERIODS:
+            group = [r for r in cell if lo <= year[r["work"]] <= hi]
+            numbered = [r for r in group if r["state"] == "numbered"]
+            told = [r for r in group if r["state"] == "told_without_number"]
+            parts.append(f"{lo}-{hi}: {len(numbered)} numbered, {len(told)} told without")
+        earliest = sorted((year[r["work"]], r["work"], r["number"])
+                          for r in cell if r["state"] == "numbered")
+        print(f"  {code}: {'; '.join(parts)}")
+        print(f"      in order: {earliest or 'never numbered'}")
+
+
 def main():
     frame = read("frame.csv")
     frame_rates(frame, "Frame, all text versions")
@@ -73,6 +96,10 @@ def main():
                 "Found works, Venetian layer, full text or page image only")
     work_counts([w for w in works if w["layer"] == "italian"],
                 "Found works, comparison layer (other Italian)")
+
+    all_crusades(venetian, "Other crusades, Venetian layer, all evidence")
+    all_crusades([w for w in venetian if w["evidence"] in ("full_text", "page_image")],
+                 "Other crusades, Venetian layer, full text or page image only")
 
     print("\nThe expedition of 1122-24 in books about Venice")
     title = {w["id"]: f"{w['author']}, {w['title']} ({w['edition_read']})" for w in works}

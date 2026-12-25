@@ -72,6 +72,11 @@ M073 | exact | PR9 |
 M074 | exact | PA188 PA191 PA198 | 
 M075 | exact | PT36 PT109 PT111 PT189 | 
 M076 | exact | PA72 | 
+M077 | exact | PA184 | 
+M078 | exact | PA109 | 
+M079 | exact | PA194 | 
+M080 | exact | PA329 PA875 | ordinals: 0
+M081 | exact | PA978 | 
 M101 | exact | 0.0761 | ordinals: 0
 M102 | NOT FOUND |  | 
 M103 | exact | 0.8840 | 
@@ -86,7 +91,7 @@ M111 | exact | 0.0743 |
 M112 | exact | PA39 PA40 | 
 M113 | exact | 0.3240 | 
 M114 | exact | 0.3963 | 
-M115 | exact | PA99 PA217 RA1-PA26 RA1-PA27 | 
+M115 | exact | PA472 | 
 M116 | exact | PA211 PA224 | 
 M117 | exact | 0.4546 | 
 M118 | exact | 0.9278 | 
@@ -123,5 +128,163 @@ M105/H6 | approximate 0.86 | 0.4403 |
 M106/E3 | exact | 0.4309 | 
 M107/H6 | exact | 0.3272 | 
 M109/H6 | exact | 0.0172 | 
-M115/H6 | exact | PA97 PA217 | 
+M115/H6 | exact | PA213 PA472 | 
 M120/D | exact | PR9 PR15 PA360 PA366 PA367 PA372 | 
+M001/E2/all | exact | 0.3734 | 
+M003/E2/all | approximate 0.00 | 0.0000 | 
+M003/L1/all | approximate 0.00 | 0.0000 | 
+M004/L1/all | exact | 0.2684 | 
+M005/E2/all | approximate 0.00 | 0.0000 | 
+M005/E3/all | approximate 0.00 | 0.0000 | 
+M005/F/all | approximate 0.00 | 0.0000 | 
+M005/L1/all | approximate 0.00 | 0.0000 | 
+M008/E3/all | exact | 0.2032 | 
+M008/D/all | exact | 0.2316 | 
+M009/L1/all | approximate 0.00 | 0.0000 | 
+M009/L2/all | approximate 0.00 | 0.0000 | 
+M013/E3/all | approximate 0.85 | 0.1826 | 
+M013/D/all | approximate 0.90 | 0.2021 | 
+M017/E3/all | exact | 0.0205 | 
+M017/D/all | exact | 0.2790 | 
+M018/E3/all | exact | 0.2491 | 
+M018/D/all | exact | 0.8742 | 
+M019/E3/all | exact | PA121 | 
+M019/H6/all | exact | PA37 PT14 | 
+M020/E1/all | exact | PA467 PA473 PA477 PA488 | 
+M021/E1/all | exact | PA362 PA420 PA421 | 
+M021/E2/all | exact | PA362 PA438 PA440 | 
+M021/E3/all | exact | PA364 PA365 PA555 PA557 PA645 PA648 | 
+M021/D/all | exact | PA621 | 
+M021/F/all | near | PA644 | 
+M021/L1/all | exact | PA664 | 
+M021/L2/all | NOT FOUND |  | 
+M022/E1/all | exact | PA3 PT4 | 
+M022/E2/all | exact | PT4 PT14 | 
+M022/E3/all | exact | PA85 PA123 PT4 | 
+M022/H6/all | exact | PA138 | 
+M022/D/all | exact | PA174 PA279 PT4 | 
+M022/L1/all | exact | PA345 | 
+M023/E1/all | exact | 0.4400 | 
+M024/E1/all | exact | 0.8255 | 
+M024/E2/all | exact | 0.8661 | 
+M024/E3/all | exact | 0.9404 | 
+M024/H6/all | exact | 0.2234 | 
+M024/D/all | exact | 0.3066 | 
+M024/F/all | approximate 0.89 | 0.3943 | 
+M024/L1/all | exact | 0.3969 | 
+M025/H6/all | exact | PA3 | 
+M025/L1/all | near | PA296 | 
+M026/E1/all | exact | 0.3295 | 
+M026/E2/all | exact | 0.4494 | 
+M026/E3/all | exact | 0.4493 | 
+M026/F/all | approximate 0.90 | 0.6792 | 
+M027/E1/all | exact | 0.6914 | 
+M029/E1/all | exact | 0.2036 | 
+M029/E3/all | approximate 0.80 | 0.2313 | 
+M029/L1/all | exact | 0.2913 | 
+M029/L2/all | exact | 0.7761 | 
+M030/E1/all | exact | PA80 | 
+M030/E3/all | near | PA81 | 
+M030/D/all | exact | PA81 | 
+M031/E3/all | exact | 0.7078 | 
+M031/D/all | exact | 0.0160 | 
+M033/E1/all | exact | 0.2479 | 
+M033/E3/all | exact | 0.2623 | 
+M033/D/all | exact | 0.2733 | 
+M033/F/all | exact | 0.2754 | 
+M033/L1/all | exact | 0.3614 | 
+M034/E1/all | exact | 0.1714 | 
+M034/E3/all | exact | 0.4917 | 
+M036/E1/all | exact | 0.1080 | 
+M036/E2/all | exact | 0.1611 | 
+M036/E3/all | exact | 0.2007 | 
+M036/H6/all | exact | 0.1646 | 
+M036/D/all | exact | 0.2072 | 
+M036/F/all | exact | 0.1704 | 
+M036/L1/all | exact | 0.2082 | 
+M036/L2/all | exact | 0.1670 | 
+M036/CH/all | exact | 0.1663 | 
+M037/L2/all | exact | 0.1645 | 
+M038/E3/all | exact | 0.0850 | 
+M038/L2/all | exact | 0.3048 | 
+M039/E3/all | exact | PA73 | 
+M039/D/all | near | PA225 | 
+M040/E1/all | exact | 0.4712 | 
+M040/E2/all | exact | 0.1205 | 
+M040/E3/all | exact | 0.2794 | 
+M040/D/all | exact | 0.4220 | 
+M040/F/all | exact | 0.4240 | 
+M040/L1/all | approximate 0.89 | 0.5221 | 
+M040/L2/all | approximate 0.84 | 0.8374 | 
+M041/E1/all | exact | PA150 PA153 | 
+M041/F/all | exact | 0.4455 | 
+M041/L2/all | NOT FOUND |  | 
+M042/E3/all | exact | 0.5965 | 
+M043/E1/all | exact | 0.3394 | 
+M044/E1/all | exact | 0.2756 | 
+M044/E3/all | exact | 0.9091 | 
+M054/E1/all | exact | PA102 | 
+M054/E3/all | exact | PA76 | 
+M055/E1/all | exact | PA47 PA48 | 
+M055/E3/all | exact | PA62 | 
+M056/E1/all | exact | 0.1000 | 
+M059/E1/all | exact | 0.9668 | 
+M061/E1/all | exact | 0.9423 | 
+M062/E1/all | exact | PA69 PA71 RA1-PA467 | 
+M062/E3/all | exact | PA93 | 
+M063/E1/all | exact | 0.3110 | 
+M063/E2/all | exact | 0.1318 | 
+M063/E3/all | exact | 0.1505 | 
+M063/D/all | exact | 0.1729 | 
+M063/F/all | exact | 0.1728 | 
+M063/L1/all | exact | 0.1829 | 
+M063/L2/all | exact | 0.1913 | 
+M064/E1/all | exact | PA211-IA5 PA216 PA217 PA221 PA224 PA231 | 
+M064/E2/all | exact | PA237 | 
+M064/E3/all | exact | PA237 | 
+M064/D/all | exact | PA240 | 
+M064/F/all | exact | PA240 | 
+M064/L1/all | exact | PA241 | 
+M064/L2/all | exact | PA241 | 
+M065/E2/all | exact | PR67 PA601 | 
+M065/E3/all | exact | PA461 PA487 PA488 PA601 PA605 PA662 | 
+M065/D/all | exact | PA483 | 
+M065/F/all | near | PA458 | 
+M065/L1/all | exact | PA436 | 
+M065/L2/all | NOT FOUND |  | 
+M066/E3/all | exact | 0.0662 | 
+M066/D/all | exact | 0.0861 | 
+M066/L1/all | exact | 0.6186 | 
+M068/E1/all | exact | PA147 PA150 PA172 | 
+M070/E1/all | exact | PA90 PA425 | 
+M070/E2/all | exact | PA103 | 
+M071/E1/all | exact | PA37 PA53 PA61 | 
+M073/E1/all | exact | PA278 PA281 PA481 | 
+M073/E2/all | exact | PA535 | 
+M073/E3/all | exact | PA475 | 
+M073/D/all | exact | PA345 | 
+M074/E1/all | exact | PA116 | 
+M074/E2/all | exact | PA162 | 
+M074/E3/all | exact | PA185 | 
+M074/F/all | exact | PA209 | 
+M074/L1/all | exact | PA218 | 
+M074/L2/all | exact | PA230 | 
+M077/E1/all | exact | PA130 | 
+M077/E3/all | exact | PA184 | 
+M077/D/all | exact | PA215 PA216 | 
+M077/F/all | exact | PA216 | 
+M077/L1/all | exact | PA216 | 
+M077/L2/all | near | PA216 | 
+M080/E3/all | exact | PA317 PA324 PA875 | 
+M080/D/all | exact | PA395 | 
+M080/L1/all | exact | PA393 | 
+M081/E3/all | exact | PA1072 | 
+M081/L2/all | exact | PA978 | 
+M115/E1/all | exact | PA166 PA167 PA168 PA174 PA228 PA237 | 
+M115/E2/all | exact | PA174 PA178 PA188 PA189 PA192 PA471 | 
+M115/E3/all | exact | PA207 PA472 | 
+M115/H6/all | exact | PA213 PA472 | 
+M115/D/all | exact | PA473 | 
+M115/F/all | exact | PA253 RA1-PA34 | 
+M115/L1/all | exact | PA258 PA259 PA264 PA473 | 
+M115/L2/all | exact | PA274 | 

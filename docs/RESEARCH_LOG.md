@@ -428,3 +428,6 @@ Script `scripts/add_strand_h_2026_12_15.py` (after the session-1 script). 12 wor
 
 ### 2026-12-25: Strand M (Venice and the Fourth Crusade, 1204 to the present)
 Collected at John's request after v0.9.0, kept in `data/strand_m/` and not merged. Protocol `notes/strand-m-protocol.md`; findings `notes/findings/2026-12-25-venice-fourth-crusade.md`; analysis `analysis/strand_m_analysis.py`. 96 works, 31 other counts, a frame of 60 text versions. No Venetian text found numbers the expedition before Foscarini 1752 (as Fifth); "Fourth" from Buttura 1816. Every row checked against its source; no human second coding.
+
+### 2026-12-25: Strand M, second pass (every crusade in Venetian books)
+At John's request. New table `data/strand_m/all_crusades.csv`; five works added, Bellomo moved to the Venetian layer and dated 1840. Earliest Venetian numbers found: First 1752, Second 1755, Third 1785, Louis IX as Seventh 1837 and Eighth 1840. Complete lists: Bellomo 1840 (older French count), Musatti 1881 (modern, Third to Eighth), city magazine 1928 (modern). Fifth onward still varies in 1938 and 2008. No number found for the Barons or Edward.

@@ -1,4 +1,5 @@
-"""Check every row of works_ve.csv and other_counts.csv against its source.
+"""Check every row of works_ve.csv, other_counts.csv and
+all_crusades.csv against its source.
 
 1. Wording: the quoted words must occur in the source (long s, accents and
    line-break hyphens are ignored; old OCR gets an approximate match).
@@ -94,6 +95,13 @@ def main():
         named = re.search(r"\((\w{12,}|bub_gb_[\w-]+)\)", o["locator"])
         where = f"ia:{named.group(1)}" if named else source[o["work"]]
         jobs.append((f"{o['work']}/{o['expedition']}", where, o["wording"], o["locator"], ""))
+    with open(DATA / "all_crusades.csv", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            if row["wording"]:
+                named = re.search(r"\((\w{12,}|bub_gb_[\w-]+)\)", row["locator"])
+                where = f"ia:{named.group(1)}" if named else source[row["work"]]
+                jobs.append((f"{row['work']}/{row['expedition']}/all", where,
+                             row["wording"], row["locator"], ""))
     with ThreadPoolExecutor(6) as pool:
         for result in pool.map(check, jobs):
             print(*result, sep=" | ")
