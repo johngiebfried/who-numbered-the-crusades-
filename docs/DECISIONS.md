@@ -224,3 +224,8 @@ Newest first. Each entry: date, decision, reason.
 - **Sub-project.** Wikipedia numbering, 2001 to the present, as a flagged separate task.
 - **Data model.** Works, expeditions, numberings, evidence, citations. Translations get their own rows. Every number carries a verification level.
 - **Article thesis (working).** The modern eight is a nineteenth-century reference-book and schoolbook convention first attested in Bouillet (1842), not Mombert's invention.
+
+## 2026-12-25 — Strand M (Venice) kept separate
+
+- New collecting on Venetian sources was approved by John on 24 December 2026. It sits in `data/strand_m/`, outside the v0.9.0 counts. Merging it is John's decision.
+- Codes `V1100` and `V1122` are used only in strand M and are not yet in `data/expeditions.csv`.

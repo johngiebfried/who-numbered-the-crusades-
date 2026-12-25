@@ -1,0 +1,51 @@
+
+Frame, all text versions (n=60)
+  1400-1749: 0/11 numbered, 95% interval 0% to 26% {}
+  1750-1799: 2/7 numbered, 95% interval 8% to 64% {'5': 2}
+  1800-1849: 12/19 numbered, 95% interval 41% to 81% {'4': 9, '5': 3}
+  1850-1899: 4/16 numbered, 95% interval 10% to 49% {'4 (spedizione)': 1, '4': 3}
+  1900-2026: 7/7 numbered, 95% interval 65% to 100% {'4': 7}
+
+Frame, Venetian books only (n=47)
+  1400-1749: 0/10 numbered, 95% interval 0% to 28% {}
+  1750-1799: 1/6 numbered, 95% interval 3% to 56% {'5': 1}
+  1800-1849: 6/13 numbered, 95% interval 23% to 71% {'4': 5, '5': 1}
+  1850-1899: 3/13 numbered, 95% interval 8% to 50% {'4 (spedizione)': 1, '4': 2}
+  1900-2026: 5/5 numbered, 95% interval 57% to 100% {'4': 5}
+
+Layers: {'venetian': 66, 'foreign_in_translation': 7, 'italian': 23}
+
+Found works, Venetian layer, all evidence (n=66)
+  1200-1499: 9 works; {'no_crusade_noun': 8, 'crusade_unnumbered': 1}; numbers {}
+  1500-1699: 8 works; {'no_crusade_noun': 5, 'crusade_unnumbered': 3}; numbers {}
+  1700-1799: 4 works; {'numbered': 1, 'crusade_unnumbered': 3}; numbers {'5': 1}
+  1800-1849: 12 works; {'numbered': 8, 'crusade_unnumbered': 2, 'counted_not_a_crusade': 1, 'other_expedition_only': 1}; numbers {'5': 2, '4': 6}
+  1850-1899: 14 works; {'crusade_unnumbered': 5, 'ordinal_expedition': 1, 'no_crusade_noun': 1, 'numbered': 6, 'numbered_qualified': 1}; numbers {'4': 7, '5': 1}
+  1900-1949: 11 works; {'numbered': 7, 'numbered_qualified': 3, 'editor_number': 1}; numbers {'4': 11}
+  1950-2026: 8 works; {'numbered': 6, 'numbered_qualified': 2}; numbers {'4': 7, '5': 1}
+
+Found works, Venetian layer, full text or page image only (n=41)
+  1200-1499: 8 works; {'no_crusade_noun': 7, 'crusade_unnumbered': 1}; numbers {}
+  1500-1699: 6 works; {'no_crusade_noun': 3, 'crusade_unnumbered': 3}; numbers {}
+  1700-1799: 3 works; {'numbered': 1, 'crusade_unnumbered': 2}; numbers {'5': 1}
+  1800-1849: 10 works; {'numbered': 8, 'crusade_unnumbered': 1, 'counted_not_a_crusade': 1}; numbers {'5': 2, '4': 6}
+  1850-1899: 8 works; {'crusade_unnumbered': 2, 'ordinal_expedition': 1, 'no_crusade_noun': 1, 'numbered': 4}; numbers {'4': 4, '5': 1}
+  1900-1949: 6 works; {'numbered': 3, 'numbered_qualified': 3}; numbers {'4': 6}
+  1950-2026: 0 works; {}; numbers {}
+
+Found works, comparison layer (other Italian) (n=23)
+  1200-1499: 0 works; {}; numbers {}
+  1500-1699: 0 works; {}; numbers {}
+  1700-1799: 5 works; {'crusade_unnumbered': 1, 'numbered': 4}; numbers {'5': 3, '4': 1}
+  1800-1849: 10 works; {'numbered': 10}; numbers {'5': 7, '4': 3}
+  1850-1899: 5 works; {'numbered': 5}; numbers {'5': 2, '4': 3}
+  1900-1949: 2 works; {'numbered': 1, 'numbered_qualified': 1}; numbers {'4': 2}
+  1950-2026: 1 works; {'numbered': 1}; numbers {'4': 1}
+
+The expedition of 1122-24 in books about Venice
+  under 2: Vettor Sandi, Principj di storia civile della Repubblica di Venezia (1755)
+  2: anonymous (against Laugier), Estratti della Storia veneziana del sig. abb. Laugier (1769)
+  3: Pietro Contarini, Atlante della storia veneta (1829)
+  2: Pierre Daru (tr.), Storia della repubblica di Venezia (1832)
+  2: speaker at the Accademia di belle arti, Discourse on Domenico Michiel (1839)
+  2: Marcel Brion (tr.), Venezia, Serenissima Repubblica (1963)

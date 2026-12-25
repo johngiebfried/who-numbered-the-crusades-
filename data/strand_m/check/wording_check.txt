@@ -1,0 +1,127 @@
+M001 | exact | 0.1446 | ordinals: 0
+M002 | exact | 0.3984 | ordinals: 0
+M003 | approximate 0.00 | 0.0000 | ordinals: 0
+M004 | exact | 0.3320 | ordinals: 0
+M005 | approximate 0.00 | 0.0000 | ordinals: 0
+M006 | exact | PA370 PA474 PA542 | ordinals: 3
+M007 | approximate 0.80 | 0.4479 | ordinals: 0
+M008 | exact | 0.2080 | ordinals: 0
+M009 | approximate 0.00 | 0.0000 | ordinals: 0
+M010 | approximate 0.77 | 0.0295 | ordinals: 0
+M011 | approximate 0.86 | 0.1477 | ordinals: 0
+M012 | exact | 0.1136 | ordinals: 0
+M013 | approximate 0.75 | 0.1867 | ordinals: 0
+M014 | exact | 0.0616 | ordinals: 0
+M016 | approximate 0.92 | 0.0385 | ordinals: 0
+M017 | approximate 0.44 | 0.2504 | ordinals: 0
+M018 | approximate 0.83 | 0.2610 | ordinals: 0
+M019 | near | PA37 | 
+M020 | NOT FOUND |  | 
+M021 | exact | PA364 PA365 PA555 PA557 PA645 PA648 | ordinals: 0
+M022 | exact | PA138 | 
+M023 | approximate 0.91 | 0.4750 | ordinals: 0
+M024 | exact | 0.2234 | ordinals: 0
+M025 | exact | PA9 | 
+M026 | exact | 0.5036 | 
+M027 | exact | 0.7500 | ordinals: 0
+M029 | exact | 0.2368 | 
+M030 | exact | PA81 | ordinals: 2
+M031 | exact | 0.9934 | 
+M032 | exact | 0.1861 | 
+M033 | exact | 0.2638 | 
+M034 | exact | 0.4935 | 
+M035 | exact | RA6-PA33 | 
+M036 | exact | 0.1654 | 
+M037 | exact | 0.1438 | 
+M038 | exact | 0.3141 | 
+M039 | exact | PA81 PA91 PA94 PA100 PA104 PA152 | ordinals: 0
+M040 | exact | 0.4192 | ordinals: 0
+M041 | exact | PA191 PA211 PA381 PT2 | ordinals: 0
+M042 | exact | 0.6128 | 
+M043 | exact | 0.2122 | ordinals: 0
+M044 | exact | 0.1980 | ordinals: 0
+M045 | exact | 0.2011 | ordinals: 0
+M046 | exact | PP97 | ordinals: 0
+M047 | exact | 0.0143 | 
+M048 | exact | 0.5320 | 
+M049 | exact | 0.2477 | 
+M050 | exact | 0.1786 | 
+M051 | exact | 0.0258 | 
+M052 | exact | PA274 | 
+M053 | exact | 0.4757 | 
+M054 | exact | PA84 | 
+M055 | exact | PA45 PA62 PA67 | 
+M056 | exact | 0.0875 | 
+M057 | exact | 0.0595 | 
+M058 | exact | PA177 | 
+M059 | exact | 0.9682 | 
+M060 | exact | PA255 | 
+M061 | exact | 0.6850 | 
+M062 | exact | PA65 PA93 RA1-PA436 | 
+M063 | exact | 0.1619 | 
+M064 | exact | PA240 | 
+M065 | exact | PR50 PA260 PA273 PA274 PA438 PA593 | 
+M066 | exact | 0.0915 | 
+M067 | NOT FOUND |  | 
+M068 | exact | PA157 | 
+M069 | exact | PA109 PA168 PA172 | 
+M070 | exact | PA425 | 
+M071 | exact | PA3 PA63 PA84 | 
+M072 | exact | PA238 | 
+M073 | exact | PR9 | 
+M074 | exact | PA188 PA191 PA198 | 
+M075 | exact | PT36 PT109 PT111 PT189 | 
+M076 | exact | PA72 | 
+M101 | exact | 0.0761 | ordinals: 0
+M102 | NOT FOUND |  | 
+M103 | exact | 0.8840 | 
+M104 | exact | 0.6208 | 
+M105 | approximate 0.87 | 0.5143 | 
+M106 | exact | 0.5814 | 
+M107 | exact | 0.3971 | 
+M108 | exact | PA692 RA1-PA985 | 
+M109 | exact | 0.5350 | 
+M110 | exact | 0.0343 | 
+M111 | exact | 0.0743 | 
+M112 | exact | PA39 PA40 | 
+M113 | exact | 0.3240 | 
+M114 | exact | 0.3963 | 
+M115 | exact | PA99 PA217 RA1-PA26 RA1-PA27 | 
+M116 | exact | PA211 PA224 | 
+M117 | exact | 0.4546 | 
+M118 | exact | 0.9278 | 
+M119 | approximate 0.93 | 0.1914 | 
+M120 | exact | PR9 PR14 PA125 PA285 PA292 PA307 | 
+M121 | NOT FOUND |  | 
+M122 | exact | 0.2677 | 
+M019/H6 | exact | PA37 PT14 | 
+M021/E2 | exact | PA362 PA438 PA440 | 
+M021/V1122 | near | PA362 PA438 | 
+M022/H6 | exact | PA138 | 
+M022/D | exact | PA174 PA279 PT4 | 
+M023/V1122 | approximate 0.00 | 0.0000 | 
+M024/E2 | exact | 0.8661 | 
+M025/H6 | exact | PA3 | 
+M030/E1 | exact | PA80 | 
+M030/V1100 | near | PA80 | 
+M030/V1122 | exact | PA80 | 
+M030/E3 | near | PA81 | 
+M030/D | exact | PA81 | 
+M031/V1122 | exact | 0.2768 | 
+M031/E3 | exact | 0.7078 | 
+M031/D | exact | 0.0160 | 
+M033/D | exact | 0.2733 | 
+M035/V1122 | exact | RA6-PA33 | 
+M036/CH | approximate 0.88 | 0.1657 | 
+M036/D | exact | 0.2072 | 
+M042/E3 | exact | 0.5965 | 
+M064/D | exact | PA240 | 
+M066/D | exact | 0.0861 | 
+M076/V1122 | exact | PA70 | 
+M104/H6 | exact | 0.6190 | 
+M105/H6 | approximate 0.86 | 0.4403 | 
+M106/E3 | exact | 0.4309 | 
+M107/H6 | exact | 0.3272 | 
+M109/H6 | exact | 0.0172 | 
+M115/H6 | exact | PA97 PA217 | 
+M120/D | exact | PR9 PR15 PA360 PA366 PA367 PA372 | 

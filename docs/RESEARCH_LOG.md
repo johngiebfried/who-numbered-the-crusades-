@@ -425,3 +425,6 @@ Script `scripts/add_strand_i_2026_12_13.py`. archive.org ordinal sweeps 1870–1
 
 ### 2026-12-15: Strand H session 2 (early Brockhaus; German counts 1783–1833; calls)
 Script `scripts/add_strand_h_2026_12_15.py` (after the session-1 script). 12 works, 23 claims (c06001+). Brockhaus has D 4, F 5, L1 6 (`german_six`) by 1817–19 (4th ed. 1819 read in full text), before the Paris programme of 1820; a D-fourth in 1813. No German C 4 + F 5 before Fiedler 1834. An older Frederick-fourth count runs 1783–1833. Koch paragraph of session 1 withdrawn (Koch 1771 already in corpus). Calls recorded as protocol amendments. Findings `notes/findings/2026-12-15-strand-h-session-2.md`.
+
+### 2026-12-25: Strand M (Venice and the Fourth Crusade, 1204 to the present)
+Collected at John's request after v0.9.0, kept in `data/strand_m/` and not merged. Protocol `notes/strand-m-protocol.md`; findings `notes/findings/2026-12-25-venice-fourth-crusade.md`; analysis `analysis/strand_m_analysis.py`. 96 works, 31 other counts, a frame of 60 text versions. No Venetian text found numbers the expedition before Foscarini 1752 (as Fifth); "Fourth" from Buttura 1816. Every row checked against its source; no human second coding.

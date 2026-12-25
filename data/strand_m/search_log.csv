@@ -1,0 +1,130 @@
+date,query,language_filter,results_reported,read,new_volumes
+2026-12-25,"""quarta crociata"" veneziani",it,2555,100,85
+2026-12-25,"""quarta crociata"" dandolo venezia",it,2755,100,66
+2026-12-25,"""quinta crociata"" dandolo veneziani",it,202,59,52
+2026-12-25,"""quarta crociata"" ""enrico dandolo""",it,2121,100,65
+2026-12-25,"""quinta crociata"" ""enrico dandolo""",it,64,30,9
+2026-12-25,"""sesta crociata"" dandolo costantinopoli 1204",it,29,19,13
+2026-12-25,"""terza crociata"" dandolo costantinopoli 1204 veneziani",it,172,40,26
+2026-12-25,"""IV crociata"" veneziani dandolo",it,1389,80,56
+2026-12-25,"""V crociata"" veneziani dandolo",it,62,31,28
+2026-12-25,"""cosi detta quarta crociata""",it,50,25,19
+2026-12-25,"""cosiddetta quarta crociata""",it,68,34,31
+2026-12-25,"""crociata dei veneziani""",it,14,14,12
+2026-12-25,"""crociata veneziana""",it,606,71,67
+2026-12-25,"""crociata di costantinopoli""",it,97,40,38
+2026-12-25,"""crociata latina"" costantinopoli veneziani",it,16,16,14
+2026-12-25,"""crociata di zara""",it,1,1,1
+2026-12-25,"""impresa di costantinopoli"" dandolo crociata",it,60,30,21
+2026-12-25,"""conquista di costantinopoli"" dandolo quarta",it,1568,80,54
+2026-12-25,"""crociata dei baroni"" costantinopoli",it,20,15,15
+2026-12-25,"""quarta crosada"" OR ""quarta crociada"" veneziani",it,1,1,1
+2026-12-25,"""quarta crociata"" non fu una crociata venezia",it,1460,40,19
+2026-12-25,"""deviazione della quarta crociata""",it,129,43,32
+2026-12-25,"""deviazione della crociata"" venezia 1204",it,44,22,10
+2026-12-25,"""crociata del 1202""",it,325,60,48
+2026-12-25,"""crociata del 1204""",it,679,60,51
+2026-12-25,"""crociata del 1122"" veneziani",it,4,4,4
+2026-12-25,"""crociata del 1123"" veneziani tiro",it,1,1,1
+2026-12-25,"""domenico michiel"" crociata tiro",it,413,80,54
+2026-12-25,"FULL ""quarta crociata"" veneziani",it,6,6,6
+2026-12-25,"FULL ""quinta crociata"" veneziani",it,42,10,8
+2026-12-25,"FULL ""quinta crociata"" costantinopoli",it,56,40,30
+2026-12-25,"FULL ""quarta crociata"" costantinopoli",it,10,10,6
+2026-12-25,"FULL ""terza crociata"" veneziani costantinopoli baldovino",it,64,20,12
+2026-12-25,"FULL ""sesta crociata"" veneziani",it,9,9,7
+2026-12-25,"FULL ""seconda crociata"" veneziani costantinopoli baldovino",it,100,26,12
+2026-12-25,"FULL ""crociata"" ""enrico dandolo"" zara viniziani",it,114,11,3
+2026-12-25,"FULL ""quarta crociata"" viniziani",it,9,9,7
+2026-12-25,"FULL ""quinta crociata"" viniziani",it,40,10,0
+2026-12-25,"FULL maimbourg ""crociate"" veneziani",it,34,19,19
+2026-12-25,"FULL ""quartae cruciatae"" OR ""quarta cruciata"" venetorum",any,7,7,7
+2026-12-25,"FULL ""expeditio quarta"" OR ""quarta expeditio"" constantinopolis venetorum",any,6,6,6
+2026-12-25,"FULL ""storia veneta"" ""quarta crociata"" scuole",it,46,2,1
+2026-12-25,"FULL ""storia di venezia"" ""crociata"" ""enrico dandolo"" scuole",it,56,4,2
+2026-12-25,"FULL ""storia della repubblica di venezia"" ""quarta crociata""",it,83,9,8
+2026-12-25,"FULL ""quarta crociata"" ""leone di san marco"" OR ""cavalli di bronzo""",it,48,20,12
+2026-12-25,"FULL ""quarta crociata"" ramusio",it,19,6,4
+2026-12-25,"FULL ""quinta crociata"" ramusio",it,16,11,5
+2026-12-25,"""quarta crociata"" sabellico OR sanudo cronache veneziane",it,402,16,11
+2026-12-25,"""quarta crociata"" storiografia veneziana",it,1877,80,46
+2026-12-25,"""quarta crociata"" vergogna OR scandalo venezia",it,1440,60,30
+2026-12-25,"""quarta crociata"" leggenda nera venezia",it,1226,26,16
+2026-12-25,"""quarta crociata"" impropriamente",it,86,19,11
+2026-12-25,"""quarta crociata"" numerazione OR ""numero delle crociate""",it,614,34,21
+2026-12-25,"""numerazione delle crociate""",it,1,1,1
+2026-12-25,"""quarta crociata"" ""ateneo veneto""",it,632,44,27
+2026-12-25,"""quarta crociata"" ""studi veneziani""",it,682,60,41
+2026-12-25,"""seconda crociata"" ""domenico michiel"" OR ""domenico michieli""",it,54,27,16
+2026-12-25,"""seconda crociata"" 1122 veneziani tiro ascalona",it,41,16,5
+2026-12-25,"FULL ""seconda crociata"" michiel tiro veneziani",it,64,5,1
+2026-12-25,"""terza crociata"" ""domenico michiel""",it,9,9,3
+2026-12-25,"""crociata"" ""domenico michiel"" 1122 OR 1123 OR 1124",it,676,80,19
+2026-12-25,"""crociata veneziana"" 1122 OR 1124",it,6,6,1
+2026-12-25,"""prima crociata"" ""giovanni michiel"" OR ""vitale michiel"" veneziani",it,324,60,26
+2026-12-25,"""quarta crociata"" palazzo ducale dipinti ""maggior consiglio"" tintoretto",it,62,9,4
+2026-12-25,"FULL ""sala del maggior consiglio"" crociati zara dandolo ""crociata""",it,16,9,6
+2026-12-25,"FULL guida venezia ""enrico dandolo"" crociati ""crociata""",it,52,4,1
+2026-12-25,"FULL ""quarta crociata"" guida venezia san marco",it,6,6,2
+2026-12-25,"FULL ""storia di venezia"" ""quarta crociata""",it,1,1,0
+2026-12-25,"FULL ""storia veneta"" ""crociata"" dandolo",it,93,9,6
+2026-12-25,"FULL ""ateneo veneto"" ""quarta crociata""",it,141,15,1
+2026-12-25,"FULL ""archivio veneto"" ""quarta crociata""",it,152,10,5
+2026-12-25,"FULL ""istituto veneto"" ""quarta crociata""",it,6,6,3
+2026-12-25,"FULL ""quarta crociata"" ""ca' foscari"" OR ""liceo foscarini"" OR ""convitto""",it,3,3,1
+2026-12-25,"FULL ""quinta crociata"" venezia 1202",it,16,8,5
+2026-12-25,"FULL ""quinta crociata"" ""istoria"" veneta",it,29,13,11
+2026-12-25,"FULL ""quarta crociata"" ""repubblica veneta""",it,56,5,1
+2026-12-25,"""Principj di storia civile"" Sandi crociata",it,7,5,4
+2026-12-25,"Sandi ""storia civile della repubblica di Venezia"" crociata seconda Michiele",it,45,8,5
+2026-12-25,"""seconda crociata"" ""Domenico Michiel"" 1122",it,8,8,2
+2026-12-25,"""seconda crociata"" veneziani Tiro Michieli doge",it,137,15,2
+2026-12-25,"""seconda crociata veneziana""",it,11,11,4
+2026-12-25,"""crociata veneziana"" 1122",it,6,6,0
+2026-12-25,"""terza crociata"" ""Domenico Michiel""",it,9,9,0
+2026-12-25,"""crociata de' veneziani"" Costantinopoli",it,707,20,7
+2026-12-25,"""crociata dei veneziani""",it,14,14,0
+2026-12-25,"""crociata di Costantinopoli"" Dandolo",it,4,4,3
+2026-12-25,"""crociata veneto-franca""",it,1502,20,15
+2026-12-25,"""crociata franco-veneta""",it,3,3,3
+2026-12-25,"""crociata latina"" Dandolo Costantinopoli",it,8,8,3
+2026-12-25,"""crociata di Dandolo""",it,1,1,1
+2026-12-25,"""crociata di Enrico Dandolo""",it,6,6,4
+2026-12-25,"""crociata del 1202"" venezia",it,139,40,21
+2026-12-25,"""crociata del 1204"" venezia",it,273,40,19
+2026-12-25,"""così detta quarta crociata""",it,50,25,4
+2026-12-25,"""cosiddetta quarta crociata""",it,68,34,0
+2026-12-25,"""quarta crociata"" ""impropriamente""",it,86,19,0
+2026-12-25,"""quinta crociata"" Dandolo Costantinopoli 1202",it,60,28,5
+2026-12-25,"""quinta crociata"" veneziani Zara doge",it,72,28,7
+2026-12-25,"""quinta crociata"" ""Enrico Dandolo""",it,64,30,0
+2026-12-25,"""quarta crociata"" ""Enrico Dandolo"" doge 18",it,476,40,18
+2026-12-25,"""terza crociata"" 1122 veneziani Michiel Tiro doge",it,18,5,
+2026-12-25,"Contarini ""Atlante della storia veneta""",it,12,12,
+2026-12-25,"""storia veneta"" scuole compendio crociata Dandolo",it,293,6,
+2026-12-25,"""compendio della storia di Venezia"" crociata Dandolo Costantinopoli",it,8,8,
+2026-12-25,"""storia di Venezia"" ""quarta crociata"" scuole elementari",it,148,5,
+2026-12-25,"""lezioni di storia veneta"" crociata",it,22,5,
+2026-12-25,"Romanin ""lezioni di storia veneta"" crociata Costantinopoli",it,19,4,
+2026-12-25,"""storia veneta"" fanciulli crociata Costantinopoli dandolo",it,97,4,
+2026-12-25,"""guida di Venezia"" cavalli san marco ""quarta crociata""",it,42,6,
+2026-12-25,"""cavalli di bronzo"" ""quinta crociata""",it,10,10,
+2026-12-25,"""presa di Costantinopoli"" ""palazzo ducale"" crociata quadro Palma Tintoretto quarta",it,42,9,
+2026-12-25,"""impresa di Costantinopoli"" Dandolo veneziani crociata",it,54,27,
+2026-12-25,"""conquista di Costantinopoli"" veneziani crociati ""quarta crociata"" 1870",it,63,5,
+2026-12-25,"""VIII centenario"" ""quarta crociata"" Venezia 2004",it,16,5,
+2026-12-25,"""1204"" ""ottavo centenario"" Venezia Costantinopoli crociata",it,83,10,
+2026-12-25,"""mito di Venezia"" ""quarta crociata""",it,310,25,
+2026-12-25,"""quarta crociata"" storiografia veneziana cronache silenzio",it,257,7,
+2026-12-25,"""crociata"" ""Cronaca"" Zancaruolo OR Barbaro OR Dolfin Costantinopoli Dandolo cronachistica veneziana",it,217,6,
+2026-12-25,"""antica cronachistica veneziana"" ""quarta crociata""",it,825,20,
+2026-12-25,"""Venetiarum historia"" crociata Dandolo Costantinopoli",it,48,10,
+2026-12-25,"""Caroldo"" chronica Dandolo Costantinopoli crociata",it,87,10,
+2026-12-25,"""passazo"" Costantinopoli Dandolo cronaca",it,1,1,
+2026-12-25,"""lo pasazo"" cronaca veneta",it,1,1,
+2026-12-25,"""passaggio di terra santa"" Dandolo veneziani 1202",it,2,2,
+2026-12-25,"""parti diretta alle guerre sante""",it,457,20,
+2026-12-25,"Venezia fascismo ""quarta crociata"" impero dandolo 1937",it,29,2,
+2026-12-25,"""sacro egoismo"" OR ""ladrocinio"" ""quarta crociata"" veneziani",it,3,3,
+2026-12-25,"""scandalo"" ""quarta crociata"" veneziani accusa Hopf",it,9,5,
+2026-12-25,"""difesa di Venezia"" ""quarta crociata""",it,33,8,
