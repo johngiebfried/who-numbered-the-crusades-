@@ -1,0 +1,27 @@
+case,label,texts_numbering,texts_naming,texts_date,fixed,top,agree,n_names,naming_unnumbered,agree_unnumbered,first_named
+PEO,People's Crusade,0,14,0,12,people/poor,0.86,2,14,0.86,1895.0
+C1101,Crusade of 1101,16,0,8,0,,,0,0,,
+NOR,Norwegian crusade (Sigurd),0,2,0,0,NOR,1.0,1,2,1.0,1820.0
+BOH,Bohemond 1107-08,1,0,0,0,,,0,0,,
+VEN,Venetian crusade,0,0,0,0,,,0,0,,
+DAM29,Damascus 1129,0,0,0,0,,,0,0,,
+H6,Henry VI (German crusade),94,8,5,1,German,0.62,2,6,0.67,1840.0
+C,Constantinople 1202-04,374,21,6,4,Constantinople/Greeks,0.57,4,4,0.5,1817.0
+CH,Children's Crusade,3,111,0,111,CH,1.0,1,110,1.0,1771.0
+D,Damietta 1217-21,294,27,5,2,Andrew/Hungary,0.74,3,10,0.8,1807.0
+F,Frederick II 1228-29,267,31,4,0,F,1.0,1,17,1.0,1797.0
+B,Barons' 1239-41,48,9,3,0,Theobald,0.67,2,7,0.71,1830.0
+SHE,Shepherds' 1251,0,9,0,9,SHE,1.0,1,9,1.0,1849.0
+L1,Louis IX in Egypt,340,23,9,0,Egypt,1.0,1,7,1.0,1806.0
+L2,Louis IX at Tunis,308,23,5,0,Tunis,1.0,1,9,1.0,1806.0
+E,Edward 1271-72,58,11,0,0,E,1.0,1,10,1.0,1830.0
+WEN,Wendish Crusade,0,12,0,3,WEN,1.0,1,12,1.0,1822.0
+LIV,Livonian Crusade,0,8,0,1,LIV,1.0,1,8,1.0,1828.0
+NAV,Las Navas de Tolosa,1,0,0,0,,,0,0,,
+ALB,Albigensian Crusade,3,165,0,59,ALB,1.0,1,164,1.0,1683.0
+PRU,Prussian Crusade,0,22,0,1,PRU,1.0,1,22,1.0,1816.0
+STE,Stedinger Crusade,0,5,0,0,STE,1.0,1,5,1.0,1836.0
+ARA,Aragonese Crusade,0,3,0,0,ARA,1.0,1,3,1.0,1774.0
+KALI,Rognvald Kali of Orkney,0,0,0,0,,,0,0,,
+C1267,Crusade of 1267 (Upper Rhine),0,0,0,0,,,0,0,,
+CAT69,Catalan crusade of James I,0,0,0,0,,,0,0,,

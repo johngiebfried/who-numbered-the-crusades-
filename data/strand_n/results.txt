@@ -1,0 +1,82 @@
+     case                          label  texts_numbering  texts_naming  texts_date  fixed                    top  agree  n_names  naming_unnumbered  agree_unnumbered  first_named
+0     PEO               People's Crusade                0            14           0     12            people/poor   0.86        2                 14              0.86       1895.0
+1   C1101                Crusade of 1101               16             0           8      0                           NaN        0                  0               NaN          NaN
+2     NOR     Norwegian crusade (Sigurd)                0             2           0      0                    NOR   1.00        1                  2              1.00       1820.0
+3     BOH               Bohemond 1107-08                1             0           0      0                           NaN        0                  0               NaN          NaN
+4     VEN               Venetian crusade                0             0           0      0                           NaN        0                  0               NaN          NaN
+5   DAM29                  Damascus 1129                0             0           0      0                           NaN        0                  0               NaN          NaN
+6      H6      Henry VI (German crusade)               94             8           5      1                 German   0.62        2                  6              0.67       1840.0
+7       C         Constantinople 1202-04              374            21           6      4  Constantinople/Greeks   0.57        4                  4              0.50       1817.0
+8      CH             Children's Crusade                3           111           0    111                     CH   1.00        1                110              1.00       1771.0
+9       D               Damietta 1217-21              294            27           5      2         Andrew/Hungary   0.74        3                 10              0.80       1807.0
+10      F           Frederick II 1228-29              267            31           4      0                      F   1.00        1                 17              1.00       1797.0
+11      B                Barons' 1239-41               48             9           3      0               Theobald   0.67        2                  7              0.71       1830.0
+12    SHE                Shepherds' 1251                0             9           0      9                    SHE   1.00        1                  9              1.00       1849.0
+13     L1              Louis IX in Egypt              340            23           9      0                  Egypt   1.00        1                  7              1.00       1806.0
+14     L2              Louis IX at Tunis              308            23           5      0                  Tunis   1.00        1                  9              1.00       1806.0
+15      E                 Edward 1271-72               58            11           0      0                      E   1.00        1                 10              1.00       1830.0
+16    WEN                Wendish Crusade                0            12           0      3                    WEN   1.00        1                 12              1.00       1822.0
+17    LIV               Livonian Crusade                0             8           0      1                    LIV   1.00        1                  8              1.00       1828.0
+18    NAV            Las Navas de Tolosa                1             0           0      0                           NaN        0                  0               NaN          NaN
+19    ALB            Albigensian Crusade                3           165           0     59                    ALB   1.00        1                164              1.00       1683.0
+20    PRU               Prussian Crusade                0            22           0      1                    PRU   1.00        1                 22              1.00       1816.0
+21    STE              Stedinger Crusade                0             5           0      0                    STE   1.00        1                  5              1.00       1836.0
+22    ARA              Aragonese Crusade                0             3           0      0                    ARA   1.00        1                  3              1.00       1774.0
+23   KALI        Rognvald Kali of Orkney                0             0           0      0                           NaN        0                  0               NaN          NaN
+24  C1267  Crusade of 1267 (Upper Rhine)                0             0           0      0                           NaN        0                  0               NaN          NaN
+25  CAT69     Catalan crusade of James I                0             0           0      0                           NaN        0                  0               NaN          NaN
+texts scanned 513
+Louis (either) 78 75
+
+N3: number status by whether a fixed/target name is found (texts scanned, status recorded)
+text H6 named: 1/1 numbered; not named: 74/76 Fisher p=1.00
+text C named: 12/13 numbered; not named: 247/251 Fisher p=0.22
+text D named: 7/7 numbered; not named: 197/207 Fisher p=1.00
+text L1 named: 16/17 numbered; not named: 214/228 Fisher p=1.00
+text L2 named: 14/15 numbered; not named: 192/221 Fisher p=0.70
+text B named: 0/0 numbered; not named: 40/42 Fisher p=1.00
+text F named: 0/0 numbered; not named: 171/182 Fisher p=1.00
+text E named: 0/0 numbered; not named: 46/123 Fisher p=1.00
+text ALB named: 1/1 numbered; not named: 0/0 Fisher p=1.00
+text CH named: 1/1 numbered; not named: 1/2 Fisher p=1.00
+  Mantel-Haenszel odds ratio 1.34
+seri H6 named: 1/1 numbered; not named: 67/68 Fisher p=1.00
+seri C named: 12/13 numbered; not named: 228/232 Fisher p=0.24
+seri D named: 6/6 numbered; not named: 181/191 Fisher p=1.00
+seri L1 named: 16/17 numbered; not named: 197/209 Fisher p=1.00
+seri L2 named: 12/13 numbered; not named: 185/212 Fisher p=1.00
+seri B named: 0/0 numbered; not named: 39/40 Fisher p=1.00
+seri F named: 0/0 numbered; not named: 164/173 Fisher p=1.00
+seri E named: 0/0 numbered; not named: 44/116 Fisher p=1.00
+seri ALB named: 1/1 numbered; not named: 0/0 Fisher p=1.00
+seri CH named: 1/1 numbered; not named: 1/2 Fisher p=1.00
+  Mantel-Haenszel odds ratio 1.2
+                    cases                      fact numbered_if_yes numbered_if_no sorted_right  fisher_p
+0                  all 26              not_nameable             1/3           7/23        17/26     1.000
+1                  all 26                 dest_east            8/18            0/8        16/26     0.031
+2                  all 26       crowned_on_campaign            5/11           3/15        17/26     0.218
+3                  all 26  barker_disaster_or_crown            5/11           3/15        17/26     0.218
+4                  all 26            discrete_event            7/20            1/6        12/26     0.628
+5                  all 26                papal_call            8/20            0/6        14/26     0.132
+6                  all 26            east_and_papal            8/13           0/13        21/26     0.002
+7          East only (19)              not_nameable             1/3           7/16        10/19     1.000
+8          East only (19)                 dest_east            8/18            0/1         9/19     1.000
+9          East only (19)       crowned_on_campaign             5/8           3/11        13/19     0.181
+10         East only (19)  barker_disaster_or_crown             5/8           3/11        13/19     0.181
+11         East only (19)            discrete_event            7/17            1/2         8/19     1.000
+12         East only (19)                papal_call            8/14            0/5        13/19     0.045
+13         East only (19)            east_and_papal            8/13            0/6        14/19     0.018
+14   East after 1147 (13)              not_nameable             1/2           7/11         5/13     1.000
+15   East after 1147 (13)                 dest_east            8/13            0/0         8/13     1.000
+16   East after 1147 (13)       crowned_on_campaign             5/6            3/7         9/13     0.266
+17   East after 1147 (13)  barker_disaster_or_crown             5/6            3/7         9/13     0.266
+18   East after 1147 (13)            discrete_event            7/12            1/1         7/13     1.000
+19   East after 1147 (13)                papal_call            8/10            0/3        11/13     0.035
+20   East after 1147 (13)            east_and_papal            8/10            0/3        11/13     0.035
+21  East, papal call (14)              not_nameable             1/3           7/11         5/14     0.538
+22  East, papal call (14)                 dest_east            8/13            0/1         9/14     0.429
+23  East, papal call (14)       crowned_on_campaign             5/6            3/8        10/14     0.138
+24  East, papal call (14)  barker_disaster_or_crown             5/6            3/8        10/14     0.138
+25  East, papal call (14)            discrete_event            7/12            1/2         8/14     1.000
+26  East, papal call (14)                papal_call            8/14            0/0         8/14     1.000
+27  East, papal call (14)            east_and_papal            8/13            0/1         9/14     0.429

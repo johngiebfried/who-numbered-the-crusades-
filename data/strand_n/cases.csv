@@ -1,0 +1,27 @@
+case_id,label,start,end,theatre,new_target,sole_crowned_commander,distinct_people,nameable,dest_east,crowned_on_campaign,barker_disaster_or_crown,discrete_event,papal_call,note
+PEO,People's Crusade,1096,1096,east,0,0,1,1,1,0,0,0,1,"Phase of the First"
+C1101,Crusade of 1101,1101,1101,east,0,0,0,0,1,0,0,1,1,"Lombards, French and Germans under several lords"
+NOR,Norwegian crusade (Sigurd),1107,1110,east,0,1,1,1,1,1,1,1,0,
+BOH,Bohemond 1107-08,1107,1108,east,1,0,0,1,0,0,0,1,1,"Attack on Byzantium, preached with Jerusalem as the goal; destination arguable"
+VEN,Venetian crusade,1122,1124,east,1,0,1,1,1,0,0,1,1,
+DAM29,Damascus 1129,1129,1129,east,1,0,0,1,1,1,1,1,0,"Baldwin II of Jerusalem"
+H6,Henry VI (German crusade),1197,1198,east,0,0,1,1,1,0,0,1,1,"Henry did not sail"
+C,Constantinople 1202-04,1202,1204,east,1,0,0,1,1,0,0,1,1,"Aimed at Egypt"
+CH,Children's Crusade,1212,1212,east,0,0,1,1,1,0,0,1,0,
+D,Damietta 1217-21,1217,1221,east,1,0,0,1,1,1,1,1,1,"Andrew II one leader of several"
+F,Frederick II 1228-29,1228,1229,east,0,1,0,1,1,1,1,1,1,
+B,Barons' 1239-41,1239,1241,east,0,1,0,1,1,1,1,1,1,"Theobald of Navarre crowned and chosen commander; Richard of Cornwall followed separately"
+SHE,Shepherds' 1251,1251,1251,east,0,0,1,1,1,0,0,1,0,
+L1,Louis IX in Egypt,1248,1254,east,0,0,0,0,1,1,1,1,1,"Louis led two; Egypt already the target of D"
+L2,Louis IX at Tunis,1270,1270,east,1,0,0,1,1,1,1,1,1,"Tunis counted as a base for the East"
+E,Edward 1271-72,1271,1272,east,0,0,1,1,1,0,0,0,1,"Edward not yet king; sailed to join Louis"
+WEN,Wendish Crusade,1147,1147,other,1,0,0,1,0,0,0,1,1,
+LIV,Livonian Crusade,1198,1290,other,1,0,0,1,0,0,0,0,1,
+NAV,Las Navas de Tolosa,1212,1212,other,1,0,0,1,0,1,1,0,1,"One campaign of a longer war"
+ALB,Albigensian Crusade,1209,1229,other,1,0,0,1,0,1,1,0,1,"Louis VIII 1226"
+PRU,Prussian Crusade,1217,1283,other,1,0,0,1,0,0,0,0,1,
+STE,Stedinger Crusade,1233,1234,other,1,0,0,1,0,0,0,1,0,
+ARA,Aragonese Crusade,1284,1285,other,1,0,0,1,0,1,1,1,1,
+KALI,Rognvald Kali of Orkney,1151,1153,east,0,0,1,1,1,0,0,1,0,"Added by amendment"
+C1267,Crusade of 1267 (Upper Rhine),1267,1267,east,0,0,0,0,1,0,0,1,1,"Added by amendment"
+CAT69,Catalan crusade of James I,1269,1270,east,0,1,1,1,1,1,1,1,1,"Added by amendment"

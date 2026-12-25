@@ -54,3 +54,12 @@ Limits known now: OCR misses words, so a name not found is "not found", never "a
 **Verdict.** The conjecture *holds* if N1, N2 and N4 all go its way. It *fails as a general rule* if N1 fails in the East and N4 finds names that were available and lost. Anything between is *partly right*, and the report says for which crusades.
 
 The coder (Claude) knows the usual numbering, so the coding is not blind. No human has second-coded it.
+
+## Amendments
+25 December 2026, all after the first counts, so read them with that in mind:
+1. **Three cases added** (Rognvald Kali 1151-53, the crusade of 1267, James I's Catalan crusade 1269). They are in the crusade box the list was meant to follow and had been left out by mistake. They weaken the best rival: before they were added, a papal call sorted all ten eastern crusades after 1147 correctly; it now sorts 11 of 13.
+2. **Apposed names.** "The fourth crusade, under Baldwin" is a number with a description, not a name. Hits with an ordinal on the same crusade word are kept in the file, marked APPOSED, and not counted as names.
+3. **"St Louis's crusade"** does not say which of two crusades is meant. It is counted apart (code LX) and is not credited to either.
+4. **"East and called by a pope"** joins two of the rivals listed above. The pair was put together after looking.
+5. **Targeted search** outside the dataset was tried on archive.org's full-text search and dropped: the service kept failing, and the catalogue dates of its early hits were wrong. First uses are therefore the earliest found in the scanned texts only.
+6. The comparison of numbers' rise and fall in Google Books by whether a name exists is **exploratory**. It was not planned.

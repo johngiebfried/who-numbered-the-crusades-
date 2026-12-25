@@ -1,0 +1,93 @@
+lang,phrase,1800-49,1850-99,1900-45,1946-79,1980-2019
+de,albigenserkreuzzug,0.1,0.777,2.31,7.302,14.931
+de,bauernkreuzzug,0.0,0.0,0.488,1.454,1.267
+de,deutsche kreuzzug,0.0,0.883,0.972,1.503,0.789
+de,fünften kreuzzug,1.374,3.358,2.864,6.836,8.481
+de,hirtenkreuzzug,0.0,0.059,0.155,0.054,0.422
+de,kinderkreuzzug,0.931,10.576,29.424,70.139,62.735
+de,kinderkreuzzuges,0.063,1.505,3.305,5.407,3.08
+de,kreuzzug friedrichs ii,0.126,1.117,0.415,0.583,0.343
+de,kreuzzug gegen damiette,0.033,1.135,0.477,1.114,1.043
+de,kreuzzug gegen die albigenser,8.172,6.491,4.042,9.471,9.243
+de,kreuzzug heinrichs vi,0.402,0.259,0.386,2.12,3.661
+de,kreuzzug ludwigs,3.207,5.558,4.99,7.31,5.995
+de,kreuzzug von 1101,0.41,1.652,1.235,1.668,1.374
+de,kreuzzug von damiette,0.0,2.382,1.306,2.459,1.386
+de,sechsten kreuzzug,0.042,1.035,1.137,1.751,1.682
+de,siebenten kreuzzug,0.146,0.742,0.358,0.331,0.193
+de,vierte kreuzzug,2.817,10.251,14.196,16.993,13.619
+de,vierten kreuzzug,5.073,13.608,23.283,32.325,36.939
+de,volkskreuzzug,0.15,0.352,0.065,0.673,3.426
+de,wendenkreuzzug,0.0,0.935,10.691,48.492,40.322
+en,albigensian crusade,2.524,10.788,14.231,17.226,29.775
+en,barons ' crusade,0.0,0.0,0.047,0.065,0.911
+en,children 's crusade,0.128,14.578,32.766,26.697,27.447
+en,crusade against constantinople,0.33,0.659,0.616,0.684,0.303
+en,crusade against the albigenses,37.837,30.787,8.625,3.755,1.572
+en,crusade of 1101,0.324,0.108,0.339,0.871,1.216
+en,crusade of 1197,0.0,0.162,0.175,0.205,0.12
+en,crusade of 1239,0.0,0.047,0.069,0.097,0.123
+en,crusade of constantinople,0.0,0.076,0.055,0.024,0.007
+en,crusade of damietta,0.021,0.012,0.105,0.041,0.018
+en,crusade of edward,0.2,0.1,0.166,0.137,0.097
+en,crusade of frederick ii,0.113,0.632,0.904,0.713,0.747
+en,crusade of henry vi,0.219,0.044,0.118,0.102,0.072
+en,crusade of louis ix,0.592,1.237,0.86,0.654,1.145
+en,crusade of tunis,0.02,0.08,0.152,0.052,0.056
+en,damietta crusade,0.0,0.026,0.09,0.069,0.037
+en,egyptian crusade,1.008,0.588,0.562,0.398,0.421
+en,eighth crusade,3.13,4.6,2.233,1.628,2.59
+en,fifth crusade,17.269,18.408,8.992,8.395,17.535
+en,fourth crusade,40.663,50.988,47.026,51.481,69.312
+en,german crusade,0.319,1.814,1.959,1.689,2.027
+en,livonian crusade,0.0,0.009,0.013,0.139,0.875
+en,lord edward 's crusade,0.0,0.0,0.0,0.029,0.47
+en,ninth crusade,0.514,0.905,0.735,0.538,1.313
+en,norwegian crusade,0.0,0.0,0.007,0.045,0.024
+en,peasants ' crusade,0.0,0.0,0.765,0.888,1.086
+en,people 's crusade,0.0,0.051,1.042,3.057,3.98
+en,popular crusade,0.242,1.368,1.976,2.361,2.437
+en,seventh crusade,6.464,9.429,5.071,3.911,6.801
+en,shepherds ' crusade,0.0,0.0,0.126,0.351,0.845
+en,sixth crusade,10.725,12.359,5.482,3.768,4.791
+en,venetian crusade,0.028,0.305,0.148,0.107,0.413
+en,wendish crusade,0.0,0.02,0.438,0.747,0.997
+fr,cinquième croisade,44.695,37.843,18.064,22.644,30.182
+fr,croisade albigeoise,18.042,51.406,42.188,83.926,98.683
+fr,croisade allemande,0.876,5.04,9.599,8.487,3.809
+fr,croisade contre les albigeois,145.252,177.101,99.305,123.044,113.651
+fr,croisade d ' égypte,0.055,0.633,0.698,0.308,0.167
+fr,croisade de 1101,0.538,1.577,1.631,2.204,1.298
+fr,croisade de 1239,0.386,0.801,2.19,1.153,0.496
+fr,croisade de constantinople,5.589,7.637,5.159,4.15,1.025
+fr,croisade de damiette,1.1,1.858,1.528,1.236,0.912
+fr,croisade de frédéric ii,3.582,8.79,2.762,2.82,2.5
+fr,croisade de henri vi,1.746,0.046,0.222,0.2,0.133
+fr,croisade de philippe auguste,1.107,1.134,0.674,0.9,0.991
+fr,croisade de saint louis,48.007,65.989,35.721,25.978,15.801
+fr,croisade de tunis,6.616,12.72,12.95,12.918,7.574
+fr,croisade des albigeois,35.449,43.887,86.795,96.274,73.067
+fr,croisade des barons,0.054,0.322,2.149,3.944,5.713
+fr,croisade des enfants,0.765,4.805,51.147,31.89,42.487
+fr,croisade des pastoureaux,1.222,2.025,1.512,3.831,6.456
+fr,croisade populaire,2.023,3.313,8.421,15.474,10.926
+fr,huitième croisade,3.593,10.157,8.165,10.551,16.226
+fr,quatrième croisade,81.915,142.902,137.357,141.282,119.775
+fr,septième croisade,8.742,23.443,17.506,19.56,28.303
+fr,sixième croisade,31.427,19.766,5.961,6.379,10.046
+it,crociata albigese,0.859,6.176,11.254,16.615,16.179
+it,crociata contro gli albigesi,49.164,59.423,43.304,61.037,53.898
+it,crociata dei bambini,0.0,0.0,1.605,2.41,26.751
+it,crociata dei fanciulli,1.048,2.818,7.384,12.615,14.526
+it,crociata del 1101,0.0,0.745,0.457,0.871,1.275
+it,crociata di costantinopoli,0.726,0.587,0.574,1.617,3.01
+it,crociata di enrico vi,0.364,0.0,0.449,0.957,0.659
+it,crociata di federico ii,1.996,3.774,5.307,9.268,5.601
+it,crociata di tunisi,4.139,6.446,4.345,12.889,8.039
+it,crociata popolare,0.0,0.196,1.47,3.32,6.334
+it,crociata tedesca,0.04,0.523,1.616,1.585,1.231
+it,ottava crociata,2.216,4.582,5.286,3.507,2.839
+it,quarta crociata,58.61,136.845,151.218,156.473,155.962
+it,quinta crociata,37.041,39.491,13.635,19.842,30.65
+it,sesta crociata,19.453,24.349,6.937,6.943,10.557
+it,settima crociata,8.594,8.132,7.255,5.589,9.449
